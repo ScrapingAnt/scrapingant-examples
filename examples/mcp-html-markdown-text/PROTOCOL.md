@@ -20,9 +20,9 @@ The task/schema stays fixed for all three cases. Two deliberately adversarial ca
 
 ## Comparable format generation (offline)
 
-HTML is the exact saved source, decoded as UTF-8. Markdown runs the inspected converter recipe at extractor source `66d10caea9a90df3c14069bfd910b92f1ad1123a`: BeautifulSoup 4.12.2 `html.parser`, remove script/noscript, html2text 2020.1.16 defaults with `ignore_links=False`. No reader-mode, cropping, summarization, link repair or arm-specific cleanup.
+HTML is the exact saved source, decoded as UTF-8. Markdown is the study's own local conversion: BeautifulSoup 4.12.2 `html.parser`, remove script/noscript, html2text 2020.1.16 defaults with `ignore_links=False`. No reader-mode, cropping, summarization, link repair or arm-specific cleanup.
 
-Text uses local Chromium selection (`Range.selectNode(document.documentElement)` then `window.getSelection().toString()`), matching the inspected browser worker's selection recipe at `11cc9f570656298f736979f548c5659c57b64b57`. All network requests are aborted, document scripts are disabled, and every arm starts with the same saved HTML. This is a local reference transformation; it is not the deployed MCP text result or a verification of raw-mode text behavior.
+Text uses local Chromium selection (`Range.selectNode(document.documentElement)` then `window.getSelection().toString()`). All network requests are aborted, document scripts are disabled, and every arm starts with the same saved HTML. This is a local reference transformation; it is not the deployed MCP text result or a verification of raw-mode text behavior.
 
 Five local repeats per case/arm check byte determinism, not independent site observations. Count exact representation UTF-8 bytes and content-only tokens with tiktoken 0.11.0 `o200k_base` and `cl100k_base`, including tokenizer asset hashes. Token counts exclude prompts, schema, tool envelopes and billing overhead. They are not observed model charges.
 
@@ -44,7 +44,7 @@ Executed using only the existing owned static fixture: `https://scrapingant.gith
 
 Save JSON-RPC requests, response bodies/headers, tool outputs, error strings/isError, elapsed time, source URL, UTC time, and response hashes. The live calls reacquire the fixture, so they cannot establish identical source captures: check against the frozen source and report drift/unknown provenance. Report live acquisition separately from offline same-capture representation results. A successful transport can carry an error string or incomplete content; validate against the oracle.
 
-MCP documentation says these calls use normal retrieval credits. At browser=false/datacenter the documented estimate is 1 credit per successful request: a new ceiling of 15 credits. The inspected tool returns content without per-call credit receipts. A separately authorized existing read-only SQL route verified the expected non-elevated SELECT-only role, primary database, exact test-account scope and one active period. The initial snapshot and 15 post-call snapshots increased by 1 each:15 contemporaneous account credits. No usage API was invoked because source inspection found conditional subscription repair. Account snapshots are not exclusive per-request receipts: concurrent traffic cannot be ruled out. The model phase is reported separately; account deltas are not exclusive retrieval-charge receipts.
+MCP documentation says these calls use normal retrieval credits. At browser=false/datacenter the documented estimate is 1 credit per successful request: a new ceiling of 15 credits. The tool returns content without per-call credit receipts. The test account's credit balance, read before the first call and after each of the 15 calls, changed by 1 credit per call: 15 credits in total. Balance snapshots are not exclusive per-request receipts: concurrent traffic cannot be ruled out. The model phase is reported separately.
 
 ## Bounded execution and retained failures
 

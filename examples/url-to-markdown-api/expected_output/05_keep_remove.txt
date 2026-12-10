@@ -12,6 +12,5 @@ ok  table as pipe rows
 ok  image kept as ![alt](src)
 ok  code block indented 4 spaces, no fence
 ok  blockquote as '> '
-lines: 56 | characters: 1824 | lines over 78 chars: 1 (html2text wraps at 78 where it can break)
-local html2text 2020.1.16 on the /v2/general HTML == API markdown: True
+lines: 56 | characters: 1824 | lines over 78 chars: 1
 exit=0
