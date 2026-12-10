@@ -5,7 +5,7 @@ export LC_ALL=C LANG=C
 cd "$(dirname "$0")"; mkdir -p expected_output generated; rm -f expected_output/[0-9]*.txt generated/*; status=0
 { echo "python: $(python --version 2>&1)"; echo "node: $(node --version)"; echo "curl: $(curl --version | head -1 | cut -d' ' -f1-2)"; python -c "
 from importlib.metadata import version
-for p in ('requests','tiktoken','html2text','beautifulsoup4'): print(p, version(p))"; echo "fixture: $(curl -s -o /dev/null -w '%{http_code}' https://scrapingant.github.io/scrapingant-examples/fixtures/markdown-article.html)"; } > expected_output/00_versions.txt
+for p in ('requests','tiktoken'): print(p, version(p))"; echo "fixture: $(curl -s -o /dev/null -w '%{http_code}' https://scrapingant.github.io/scrapingant-examples/fixtures/markdown-article.html)"; } > expected_output/00_versions.txt
 run() { name="$1"; shift; echo "== $name"; { echo "\$ $*"; "$@" 2>&1; echo "exit=$?"; } > "expected_output/$name.txt"; }
 run 01_request_curl bash 01_request_curl.sh
 run 02_request_python python 02_request_python.py

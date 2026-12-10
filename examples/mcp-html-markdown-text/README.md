@@ -26,11 +26,11 @@ python replay.py --out run_output
 
 - `fixtures/`: original authorized acquisition-study catalog capture plus two local authored cases; not served as new GitHub Pages fixture URLs.
 - `ground_truth.json`, `task.txt`, `contract.py`: literal records, common task and exact-page scorer. The model experiment must never send the oracle to the model.
-- `replay.py`: exact HTML, inspected Markdown recipe, local browser selection reference, five repeats and content-only tokenization.
+- `replay.py`: exact HTML, the study's local Markdown conversion, local browser selection reference, five repeats and content-only tokenization.
 - `expected_output/report.json`, `summary.csv`, `summary.txt`: every field-slot result, all transformation hashes, versions and tokenizer vocabulary digests.
 - `expected_output/*.counterfactual.*`: URL-only or SKU-only source changes and the indistinguishable derived representations.
 - `discover.py`, `expected_output/public-discovery.json`: optional public, unauthenticated MCP schema discovery from October 11, 2026. Exactly initialize/initialized/tools/list; no tools/call, no environment credential lookup. This confirms the exposed tools and parameters, not their retrieval behavior.
-- `sources/provenance.json`: imported-capture provenance and source inspection notes.
+- `sources/provenance.json`: imported-capture provenance.
 
 The nine rows report **literal presence among non-null expected slots**. Equal values in different records count as separate expected slots. Neither survival nor token counts prove correct associations or model extraction. The counterfactuals provide the stronger result: different required source facts become indistinguishable for a consumer limited to the lossy representation.
 

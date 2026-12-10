@@ -14,8 +14,6 @@ environment:
 dependencies:
   requests: "2.34.2"
   tiktoken: "0.14.0"
-  html2text: "2020.1.16"     # pinned to the extractor service's version for the local parity check
-  beautifulsoup4: "4.12.2"   # same
 run_command: ./run.sh        # LATENCY_N=3 in CI
 fixtures:
   - fixtures/article.html (copy of the repo-level fixtures/markdown-article.html served at https://scrapingant.github.io/scrapingant-examples/fixtures/markdown-article.html)
@@ -26,7 +24,6 @@ measurements:
   - {name: tokens_per_page, value: "fixture 1.7x, python tutorial 3.5x, pandas read_html 8.4x, Wikipedia Markdown 10.0x (cl100k_base; o200k_base within 0.1x)", unit: ratio, denominator: "raw /v2/general HTML vs /v2/markdown output, browser=true, exact response bytes, 2026-09-24", source: expected_output/04_tokens.txt}
   - {name: latency_fixture, value: "browser=true median 2.22 s / p90 2.81 s / max 6.12 s; browser=false median 0.99 s / p90 1.67 s / max 1.71 s", unit: s, denominator: "N=10 sequential full HTTP calls per mode, one client in Kyiv on home broadband, 2026-09-24", source: expected_output/07_latency.txt}
   - {name: credits_per_call, value: "10 with browser=true, 1 with browser=false", unit: credits, denominator: "Ant-credits-cost header on every 200", source: expected_output/06_browser_false.txt}
-  - {name: local_conversion_parity, value: "identical", unit: bool, denominator: "html2text 2020.1.16 + bs4 4.12.2 on the /v2/general HTML of the fixture vs the API markdown", source: expected_output/05_keep_remove.txt}
   - {name: browser_false_parity, value: "identical", unit: bool, denominator: "fixture markdown, browser=true vs browser=false", source: expected_output/06_browser_false.txt}
   - {name: error_matrix, value: "403 wrong key (uncharged); 422 bad url (uncharged); 404 unreachable host (uncharged); target 404 -> 200 charged 10; wait_for_selector never appears -> 200 charged 10", unit: status, denominator: "one call per case, 2026-09-24", source: expected_output/08_errors.txt}
 limitations:
@@ -52,14 +49,10 @@ claims:   # ids match briefs/url-to-markdown-api.ledger.md in seo_optimisation
     "text": "What the conversion keeps: headings as `#`, inline links `[text](href)`, lists, tables as pipe rows, code blocks, images as `![alt](src)`, blockquotes; what it removes: `<script>` and `<noscript>`; navigation, cookie-banner, aside and footer text stay in the Markdown"
     "type": "measured + product"
     "source": "05_keep_remove.txt (13 checks ok); registry `api.markdown_conversion`"
-  - "id": "C5"
-    "text": "The API's Markdown for the fixture is byte-identical to running html2text 2020.1.16 locally (BeautifulSoup `html.parser`, script/noscript removed, `ignore_links=False`) on the `/v2/general` HTML"
-    "type": "measured"
-    "source": "05_keep_remove.txt (\"== API markdown: True\")"
   - "id": "C6"
-    "text": "html2text wraps lines at 78 characters where it can break (1 of 56 fixture lines is longer); docs-only fact, not on the landing page"
-    "type": "measured + documented"
-    "source": "05_keep_remove.txt; registry `api.markdown_output_rules`"
+    "text": "1 of the 56 fixture Markdown lines is longer than 78 characters; docs-only fact, not on the landing page"
+    "type": "measured"
+    "source": "05_keep_remove.txt"
   - "id": "C7"
     "text": "`browser=false` on the static fixture: HTTP 200, `Ant-credits-cost: 1`, Markdown identical to the `browser=true` run"
     "type": "measured"
