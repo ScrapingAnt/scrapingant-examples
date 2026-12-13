@@ -1,0 +1,64 @@
+name: AI Agent Access Index
+on:
+  push:
+    paths:
+      - 'examples/ai-agent-access-index/**'
+      - '.github/workflows/ai-agent-access-index.yml'
+  workflow_dispatch:
+    inputs:
+      industry:
+        description: Folder under examples/ai-agent-access-index/industries/
+        required: true
+        default: ecommerce
+      label:
+        description: Plural label used in chart titles
+        required: true
+        default: online stores
+permissions:
+  contents: read
+concurrency:
+  group: ai-agent-access-index
+  cancel-in-progress: false
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Parser and fingerprint tests (no network)
+        working-directory: examples/ai-agent-access-index
+        run: python -B -m unittest discover -s tests -v
+  measure:
+    needs: offline
+    # Manual runs, or a push whose commit message contains [measure]
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[measure]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      INDUSTRY: ${{ inputs.industry || 'ecommerce' }}
+      LABEL: ${{ inputs.label || 'online stores' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        working-directory: examples/ai-agent-access-index
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Select, measure, chart
+        working-directory: examples/ai-agent-access-index
+        run: ./run.sh "$INDUSTRY" "$LABEL"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-agent-access-${{ env.INDUSTRY }}-${{ github.run_id }}
+          path: examples/ai-agent-access-index/results/
+          retention-days: 30
