@@ -93,6 +93,7 @@ class FingerprintTest(unittest.TestCase):
         self.assertEqual(classify_response(200, "<p>x</p>", 500), "ok")
         self.assertEqual(classify_response(403, "denied", 3), "blocked")
         self.assertEqual(classify_response(None, "", 0, "Timeout"), "error")
+        self.assertEqual(classify_response(200, "<div id=root></div>", 3), "empty")
         # a large real page that embeds a vendor script is not a challenge
         self.assertEqual(classify_response(200, "<script src='https://js.datadome.co/tags.js'></script>" + "<p>word</p>" * 10, 900), "ok")
 

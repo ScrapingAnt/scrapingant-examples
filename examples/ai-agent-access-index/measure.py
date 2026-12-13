@@ -91,32 +91,70 @@ def registrable(host: str) -> str:
     return host
 
 
+def _robots_body(r: dict) -> str | None:
+    """robots.txt text if this response is a usable robots file, '' if the site has none, None if we were refused."""
+    if r["status"] == 200 and "<html" not in r["text"][:500].lower() and "<!doctype" not in r["text"][:200].lower():
+        return r["text"]
+    if r["status"] in (404, 410):
+        return ""
+    return None
+
+
+def get_robots(base: str, research_headers: dict) -> tuple[str, dict]:
+    """Read the published robots.txt. A refusal to *our* client is not the site's policy, so we retry
+    with a browser user agent and, when SCRAPINGANT_API_KEY is set, through the ScrapingAnt API."""
+    attempts = []
+    r = fetch(f"{base}/robots.txt", research_headers, 1_000_000)
+    attempts.append({"via": "declared bot UA", "status": r["status"], "error": r["error"]})
+    body = _robots_body(r)
+    via = "declared bot UA"
+    if body is None:
+        r = fetch(f"{base}/robots.txt", {**CHROME_HEADERS, "Accept": "text/plain,*/*"}, 1_000_000)
+        attempts.append({"via": "Chrome UA", "status": r["status"], "error": r["error"]})
+        body, via = _robots_body(r), "Chrome UA"
+    key = os.environ.get("SCRAPINGANT_API_KEY")
+    if body is None and key:
+        try:
+            a = requests.get("https://api.scrapingant.com/v2/extended",
+                             params={"url": f"{base}/robots.txt", "browser": "false"},
+                             headers={"x-api-key": key}, timeout=90)
+            j = a.json() if a.status_code == 200 else {}
+            status = j.get("status_code") or (None if a.status_code != 200 else 200)
+            text = j.get("html") or j.get("text") or ""
+            pre = re.search(r"<pre[^>]*>(.*?)</pre>", text, re.S | re.I)
+            if pre:  # a plain-text file can come back wrapped in a minimal HTML page
+                import html as _html
+                text = _html.unescape(pre.group(1))
+            attempts.append({"via": "ScrapingAnt API", "status": status, "error": None if a.status_code == 200 else f"api {a.status_code}"})
+            body = _robots_body({"status": status, "text": text})
+            via = "ScrapingAnt API"
+        except (requests.RequestException, ValueError) as e:
+            attempts.append({"via": "ScrapingAnt API", "status": None, "error": type(e).__name__})
+    if body is None:
+        basis, body = "unavailable", ""
+    elif body == "":
+        basis = "no robots.txt"
+    else:
+        basis = "parsed"
+    meta = {"basis": basis, "via": via if basis != "unavailable" else None, "attempts": attempts,
+            "status": attempts[0]["status"], "bytes": len(body)}
+    return body, meta
+
+
 def measure_http(domain: str) -> dict:
     base = f"{SCHEME}://{domain}"
     out: dict = {"domain": domain}
     research = {"User-Agent": RESEARCH_UA, "Accept": "*/*"}
 
-    r = fetch(f"{base}/robots.txt", research, 1_000_000)
-    rtext = r["text"] if (r["status"] == 200 and "<html" not in r["text"][:500].lower()) else ""
-    out["robots"] = {"status": r["status"], "error": r["error"], "final_url": r["url"], "bytes": len(rtext)}
+    rtext, robots_meta = get_robots(base, research)
+    out["robots"] = robots_meta
     parsed = rb.parse(rtext)
-    if r["status"] and 400 <= r["status"] < 500:
-        basis = "4xx: allow all"
-    elif r["status"] is None or (r["status"] and r["status"] >= 500):
-        basis = "unreachable: disallow all (RFC 9309)"
-    elif r["status"] == 200 and not rtext:
-        basis = "200 but HTML: ignored"
-    else:
-        basis = "parsed"
-    out["robots"]["basis"] = basis
+    basis = robots_meta["basis"]
     bots = {}
     for token, _, _ in AI_BOTS + CONTROL_BOTS:
-        if basis.startswith("unreachable"):
-            bots[token] = {"state": "blocked", "source": "unreachable", "rules": 0}
-        else:
-            bots[token] = parsed.status(token)
+        bots[token] = {"state": "unknown", "source": "unavailable", "rules": 0} if basis == "unavailable" else parsed.status(token)
     out["robots"]["bots"] = bots
-    out["robots"]["legacy"] = {t: parsed.status(t)["state"] for t in LEGACY_TOKENS}
+    out["robots"]["legacy"] = {t: parsed.status(t)["state"] for t in LEGACY_TOKENS} if basis != "unavailable" else {}
     out["robots"]["sitemaps"] = parsed.sitemaps[:20]
     out["robots"]["content_signals"] = parsed.content_signals[:5]
     out["robots"]["cloudflare_managed"] = "Cloudflare Managed" in rtext or bool(parsed.content_signals)
@@ -129,7 +167,8 @@ def measure_http(domain: str) -> dict:
     host = urlparse(out["home_chrome"]["final_url"] or base).netloc or domain
     l = fetch(f"{SCHEME}://{host}/llms.txt", research, 500_000)
     ctype = l["headers"].get("Content-Type", l["headers"].get("content-type", ""))
-    is_text = l["status"] == 200 and "html" not in ctype.lower() and "<html" not in l["text"][:500].lower() and len(l["text"].strip()) > 0
+    is_text = (l["status"] == 200 and "html" not in ctype.lower() and "<html" not in l["text"][:500].lower()
+               and l["text"].lstrip().startswith("#"))  # llms.txt spec: a Markdown file that opens with an H1
     out["llms_txt"] = {"status": l["status"], "present": is_text, "bytes": len(l["text"]) if is_text else 0}
 
     if parsed.sitemaps:
@@ -137,7 +176,8 @@ def measure_http(domain: str) -> dict:
     else:
         s = fetch(f"{SCHEME}://{host}/sitemap.xml", research, 300_000)
         ok = s["status"] == 200 and bool(re.search(r"<(urlset|sitemapindex)", s["text"][:5000]))
-        out["sitemap"] = {"source": "/sitemap.xml", "present": ok, "status": s["status"]}
+        known = ok or s["status"] in (404, 410) or (basis in ("parsed", "no robots.txt") and s["status"] == 200)
+        out["sitemap"] = {"source": "/sitemap.xml", "present": ok if known else None, "status": s["status"]}
 
     dev = []
     root = registrable(domain)
@@ -211,7 +251,7 @@ def flatten(r: dict, meta: dict) -> dict:
     vendors_edge = sorted(set(hc["vendors_edge"]) | set(hr["vendors_edge"]) | set(hb.get("vendors_edge", [])))
     row = {
         **meta,
-        "robots_status": r["robots"]["status"], "robots_basis": r["robots"]["basis"],
+        "robots_status": r["robots"]["status"], "robots_basis": r["robots"]["basis"], "robots_via": r["robots"]["via"],
         "ai_bots_blocked": len(blocked), "ai_bots_checked": len(ai_tokens),
         "ai_bots_blocked_list": " ".join(blocked),
         "content_signal": " | ".join(r["robots"]["content_signals"]),
@@ -219,11 +259,11 @@ def flatten(r: dict, meta: dict) -> dict:
         "home_research_status": hr["status"], "home_research_outcome": hr["outcome"],
         "home_browser_status": hb.get("status"), "home_browser_outcome": hb.get("outcome", "skipped"),
         "home_browser_words": hb.get("words", 0),
-        "js_dependence": js_dependence(hc["words"], hb.get("words", 0), hc["outcome"] == "ok", hb.get("outcome") == "ok"),
+        "js_dependence": js_dependence(hc["words"], hb.get("words", 0), hc["outcome"] in ("ok", "empty"), hb.get("outcome") == "ok"),
         "bot_vendor": " ".join(vendors_bot), "edge_vendor": " ".join(vendors_edge),
         "jsonld_types": " ".join((hc["jsonld_types"] or hb.get("jsonld_types", []))[:12]),
         "hydration_data": hc["hydration_data"],
-        "sitemap": r["sitemap"]["present"], "llms_txt": r["llms_txt"]["present"],
+        "sitemap": {True: "yes", False: "no", None: "unknown"}[r["sitemap"]["present"]], "llms_txt": r["llms_txt"]["present"],
         "developer_portal_hint": " ".join(d["url"] for d in r["developer_portal_hint"]),
     }
     for t in ai_tokens + [t for t, _, _ in CONTROL_BOTS]:
@@ -254,7 +294,7 @@ def main() -> int:
         for fut in cf.as_completed(futs):
             d = futs[fut]
             results[d] = fut.result()
-            print(f"http  {d:30s} robots={results[d]['robots']['status']} home={results[d]['home_chrome']['outcome']}", flush=True)
+            print(f"http  {d:30s} robots={results[d]['robots']['basis']}/{results[d]['robots']['via']} home={results[d]['home_chrome']['outcome']}", flush=True)
     if not a.no_browser:
         measure_browser([s["domain"] for s in sites], results)
         for s in sites:

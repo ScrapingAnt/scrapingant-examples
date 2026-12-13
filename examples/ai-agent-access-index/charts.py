@@ -24,9 +24,10 @@ from ai_access.bots import AI_BOTS, KIND_LABELS  # noqa: E402
 
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e6e6e6"
 KIND_COLOR = {"training": "#257de0", "search": "#f47230", "user": "#00b894"}
-STATE_COLOR = {"blocked": "#1757ac", "partial": "#84b9f3", "allowed": "#eeeeee"}
-OUTCOME_COLOR = {"ok": "#0aac23", "challenge": "#fbb315", "blocked": "#dc3c3d", "error": "#b3b3b3"}
-OUTCOME_LABEL = {"ok": "Got the page", "challenge": "Bot challenge", "blocked": "Blocked (403/429)", "error": "Error or timeout"}
+STATE_COLOR = {"blocked": "#1757ac", "partial": "#84b9f3", "allowed": "#eeeeee", "unknown": "#ffffff"}
+OUTCOME_COLOR = {"ok": "#0aac23", "empty": "#9dc8f7", "challenge": "#fbb315", "blocked": "#dc3c3d", "error": "#b3b3b3"}
+OUTCOME_LABEL = {"ok": "Got the page", "empty": "Empty page (JS shell)", "challenge": "Bot challenge", "blocked": "Blocked (403/429)", "error": "Error or timeout"}
+VENDOR_LABEL = {"HUMAN": "HUMAN (PerimeterX)", "AWS": "AWS WAF"}
 SOURCE = "Source: ScrapingAnt AI Agent Access Index"
 
 plt.rcParams.update({
@@ -54,7 +55,13 @@ def pct(n, d):
     return 100.0 * n / d if d else 0.0
 
 
+def known(rows):
+    return [r for r in rows if r["robots_basis"] != "unavailable"]
+
+
 def chart_bots(rows, out, industry, note):
+    total = len(rows)
+    rows = known(rows)
     n = len(rows)
     order = []
     for kind in ("training", "search", "user"):
@@ -76,7 +83,8 @@ def chart_bots(rows, out, industry, note):
     ax.set_xlabel("% of sites whose robots.txt disallows the whole site (solid) or some paths (light)")
     handles = [Patch(color=KIND_COLOR[k], label=KIND_LABELS[k]) for k in KIND_COLOR]
     ax.legend(handles=handles, loc="lower right", frameon=False)
-    _title(ax, f"Which AI bots do the top {n} {industry} block?", "robots.txt rules per AI user agent")
+    sub = "robots.txt rules per AI user agent" + (f" ({n} of {total} sites whose robots.txt we could read)" if n < total else "")
+    _title(ax, f"Which AI bots do the top {total} {industry} block?", sub)
     _footer(fig, note)
     fig.savefig(out / "ai_bots_blocked.png")
     plt.close(fig)
@@ -88,7 +96,9 @@ def chart_matrix(rows, out, industry, note):
     fig, ax = plt.subplots(figsize=(9, max(6, 0.16 * n + 2)))
     for i, r in enumerate(rows):
         for j, t in enumerate(tokens):
-            ax.add_patch(plt.Rectangle((j, n - 1 - i), 0.92, 0.85, color=STATE_COLOR[r[f"robots_{t}"]]))
+            st = r[f"robots_{t}"]
+            ax.add_patch(plt.Rectangle((j, n - 1 - i), 0.92, 0.85, facecolor=STATE_COLOR[st],
+                                       edgecolor="#cccccc" if st == "unknown" else "none", hatch="///" if st == "unknown" else None))
     ax.set_xlim(0, len(tokens))
     ax.set_ylim(0, n)
     ax.set_xticks([j + 0.46 for j in range(len(tokens))], tokens, rotation=60, ha="right", fontsize=8.5)
@@ -99,7 +109,8 @@ def chart_matrix(rows, out, industry, note):
     ax.xaxis.tick_top()
     handles = [Patch(color=STATE_COLOR[s], label=lbl) for s, lbl in
                (("blocked", "Whole site disallowed"), ("partial", "Some paths disallowed"), ("allowed", "Not restricted"))]
-    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(0, -0.005), ncol=3, frameon=False)
+    handles.append(Patch(facecolor="white", edgecolor="#cccccc", hatch="///", label="robots.txt not readable"))
+    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(0, -0.005), ncol=4, frameon=False, fontsize=8.5)
     ax.set_title(f"robots.txt rules for AI bots, top {n} {industry}", loc="left", fontsize=14, fontweight="bold", pad=90)
     _footer(fig, note)
     fig.savefig(out / "robots_matrix.png")
@@ -116,7 +127,7 @@ def chart_access(rows, out, industry, note):
     for i, (col, label) in enumerate(clients):
         left = 0
         yi = len(clients) - 1 - i
-        for o in ("ok", "challenge", "blocked", "error"):
+        for o in ("ok", "empty", "challenge", "blocked", "error"):
             v = pct(sum(r[col] == o for r in rows), n)
             ax.barh(yi, v, left=left, color=OUTCOME_COLOR[o], height=0.6, edgecolor="white", linewidth=2)
             if v >= 6:
@@ -130,7 +141,7 @@ def chart_access(rows, out, industry, note):
         ax.spines[s].set_visible(False)
     ax.tick_params(length=0)
     handles = [Patch(color=OUTCOME_COLOR[o], label=OUTCOME_LABEL[o]) for o in OUTCOME_COLOR]
-    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(0, -0.02), ncol=4, frameon=False, fontsize=9)
+    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(0, -0.02), ncol=5, frameon=False, fontsize=8.5)
     _title(ax, f"What an AI agent gets from the top {n} {industry} homepages", "One request per client from a cloud data-center IP")
     _footer(fig, note)
     fig.savefig(out / "access_outcomes.png")
@@ -150,7 +161,7 @@ def chart_vendors(rows, out, industry, note):
         if not bots and not r["edge_vendor"].strip():
             none += 1
     items = c.most_common()
-    labels = [k for k, _ in items] + ["CDN or WAF only, no bot product seen", "Nothing visible"]
+    labels = [VENDOR_LABEL.get(k, k) for k, _ in items] + ["CDN or WAF only, no bot product seen", "Nothing visible"]
     vals = [pct(v, n) for _, v in items] + [pct(edge_only, n), pct(none, n)]
     fig, ax = plt.subplots(figsize=(9, 0.5 * len(labels) + 1.6))
     y = list(range(len(labels)))[::-1]
@@ -202,11 +213,12 @@ def access_score(r) -> float:
         return 66
     if r["home_browser_outcome"] == "ok":
         return 33
-    return 0
+    return 0  # includes empty shells that headless Chrome could not render either
 
 
 def chart_quadrant(rows, out, industry, note):
     import random
+    rows = known(rows)
     rnd = random.Random(7)
     fig, ax = plt.subplots(figsize=(9, 7))
     xs = [openness(r) for r in rows]
@@ -226,7 +238,7 @@ def chart_quadrant(rows, out, industry, note):
     for (x, y, t) in ((2, 110, "Says no, lets you in"), (98, 110, "Open"), (2, -12, "Closed"), (98, -12, "Says yes, blocks at the edge")):
         ax.text(x, y, t, ha="left" if x < 50 else "right", fontsize=10, color=TEXT2, fontweight="bold")
     counts = Counter(("open" if x >= 50 else "closed-policy", "access" if y >= 50 else "no-access") for x, y in zip(xs, ys))
-    _title(ax, f"Policy vs reality for the top {len(rows)} {industry}", "robots.txt openness to AI bots vs what a plain client actually got (points jittered)")
+    _title(ax, f"Policy vs reality for the top {industry}", "robots.txt openness to AI bots vs what a plain client actually got (points jittered)")
     _footer(fig, note)
     fig.savefig(out / "policy_vs_access.png")
     plt.close(fig)
@@ -236,7 +248,7 @@ def chart_quadrant(rows, out, industry, note):
 def chart_readiness(rows, out, industry, note):
     n = len(rows)
     items = [
-        ("Sitemap listed or at /sitemap.xml", sum(r["sitemap"] == "True" for r in rows)),
+        ("Sitemap listed or at /sitemap.xml", sum(r["sitemap"] == "yes" for r in rows)),
         ("Structured data (JSON-LD) on homepage", sum(bool(r["jsonld_types"].strip()) for r in rows)),
         ("Developer portal found", sum(bool(r["developer_portal_hint"].strip()) for r in rows)),
         ("Content-Signal line in robots.txt", sum(bool(r["content_signal"].strip()) for r in rows)),
@@ -262,17 +274,23 @@ def chart_readiness(rows, out, industry, note):
 def summary(rows, quad) -> dict:
     n = len(rows)
     tokens = [t for t, _, _ in AI_BOTS]
+    kr = known(rows)
+    k = len(kr)
     s = {
         "sites": n,
-        "blocked_pct_by_bot": {t: round(pct(sum(r[f"robots_{t}"] == "blocked" for r in rows), n), 1) for t in tokens},
-        "sites_blocking_any_ai_bot_pct": round(pct(sum(int(r["ai_bots_blocked"]) > 0 for r in rows), n), 1),
-        "sites_blocking_all_ai_bots_pct": round(pct(sum(int(r["ai_bots_blocked"]) == len(tokens) for r in rows), n), 1),
-        "median_ai_bots_blocked": sorted(int(r["ai_bots_blocked"]) for r in rows)[n // 2] if n else 0,
+        "robots_readable": k,
+        "blocked_pct_by_bot": {t: round(pct(sum(r[f"robots_{t}"] == "blocked" for r in kr), k), 1) for t in tokens},
+        "sites_blocking_any_ai_bot_pct": round(pct(sum(int(r["ai_bots_blocked"]) > 0 for r in kr), k), 1),
+        "sites_blocking_all_ai_bots_pct": round(pct(sum(int(r["ai_bots_blocked"]) == len(tokens) for r in kr), k), 1),
+        "median_ai_bots_blocked": sorted(int(r["ai_bots_blocked"]) for r in kr)[k // 2] if k else 0,
         "outcomes": {c: dict(Counter(r[c] for r in rows)) for c in ("home_chrome_outcome", "home_research_outcome", "home_browser_outcome")},
         "bot_vendor_sites": dict(Counter(v for r in rows for v in r["bot_vendor"].split())),
         "js_dependence": dict(Counter(r["js_dependence"] for r in rows)),
         "llms_txt_pct": round(pct(sum(r["llms_txt"] == "True" for r in rows), n), 1),
-        "sitemap_pct": round(pct(sum(r["sitemap"] == "True" for r in rows), n), 1),
+        "sitemap_pct": round(pct(sum(r["sitemap"] == "yes" for r in rows), n), 1),
+        "sitemap_unknown": sum(r["sitemap"] == "unknown" for r in rows),
+        "robots_basis": dict(Counter(r["robots_basis"] for r in rows)),
+        "robots_via": dict(Counter(r.get("robots_via", "") for r in rows)),
         "quadrants": quad,
     }
     return s

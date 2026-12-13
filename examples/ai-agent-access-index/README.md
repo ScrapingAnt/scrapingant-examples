@@ -5,12 +5,12 @@ For each industry it picks the 100 most visited sites, then records public facts
 
 | Signal | How it is measured | Output column |
 |---|---|---|
-| AI bots blocked in robots.txt | RFC 9309 parsing with Google-style longest-match rules, for 16 AI user agents in three groups: training crawlers, AI search crawlers, user-triggered agents (`ai_access/bots.py`). `blocked` = `/` disallowed, `partial` = a group naming the bot disallows some paths, `allowed` = only generic `*` rules apply | `robots_<Bot>`, `ai_bots_blocked` |
+| AI bots blocked in robots.txt | The published robots.txt, read with the declared bot user agent, then a Chrome user agent, then through the ScrapingAnt API if both are refused (a refusal to our client says nothing about the site's policy; sites that stay unreadable are `unknown` and left out of robots.txt percentages). RFC 9309 parsing with Google-style longest-match rules, for 16 AI user agents in three groups: training crawlers, AI search crawlers, user-triggered agents (`ai_access/bots.py`). `blocked` = `/` disallowed, `partial` = a group naming the bot disallows some paths, `allowed` = only generic `*` rules apply | `robots_<Bot>`, `ai_bots_blocked` |
 | Content-Signal | `Content-Signal:` lines in robots.txt (e.g. `ai-train=no`) | `content_signal` |
 | Anti-bot vendor | Headers, cookie names and challenge-page markers of Cloudflare, Akamai, DataDome, HUMAN (PerimeterX), Imperva, Kasada, AWS WAF, Vercel, F5 (`ai_access/fingerprints.py`). Bot-product evidence (`bot_vendor`) is kept apart from plain CDN presence (`edge_vendor`) | `bot_vendor`, `edge_vendor` |
-| What a client gets | Homepage fetched three ways from the same machine: plain HTTP client with a Chrome user agent, plain HTTP client with a declared bot user agent, headless Chrome. Each result is `ok`, `challenge`, `blocked` (401/403/429/451) or `error` | `home_*_outcome` |
+| What a client gets | Homepage fetched three ways from the same machine: plain HTTP client with a Chrome user agent, plain HTTP client with a declared bot user agent, headless Chrome. Each result is `ok`, `empty` (2xx with under 50 words: a JavaScript shell or silent interstitial), `challenge`, `blocked` (401/403/429/451) or `error` | `home_*_outcome` |
 | JavaScript dependence | Words in the raw HTML vs words after headless Chrome renders the page: `static` >= 70%, `partial` 30-70%, `js-required` < 30% | `js_dependence` |
-| Machine-readable entry points | Sitemap in robots.txt or at `/sitemap.xml`, JSON-LD types on the homepage, `/llms.txt`, a `developer.` / `developers.` portal | `sitemap`, `jsonld_types`, `llms_txt`, `developer_portal_hint` |
+| Machine-readable entry points | Sitemap in robots.txt or at `/sitemap.xml` (`unknown` when neither could be read), JSON-LD types on the homepage, `/llms.txt` (must be Markdown opening with `#`), a `developer.` / `developers.` portal | `sitemap`, `jsonld_types`, `llms_txt`, `developer_portal_hint` |
 
 ## How the 100 sites are chosen
 1. `industries/<name>/candidates.csv` pools the public worldwide top-50 lists for the industry's categories on Similarweb's "Top Websites" pages (sources and exclusions in that folder's README).

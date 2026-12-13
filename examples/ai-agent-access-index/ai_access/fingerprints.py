@@ -28,7 +28,7 @@ VENDORS = {
         "bot_headers": {"x-datadome": r".", "x-dd-b": r".", "x-datadome-cid": r"."},
         "body": [r"captcha-delivery\.com", r"js\.datadome\.co", r"datadome"],
     },
-    "HUMAN (PerimeterX)": {
+    "HUMAN": {
         "edge_headers": {},
         "bot_cookies": ["_px", "_pxhd", "_pxvid", "pxcts"],
         "bot_headers": {},
@@ -141,7 +141,7 @@ def detect_vendors(headers: dict[str, str], cookie_names: list[str], body: str) 
 
 
 def classify_response(status: int | None, body: str, words: int, error: str | None = None) -> str:
-    """ok | challenge | blocked | error"""
+    """ok | empty | challenge | blocked | error"""
     if error or status is None:
         return "error"
     if body and _challenge_rx.search(body[:400_000]):
@@ -153,7 +153,7 @@ def classify_response(status: int | None, body: str, words: int, error: str | No
         return "blocked"
     if status >= 400:
         return "error"
-    if words < 20:
-        # empty shell: content probably needs JavaScript; counted as ok-but-empty
-        return "ok"
+    if words < 50:
+        # 2xx with almost no readable text: a JavaScript shell or a silent interstitial
+        return "empty"
     return "ok"
