@@ -1,11 +1,17 @@
 {
  "domain": "homedepot.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.homedepot.com/robots.txt",
-  "bytes": 1394,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1394,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.homedepot.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.18,
+  "elapsed": 0.16,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -138,7 +144,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.ac51c317.1797198626.93834271"
+   "akamai-grn": "0.5569dc17.1797199428.26b1150b"
   },
   "cookie_names": [
    "AKA_A2",
@@ -158,7 +164,7 @@
   "final_url": "https://www.homedepot.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.26,
+  "elapsed": 0.13,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -177,7 +183,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.9c51c317.1797198628.c43a6672"
+   "akamai-grn": "0.5769dc17.1797199430.2a781cf9"
   },
   "cookie_names": [
    "AKA_A2",
@@ -206,19 +212,19 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 625,
+  "words": 624,
   "title": "The Home Depot",
   "final_url": "https://www.homedepot.com/",
   "error": null,
   "vendors_bot": [
    "Cloudflare",
    "Akamai",
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_edge": [
    "Cloudflare",
    "Akamai",
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ]
  }
 }

@@ -1,112 +1,120 @@
 {
  "domain": "nitori-net.jp",
  "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ConnectionError"
+   },
+   {
+    "via": "Chrome UA",
+    "status": null,
+    "error": "ConnectionError"
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": null,
+    "error": "api 404"
+   }
+  ],
   "status": null,
-  "error": "ConnectionError",
-  "final_url": "https://nitori-net.jp/robots.txt",
   "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "meta-externalagent": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    }
   },
-  "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
-   "cohere-ai": "allowed",
-   "Diffbot": "allowed",
-   "Omgilibot": "allowed",
-   "ImagesiftBot": "allowed",
-   "Timpibot": "allowed"
-  },
+  "legacy": {},
   "sitemaps": [],
   "content_signals": [],
   "cloudflare_managed": false
@@ -117,7 +125,7 @@
   "final_url": "https://nitori-net.jp/",
   "outcome": "error",
   "error": "ConnectionError",
-  "elapsed": 0.32,
+  "elapsed": 0.18,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -134,7 +142,7 @@
   "final_url": "https://nitori-net.jp/",
   "outcome": "error",
   "error": "ConnectionError",
-  "elapsed": 0.29,
+  "elapsed": 0.21,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -153,7 +161,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": null
  },
  "developer_portal_hint": [],

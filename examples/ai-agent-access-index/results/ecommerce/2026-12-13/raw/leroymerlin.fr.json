@@ -1,11 +1,17 @@
 {
  "domain": "leroymerlin.fr",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.leroymerlin.fr/robots.txt",
-  "bytes": 4919,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4919,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.leroymerlin.fr/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.15,
+  "elapsed": 0.1,
   "words": 8,
   "title": "leroymerlin.fr",
   "jsonld_types": [],
@@ -158,7 +164,7 @@
   "final_url": "https://www.leroymerlin.fr/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.17,
+  "elapsed": 0.13,
   "words": 8,
   "title": "leroymerlin.fr",
   "jsonld_types": [],

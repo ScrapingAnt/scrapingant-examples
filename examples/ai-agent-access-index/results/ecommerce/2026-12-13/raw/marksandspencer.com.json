@@ -1,11 +1,17 @@
 {
  "domain": "marksandspencer.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.marksandspencer.com/robots.txt",
-  "bytes": 4293,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4293,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -121,7 +127,7 @@
   "final_url": "https://www.marksandspencer.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.64,
+  "elapsed": 0.18,
   "words": 2266,
   "title": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts",
   "jsonld_types": [
@@ -151,8 +157,8 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "x-azure-ref": "20261213T213457Z-r1968b86655w7927hC1LONp4aw00000012b000000000dmc6",
-   "akamai-grn": "0.6a743617.1797198672.23db3adb"
+   "x-azure-ref": "20261213T213457Z-158777db957nsshvhC1LONhgc0000000086g000000009sby",
+   "akamai-grn": "0.26c83017.1797199477.3a674037"
   },
   "cookie_names": [
    "MS_ORIGIN_COUNTRY",
@@ -174,7 +180,7 @@
   "final_url": "https://www.marksandspencer.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.31,
+  "elapsed": 0.18,
   "words": 2266,
   "title": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts",
   "jsonld_types": [
@@ -204,8 +210,8 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "x-azure-ref": "20261213T213457Z-r1968b86655w7927hC1LONp4aw00000012b000000000dmc6",
-   "akamai-grn": "0.6a743617.1797198674.23db54f3"
+   "x-azure-ref": "20261213T213457Z-158777db957nsshvhC1LONhgc0000000086g000000009sby",
+   "akamai-grn": "0.26c83017.1797199478.3a67491a"
   },
   "cookie_names": [
    "MS_ORIGIN_COUNTRY",

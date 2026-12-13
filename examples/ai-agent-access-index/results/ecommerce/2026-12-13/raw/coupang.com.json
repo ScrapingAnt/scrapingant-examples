@@ -1,123 +1,141 @@
 {
  "domain": "coupang.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.coupang.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 6262,
   "bots": {
    "GPTBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "ClaudeBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Google-Extended": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Applebot-Extended": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
    },
    "CCBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "meta-externalagent": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Bytespider": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Amazonbot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
    },
    "OAI-SearchBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Claude-SearchBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "PerplexityBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "DuckAssistBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "ChatGPT-User": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Claude-User": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Perplexity-User": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "MistralAI-User": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
    },
    "Googlebot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 17
    },
    "Bingbot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 17
    }
   },
   "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
-   "cohere-ai": "allowed",
-   "Diffbot": "allowed",
-   "Omgilibot": "allowed",
-   "ImagesiftBot": "allowed",
-   "Timpibot": "allowed"
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.coupang.com/sitemap/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "## Google\nUser-agent: Googlebot\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Google Mobile\nUser-agent: Googlebot-Mobile\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Google Image\nUser-agent: Googlebot-image\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Naver\nUser-agent: NaverBot\nAllow: /$\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Naver\nUser-agent: Yeti\nAllow: /$\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Bing\nUser-agent: Bingbot\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Daum\nUser-agent: Daum\nAllow: /$\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n## Daumoa\nUser-agent: Daumoa\nAllow: /vp/products/\nAllow: /np/products/brand-shop?brandName=*\nAllow: /np/categories/\nAllow: /np/campaigns/\nAllow: /np/best100/\nAllow: /np/todayopen\nAllow: /np/omp\nAllow: /vp/wowcard\nAllow: /np/coupangglobal\nAllow: /np/search?q=*\nDisallow: /vm/direct-orders/\nDisallow: /vm/cart/\nDisallow: /gppu-choice-widget?itemId=*\nDisallow: /vendor-items/\nDisallow: /other-seller-json\nDisallow: /brandsdp/invalid/\nDisallow: /vm/mlp/\n\n# Block OpenAI Model Training\nUser-agent: GPTBot\nDisallow: /\n\n# Block ChatGPT Real-time User Browsing\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Block OpenAI SearchGPT Indexing\nUser-agent: OAI-SearchBot\nDisallow: /\n\n## Block AI / scraper bots\nUser-agent: AddSearchBot\nUser-agent: aiHitBot\nUser-agent: EtaoSpider\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: AI2Bot-DeepResearchEval\nUser-agent: Andibot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: Brightbot\nUser-agent: BuddyBot\nUser-agent: Bytespider\nUser-agent: Channel3Bot\nUser-agent: Cloudflare-AutoRAG\nUser-agent: CloudflareBrowserRenderingCrawler\nUser-agent: Devin\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: CCBot\nUser-agent: Echobot Bot\nUser-agent: Linguee Bot\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: factset_spyderbot\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: Google-NotebookLM\nUser-agent: GoogleAgent-Mariner\nUser-agent: PanguBot\nUser-agent: PetalBot\nUser-agent: iaskspider\nUser-agent: iAskBot\nUser-agent: ImagesiftBot\nUser-agent: imageSpider\nUser-agent: FriendlyCrawler\nUser-agent: VelenPublicWebCrawler\nUser-agent: ISSCyberRiskCrawler\nUser-agent: KlaviyoAIBot\nUser-agent: laion-huggingface-processor\nUser-agent: LinkupBot\nUser-agent: Manus-User\nUser-agent: meta-externalfetcher\nUser-agent: meta-externalagent\nUser-agent: meta-webindexer\nUser-agent: Copilot\nUser-agent: CopilotNative\nUser-agent: CopilotSapphire\nUser-agent: MistralAI-User\nUser-agent: netEstate Imprint Crawler\nUser-agent: imgproxy\nUser-agent: Scrapy\nUser-agent: img2dataset\nUser-agent: Panscient\nUser-agent: panscient.com\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PhindBot\nUser-agent: Poggio-Citations\nUser-agent: QualifiedBot\nUser-agent: SBIntuitionsBot\nUser-agent: Sidetrade indexer bot\nUser-agent: Anomura\nUser-agent: Cotoyogi\nUser-agent: Crawl4AI\nUser-agent: Datenbank Crawler\nUser-agent: IbouBot\nUser-agent: ICC-Crawler\nUser-agent: Kangaroo Bot\nUser-agent: KunatoCrawler\nUser-agent: ShapBot\nUser-agent: Thinkbot\nUser-agent: TavilyBot\nUser-agent: Timpibot\nUser-agent: TerraCotta\nUser-agent: TwinAgent\nUser-agent: YaK\nUser-agent: ZanistaBot\nUser-agent: webzio-extended\nUser-agent: omgili\nUser-agent: wpbot\nUser-agent: WRTNBot\nUser-agent: GrokBot\nUser-agent: Grok-DeepSearch\nUser-agent: xAI-Grok\nUser-agent: YouBot\nUser-agent: ChatGLM-Spider\nDisallow: /\n\n## disallow all other bots\nUser-agent: *\nDisallow: /\n\nSitemap: https://www.coupang.com/sitemap/sitemap.xml\n",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.coupang.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.26,
+  "elapsed": 0.15,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -143,7 +161,7 @@
   "final_url": "https://www.coupang.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.13,
+  "elapsed": 0.07,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -170,9 +188,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

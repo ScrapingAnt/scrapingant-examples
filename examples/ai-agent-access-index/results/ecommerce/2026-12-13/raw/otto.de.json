@@ -1,11 +1,17 @@
 {
  "domain": "otto.de",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.otto.de/robots.txt",
-  "bytes": 2121,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2121,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -138,49 +144,7 @@
   "final_url": "https://www.otto.de/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.15,
-  "words": 1847,
-  "title": "OTTO - Mode, M\u00c3\u00b6bel & Technik \u00c2\u00bb Zum Online-Shop",
-  "jsonld_types": [
-   "Organization"
-  ],
-  "has_og": false,
-  "hydration_data": false,
-  "vendors_edge": [
-   "Kasada"
-  ],
-  "vendors_bot": [
-   "Kasada"
-  ],
-  "vendor_evidence": {
-   "Kasada": [
-    "body:kpsdk"
-   ]
-  },
-  "headers": {
-   "content-type": "text/html",
-   "server": "Edge Proxy",
-   "via": "1.1 www-nondach-live-edge-proxy-56d5778ccc-7pkrj.www.otto.de (Edge Proxy)",
-   "x-cache": "MISS"
-  },
-  "cookie_names": [
-   "BrowserId",
-   "csp",
-   "visitorId",
-   "Domain",
-   "Expires",
-   "Max-Age",
-   "Path",
-   "SameSite",
-   "max-age"
-  ]
- },
- "home_research": {
-  "status": 200,
-  "final_url": "https://www.otto.de/",
-  "outcome": "ok",
-  "error": null,
-  "elapsed": 1.15,
+  "elapsed": 0.84,
   "words": 1830,
   "title": "OTTO - Mode, M\u00c3\u00b6bel & Technik \u00c2\u00bb Zum Online-Shop",
   "jsonld_types": [
@@ -217,6 +181,48 @@
    "max-age"
   ]
  },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.otto.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.75,
+  "words": 1792,
+  "title": "OTTO - Mode, M\u00c3\u00b6bel & Technik \u00c2\u00bb Zum Online-Shop",
+  "jsonld_types": [
+   "Organization"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Kasada"
+  ],
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendor_evidence": {
+   "Kasada": [
+    "body:kpsdk"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "Edge Proxy",
+   "via": "1.1 www-nondach-live-edge-proxy-56d5778ccc-7pkrj.www.otto.de (Edge Proxy)",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "BrowserId",
+   "csp",
+   "visitorId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "max-age"
+  ]
+ },
  "llms_txt": {
   "status": 200,
   "present": true,
@@ -231,7 +237,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 1547,
+  "words": 1540,
   "title": "OTTO - Mode, M\u00f6bel & Technik \u00bb Zum Online-Shop",
   "final_url": "https://www.otto.de/",
   "error": null,

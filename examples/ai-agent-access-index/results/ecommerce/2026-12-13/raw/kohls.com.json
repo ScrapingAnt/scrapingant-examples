@@ -1,101 +1,117 @@
 {
  "domain": "kohls.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://kohls.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 768,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 26
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.kohls.com/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-Agent: *\n\nDisallow: /*&sortfilter=true\nDisallow: */checkout/*\nDisallow: /checkout/shopping_cart.jsp\nDisallow: */myaccount/*\nDisallow: /pickuppass\nDisallow: /product_videos/\nDisallow: */null\nDisallow: /*?BL=\nDisallow: /*&BL=\nDisallow: /*&WS=\nDisallow: /*?WS=\nDisallow: /*&S=\nDisallow: /*?S=\nDisallow: /*?searchTerm=\nDisallow: /*&searchTerm=\nDisallow: /myaccount/*\nDisallow: /feature/myaccount.jsp\nDisallow: /feature/departments.jsp\nDisallow: /search/\nDisallow: /search.jsp\nDisallow: /1/\nDisallow: /ecom/PrintPass/\nDisallow: /feature/homepage2.jsp\nDisallow: /content/spotlight/\nDisallow: /faq/search/\nDisallow: /snb/\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: Y!J-ASR\nDisallow: /\n\nUser-agent: YandexBot\nDisallow: /\n\nSitemap: https://www.kohls.com/sitemap.xml",
  "home_chrome": {
   "status": 403,
   "final_url": "https://kohls.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.03,
+  "elapsed": 0.04,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -143,7 +161,7 @@
   "final_url": "https://kohls.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.05,
+  "elapsed": 0.09,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -170,9 +188,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

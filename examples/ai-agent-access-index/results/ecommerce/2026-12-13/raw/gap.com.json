@@ -1,11 +1,17 @@
 {
  "domain": "gap.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.gap.com/robots.txt",
-  "bytes": 871,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 871,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -120,7 +126,7 @@
   "final_url": "https://www.gap.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.65,
+  "elapsed": 0.48,
   "words": 94,
   "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing",
   "jsonld_types": [
@@ -148,7 +154,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "akamai-grn": "0.ac51c317.1797198694.93884e0c"
+   "akamai-grn": "0.ebc83017.1797199487.284f3bc7"
   },
   "cookie_names": [
    "ABSeg",
@@ -174,7 +180,7 @@
   "final_url": "https://www.gap.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.37,
+  "elapsed": 0.17,
   "words": 94,
   "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing",
   "jsonld_types": [
@@ -202,7 +208,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "akamai-grn": "0.9751c317.1797198696.2564adf3"
+   "akamai-grn": "0.8889cc17.1797199489.c5cbfca"
   },
   "cookie_names": [
    "_abck",

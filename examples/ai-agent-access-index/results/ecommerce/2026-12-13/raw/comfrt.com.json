@@ -1,11 +1,17 @@
 {
  "domain": "comfrt.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://comfrt.com/robots.txt",
-  "bytes": 4069,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4069,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -121,8 +127,8 @@
   "final_url": "https://comfrt.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.34,
-  "words": 962,
+  "elapsed": 0.33,
+  "words": 986,
   "title": "Comfrt | Feel-Good Clothing & Home | Wear The Feeling",
   "jsonld_types": [
    "Organization"
@@ -141,7 +147,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "cf-ray": "a698320f68dead12-MSP",
+   "cf-ray": "a698457aec77875b-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [
@@ -161,8 +167,8 @@
   "final_url": "https://comfrt.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.63,
-  "words": 962,
+  "elapsed": 1.09,
+  "words": 986,
   "title": "Comfrt | Feel-Good Clothing & Home | Wear The Feeling",
   "jsonld_types": [
    "Organization"
@@ -181,7 +187,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "cf-ray": "a6983218abb5ace2-MSP",
+   "cf-ray": "a6984584382bd6ff-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [

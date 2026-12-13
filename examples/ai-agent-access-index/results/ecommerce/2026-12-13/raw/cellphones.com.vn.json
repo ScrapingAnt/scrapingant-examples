@@ -1,11 +1,17 @@
 {
  "domain": "cellphones.com.vn",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://cellphones.com.vn/robots.txt",
-  "bytes": 3196,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3196,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,37 +125,7 @@
   "final_url": "https://cellphones.com.vn/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.17,
-  "words": 1014,
-  "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
-  "jsonld_types": [
-   "Organization",
-   "SearchAction",
-   "WebSite"
-  ],
-  "has_og": true,
-  "hydration_data": false,
-  "vendors_edge": [],
-  "vendors_bot": [],
-  "vendor_evidence": {},
-  "headers": {
-   "server": "Byte-nginx",
-   "content-type": "text/html; charset=utf-8",
-   "via": "cache04.oversea-VN-HAN11,cache21.oversea-VN-HCM20"
-  },
-  "cookie_names": [
-   "storefront_ab",
-   "Max-Age",
-   "Path",
-   "SameSite"
-  ]
- },
- "home_research": {
-  "status": 200,
-  "final_url": "https://cellphones.com.vn/?version=2",
-  "outcome": "ok",
-  "error": null,
-  "elapsed": 1.61,
+  "elapsed": 1.33,
   "words": 1005,
   "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
   "jsonld_types": [
@@ -165,7 +141,37 @@
   "headers": {
    "server": "Byte-nginx",
    "content-type": "text/html; charset=utf-8",
-   "via": "cache03.oversea-VN-HAN11,cache07.oversea-VN-HCM12"
+   "via": "cache02.oversea-VN-HAN11,cache05.oversea-VN-HCM12"
+  },
+  "cookie_names": [
+   "storefront_ab",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://cellphones.com.vn/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.41,
+  "words": 1005,
+  "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
+  "jsonld_types": [
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Byte-nginx",
+   "content-type": "text/html; charset=utf-8",
+   "via": "cache03.oversea-VN-HAN11,cache13.oversea-VN-HAN4"
   },
   "cookie_names": [
    "storefront_ab",
@@ -190,7 +196,7 @@
   "outcome": "ok",
   "words": 2578,
   "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
-  "final_url": "https://cellphones.com.vn/?version=2",
+  "final_url": "https://cellphones.com.vn/",
   "error": null,
   "vendors_bot": [
    "Cloudflare"

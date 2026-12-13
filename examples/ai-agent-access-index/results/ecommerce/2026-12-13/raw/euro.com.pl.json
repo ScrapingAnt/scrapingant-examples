@@ -1,101 +1,117 @@
 {
  "domain": "euro.com.pl",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.euro.com.pl/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 2184,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    },
    "Googlebot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 18
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 28
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.euro.com.pl/sitemap-index.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "Sitemap: https://www.euro.com.pl/sitemap-index.xml\r\n\r\nUser-agent: *\r\nDisallow: /banner/\r\nDisallow: /javascript/\r\nDisallow: /dwr/\r\nDisallow: /warranty/\r\nDisallow: /akcesoria/\r\nDisallow: /biuletyny/\r\nDisallow: /newsletter/\r\nDisallow: /katalog/\r\nDisallow: /redesign_09/\r\nDisallow: /upload_module/wysiwyg/\r\nDisallow: /upload_module/wysiwyg_ole/\r\nDisallow: /upload_module/events/Regulaminy/\r\nDisallow: /server-status/\r\nDisallow: /search/\r\nDisallow: /search.bhtml\r\nDisallow: /search.bhtml?*\r\nDisallow: /search,*\r\nDisallow: /promowane/\r\nDisallow: /promowane.bhtml\r\nDisallow: /promowane.bhtml?*\r\nDisallow: /promowane,*\r\nDisallow: /add-to-cart.bhtml\r\nDisallow: /cart.bhtml\r\nDisallow: /reklamacje.xml\r\nDisallow: /customer-order-list.bhtml\r\nDisallow: /customer-account.bhtml\r\nDisallow: /account-login.bhtml\r\nDisallow: /depositories.bhtml\r\n\r\n\r\nUser-agent: AdsBot-Google\r\nAllow: /search/\r\nAllow: /search.bhtml\r\nAllow: /search.bhtml?*\r\nAllow: /search,*\r\nAllow: /promowane/\r\nAllow: /promowane.bhtml\r\nAllow: /promowane.bhtml?*\r\nAllow: /promowane,*\r\nAllow: *.ltr*\r\n\r\nUser-agent: AdsBot-Google-Mobile\r\nAllow: /search/\r\nAllow: /search.bhtml\r\nAllow: /search.bhtml?*\r\nAllow: /search,*\r\nAllow: /promowane/\r\nAllow: /promowane.bhtml\r\nAllow: /promowane.bhtml?*\r\nAllow: /promowane,*\r\nAllow: *.ltr*\r\n\r\nUser-agent: Mediapartners-Google\r\nAllow: *.ltr*\r\n\r\nUser-agent: Googlebot\r\nAllow: */popular-products.ltr\r\nAllow: */see-also-carousel.ltr*\r\nAllow: */product-card-accessory.ltr*\r\nAllow: */product-card-dynamic-suite.ltr*\r\nAllow: */selling-section.ltr*\r\nAllow: */successor-product.ltr*\r\nAllow: */product-variant/price-difference.ltr*\r\nAllow: */cms-promotion-block-section.ltr*\r\nDisallow: *.ltr\r\nDisallow: /search*\r\nDisallow: /account-login.bhtml\r\nDisallow: /promowane\r\nDisallow: /cart.bhtml\r\nDisallow: /product-user-manual/\r\nDisallow: /product-energy-cards/\r\nDisallow: /files-c/\r\nDisallow: /order\r\nDisallow: /katalog/\r\n\r\nUser-agent: Googlebot-Image\r\nAllow: /\r\n\r\nUser-agent: GPTBot\r\nAllow: /\r\n\r\nUser-agent: ChatGPT-User\r\nAllow: /\r\n\r\nUser-agent: Claude-Web\r\nAllow: /\r\n\r\nUser-agent: PerplexityBot\r\nAllow: /\r\n\r\nUser-agent: GoogleOther\r\nAllow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nAllow: /\r\n\r\nUser-agent: ClaudeBot\r\nAllow: /",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.euro.com.pl/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.2,
+  "elapsed": 0.15,
   "words": 29,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -140,7 +158,7 @@
   "final_url": "https://www.euro.com.pl/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.17,
+  "elapsed": 0.12,
   "words": 29,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -164,9 +182,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

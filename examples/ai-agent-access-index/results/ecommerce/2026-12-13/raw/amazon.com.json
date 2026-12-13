@@ -1,11 +1,17 @@
 {
  "domain": "amazon.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.amazon.com/robots.txt",
-  "bytes": 7947,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7947,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -115,9 +121,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.amazon.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.28,
+  "elapsed": 0.08,
   "words": 22,
   "title": "Amazon.com",
   "jsonld_types": [],
@@ -136,17 +142,17 @@
    "content-type": "text/html",
    "server": "Server",
    "x-cache": "Miss from cloudfront",
-   "via": "1.1 c1640dfa604d412d17224777afa6e0d2.cloudfront.net (CloudFront)",
-   "x-amz-cf-id": "WlHRYOtTeubz8yPBt62e6HvEJS11ZfFnJewuDC2XaizWcfxlWvdUPA=="
+   "via": "1.1 874d2226efce88074e49219a95089ade.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "vz2-oW5HC4_U1w1XZQECqz-hVUcfF8QVC6BbcNwsDr1fIxgDXjWkZQ=="
   },
   "cookie_names": []
  },
  "home_research": {
   "status": 200,
   "final_url": "https://www.amazon.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.27,
+  "elapsed": 0.36,
   "words": 22,
   "title": "Amazon.com",
   "jsonld_types": [],
@@ -165,8 +171,8 @@
    "content-type": "text/html",
    "server": "Server",
    "x-cache": "Miss from cloudfront",
-   "via": "1.1 31d2374e96e787bdcf45303a50ee19e6.cloudfront.net (CloudFront)",
-   "x-amz-cf-id": "W7HkhuQO4HQn-P05KDwyhgMy-YXluIb3O4Y46UCJ0M5wR6n9LKJHWg=="
+   "via": "1.1 8c35d9f8e012281d9fc1c918b8394b84.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "q7t_nxiVsWCvgRAEybUgYl-Wq4VCNdAqRj-dvY3-NU50qsaMQBUI9g=="
   },
   "cookie_names": []
  },
@@ -177,7 +183,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 500
  },
  "developer_portal_hint": [
@@ -193,13 +199,15 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 1071,
+  "words": 761,
   "title": "Amazon.com. Spend less. Smile more.",
   "final_url": "https://www.amazon.com/",
   "error": null,
-  "vendors_bot": [],
+  "vendors_bot": [
+   "Akamai"
+  ],
   "vendors_edge": [
-   "AWS"
+   "Akamai"
   ]
  }
 }

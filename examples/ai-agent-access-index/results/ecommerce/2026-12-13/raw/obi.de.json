@@ -1,11 +1,17 @@
 {
  "domain": "obi.de",
  "robots": {
+  "basis": "no robots.txt",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 404,
+    "error": null
+   }
+  ],
   "status": 404,
-  "error": null,
-  "final_url": "https://www.obi.de/robots.txt",
   "bytes": 0,
-  "basis": "4xx: allow all",
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -117,7 +123,7 @@
   "final_url": "https://www.obi.de/",
   "outcome": "error",
   "error": null,
-  "elapsed": 1.71,
+  "elapsed": 1.21,
   "words": 74,
   "title": "Access blocked | OBI",
   "jsonld_types": [],
@@ -137,8 +143,8 @@
    "server": "CloudFront",
    "content-type": "text/html",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 a9b1bc0fa26632ad6e02e84eecb03856.cloudfront.net (CloudFront)",
-   "x-amz-cf-id": "aTy5SuMhP4K-G8ImdUn02efW8qcKIS-FcmjJu7_cJT1NhtmYaybDKA=="
+   "via": "1.1 d523203a31c7b4002ffae54ebed3c56e.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "F7bq_IFMiyaczIsGj_s_CM4Rtx08lI2YObPaWRjxlklQEKv3_K2-QQ=="
   },
   "cookie_names": []
  },
@@ -147,7 +153,7 @@
   "final_url": "https://www.obi.de/",
   "outcome": "error",
   "error": null,
-  "elapsed": 1.38,
+  "elapsed": 1.31,
   "words": 74,
   "title": "Access blocked | OBI",
   "jsonld_types": [],
@@ -167,8 +173,8 @@
    "server": "CloudFront",
    "content-type": "text/html",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 8b65ef2814269fed146949146da561ac.cloudfront.net (CloudFront)",
-   "x-amz-cf-id": "-B70oED26Rb59MfaXNJtQEO0zYhl7DXV4l6JSRuenX_wUhBOvOCaFw=="
+   "via": "1.1 206ff3ac4b084dc3c8e318a7041e31d8.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "biHbBqEsn6GNWliTx1c3jlxDlqpPQgeZdkYln6H7nqhVJJz7KTsxKw=="
   },
   "cookie_names": []
  },
@@ -186,7 +192,7 @@
  "home_browser": {
   "status": 404,
   "outcome": "error",
-  "words": 76,
+  "words": 77,
   "title": "Access blocked | OBI",
   "final_url": "https://www.obi.de/",
   "error": null,

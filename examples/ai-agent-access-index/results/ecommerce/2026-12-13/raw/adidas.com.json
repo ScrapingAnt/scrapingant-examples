@@ -1,101 +1,117 @@
 {
  "domain": "adidas.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.adidas.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 6070,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
+    "source": "named",
     "rules": 0
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 179
    }
   },
   "legacy": {
@@ -107,17 +123,23 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.adidas.com/kw/ar/sitemap",
+   "https://www.adidas.com/kw/en/sitemap",
+   "https://www.adidas.com/om/ar/sitemap",
+   "https://www.adidas.com/om/en/sitemap",
+   "https://www.adidas.com/glass/sitemaps/adidas/US/en/sitemap-index.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "# Sun, 13 Dec 2026 11:41:15 GMT (build: jaas-785)\n# US\r\n\r\nUser-agent: *\r\nDisallow: /*Cart-MiniAddProduct\r\nDisallow: */cart\r\nDisallow: /jp/apps/shoplocator*\r\nDisallow: /com/apps/claimfreedom*\r\nDisallow: /us/help-topics-affiliates.html\r\nDisallow: /on/Demandware.store/Sites-adidas-US-Site/en_US/\r\nDisallow: /on/demandware.store/Sites-adidas-US-Site/en_US/\r\nDisallow: /*search?*\r\nDisallow: */ar/search/*\r\nDisallow: */en/search/*\r\nDisallow: /personalizationengine\r\nDisallow: *-search*\r\nDisallow: /api/consents/*\r\nDisallow: */account/*\r\nDisallow: /api/profanityList\r\nDisallow: /api/session-events\r\nDisallow: /_bm/_data\r\nDisallow: /api/ugc/models/*\r\nDisallow: /api/search/product/*\r\nDisallow: /api/pages/plp?path=/no-search-results\r\nDisallow: /api/chk/customer/baskets*\r\nDisallow: /api/products/*/availability\r\nDisallow: /*payment/*\r\nDisallow: /us/payment\r\nDisallow: /*session-expired*\r\nDisallow: *404_page_not_found*\r\nDisallow: /*|*\r\nDisallow: /*%7C*\r\nDisallow: /*?categoryId\r\nDisallow: /*?*price*\r\nDisallow: /*?*sort*\r\nDisallow: /*?*strcountry_adidascom*\r\nDisallow: /*?*strCountry_adidascom*\r\nDisallow: /*?new*\r\nDisallow: /*?ref*\r\nDisallow: /*?amp;prefv1*\r\nDisallow: /*?*df*\r\nDisallow: /*?*dl*\r\nDisallow: /*?strbrand_adidascom*\r\nDisallow: /*?_remoteinclude*\r\nDisallow: /*?abtest*\r\nDisallow: /*?adidas_cc*\r\nDisallow: /*?coll*\r\nDisallow: /*?*epik*\r\nDisallow: /*?*preview*\r\nDisallow: /*?*zarsrc*\r\nDisallow: /*?prefn1*\r\nDisallow: /*?prefn2*\r\nDisallow: /*pmin*\r\nDisallow: /*pmax*\r\nDisallow: /*_500.html\r\nDisallow: /*order-history\r\nDisallow: /*checkout\r\nDisallow: /*order-tracker\r\nDisallow: /*wishlist\r\nDisallow: */order-details\r\nDisallow: */confirmation\r\n \r\nAllow: /*-*-*-*-*.js*\r\nAllow: /*-*-*-*-*.json*\r\nAllow: /*-*-*-*-*.css*\r\nAllow: /*-*-*-*-*.svg*\r\nAllow: /*-*-*-*-*.png*\r\nAllow: /*-*-*-*-*.gif*\r\nAllow: /*-*-*-*-*.jpg*\r\nAllow: /*-*-*-*-*.jpeg*\r\nAllow: /*-*-*-*-*.webp*\r\nAllow: /*-*-*-*-*.woff2*\r\nAllow: /*-*-*-*-*.html*\r\nAllow: /*-*-*-*-*.xml*\r\nAllow: /*/*.html*\r\nAllow: /*size_charts/*-*-*-*-*\r\nAllow: /*storefront/*-*-*-*-*\r\nAllow: /*blog/*-*-*-*-*\r\nAllow: /*blogs/*-*-*-*-*\r\nAllow: /*api/*-*-*-*-*\r\nAllow: /us/help/*-*-*-*-*\r\nAllow: /*stores/*-*-*-*-*\r\nAllow: /static/*favicon\r\n \r\nDisallow: /*-*-*-*-*\r\nDisallow: /sa/en/*_*_*_*_*\r\nDisallow: /sa/ar/*_*_*_*_*\r\n\r\n# Taxonomy Attributes\r\nDisallow: /us/*?*gender*\r\nDisallow: /us/*?*gendersub*\r\nDisallow: /us/*?*age*\r\nDisallow: /us/*?*searchcolor*\r\nDisallow: /us/*?*activity*\r\nDisallow: /us/*?*v_size*\r\nDisallow: /us/*?*sustainability*\r\nDisallow: /us/*?*partner*\r\nDisallow: /us/*?*features*\r\nDisallow: /us/*?*sportsubsub*\r\nDisallow: /us/*?*pattern*\r\nDisallow: /us/*?*collection*\r\nDisallow: /us/*?*foottype*\r\nDisallow: /us/*?*brand*\r\nDisallow: /us/*?*width*\r\nDisallow: /us/*?*design_feature*\r\nDisallow: /us/*?*rise*\r\nDisallow: /us/*?*closure*\r\nDisallow: /us/*?*sportsub*\r\nDisallow: /us/*?*productlinestyle*\r\nDisallow: /us/*?*sport*\r\nDisallow: /us/*?*base_material*\r\nDisallow: /us/*?*technology*\r\nDisallow: /us/*?*functions*\r\nDisallow: /us/*?*producttype*\r\nDisallow: /us/*?*pant_length*\r\nDisallow: /us/*?*bestfor*\r\nDisallow: /us/*?*division*\r\nDisallow: /us/*?*sale*\r\nDisallow: /us/*?*new_arrivals*\r\nDisallow: /us/*?*personalize*\r\nDisallow: /us/*?*surface*\r\nDisallow: /us/*?*shoefinder*\r\nDisallow: /us/*?*multi_age_gender*\r\nDisallow: /us/*?*sz*\r\n\r\n# Disallow PLPs\r\nDisallow: /us/*waterproof-athletic_sneakers*\r\nDisallow: /us/*compression-compression_braces*\r\nDisallow: /us/*knee_pad-compression_braces*\r\nDisallow: /us/*beanies-hats*\r\nDisallow: /us/*cap-hats*\r\nDisallow: /us/*visor-hats*\r\nDisallow: /us/*bodysuits-jumpsuits_bodysuits*\r\nDisallow: /us/*2_pairs-socks*\r\nDisallow: /us/*6_pairs-socks*\r\nDisallow: /us/*ankle_socks-socks*\r\nDisallow: /us/*no_show_socks-socks*\r\nDisallow: /us/*over_the_calf-socks*\r\nDisallow: /us/*crop_tops-tank_tops*\r\nDisallow: /us/*graphic-tank_tops*\r\nDisallow: /us/*jackets-track_suits*\r\nDisallow: /us/*fleece-warm_ups*\r\nDisallow: /us/*hoodies-warm_ups*\r\nDisallow: /us/*track-warm_ups*\r\nDisallow: /us/*cardigan-long_sleeve_shirts*\r\nDisallow: /us/*crop_tops-long_sleeve_shirts*\r\nDisallow: /us/*graphic-long_sleeve_shirts*\r\nDisallow: /us/*polo-long_sleeve_shirts*\r\nDisallow: /us/*track-long_sleeve_shirts*\r\nDisallow: /us/*crossbody-bags*\r\nDisallow: /us/*duffle_bags-bags*\r\nDisallow: /us/*gym_bag-bags*\r\nDisallow: /us/*messenger_bag-bags*\r\nDisallow: /us/*tote-bags*\r\nDisallow: /us/*compression-hoodies_sweatshirts*\r\nDisallow: /us/*fleece-hoodies_sweatshirts*\r\nDisallow: /us/*graphic-hoodies_sweatshirts*\r\nDisallow: /us/*light-hoodies_sweatshirts*\r\nDisallow: /us/*sweater-hoodies_sweatshirts*\r\nDisallow: /us/*bomber-jackets*\r\nDisallow: /us/*full_zip-jackets*\r\nDisallow: /us/*light-jackets*\r\nDisallow: /us/*quarter_zip-jackets*\r\nDisallow: /us/*reversible-jackets*\r\nDisallow: /us/*track-jackets*\r\nDisallow: /us/*windbreakers-jackets*\r\nDisallow: /us/*cropped-pants*\r\nDisallow: /us/*joggers-pants*\r\nDisallow: /us/*sweatpants-pants*\r\nDisallow: /us/*track_pants-pants*\r\nDisallow: /us/*boyfriend-short_sleeve_shirts*\r\nDisallow: /us/*crop_tops-short_sleeve_shirts*\r\nDisallow: /us/*sweatshirts-short_sleeve_shirts*\r\nDisallow: /us/*compression-shorts*\r\nDisallow: /us/*tight-shorts*\r\nDisallow: /us/*skorts-skirts_dresses*\r\nDisallow: /us/*t-shirt_dresses-skirts_dresses*\r\nDisallow: /us/*back_closure-sports_bras*\r\nDisallow: /us/*crossback-sports_bras*\r\nDisallow: /us/*high_neck-sports_bras*\r\nDisallow: /us/*padded-sports_bras*\r\nDisallow: /us/*removable_pads-sports_bras*\r\nDisallow: /us/*thick_straps-sports_bras*\r\nDisallow: /us/*board_shorts-swimwear*\r\nDisallow: /us/*swim_trunks-swimwear*\r\nDisallow: /us/*compression-t_shirts*\r\nDisallow: /us/*graphic-t_shirts*\r\nDisallow: /us/*sweater-t_shirts*\r\nDisallow: /us/*unisex*\r\n\r\nUser-Agent: AhrefsBot \r\nCrawl-delay: 10 \r\n\r\nUser-Agent: Pinterestbot \r\nCrawl-delay: 10\r\n\r\nUser-Agent: ClaudeBot\r\nCrawl-delay: 6\r\n\r\nSitemap: https://www.adidas.com/kw/ar/sitemap\r\nSitemap: https://www.adidas.com/kw/en/sitemap\r\nSitemap: https://www.adidas.com/om/ar/sitemap\r\nSitemap: https://www.adidas.com/om/en/sitemap\nSitemap: https://www.adidas.com/glass/sitemaps/adidas/US/en/sitemap-index.xml",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.adidas.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.6,
+  "elapsed": 0.56,
   "words": 188,
   "title": "adidas",
   "jsonld_types": [],
@@ -143,7 +165,7 @@
   "final_url": "https://www.adidas.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.59,
+  "elapsed": 0.45,
   "words": 188,
   "title": "adidas",
   "jsonld_types": [],
@@ -170,9 +192,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
  },
  "developer_portal_hint": [],
  "home_browser": {

@@ -1,11 +1,17 @@
 {
  "domain": "sklum.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.sklum.com/robots.txt",
-  "bytes": 8767,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8767,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -128,7 +134,7 @@
   "final_url": "https://www.sklum.com/es/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.62,
+  "elapsed": 0.26,
   "words": 547,
   "title": "Sklum | Muebles de dise\u00f1o y decoraci\u00f3n para tu hogar - SKLUM",
   "jsonld_types": [
@@ -159,7 +165,7 @@
    "x-cache": "Miss from cloudfront",
    "via": "1.1 6f92c32c93758eda6243792a44156738.cloudfront.net (CloudFront)",
    "x-amz-cf-id": "9pNEkMuZmYAJX2FfwyvTE53tBWrRa4TAxde-Rp_eiOLMyWiYajmYEA==",
-   "cf-ray": "a69831f108f9a20d-MSP"
+   "cf-ray": "a69845313ac038c9-IAD"
   },
   "cookie_names": [
    "DG_LANG",
@@ -179,7 +185,7 @@
   "final_url": "https://www.sklum.com/es/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.3,
+  "elapsed": 0.4,
   "words": 547,
   "title": "Sklum | Muebles de dise\u00f1o y decoraci\u00f3n para tu hogar - SKLUM",
   "jsonld_types": [
@@ -210,7 +216,7 @@
    "x-cache": "Miss from cloudfront",
    "via": "1.1 6f92c32c93758eda6243792a44156738.cloudfront.net (CloudFront)",
    "x-amz-cf-id": "9pNEkMuZmYAJX2FfwyvTE53tBWrRa4TAxde-Rp_eiOLMyWiYajmYEA==",
-   "cf-ray": "a69831f95f134cbd-MSP"
+   "cf-ray": "a698453a5fa49e28-IAD"
   },
   "cookie_names": [
    "DG_LANG",

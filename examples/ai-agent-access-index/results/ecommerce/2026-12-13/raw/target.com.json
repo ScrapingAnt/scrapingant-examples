@@ -1,11 +1,17 @@
 {
  "domain": "target.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.target.com/robots.txt",
-  "bytes": 3226,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3226,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -124,7 +130,7 @@
   "final_url": "https://www.target.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.63,
+  "elapsed": 0.51,
   "words": 434,
   "title": "Target : Expect More. Pay Less.",
   "jsonld_types": [
@@ -135,13 +141,13 @@
   "has_og": true,
   "hydration_data": true,
   "vendors_edge": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:window\\._pxAppId"
@@ -176,7 +182,7 @@
   "final_url": "https://www.target.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.6,
+  "elapsed": 0.45,
   "words": 434,
   "title": "Target : Expect More. Pay Less.",
   "jsonld_types": [
@@ -187,13 +193,13 @@
   "has_og": true,
   "hydration_data": true,
   "vendors_edge": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:window\\._pxAppId"
@@ -237,15 +243,15 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 404,
+  "words": 279,
   "title": "Target : Expect More. Pay Less.",
   "final_url": "https://www.target.com/",
   "error": null,
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_edge": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ]
  }
 }

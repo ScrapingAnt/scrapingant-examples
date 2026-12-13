@@ -1,11 +1,17 @@
 {
  "domain": "shein.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.shein.com/robots.txt",
-  "bytes": 279,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 279,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.22,
+  "elapsed": 1.07,
   "words": 140,
   "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
   "jsonld_types": [
@@ -143,7 +149,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6982f189d2a9181-MSP",
+   "cf-ray": "a69842b6384605d7-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [
@@ -168,7 +174,7 @@
   "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.97,
+  "elapsed": 1.2,
   "words": 140,
   "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
   "jsonld_types": [
@@ -192,7 +198,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6982f26099329c6-MSP",
+   "cf-ray": "a69842c4df9a3937-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [
@@ -225,7 +231,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 319,
+  "words": 322,
   "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
   "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
   "error": null,

@@ -1,11 +1,17 @@
 {
  "domain": "bol.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.bol.com/robots.txt",
-  "bytes": 6805,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 6805,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -121,7 +127,7 @@
   "final_url": "https://www.bol.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.45,
+  "elapsed": 0.21,
   "words": 178,
   "title": "bol",
   "jsonld_types": [],
@@ -153,7 +159,7 @@
   "final_url": "https://www.bol.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.39,
+  "elapsed": 0.22,
   "words": 178,
   "title": "bol",
   "jsonld_types": [],

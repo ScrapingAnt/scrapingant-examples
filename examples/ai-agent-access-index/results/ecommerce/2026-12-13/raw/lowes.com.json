@@ -1,101 +1,112 @@
 {
  "domain": "lowes.com",
  "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.lowes.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 11048,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 341
    }
   },
   "legacy": {
@@ -107,17 +118,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.lowes.com/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "# robots.txt for https://www.lowes.com/\n#09/17/2026\n\nUser-agent: *\nDisallow: /search?*\nDisallow: /*_/N-*\nDisallow: /*lowes/mobile/*\nDisallow: /*search-intg-svc/*\nDisallow: /*_pxhc*\nDisallow: /*No=*\nDisallow: /HC-*\nDisallow: /*OrderItemAdd*\nDisallow: /webapp/wcs/stores/servlet/LowesInStorePurchaseDetail*\nDisallow: /webapp/wcs/stores/servlet/OrderItemAdd*\nDisallow: /*pl__0__\nDisallow: /*FindMoreLikeThis*\nDisallow: /*lkn?action=shoppingCart*\nDisallow: /*registryDetails*\nDisallow: /*UserAccountLanding*\nDisallow: /*ProductDisplay*\nDisallow: /*FindOrders*\nDisallow: /*OrderItem*\nDisallow: /*OrderOk*\nDisallow: /*OrderStatus*\nDisallow: /*orderhistory*\nDisallow: /*orderService*\nDisallow: /*Order/dynaTrace*\nDisallow: /*OrderConf*\nDisallow: /*OrderDetail*\nDisallow: /*OrderCancellation*\nDisallow: /*OrderDisplay*\nDisallow: /*OrderOkView*\nDisallow: /*OrderProcess*\nDisallow: /*InterestItemAdd*\nDisallow: /np_*\n# customer service center coremetrics session reset page\nDisallow: /javascript/coremetrics/cmx.html\n# disallow specific mylowes links\nDisallow: /MyLowes/app/addToLibrary\nDisallow: /MyLowes/app/recentPortfolio\nDisallow: /MyLowes/app/createhomeprofile\nDisallow: /MyLowes/app/spaceslist\nAllow: /content/lowes/desktop/en_us/landing-pages.xml\nAllow: /content/lowes/en_us/npc.xml\nDisallow: /content/lowes/\nDisallow: /MyLowes/app/addToFavorites\nDisallow: /MyLowes/app/space\nDisallow: /MyLowes/app/getview\nDisallow: /MyLowes/app/saveProduct\nDisallow: /MyLowes/app/space.json\nDisallow: /MyLowes/app/createSpace\nDisallow: /MyLowes/app/spacenote.json\nDisallow: /MyLowes/app/deleteitem\nDisallow: /MyLowes/app/spaces\nDisallow: /MyLowes/app/hpProductPreview\nDisallow: /MyLowes/app/deleteHomeItem\nDisallow: /MyLowes/app/addshape.json\nDisallow: /MyLowes/app/homeprofile.json\nDisallow: /MyLowes/app/addfolder\nDisallow: /MyLowes/app/folderView\nDisallow: /MyLowes/app/homeprofileAutoCreate\nDisallow: /MyLowes/app/hpItemAssign\nDisallow: /MyLowes/app/viewAllHomeItems\nDisallow: /MyLowes/app/saveHistProduct\nDisallow: /MyLowes/app/addHistToFavorites\nDisallow: /MyLowes/app/homeItemList\nDisallow: /MyLowes/app/hpAddItem\nDisallow: /MyLowes/app/editfolder\nDisallow: /MyLowes/app/binItemView\nDisallow: /MyLowes/app/hidescreen\nDisallow: /*productId=1017445*\nDisallow: /*productId=3067517*\nDisallow: /*productId=3159561*\nDisallow: /*productId=1093819*\nDisallow: /*productId=1093619*\nDisallow: /*productId=1042161*\nDisallow: /*productId=3159555*\nDisallow: /*productId=1093775*\nDisallow: /*productId=1017431*\nDisallow: /*productId=1093651*\nDisallow: /*CategoryDisplay*\nDisallow: /MContent/Structured/MastheadArea\nDisallow: /mt/\nDisallow: /libs/granite/core/content/login.html\nDisallow: /pd/*/*/find\nDisallow: /pd/*/*/qa\nDisallow: /pd/*/*/share\nDisallow: /pd/*/*/specs\nDisallow: /pd/*/*/alsoviewed/\nDisallow: /pd/*/*/ask-a-question\nDisallow: /pd/*/*/questions\nDisallow: /pd/*/*/related\nDisallow: /pd/*/*/related/\nDisallow: /pd/*/*/zipin\nDisallow: /pd/*/*/pricing/\nDisallow: /pd/*/*/segment/\nDisallow: /pd/*/*/location/\nDisallow: /pd/*/*/displayonly/\nDisallow: /pd/*/*/write-a-review\nDisallow: /pd/*/*/write-a-review?\nDisallow: /pd/*/*/availability/*\nDisallow: /pd/*/*/pricing/zipin\nDisallow: /pd/*/*/reviews\nDisallow: /pd/*/*/pricing/*\nDisallow: /pd/*/*/alsoviewed\nDisallow: /pd/badging-check/*\nDisallow: /pd/*/false\nDisallow: /mylowes/military-validation\nDisallow: /pl/*/*/products*\nDisallow: /online-returns/*\nDisallow: /pdf/Lowes_Pro_*\nDisallow: /p13n*\nDisallow: /*undefined/Guest*\nDisallow: /pers*\nDisallow: /*compareProductIds*\nDisallow: /*seo-meta*\nDisallow: /lowes/desktop/pl/*\nDisallow: /pl/*/*/facets\nDisallow: /c/*offset=*\nDisallow: /pl/*gclid=*\nDisallow: /pl/*sortMethod=*\n#disallow kiosk concept page\nDisallow: /kiosk_bot\nDisallow: /product/converted/*/*.jpg\n\n#Allow content fragment\nAllow: /content/lowes/en_us/contentfragment/inlinefragment/*\nAllow: /content/lowes/en_us/contentfragment/*\nAllow: /content/lowes/desktop/en_us/fragments/flyouts.json\nAllow: /content/lowes/en_us.footer.json\nAllow: /content/lowes/en_us.masthead.json\nAllow: /content/lowes/en_us/npc/*\n\n#disallow stacked page types 02232022\nDisallow: /pl/*/c/*\nDisallow: /pl/*/pl/*\nDisallow: /c/*/pl/*\nDisallow: /pl/*/*/c/*\nDisallow: /pl/*/*/pl/*\nDisallow: /c/*/*/pl/*\nDisallow: /store/services/*/*/pl/*\nDisallow: /configure/paint/*/pl/*\n\n#disallow stacked page types 03092022\nDisallow: /configure/*/pl/*\nDisallow: /configure/*/c/*\nDisallow: /store/*/pl/*\nDisallow: /store/*/c/*\nDisallow: /copy_blocks/\nDisallow: /configure/*/*/pl/*\nDisallow: /configure/*/*/c/*\nDisallow: /store/*/*/pl/*\nDisallow: /store/*/*/c/*\nDisallow: /configure/*/*/*/pl/*\nDisallow: /configure/*/*/*/c/*\nDisallow: /store/*/*/*/pl/*\nDisallow: /store/*/*/*/c/*\n\n#disallow 500 error content fragment 04222022\nDisallow: /content/lowes/en_us/npc/how-to/change-a-light-fixture\n\n\n#disallow legacy URL 04262022\nDisallow: /lowes/desktop/search*\n\n#disallow Uppercase Search 10032022\nDisallow: /Search=*\n\n#disallow PD False INTK-22151\nDisallow: /pd/*/false*\n\n\n#disallow legacy product URL 03082023\nDisallow: /productimages/*\n\nDisallow: /pl/*refinement=*,*,*\n\n#9212023\nDisallow: /wpd/*\nDisallow: /pl/*RRMV-11*\n\n#10112023\nDisallow: /pd/*/iUL5*\nDisallow: /500\nDisallow: /404\n\n#021524\nDisallow: /pd_*\n\n\n#050124\nDisallow: /sitemap/pick-up-today-refinement*\nDisallow: /pl/Pick-Up-Today/*/*refinement*\nDisallow: /LowesSearchServices/resources/autocomplete/*\nDisallow: /rnr/r/get-by-product/*\nDisallow: /rnr/psi/*\n\n#060724\nDisallow: /404?*\nDisallow: /500?*\n\n#ChatResources\nDisallow: */ChatInviteEn*.png\nDisallow: */ChatInviteMLSp*.png\nDisallow: */MLTY_Avatar*.png\nDisallow: */DIY_Avatar*.png\nDisallow: */InstallationService*.png\nDisallow: */ChatButtonMobile*.png\nDisallow: */ChatInviteSp*.png\nDisallow: */ChatButtonSpanish*.png\nDisallow: */DefaultClose*.png\nDisallow: */ChatInviteML*.png\n#NEXUS4252025\nDisallow:/nexus-pl/*\n\n#JsLangBlocks\n\n# Arabic\nDisallow: /pd/*/ar-*$\nDisallow: /pl/*/ar-*$\nDisallow: /questions/*/ar-*$\nDisallow: /reviews/*/ar-*$\n\n# Bengali\nDisallow: /pd/*/bn-*$\nDisallow: /pl/*/bn-*$\nDisallow: /questions/*/bn-*$\nDisallow: /reviews/*/bn-*$\n\n# German\nDisallow: /pd/*/de-*$\nDisallow: /pl/*/de-*$\nDisallow: /questions/*/de-*$\nDisallow: /reviews/*/de-*$\n\n# English\nDisallow: /pd/*/en-*$\nDisallow: /pl/*/en-*$\nDisallow: /questions/*/en-*$\nDisallow: /reviews/*/en-*$\n\n# Spanish\nDisallow: /pd/*/es-*$\nDisallow: /pl/*/es-*$\nDisallow: /questions/*/es-*$\nDisallow: /reviews/*/es-*$\n\n# French\nDisallow: /pd/*/fr-*$\nDisallow: /pl/*/fr-*$\nDisallow: /questions/*/fr-*$\nDisallow: /reviews/*/fr-*$\n\n# Armenian\nDisallow: /pd/*/hy-*$\nDisallow: /pl/*/hy-*$\nDisallow: /questions/*/hy-*$\nDisallow: /reviews/*/hy-*$\n\n# Italian\nDisallow: /pd/*/it-*$\nDisallow: /pl/*/it-*$\nDisallow: /questions/*/it-*$\nDisallow: /reviews/*/it-*$\n\n# Malay\nDisallow: /pd/*/ms-*$\nDisallow: /pl/*/ms-*$\nDisallow: /questions/*/ms-*$\nDisallow: /reviews/*/ms-*$\n\n# Dutch\nDisallow: /pd/*/nl-*$\nDisallow: /pl/*/nl-*$\nDisallow: /questions/*/nl-*$\nDisallow: /reviews/*/nl-*$\n\n# Punjabi\nDisallow: /pd/*/pa-*$\nDisallow: /pl/*/pa-*$\nDisallow: /questions/*/pa-*$\nDisallow: /reviews/*/pa-*$\n\n# Portuguese\nDisallow: /pd/*/pt-*$\nDisallow: /pl/*/pt-*$\nDisallow: /questions/*/pt-*$\nDisallow: /reviews/*/pt-*$\n\n# Tagalog\nDisallow: /pd/*/tl-*$\nDisallow: /pl/*/tl-*$\nDisallow: /questions/*/tl-*$\nDisallow: /reviews/*/tl-*$\n\n# Uyghur\nDisallow: /pd/*/ug-*$\nDisallow: /pl/*/ug-*$\nDisallow: /questions/*/ug-*$\nDisallow: /reviews/*/ug-*$\n\n# Chinese\nDisallow: /pd/*/zh-*$\nDisallow: /pl/*/zh-*$\nDisallow: /questions/*/zh-*$\nDisallow: /reviews/*/zh-*$\n\n# JsLangBlocks07132026\nDisallow: /pd/*/af$\nDisallow: /pd/*/af=$\nDisallow: /pd/*/ar$\nDisallow: /pd/*/az$\nDisallow: /pd/*/be$\nDisallow: /pd/*/bg$\nDisallow: /pd/*/bm$\nDisallow: /pd/*/bn$\nDisallow: /pd/*/bo$\nDisallow: /pd/*/br$\nDisallow: /pd/*/bs$\nDisallow: /pd/*/ca$\nDisallow: /pd/*/cs$\nDisallow: /pd/*/cv$\nDisallow: /pd/*/cy$\nDisallow: /pd/*/da$\nDisallow: /pd/*/de$\nDisallow: /pd/*/dv$\nDisallow: /pd/*/el$\nDisallow: /pd/*/eo$\nDisallow: /pd/*/es$\nDisallow: /pd/*/et$\nDisallow: /pd/*/eu$\nDisallow: /pd/*/fa$\nDisallow: /pd/*/fi$\nDisallow: /pd/*/fil$\nDisallow: /pd/*/fo$\nDisallow: /pd/*/fr$\nDisallow: /pd/*/fy$\nDisallow: /pd/*/ga$\nDisallow: /pd/*/gd$\nDisallow: /pd/*/gl$\nDisallow: /pd/*/gom-deva$\nDisallow: /pd/*/gom-latn$\nDisallow: /pd/*/gu$\nDisallow: /pd/*/he$\nDisallow: /pd/*/hi$\nDisallow: /pd/*/hr$\nDisallow: /pd/*/hu$\nDisallow: /pd/*/id$\nDisallow: /pd/*/is$\nDisallow: /pd/*/it$\nDisallow: /pd/*/ja$\nDisallow: /pd/*/jv$\nDisallow: /pd/*/ka$\nDisallow: /pd/*/kk$\nDisallow: /pd/*/km$\nDisallow: /pd/*/kn$\nDisallow: /pd/*/ko$\nDisallow: /pd/*/ku$\nDisallow: /pd/*/ku-kmr$\nDisallow: /pd/*/ky$\nDisallow: /pd/*/lb$\nDisallow: /pd/*/lo$\nDisallow: /pd/*/lt$\nDisallow: /pd/*/lv$\nDisallow: /pd/*/me$\nDisallow: /pd/*/mi$\nDisallow: /pd/*/mk$\nDisallow: /pd/*/ml$\nDisallow: /pd/*/mn$\nDisallow: /pd/*/mr$\nDisallow: /pd/*/ms$\nDisallow: /pd/*/mt$\nDisallow: /pd/*/my$\nDisallow: /pd/*/nb$\nDisallow: /pd/*/ne$\nDisallow: /pd/*/nl$\nDisallow: /pd/*/nn$\nDisallow: /pd/*/oc-lnc$\nDisallow: /pd/*/pl$\nDisallow: /pd/*/pt$\nDisallow: /pd/*/ro$\nDisallow: /pd/*/ru$\nDisallow: /pd/*/sd$\nDisallow: /pd/*/se$\nDisallow: /pd/*/si$\nDisallow: /pd/*/sk$\nDisallow: /pd/*/sl$\nDisallow: /pd/*/sq$\nDisallow: /pd/*/sr$\nDisallow: /pd/*/sr-cyrl$\nDisallow: /pd/*/ss$\nDisallow: /pd/*/sv$\nDisallow: /pd/*/sw$\nDisallow: /pd/*/ta$\nDisallow: /pd/*/te$\nDisallow: /pd/*/tet$\nDisallow: /pd/*/tg$\nDisallow: /pd/*/th$\nDisallow: /pd/*/tk$\nDisallow: /pd/*/tlh$\nDisallow: /pd/*/tr$\nDisallow: /pd/*/tzl$\nDisallow: /pd/*/tzm$\nDisallow: /pd/*/tzm-latn$\nDisallow: /pd/*/uk$\nDisallow: /pd/*/ur$\nDisallow: /pd/*/uz$\nDisallow: /pd/*/uz-latn$\nDisallow: /pd/*/vi$\nDisallow: /pd/*/x-pseudo$\nDisallow: /pd/*/yo$\n\n\n#9172026\nDisallow: */1-top-rated/*\nDisallow: */2-top-rated/*\nDisallow: */3-top-rated/*\nDisallow: */4-top-rated/*\n\nSitemap: https://www.lowes.com/sitemap.xml\n\n\n#                                   @@@\n#                              @@@@@   @@@@@\n#                        @@@@@@             @@@@@@\n#                  @@@@@@                         @@@@@\n#            @@@@@@                                    @@@@@\n#      @@@@@@                                               @@@@@\n# @@@@@@                                                         @@@@@@\n# @                                                    *              @\n# @     @@@                                            *              @\n# @     @@@        @@@@@@@@   @@@   @@@   @@@  @@@@@@@   @@@@@@@@     @\n# @     @@@       @@      @@  @@@   @@@   @@@  @@@       @@@@@@@@     @\n# @     @@@       @@      @@  @@@   @@@   @@@  @@@       @@@          @\n# @     @@@       @@      @@  @@@   @@@   @@@  @@@@@@@      @@@@@     @\n# @     @@@       @@      @@  @@@   @@@   @@@  @@@            @@@     @\n# @     @@@       @@      @@  @@@   @@@   @@@  @@@       @@@@@@@@     @\n# @     @@@@@@@@   @@@@@@@@   @@@@@@@@@@@@@@@  @@@@@@@   @@@@@@@@     @\n# @                                                                   @\n# @@@@@R@@@@@@A@@@N@@@@@@D@@@Y@@@@@D@@@@@A@@@@R@@@@@G@@@E@@@N@@I@@@O@@@\n#\n# Want to work with us? Check out: https://www.lowes.com/careers\n\n",
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.lowes.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.4,
+  "elapsed": 0.43,
   "words": 138,
   "title": "Lowe\u2019s Home Improvement",
   "jsonld_types": [
@@ -144,7 +157,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "akamai-grn": "0.9551c317.1797198632.31a40d36"
+   "akamai-grn": "0.0c59c817.1797199436.549b6938"
   },
   "cookie_names": [
    "AKA_A2",
@@ -181,7 +194,7 @@
   "final_url": "https://www.lowes.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.32,
+  "elapsed": 0.21,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -199,7 +212,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "akamai-grn": "0.8f51c317.1797198634.40141ad7"
+   "akamai-grn": "0.1159c817.1797199438.456b5c55"
   },
   "cookie_names": [
    "AKA_A2",
@@ -229,9 +242,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [
   {

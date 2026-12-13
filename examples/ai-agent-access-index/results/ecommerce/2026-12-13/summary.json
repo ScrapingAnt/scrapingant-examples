@@ -1,53 +1,56 @@
 {
  "sites": 100,
+ "robots_readable": 91,
  "blocked_pct_by_bot": {
-  "GPTBot": 18.0,
-  "ClaudeBot": 17.0,
-  "Google-Extended": 16.0,
-  "Applebot-Extended": 14.0,
-  "CCBot": 17.0,
-  "meta-externalagent": 14.0,
-  "Bytespider": 17.0,
-  "Amazonbot": 18.0,
-  "OAI-SearchBot": 13.0,
-  "Claude-SearchBot": 13.0,
-  "PerplexityBot": 15.0,
-  "DuckAssistBot": 14.0,
-  "ChatGPT-User": 14.0,
-  "Claude-User": 14.0,
-  "Perplexity-User": 14.0,
-  "MistralAI-User": 15.0
+  "GPTBot": 7.7,
+  "ClaudeBot": 6.6,
+  "Google-Extended": 5.5,
+  "Applebot-Extended": 3.3,
+  "CCBot": 6.6,
+  "meta-externalagent": 4.4,
+  "Bytespider": 6.6,
+  "Amazonbot": 8.8,
+  "OAI-SearchBot": 2.2,
+  "Claude-SearchBot": 2.2,
+  "PerplexityBot": 4.4,
+  "DuckAssistBot": 3.3,
+  "ChatGPT-User": 3.3,
+  "Claude-User": 3.3,
+  "Perplexity-User": 3.3,
+  "MistralAI-User": 4.4
  },
- "sites_blocking_any_ai_bot_pct": 22.0,
- "sites_blocking_all_ai_bots_pct": 12.0,
+ "sites_blocking_any_ai_bot_pct": 14.3,
+ "sites_blocking_all_ai_bots_pct": 1.1,
  "median_ai_bots_blocked": 0,
  "outcomes": {
   "home_chrome_outcome": {
-   "ok": 45,
-   "blocked": 14,
-   "challenge": 33,
+   "empty": 11,
+   "blocked": 13,
+   "challenge": 34,
+   "ok": 34,
    "error": 8
   },
   "home_research_outcome": {
-   "ok": 41,
+   "empty": 9,
    "blocked": 14,
-   "challenge": 33,
-   "error": 12
+   "challenge": 32,
+   "ok": 32,
+   "error": 13
   },
   "home_browser_outcome": {
-   "ok": 40,
+   "ok": 37,
    "blocked": 17,
    "challenge": 31,
-   "error": 12
+   "error": 12,
+   "empty": 3
   }
  },
  "bot_vendor_sites": {
+  "Akamai": 24,
   "DataDome": 7,
   "Cloudflare": 28,
-  "Akamai": 23,
   "F5": 3,
   "HUMAN": 6,
-  "(PerimeterX)": 6,
   "Kasada": 3,
   "Imperva": 1,
   "Vercel": 1,
@@ -60,11 +63,22 @@
   "partial": 7
  },
  "llms_txt_pct": 19.0,
- "sitemap_pct": 50.0,
+ "sitemap_pct": 75.0,
+ "sitemap_unknown": 16,
+ "robots_basis": {
+  "parsed": 88,
+  "unavailable": 9,
+  "no robots.txt": 3
+ },
+ "robots_via": {
+  "declared bot UA": 61,
+  "": 9,
+  "ScrapingAnt API": 20,
+  "Chrome UA": 10
+ },
  "quadrants": {
-  "closed-policy|access": 2,
-  "open|no-access": 44,
-  "open|access": 43,
-  "closed-policy|no-access": 11
+  "closed-policy|no-access": 2,
+  "open|no-access": 56,
+  "open|access": 33
  }
 }

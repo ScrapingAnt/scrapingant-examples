@@ -1,11 +1,17 @@
 {
  "domain": "walmart.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.walmart.com/robots.txt",
-  "bytes": 3479,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3479,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -138,8 +144,8 @@
   "final_url": "https://www.walmart.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.11,
-  "words": 470,
+  "elapsed": 0.22,
+  "words": 471,
   "title": "Walmart | Save Money. Live better.",
   "jsonld_types": [
    "EntryPoint",
@@ -150,13 +156,13 @@
   "has_og": true,
   "hydration_data": true,
   "vendors_edge": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "body:window\\._pxAppId"
    ]
   },
@@ -177,8 +183,8 @@
   "final_url": "https://www.walmart.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.1,
-  "words": 470,
+  "elapsed": 0.13,
+  "words": 471,
   "title": "Walmart | Save Money. Live better.",
   "jsonld_types": [
    "EntryPoint",
@@ -189,13 +195,13 @@
   "has_og": true,
   "hydration_data": true,
   "vendors_edge": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "body:window\\._pxAppId"
    ]
   },
@@ -225,18 +231,18 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 700,
+  "words": 747,
   "title": "Walmart | Save Money. Live better.",
   "final_url": "https://www.walmart.com/",
   "error": null,
   "vendors_bot": [
    "Akamai",
-   "HUMAN (PerimeterX)",
+   "HUMAN",
    "F5"
   ],
   "vendors_edge": [
    "Akamai",
-   "HUMAN (PerimeterX)",
+   "HUMAN",
    "F5"
   ]
  }

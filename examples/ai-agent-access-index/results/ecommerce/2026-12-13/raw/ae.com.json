@@ -1,11 +1,17 @@
 {
  "domain": "ae.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.ae.com/robots.txt",
-  "bytes": 361,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 361,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.ae.com/us/en",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.29,
+  "elapsed": 0.16,
   "words": 1485,
   "title": "Men\u2019s & Women\u2019s Jeans, Clothes & Accessories | American Eagle",
   "jsonld_types": [
@@ -149,7 +155,7 @@
   "headers": {
    "server": "istio-envoy",
    "content-type": "text/html; charset=utf-8",
-   "akamai-grn": "0.6e743617.1797198756.24090d32"
+   "akamai-grn": "0.d9643017.1797199568.f5fad290"
   },
   "cookie_names": [
    "TLTUID",
@@ -176,7 +182,7 @@
   "final_url": "https://www.ae.com/us/en",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.57,
+  "elapsed": 0.38,
   "words": 1485,
   "title": "Men\u2019s & Women\u2019s Jeans, Clothes & Accessories | American Eagle",
   "jsonld_types": [
@@ -206,7 +212,7 @@
   "headers": {
    "server": "istio-envoy",
    "content-type": "text/html; charset=utf-8",
-   "akamai-grn": "0.6e743617.1797198758.24092590"
+   "akamai-grn": "0.d9643017.1797199570.f5faeb0c"
   },
   "cookie_names": [
    "TLTUID",

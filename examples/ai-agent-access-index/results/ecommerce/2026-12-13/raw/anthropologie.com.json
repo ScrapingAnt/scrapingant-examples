@@ -1,101 +1,112 @@
 {
  "domain": "anthropologie.com",
  "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.anthropologie.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 962,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 14
    }
   },
   "legacy": {
@@ -107,17 +118,27 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.anthropologie.com/sitemapindex.xml",
+   "https://www.anthropologie.com/en-gb/sitemapindex.xml",
+   "https://www.anthropologie.com/fr-fr/sitemapindex.xml",
+   "https://www.anthropologie.com/de-de/sitemapindex.xml",
+   "https://www.anthropologie.com/it-it/sitemapindex.xml",
+   "https://www.anthropologie.com/es-es/sitemapindex.xml",
+   "https://www.anthropologie.com/anthrohome/sitemapindex.xml",
+   "https://www.anthropologie.com/en-ca/sitemapindex.xml",
+   "https://www.anthropologie.com/en-ca/anthrohome/sitemapindex.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\nAllow: /\nDisallow: /orchestration/\nDisallow: /api/\nDisallow: /cgi-bin/\nDisallow: /blog/wp-content/\nDisallow: /homepage\nDisallow: /en-gb/homepage\nDisallow: /fr-fr/homepage\nDisallow: /de-de/homepage\nDisallow: /*search?\nDisallow: /claims\nDisallow: /order-tracking\nDisallow: /order/\nDisallow: /password/reset\n\nCrawl-delay: 10\n\nUser-agent: Pinterest\nCrawl-delay: 120\n\n# Sitemap indexes\nSitemap: https://www.anthropologie.com/sitemapindex.xml\nSitemap: https://www.anthropologie.com/en-gb/sitemapindex.xml\nSitemap: https://www.anthropologie.com/fr-fr/sitemapindex.xml\nSitemap: https://www.anthropologie.com/de-de/sitemapindex.xml\nSitemap: https://www.anthropologie.com/it-it/sitemapindex.xml\nSitemap: https://www.anthropologie.com/es-es/sitemapindex.xml\nSitemap: https://www.anthropologie.com/anthrohome/sitemapindex.xml\nSitemap: https://www.anthropologie.com/en-ca/sitemapindex.xml\nSitemap: https://www.anthropologie.com/en-ca/anthrohome/sitemapindex.xml",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.anthropologie.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.33,
+  "elapsed": 0.14,
   "words": 8,
   "title": "anthropologie.com",
   "jsonld_types": [],
@@ -173,7 +194,7 @@
   "final_url": "https://www.anthropologie.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.3,
+  "elapsed": 0.27,
   "words": 8,
   "title": "anthropologie.com",
   "jsonld_types": [],
@@ -230,9 +251,9 @@
   "bytes": 499338
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
  },
  "developer_portal_hint": [],
  "home_browser": {

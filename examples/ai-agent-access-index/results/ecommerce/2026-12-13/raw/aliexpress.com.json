@@ -1,11 +1,17 @@
 {
  "domain": "aliexpress.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.aliexpress.com/robots.txt",
-  "bytes": 3025,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3025,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -126,7 +132,7 @@
   "final_url": "https://www.aliexpress.us/?gatewayAdapt=glo2usa&_randl_shipto=US",
   "outcome": "ok",
   "error": null,
-  "elapsed": 2.62,
+  "elapsed": 3.07,
   "words": 751,
   "title": "AliExpress - Affordable Chinese Stores & Free Shipping - Online Shopping",
   "jsonld_types": [
@@ -161,9 +167,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://aliexpress.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.82,
+  "elapsed": 1.04,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -197,7 +203,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 4882,
+  "words": 4881,
   "title": "AliExpress - Affordable Chinese Stores & Free Shipping - Online Shopping",
   "final_url": "https://www.aliexpress.us/?gatewayAdapt=glo2usa",
   "error": null,

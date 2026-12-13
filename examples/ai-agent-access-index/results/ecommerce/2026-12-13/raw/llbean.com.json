@@ -1,11 +1,17 @@
 {
  "domain": "llbean.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.llbean.com/robots.txt",
-  "bytes": 1972,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1972,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -120,7 +126,7 @@
   "final_url": "https://www.llbean.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.53,
+  "elapsed": 0.26,
   "words": 52,
   "title": "",
   "jsonld_types": [],
@@ -159,7 +165,7 @@
   "final_url": "https://www.llbean.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.14,
+  "elapsed": 0.78,
   "words": 1449,
   "title": "L.L.Bean - Outside Together Since 1912",
   "jsonld_types": [

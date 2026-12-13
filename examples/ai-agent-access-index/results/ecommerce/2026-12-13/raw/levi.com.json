@@ -1,11 +1,17 @@
 {
  "domain": "levi.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.levi.com/robots.txt",
-  "bytes": 70944,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 70944,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -138,7 +144,7 @@
   "final_url": "https://www.levi.com/US/en_US/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.21,
+  "elapsed": 0.28,
   "words": 30,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -157,7 +163,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.9c51c317.1797198760.c440d288"
+   "akamai-grn": "0.cb6bdc17.1797199572.515dc10f"
   },
   "cookie_names": [
    "STATE",
@@ -176,7 +182,7 @@
   "final_url": "https://www.levi.com/US/en_US/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.37,
+  "elapsed": 0.27,
   "words": 30,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -195,7 +201,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.9c51c317.1797198761.c440e470"
+   "akamai-grn": "0.c96bdc17.1797199573.1d8073fe"
   },
   "cookie_names": [
    "STATE",

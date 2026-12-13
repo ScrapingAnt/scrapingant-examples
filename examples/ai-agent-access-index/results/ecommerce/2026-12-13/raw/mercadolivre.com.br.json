@@ -1,11 +1,17 @@
 {
  "domain": "mercadolivre.com.br",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.mercadolivre.com.br/robots.txt",
-  "bytes": 2947,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2947,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -114,10 +120,10 @@
  "robots_txt": "User-agent: Amazonbot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: FacebookExternalHit\nUser-agent: FacebookBot\nUser-agent: Twitterbot\nUser-agent: LinkedInBot\nAllow: /\n\nUser-agent: Bingbot\nCrawl-delay: 5\nDisallow: /HOME/\nDisallow: /gz/merch/\nDisallow: /gz/menu\nDisallow: /gz/webdevice/config\nDisallow: /gz/referidos\nDisallow: /*www.siteinfo.cf\nDisallow: /gz/cart/\nDisallow: /gz/checkout/\nDisallow: /gz/user-logged\nDisallow: /gz/shipping-selector\nDisallow: /gz/navigation/searches/last\nDisallow: /pagina/*_id\nDisallow: /tienda/*_id\nDisallow: /p/api/frontend-statsd*\nDisallow: /perfil/vendedor/\nDisallow: /perfil/comprador/\nDisallow: /perfil/profile/\nDisallow: /perfil/jm/profile\nDisallow: /perfil/ALEXSETHMS\nDisallow: /noindex/\nDisallow: /navigation/\nDisallow: /*itemid\nDisallow: /*/jm/item\nDisallow: /recommendations*\nDisallow: /*attributes=\nDisallow: /*quantity=\nDisallow: /org-img/html/\nDisallow: /registration?confirmation_url*\nDisallow: /home/recommendations\nDisallow: /social/\nDisallow: /adn/api*\nDisallow: /product-fe-recommendations/recommendations*\nDisallow: /*.js\nDisallow: /finditem.ml\nDisallow: /afiliados/item/\nDisallow: /*redirect_to_reviews=\nDisallow: /*/p/MLB*/s\nDisallow: /*/p/MLB*/seller-info\nDisallow: /*/p/MLB*/specifications\nDisallow: /anuncie\nDisallow: /gz/\nDisallow: /blog/cg-*\nDisallow: /mais-vendidos/MLB\nDisallow: /ofertas?\nAllow: /tienda/*/clips\nAllow: /pagina/*/clips\nAllow: /loja/*/clips\nAllow: /home/recommendations/pom\n\nUser-agent: *\nDisallow: /HOME/\nDisallow: /gz/merch/\nDisallow: /gz/menu\nDisallow: /gz/webdevice/config\nDisallow: /gz/referidos\nDisallow: /*www.siteinfo.cf\nDisallow: /gz/cart/\nDisallow: /gz/checkout/\nDisallow: /gz/user-logged\nDisallow: /gz/shipping-selector\nDisallow: /gz/navigation/searches/last\nDisallow: /pagina/*_id\nDisallow: /tienda/*_id\nDisallow: /p/api/frontend-statsd*\nDisallow: /perfil/vendedor/\nDisallow: /perfil/comprador/\nDisallow: /perfil/profile/\nDisallow: /perfil/jm/profile\nDisallow: /perfil/ALEXSETHMS\nDisallow: /noindex/\nDisallow: /navigation/\nDisallow: /*itemid\nDisallow: /*/jm/item\nDisallow: /recommendations*\nDisallow: /*attributes=\nDisallow: /*quantity=\nDisallow: /org-img/html/\nDisallow: /registration?confirmation_url*\nDisallow: /home/recommendations\nDisallow: /social/\nDisallow: /adn/api*\nDisallow: /product-fe-recommendations/recommendations*\nDisallow: /*.js\nDisallow: /finditem.ml\nDisallow: /afiliados/item/\nDisallow: /clips?short_id=\nDisallow: /clips?*&short_id=\nDisallow: /clips/?short_id=\nDisallow: /clips/?*&short_id=\nDisallow: /*redirect_to_reviews=\nDisallow: /*/p/MLB*/s\nDisallow: /*/p/MLB*/seller-info\nDisallow: /*/p/MLB*/specifications\nDisallow: /anuncie\nDisallow: /gz/\nDisallow: /blog/cg-*\nDisallow: /mais-vendidos/MLB\nDisallow: /ofertas?\nAllow: /tienda/*/clips\nAllow: /pagina/*/clips\nAllow: /loja/*/clips\nAllow: /home/recommendations/pom\n\n",
  "home_chrome": {
   "status": 200,
-  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=3fc7c791-0b8b-40e1-a96d-318c5d63c632",
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=7f5c93ae-bf88-451c-9ea8-64ececc98ee3",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.51,
+  "elapsed": 0.52,
   "words": 53,
   "title": "Mercado Libre",
   "jsonld_types": [],
@@ -144,10 +150,10 @@
  },
  "home_research": {
   "status": 200,
-  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=3dfc38a0-3906-41da-9a16-db3375c186d2",
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=48e3d681-59c6-46b6-875f-c3fcd25dcdb1",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.59,
+  "elapsed": 0.34,
   "words": 53,
   "title": "Mercado Libre",
   "jsonld_types": [],
@@ -190,10 +196,10 @@
  ],
  "home_browser": {
   "status": 200,
-  "outcome": "ok",
+  "outcome": "empty",
   "words": 39,
   "title": "Mercado Libre",
-  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=c2f88691-12cb-483e-968d-fe493c1f56b4",
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=e322a324-4d5a-4c0d-87e1-e5806c839707",
   "error": null,
   "vendors_bot": [],
   "vendors_edge": []

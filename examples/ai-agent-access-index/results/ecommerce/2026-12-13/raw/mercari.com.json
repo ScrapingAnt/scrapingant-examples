@@ -1,11 +1,17 @@
 {
  "domain": "mercari.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.mercari.com/robots.txt",
-  "bytes": 1973,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1973,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.mercari.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.18,
+  "elapsed": 0.08,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -144,7 +150,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69830e41a0c511c-MSP"
+   "cf-ray": "a698444fadba7cb0-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -159,7 +165,7 @@
   "final_url": "https://www.mercari.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.12,
+  "elapsed": 0.1,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -184,7 +190,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69830eb0c23ad05-MSP"
+   "cf-ray": "a69844567f0d2796-IAD"
   },
   "cookie_names": [
    "__cf_bm",

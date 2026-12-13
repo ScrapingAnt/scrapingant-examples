@@ -1,11 +1,17 @@
 {
  "domain": "abercrombie.com",
  "robots": {
+  "basis": "no robots.txt",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 404,
+    "error": null
+   }
+  ],
   "status": 404,
-  "error": null,
-  "final_url": "https://www.abercrombie.com/robots-abercrombie.com.txt",
   "bytes": 0,
-  "basis": "4xx: allow all",
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -115,7 +121,7 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.abercrombie.com/shop/us",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
   "elapsed": 0.2,
   "words": 32,
@@ -141,7 +147,7 @@
   "final_url": "https://www.abercrombie.com/shop/us",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.26,
+  "elapsed": 0.14,
   "words": 1663,
   "title": "Abercrombie & Fitch | Effortless Classics, Quality Clothing",
   "jsonld_types": [

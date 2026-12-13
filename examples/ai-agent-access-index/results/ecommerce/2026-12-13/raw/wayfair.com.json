@@ -1,11 +1,17 @@
 {
  "domain": "wayfair.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.wayfair.com/robots.txt",
-  "bytes": 3224,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3224,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -124,7 +130,7 @@
   "final_url": "https://www.wayfair.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.26,
+  "elapsed": 0.18,
   "words": 0,
   "title": "Access to this page has been denied",
   "jsonld_types": [],
@@ -132,17 +138,17 @@
   "hydration_data": false,
   "vendors_edge": [
    "Cloudflare",
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
    "Cloudflare": [
     "header:server",
     "header:cf-ray"
    ],
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:px-captcha"
@@ -151,7 +157,7 @@
   "headers": {
    "content-type": "text/html",
    "server": "cloudflare",
-   "cf-ray": "a6983000bab91e27-MSP"
+   "cf-ray": "a69843766bc537a2-IAD"
   },
   "cookie_names": [
    "_pxhd",
@@ -164,7 +170,7 @@
   "final_url": "https://www.wayfair.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.29,
+  "elapsed": 0.17,
   "words": 0,
   "title": "Access to this page has been denied",
   "jsonld_types": [],
@@ -172,17 +178,17 @@
   "hydration_data": false,
   "vendors_edge": [
    "Cloudflare",
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
    "Cloudflare": [
     "header:server",
     "header:cf-ray"
    ],
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:px-captcha"
@@ -191,7 +197,7 @@
   "headers": {
    "content-type": "text/html",
    "server": "cloudflare",
-   "cf-ray": "a6983008acbc502f-MSP"
+   "cf-ray": "a698437dcdb89db4-IAD"
   },
   "cookie_names": [
    "_pxhd",
@@ -223,11 +229,11 @@
   "final_url": "https://www.wayfair.com/",
   "error": null,
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_edge": [
    "Cloudflare",
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ]
  }
 }

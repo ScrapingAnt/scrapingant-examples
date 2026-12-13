@@ -1,11 +1,17 @@
 {
  "domain": "bhphotovideo.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.bhphotovideo.com/robots.txt",
-  "bytes": 4747,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4747,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -120,6 +126,46 @@
   "final_url": "https://bhphotovideo.com/",
   "outcome": "challenge",
   "error": null,
+  "elapsed": 0.08,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698455a6d59c07e-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://bhphotovideo.com/",
+  "outcome": "challenge",
+  "error": null,
   "elapsed": 0.05,
   "words": 0,
   "title": "Just a moment...",
@@ -145,47 +191,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831ff0ecfa1ca-MSP"
-  },
-  "cookie_names": [
-   "__cf_bm",
-   "Domain",
-   "Expires",
-   "Path",
-   "SameSite"
-  ]
- },
- "home_research": {
-  "status": 403,
-  "final_url": "https://bhphotovideo.com/",
-  "outcome": "challenge",
-  "error": null,
-  "elapsed": 0.04,
-  "words": 0,
-  "title": "Just a moment...",
-  "jsonld_types": [],
-  "has_og": false,
-  "hydration_data": false,
-  "vendors_edge": [
-   "Cloudflare"
-  ],
-  "vendors_bot": [
-   "Cloudflare"
-  ],
-  "vendor_evidence": {
-   "Cloudflare": [
-    "header:server",
-    "header:cf-ray",
-    "header:cf-mitigated",
-    "cookie:__cf_bm",
-    "body:challenges\\.cloudflare\\.com"
-   ]
-  },
-  "headers": {
-   "content-type": "text/html; charset=UTF-8",
-   "cf-mitigated": "challenge",
-   "server": "cloudflare",
-   "cf-ray": "a69832057ac0a1cd-MSP"
+   "cf-ray": "a6984560ff980472-IAD"
   },
   "cookie_names": [
    "__cf_bm",

@@ -1,11 +1,17 @@
 {
  "domain": "mediamarkt.de",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.mediamarkt.de/robots.txt",
-  "bytes": 4268,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4268,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -121,7 +127,7 @@
   "final_url": "https://www.mediamarkt.de/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.83,
+  "elapsed": 0.72,
   "words": 22,
   "title": "MediaMarkt",
   "jsonld_types": [],
@@ -146,7 +152,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831d3bf865c73-HAM"
+   "cf-ray": "a698451adc515b24-VIE"
   },
   "cookie_names": [
    "__cf_bm",
@@ -161,7 +167,7 @@
   "final_url": "https://www.mediamarkt.de/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.98,
+  "elapsed": 0.81,
   "words": 22,
   "title": "MediaMarkt",
   "jsonld_types": [],
@@ -186,7 +192,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831e01e2a62ba-HAM"
+   "cf-ray": "a69845262a0fc2e6-VIE"
   },
   "cookie_names": [
    "__cf_bm",

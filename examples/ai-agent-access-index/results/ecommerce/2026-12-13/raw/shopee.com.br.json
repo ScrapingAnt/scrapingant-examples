@@ -1,11 +1,17 @@
 {
  "domain": "shopee.com.br",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://shopee.com.br/robots.txt",
-  "bytes": 3642,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3642,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -128,9 +134,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://shopee.com.br/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.27,
+  "elapsed": 0.24,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -148,9 +154,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://shopee.com.br/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.28,
+  "elapsed": 0.15,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -179,7 +185,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 1658,
+  "words": 1593,
   "title": "Shopee Brasil | Ofertas incr\u00edveis. Melhores pre\u00e7os do mercado",
   "final_url": "https://shopee.com.br/",
   "error": null,

@@ -1,101 +1,117 @@
 {
  "domain": "reliancedigital.in",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.reliancedigital.in:443/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 1022,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 20
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.reliancedigital.in/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "# Allow OpenAI Ads crawler\nUser-agent: OAI-AdsBot\nAllow: /\n\n# For all robots\nUser-agent: *\nDisallow: \n\n# Block access to specific groups of pages\nDisallow: /cart\nDisallow: /checkout\nDisallow: /c/rone-loyalty\nDisallow: /auth/register\nDisallow: /c/my-credit\nDisallow: /c/pan-gst\nDisallow: /profile\nDisallow: /products?q=*\nDisallow: /wishlist\nDisallow: /solutionbox\nDisallow: /c/resource-center/products?q=\nDisallow: /*?is_available=\nDisallow:/*?internal_source=*\nDisallow: /*?is_available=*\nDisallow: /*?*\nDisallow: /?page_no=*\nDisallow: /?storeId=*\nDisallow: /?gad_source=*\nAllow: /c/resource-center/tag/\n\n# Allow search crawlers to discover the sitemap\nSitemap: https://www.reliancedigital.in/sitemap.xml\n\n# Block CazoodleBot as it does not present correct accept content headers\nUser-agent: CazoodleBot\nDisallow: /\n\n# Block MJ12bot as it is just noise\nUser-agent: MJ12bot\nDisallow: /\n\n# Block dotbot as it cannot parse base urls properly\nUser-agent: dotbot/1.0\nDisallow: /\n\n# Block Gigabot\nUser-agent: Gigabot\nDisallow: /",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.reliancedigital.in:443/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.34,
+  "elapsed": 0.09,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -141,7 +159,7 @@
   "final_url": "https://www.reliancedigital.in:443/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.38,
+  "elapsed": 0.3,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -166,9 +184,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

@@ -1,11 +1,17 @@
 {
  "domain": "acehardware.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.acehardware.com/robots.txt",
-  "bytes": 444,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 444,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.acehardware.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.19,
+  "elapsed": 0.09,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -144,7 +150,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a698323f69f707d1-MSP"
+   "cf-ray": "a698460a6c710336-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -159,7 +165,7 @@
   "final_url": "https://www.acehardware.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.23,
+  "elapsed": 0.1,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -184,7 +190,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69832471c0eacff-MSP"
+   "cf-ray": "a69846114c45ab5c-IAD"
   },
   "cookie_names": [
    "__cf_bm",

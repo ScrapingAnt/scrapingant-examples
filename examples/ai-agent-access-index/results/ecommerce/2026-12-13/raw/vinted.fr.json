@@ -1,11 +1,17 @@
 {
  "domain": "vinted.fr",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.vinted.fr/robots.txt",
-  "bytes": 3307,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3307,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -122,8 +128,8 @@
   "final_url": "https://www.vinted.fr/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.97,
-  "words": 721,
+  "elapsed": 0.73,
+  "words": 753,
   "title": "Vinted | Sell and buy clothes, shoes and accessories",
   "jsonld_types": [
    "BreadcrumbList",
@@ -154,7 +160,7 @@
   "headers": {
    "content-type": "text/html; charset=utf-8",
    "server": "cloudflare",
-   "cf-ray": "a6982fae3b154c99-MSP"
+   "cf-ray": "a698433e0fc85414-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -177,8 +183,8 @@
   "final_url": "https://www.vinted.fr/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.6,
-  "words": 789,
+  "elapsed": 0.65,
+  "words": 833,
   "title": "Vinted | Toute la seconde main dans une seule application",
   "jsonld_types": [
    "BreadcrumbList",
@@ -209,7 +215,7 @@
   "headers": {
    "content-type": "text/html; charset=utf-8",
    "server": "cloudflare",
-   "cf-ray": "a6982fb9e989511a-MSP"
+   "cf-ray": "a69843490d9fa9ce-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -241,7 +247,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 375,
+  "words": 357,
   "title": "Vinted | Sell and buy clothes, shoes and accessories",
   "final_url": "https://www.vinted.fr/",
   "error": null,

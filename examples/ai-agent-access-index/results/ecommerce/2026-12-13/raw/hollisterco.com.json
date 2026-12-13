@@ -1,11 +1,17 @@
 {
  "domain": "hollisterco.com",
  "robots": {
+  "basis": "no robots.txt",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 404,
+    "error": null
+   }
+  ],
   "status": 404,
-  "error": null,
-  "final_url": "https://www.hollisterco.com/robots-hollisterco.com.txt",
   "bytes": 0,
-  "basis": "4xx: allow all",
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -115,9 +121,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.hollisterco.com/shop/us",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.25,
+  "elapsed": 0.1,
   "words": 32,
   "title": "Client Challenge",
   "jsonld_types": [],
@@ -128,7 +134,7 @@
   "vendor_evidence": {},
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "x-cache": "MISS, MISS"
+   "x-cache": "MISS"
   },
   "cookie_names": [
    "_fs_ch_st_FSBmUei20MqUiJb9",
@@ -141,7 +147,7 @@
   "final_url": "https://www.hollisterco.com/shop/us",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.22,
+  "elapsed": 0.14,
   "words": 1601,
   "title": "Clothing for Women & Men | Teen Clothing | Hollister Co.",
   "jsonld_types": [
@@ -155,7 +161,7 @@
   "vendor_evidence": {},
   "headers": {
    "content-type": "text/html; charset=UTF-8",
-   "x-cache": "MISS, HIT, MISS"
+   "x-cache": "MISS, HIT"
   },
   "cookie_names": []
  },

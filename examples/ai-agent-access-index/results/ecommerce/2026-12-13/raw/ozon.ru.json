@@ -1,11 +1,17 @@
 {
  "domain": "ozon.ru",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.ozon.ru/robots.txt?__rr=1",
-  "bytes": 12940,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 12940,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -117,7 +123,7 @@
   "final_url": "https://ozon.ru/?__rr=1",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.93,
+  "elapsed": 0.7,
   "words": 30,
   "title": "\u00d0\u009f\u00d0\u00be\u00d1 \u00d0\u00be\u00d0\u00b6\u00d0\u00b5, \u00d0\u00bd\u00d0\u00b5\u00d1\u0082 \u00d1\u0081\u00d0\u00be\u00d0\u00b5\u00d0\u00b4\u00d0\u00b8\u00d0\u00bd\u00d0\u00b5\u00d0\u00bd\u00d0\u00b8\u00d1\u008f",
   "jsonld_types": [],
@@ -144,7 +150,7 @@
   "final_url": "https://ozon.ru/?__rr=1",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.85,
+  "elapsed": 0.97,
   "words": 30,
   "title": "\u00d0\u009f\u00d0\u00be\u00d1 \u00d0\u00be\u00d0\u00b6\u00d0\u00b5, \u00d0\u00bd\u00d0\u00b5\u00d1\u0082 \u00d1\u0081\u00d0\u00be\u00d0\u00b5\u00d0\u00b4\u00d0\u00b8\u00d0\u00bd\u00d0\u00b5\u00d0\u00bd\u00d0\u00b8\u00d1\u008f",
   "jsonld_types": [],
@@ -173,7 +179,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 403
  },
  "developer_portal_hint": [],

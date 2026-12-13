@@ -1,11 +1,17 @@
 {
  "domain": "mediaexpert.pl",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.mediaexpert.pl/robots.txt",
-  "bytes": 3087,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3087,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,45 +125,6 @@
   "final_url": "https://mediaexpert.pl/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.1,
-  "words": 81,
-  "title": "Media ExpertMedia Expert",
-  "jsonld_types": [],
-  "has_og": false,
-  "hydration_data": false,
-  "vendors_edge": [
-   "Cloudflare"
-  ],
-  "vendors_bot": [
-   "Cloudflare"
-  ],
-  "vendor_evidence": {
-   "Cloudflare": [
-    "header:server",
-    "header:cf-ray",
-    "header:cf-mitigated",
-    "cookie:__cf_bm"
-   ]
-  },
-  "headers": {
-   "content-type": "text/html; charset=UTF-8",
-   "cf-mitigated": "challenge",
-   "server": "cloudflare",
-   "cf-ray": "a6982fb78881e18a-MSP"
-  },
-  "cookie_names": [
-   "__cf_bm",
-   "Domain",
-   "Expires",
-   "Path",
-   "SameSite"
-  ]
- },
- "home_research": {
-  "status": 403,
-  "final_url": "https://mediaexpert.pl/",
-  "outcome": "blocked",
-  "error": null,
   "elapsed": 0.09,
   "words": 81,
   "title": "Media ExpertMedia Expert",
@@ -182,7 +149,46 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a6982fbf19f79200-MSP"
+   "cf-ray": "a6984346fdefc985-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://mediaexpert.pl/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 81,
+  "title": "Media ExpertMedia Expert",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698434e8c0efc57-IAD"
   },
   "cookie_names": [
    "__cf_bm",

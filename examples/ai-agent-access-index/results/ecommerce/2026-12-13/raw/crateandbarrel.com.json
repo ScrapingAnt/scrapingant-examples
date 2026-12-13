@@ -1,101 +1,117 @@
 {
  "domain": "crateandbarrel.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.crateandbarrel.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 4081,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 48
    },
    "Bingbot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 44
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.crateandbarrel.com/assets/sitemap-index.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\r\nDisallow: /account/\r\nDisallow: /Account/\r\nAllow: /*account/login$\r\nAllow: /*account/login?isRedirect=true$\r\nAllow: /*account/create-account$\r\nAllow: /account/order-tracking\r\nDisallow: /bin/\r\nDisallow: /checkout/\r\nDisallow: /Checkout/\r\nDisallow: /assets/Furniture_Journey_Test\r\nDisallow: /Assets/Furniture_Journey_Test\r\nDisallow: /assets/frg/\r\nDisallow: /assets/SCB\r\nDisallow: /Assets/SCB\r\nDisallow: /manager/\r\nDisallow: /Manager/\r\nDisallow: /Reviews/SubmitReview\r\nDisallow: /Assembly-Instructions/\r\nDisallow: /stores/availability/\r\nDisallow: /Reviews/ReviewAuthenticity\r\nDisallow: /Popup/\r\nDisallow: /Popup?\r\nDisallow: /popup/\r\nDisallow: /gift-registry/store-pickup-options-availability\r\nDisallow: /SharedLayer/\r\nDisallow: /warranty-data/\r\nDisallow: /quicklook\r\nAllow: /registry-ideas/\r\nAllow: /registry-ideas/top-registry-items/\r\nDisallow: /summerhouse/\r\nDisallow: /gift-registry/guest/\r\nAllow: /gift-registry/guest/find-registry\r\nDisallow: /filterbyavailability/\r\nDisallow: /eGiftCard/\r\nDisallow: /*.aspx$\r\nDisallow: /*.asp$\r\nDisallow: /Browse/*\r\nDisallow: /browse/*\r\nDisallow: /CartNavigation/GetCartNavigation\r\nDisallow: /dynamic-digital-data/init\r\nDisallow: /header/get-account-navigation\r\nDisallow: /header/get-cart-navigation\r\nDisallow: /*manage/getregistrylist/\r\nDisallow: /Browse/UserData/*\r\nDisallow: /gift-registry/my-gift-registry/\r\nDisallow: /gift-registry/thank-you-manager/\r\nDisallow: /*jump*?\r\nDisallow: /debug\r\n\r\nUser-agent: Pinterestbot\r\nCrawl-delay: 10\r\nDisallow: /account/\r\nDisallow: /Account/\r\nAllow: /account/order-tracking\r\nDisallow: /bin/\r\nDisallow: /checkout/\r\nDisallow: /Checkout/\r\nDisallow: /assets/Furniture_Journey_Test\r\nDisallow: /Assets/Furniture_Journey_Test\r\nDisallow: /assets/frg/\r\nDisallow: /assets/SCB\r\nDisallow: /Assets/SCB\r\nDisallow: /manager/\r\nDisallow: /Manager/\r\nDisallow: /Reviews/SubmitReview\r\nDisallow: /Assembly-Instructions/\r\nDisallow: /stores/availability/\r\nDisallow: /Reviews/ReviewAuthenticity\r\nAllow: /search\r\nDisallow: /search?*\r\nDisallow: /Popup/\r\nDisallow: /Popup?\r\nDisallow: /popup/\r\nDisallow: /gift-registry/store-pickup-options-availability\r\nDisallow: /SharedLayer/\r\nDisallow: /warranty-data/\r\nDisallow: /quicklook\r\nDisallow: /registry-ideas/\r\nAllow: /registry-ideas/top-registry-items/\r\nDisallow: /summerhouse/\r\nDisallow: /gift-registry/guest/\r\nDisallow: /filterbyavailability/\r\nDisallow: /eGiftCard/\r\nDisallow: /*.aspx$\r\nDisallow: /*.asp$\r\nDisallow: /Browse/*\r\nDisallow: /browse/*\r\nDisallow: /CartNavigation/GetCartNavigation\r\nDisallow: /dynamic-digital-data/init\r\nDisallow: /header/get-account-navigation\r\nDisallow: /header/get-cart-navigation\r\nDisallow: /product/\r\n\r\nUser-Agent: bingbot\r\nCrawl-delay: 5\r\nDisallow: /account/\r\nDisallow: /Account/\r\nAllow: /account/order-tracking\r\nDisallow: /bin/\r\nDisallow: /checkout/\r\nDisallow: /Checkout/\r\nDisallow: /assets/Furniture_Journey_Test\r\nDisallow: /Assets/Furniture_Journey_Test\r\nDisallow: /assets/frg/\r\nDisallow: /assets/SCB\r\nDisallow: /Assets/SCB\r\nDisallow: /manager/\r\nDisallow: /Manager/\r\nDisallow: /Reviews/SubmitReview\r\nDisallow: /Assembly-Instructions/\r\nDisallow: /stores/availability/\r\nDisallow: /Reviews/ReviewAuthenticity\r\nAllow: /search\r\nDisallow: /search?*\r\nDisallow: /Popup/\r\nDisallow: /Popup?\r\nDisallow: /popup/\r\nDisallow: /gift-registry/store-pickup-options-availability\r\nDisallow: /SharedLayer/\r\nDisallow: /warranty-data/\r\nDisallow: /quicklook\r\nAllow: /registry-ideas/\r\nAllow: /registry-ideas/top-registry-items/\r\nDisallow: /summerhouse/\r\nDisallow: /gift-registry/guest/\r\nDisallow: /filterbyavailability/\r\nDisallow: /eGiftCard/\r\nDisallow: /*.aspx$\r\nDisallow: /*.asp$\r\nDisallow: /Browse/*\r\nDisallow: /browse/*\r\nDisallow: /CartNavigation/GetCartNavigation\r\nDisallow: /dynamic-digital-data/init\r\nDisallow: /header/get-account-navigation\r\nDisallow: /header/get-cart-navigation\r\nDisallow: /gr/guest/viewRegistry.aspx\r\nDisallow: /Gift-Registry/Guest/ViewRegistry.aspx\r\nDisallow: /Gift-Registry/Guest/Find-Registry.aspx\r\nDisallow: /Customer-Service/GiftRegistryView.aspx\r\n\r\n# Sitemap files\r\nSitemap: https://www.crateandbarrel.com/assets/sitemap-index.xml",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.crateandbarrel.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.36,
+  "elapsed": 0.13,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -149,7 +167,7 @@
   "final_url": "https://www.crateandbarrel.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.34,
+  "elapsed": 0.18,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -182,9 +200,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

@@ -1,101 +1,117 @@
 {
  "domain": "darty.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.darty.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 597,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 17
    }
   },
   "legacy": {
@@ -111,21 +127,27 @@
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\nAllow: /nav/extra/ajax/\nDisallow: /nav/extra/\nDisallow: /guide-achat/\nDisallow: /darty-et-vous/recherche/\nDisallow: /tunnel_achat/api/cart/\nDisallow: /api/\nDisallow: /e_api/\nDisallow: /darty-et-vous/node\nDisallow: /nav/search/\nDisallow: /nav/recherche?\nDisallow: /nav/selection/*?\nDisallow: /*espace_client/\nDisallow: /tunnel_achat/\n# Disallow: /*fa$\nDisallow: /*basket_add\nDisallow: /*basket_update\nDisallow: /*site-search?title\nDisallow: /*?search_api_fulltext=\n\nUser-agent: Googlebot-Image\nDisallow:\nUser-agent: Mediapartners-Google\nDisallow:\nUser-agent: Googlebot-Video\nDisallow:",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.darty.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.24,
+  "elapsed": 0.19,
   "words": 7,
   "title": "FNAC DARTY - Maintenance",
   "jsonld_types": [],
   "has_og": false,
   "hydration_data": false,
-  "vendors_edge": [],
+  "vendors_edge": [
+   "Akamai"
+  ],
   "vendors_bot": [],
-  "vendor_evidence": {},
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
   "headers": {
    "content-type": "text/html",
    "x-robots-tag": "noindex, noarchive, nofollow"
@@ -142,15 +164,21 @@
   "final_url": "https://www.darty.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.27,
+  "elapsed": 0.16,
   "words": 7,
   "title": "FNAC DARTY - Maintenance",
   "jsonld_types": [],
   "has_og": false,
   "hydration_data": false,
-  "vendors_edge": [],
+  "vendors_edge": [
+   "Akamai"
+  ],
   "vendors_bot": [],
-  "vendor_evidence": {},
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
   "headers": {
    "content-type": "text/html",
    "x-robots-tag": "noindex, noarchive, nofollow"
@@ -169,7 +197,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 403
  },
  "developer_portal_hint": [],
@@ -181,6 +209,8 @@
   "final_url": "https://www.darty.com/",
   "error": null,
   "vendors_bot": [],
-  "vendors_edge": []
+  "vendors_edge": [
+   "Akamai"
+  ]
  }
 }

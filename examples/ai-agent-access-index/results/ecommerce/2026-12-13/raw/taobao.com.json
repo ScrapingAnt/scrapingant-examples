@@ -1,11 +1,17 @@
 {
  "domain": "taobao.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.taobao.com/robots.txt",
-  "bytes": 71,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 71,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -117,7 +123,7 @@
   "final_url": "https://www.taobao.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.83,
+  "elapsed": 0.94,
   "words": 87,
   "title": "\u6dd8\u5b9d",
   "jsonld_types": [],
@@ -129,7 +135,7 @@
   "headers": {
    "server": "Tengine",
    "content-type": "text/html; charset=utf-8",
-   "via": "ens-cache35.l2us3[1444,1443,200-0,M], ens-cache12.l2us3[1445,0], ens-cache5.us34[0,0,200-0,H], ens-cache4.us34[2,0]",
+   "via": "ens-cache35.l2us3[1472,1445,200-0,C], ens-cache37.l2us3[1449,0], ens-cache5.us34[0,0,200-0,H], ens-cache37.us34[2,0]",
    "x-cache": "HIT TCP_MEM_HIT dirn:-2:-2"
   },
   "cookie_names": []
@@ -139,7 +145,7 @@
   "final_url": "https://www.taobao.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.9,
+  "elapsed": 0.96,
   "words": 87,
   "title": "\u6dd8\u5b9d",
   "jsonld_types": [],
@@ -151,7 +157,7 @@
   "headers": {
    "server": "Tengine",
    "content-type": "text/html; charset=utf-8",
-   "via": "ens-cache35.l2us3[1444,1443,200-0,M], ens-cache12.l2us3[1445,0], ens-cache5.us34[0,0,200-0,H], ens-cache4.us34[1,0]",
+   "via": "ens-cache35.l2us3[1472,1445,200-0,C], ens-cache37.l2us3[1449,0], ens-cache5.us34[0,0,200-0,H], ens-cache18.us34[2,0]",
    "x-cache": "HIT TCP_MEM_HIT dirn:-2:-2"
   },
   "cookie_names": []
@@ -170,7 +176,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 231,
+  "words": 239,
   "title": "\u6dd8\u5b9d",
   "final_url": "https://www.taobao.com/",
   "error": null,

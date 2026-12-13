@@ -1,112 +1,120 @@
 {
  "domain": "wildberries.ru",
  "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 498,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 498,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 498,
+    "error": null
+   }
+  ],
   "status": 498,
-  "error": null,
-  "final_url": "https://www.wildberries.ru/robots.txt",
   "bytes": 0,
-  "basis": "4xx: allow all",
   "bots": {
    "GPTBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ClaudeBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Google-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Applebot-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "CCBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "meta-externalagent": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bytespider": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Amazonbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "OAI-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "PerplexityBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "DuckAssistBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ChatGPT-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Perplexity-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "MistralAI-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Googlebot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bingbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    }
   },
-  "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
-   "cohere-ai": "allowed",
-   "Diffbot": "allowed",
-   "Omgilibot": "allowed",
-   "ImagesiftBot": "allowed",
-   "Timpibot": "allowed"
-  },
+  "legacy": {},
   "sitemaps": [],
   "content_signals": [],
   "cloudflare_managed": false
@@ -117,7 +125,7 @@
   "final_url": "https://www.wildberries.ru/",
   "outcome": "error",
   "error": null,
-  "elapsed": 0.94,
+  "elapsed": 0.77,
   "words": 0,
   "title": "...",
   "jsonld_types": [],
@@ -137,7 +145,7 @@
   "final_url": "https://www.wildberries.ru/",
   "outcome": "error",
   "error": null,
-  "elapsed": 0.96,
+  "elapsed": 0.76,
   "words": 0,
   "title": "...",
   "jsonld_types": [],
@@ -159,14 +167,14 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 498
  },
  "developer_portal_hint": [],
  "home_browser": {
   "status": 498,
   "outcome": "error",
-  "words": 45,
+  "words": 2,
   "title": "...",
   "final_url": "https://www.wildberries.ru/",
   "error": null,

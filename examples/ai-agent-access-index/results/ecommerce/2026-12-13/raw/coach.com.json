@@ -1,11 +1,17 @@
 {
  "domain": "coach.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.coach.com/robots.txt",
-  "bytes": 6378,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 6378,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -120,7 +126,7 @@
   "final_url": "https://coach.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.11,
+  "elapsed": 0.07,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -139,7 +145,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.9a5bca17.1797198753.34eb83f4"
+   "akamai-grn": "0.1513d517.1797199566.2edfab39"
   },
   "cookie_names": [
    "akacd_coach-na-prd-new-us",
@@ -153,7 +159,7 @@
   "final_url": "https://coach.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.19,
+  "elapsed": 0.06,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -172,7 +178,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.9a5bca17.1797198755.34eb8e3d"
+   "akamai-grn": "0.1513d517.1797199567.2edfba82"
   },
   "cookie_names": [
    "akacd_coach-na-prd-new-us",

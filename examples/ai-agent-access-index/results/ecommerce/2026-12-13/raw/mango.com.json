@@ -1,100 +1,111 @@
 {
  "domain": "mango.com",
  "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.mango.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 2115,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 35
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
+    "source": "named",
     "rules": 0
    }
   },
@@ -107,17 +118,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://shop.mango.com/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-Agent: *\nDisallow: /*size=*\nDisallow: /*=size*\nDisallow: /*min=*\nDisallow: /*max=*\nDisallow: /*?temporada=*\nDisallow: /*=*,*\nDisallow: /*sort=asc\nDisallow: /*sort=desc\nDisallow: /*/search*\nDisallow: /*?descuento*\nDisallow: /shopurlhome*\nDisallow: /*/helppopup/*\nDisallow: /*GroupsColors=*\nDisallow: /*=colorGroups*\nDisallow: /*Sizes=*\nDisallow: /*Prices=*\nDisallow: /*priceOrder=*\nDisallow: /*?order=*\nDisallow: /*?range=*\nDisallow: /*/c/f/*\nDisallow: /*checkout*\nDisallow: /ws-favorites*\nDisallow: /*fashion-assistant\nDisallow: /es1*\nDisallow: /es-cn*\nDisallow: /es2*\nDisallow: /es-ce*\nDisallow: /es3*\nDisallow: /es-ml*\nDisallow: /cy1*\nDisallow: /cy-02*\nDisallow: /gb1*\nDisallow: /gb-cha*\nDisallow: /*.html\nDisallow: *_next/data/*.json*\nCrawl-delay: 0.2\n\nUser-Agent: bingbot\nCrawl-delay: 1\n\nUser-Agent: Pinterestbot\nCrawl-delay: 1\n\nUser-Agent: YandexBot\nAllow: /ru/\nDisallow: /\nCrawl-delay: 1\n\nUser-Agent: Baiduspider\nAllow: /cn/\nDisallow: /\n\nUser-Agent: HaoSouSpider\nAllow: /cn/\nDisallow: /\n\nUser-Agent: Sogou web spider\nAllow: /cn/\nDisallow: /\n\nUser-Agent: Sogou inst spider\nAllow: /cn/\nDisallow: /\n\nUser-Agent: Sogou spider2\nAllow: /cn/\nDisallow: /\n\nUser-Agent: expo9\nDisallow: /\n\nUser-Agent: Orthogaffe\nDisallow: /\n\nUser-Agent: UbiCrawler\nDisallow: /\n\nUser-Agent: DOC\nDisallow: /\n\nUser-Agent: Zao\nDisallow: /\n\nUser-Agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-Agent: Zealbot\nDisallow: /\n\nUser-Agent: MSIECrawler\nDisallow: /\n\nUser-Agent: SiteSnagger\nDisallow: /\n\nUser-Agent: WebStripper\nDisallow: /\n\nUser-Agent: WebCopier\nDisallow: /\n\nUser-Agent: Fetch\nDisallow: /\n\nUser-Agent: Offline Explorer\nDisallow: /\n\nUser-Agent: Teleport\nDisallow: /\n\nUser-Agent: TeleportPro\nDisallow: /\n\nUser-Agent: WebZIP\nDisallow: /\n\nUser-Agent: linko\nDisallow: /\n\nUser-Agent: HTTrack\nDisallow: /\n\nUser-Agent: Microsoft.URL.Control\nDisallow: /\n\nUser-Agent: Xenu\nDisallow: /\n\nUser-Agent: larbin\nDisallow: /\n\nUser-Agent: libwww\nDisallow: /\n\nUser-Agent: ZyBORG\nDisallow: /\n\nUser-Agent: Download Ninja\nDisallow: /\n\nUser-Agent: wget\nDisallow: /\n\nUser-Agent: grub-client\nDisallow: /\n\nSitemap: https://shop.mango.com/sitemap.xml\n",
  "home_chrome": {
   "status": 429,
   "final_url": "https://shop.mango.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.33,
+  "elapsed": 0.23,
   "words": 18,
   "title": "Vercel Security Checkpoint",
   "jsonld_types": [],
@@ -146,7 +159,7 @@
   "headers": {
    "content-type": "text/html; charset=utf-8",
    "server": "Vercel",
-   "x-vercel-id": "cle1::1797198748-TyA22R3iGnOEYJCAC719QM13DIEr6wFM-ca7cd26638bf",
+   "x-vercel-id": "iad1::1797199553-bkPahiJ8jGzK3x6S4b5Rzf5GkoEw5ShA-5fb23314753e",
    "x-vercel-mitigated": "challenge"
   },
   "cookie_names": [
@@ -163,7 +176,7 @@
   "final_url": "https://www.mango.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.18,
+  "elapsed": 0.15,
   "words": 28,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -190,9 +203,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 429
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

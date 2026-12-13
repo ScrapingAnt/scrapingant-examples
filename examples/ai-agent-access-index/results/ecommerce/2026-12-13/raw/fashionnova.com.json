@@ -1,11 +1,17 @@
 {
  "domain": "fashionnova.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.fashionnova.com/robots.txt",
-  "bytes": 4356,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4356,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -121,7 +127,7 @@
   "final_url": "https://www.fashionnova.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.0,
+  "elapsed": 1.04,
   "words": 324,
   "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
   "jsonld_types": [
@@ -144,7 +150,7 @@
   "headers": {
    "content-type": "text/html",
    "server": "cloudflare",
-   "cf-ray": "a6983273982d03f3-MSP"
+   "cf-ray": "a69846419a019c5b-IAD"
   },
   "cookie_names": [
    "OptimizelyUserId",
@@ -162,7 +168,7 @@
   "final_url": "https://www.fashionnova.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.49,
+  "elapsed": 0.4,
   "words": 324,
   "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
   "jsonld_types": [
@@ -185,7 +191,7 @@
   "headers": {
    "content-type": "text/html",
    "server": "cloudflare",
-   "cf-ray": "a69832803d42102a-MSP"
+   "cf-ray": "a698464f0a13c285-IAD"
   },
   "cookie_names": [
    "OptimizelyUserId",

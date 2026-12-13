@@ -1,11 +1,17 @@
 {
  "domain": "ikea.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.ikea.com/robots.txt",
-  "bytes": 4089,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4089,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.ikea.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.38,
+  "elapsed": 0.19,
   "words": 952,
   "title": "Hej! Welcome to IKEA Global",
   "jsonld_types": [
@@ -143,7 +149,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6982f2b2b8eff48-MSP",
+   "cf-ray": "a69842cd5b3cf6e6-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [
@@ -159,7 +165,7 @@
   "final_url": "https://www.ikea.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.2,
+  "elapsed": 0.18,
   "words": 952,
   "title": "Hej! Welcome to IKEA Global",
   "jsonld_types": [
@@ -183,7 +189,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6982f337b2b5114-MSP",
+   "cf-ray": "a69842d52c0ad66b-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [

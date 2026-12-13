@@ -1,11 +1,17 @@
 {
  "domain": "ugg.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.ugg.com/robots.txt",
-  "bytes": 12651,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 12651,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -138,7 +144,7 @@
   "final_url": "https://www.ugg.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.32,
+  "elapsed": 0.5,
   "words": 8,
   "title": "ugg.com",
   "jsonld_types": [],
@@ -168,9 +174,9 @@
   "headers": {
    "content-type": "text/html;charset=utf-8",
    "server": "cloudflare",
-   "cf-ray": "a698327f9eba2e1e-DFW",
+   "cf-ray": "a6984657ba12389c-IAD",
    "via": "1.1 varnish",
-   "x-served-by": "cache-dfw-kdfw8210068-DFW, cache-dfw-kdfw8210057-DFW",
+   "x-served-by": "cache-iad-khef600033-IAD, cache-iad-khef600058-IAD",
    "x-cache": "MISS, MISS"
   },
   "cookie_names": [
@@ -194,7 +200,7 @@
   "final_url": "https://www.ugg.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.28,
+  "elapsed": 0.24,
   "words": 8,
   "title": "ugg.com",
   "jsonld_types": [],
@@ -224,9 +230,9 @@
   "headers": {
    "content-type": "text/html;charset=utf-8",
    "server": "cloudflare",
-   "cf-ray": "a6983287a845f0a8-DFW",
+   "cf-ray": "a698465f98ea8224-IAD",
    "via": "1.1 varnish",
-   "x-served-by": "cache-dfw-kdfw8210087-DFW, cache-dfw-kdfw8210163-DFW",
+   "x-served-by": "cache-iad-khef600079-IAD, cache-iad-khef600029-IAD",
    "x-cache": "MISS, MISS"
   },
   "cookie_names": [

@@ -1,11 +1,17 @@
 {
  "domain": "alibaba.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.alibaba.com/atlassitemapsitenet/static/www_alibaba_com/robots.txt",
-  "bytes": 5406,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5406,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -117,8 +123,8 @@
   "final_url": "https://www.alibaba.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.16,
-  "words": 11230,
+  "elapsed": 1.09,
+  "words": 11264,
   "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
   "jsonld_types": [
    "EntryPoint",
@@ -155,8 +161,8 @@
   "final_url": "https://www.alibaba.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.77,
-  "words": 11628,
+  "elapsed": 0.7,
+  "words": 11401,
   "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
   "jsonld_types": [
    "EntryPoint",
@@ -202,7 +208,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 327,
+  "words": 352,
   "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
   "final_url": "https://www.alibaba.com/",
   "error": null,

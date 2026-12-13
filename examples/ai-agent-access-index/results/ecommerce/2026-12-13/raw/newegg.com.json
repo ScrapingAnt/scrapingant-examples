@@ -1,11 +1,17 @@
 {
  "domain": "newegg.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.newegg.com/robots.txt",
-  "bytes": 4596,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4596,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -126,7 +132,7 @@
   "final_url": "https://www.newegg.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.17,
+  "elapsed": 0.08,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -151,7 +157,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831391bac5120-MSP"
+   "cf-ray": "a69844ef1e23c6ef-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -166,7 +172,7 @@
   "final_url": "https://www.newegg.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.11,
+  "elapsed": 0.07,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -191,7 +197,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831400ddbd133-MSP"
+   "cf-ray": "a69844f5cd36391b-IAD"
   },
   "cookie_names": [
    "__cf_bm",

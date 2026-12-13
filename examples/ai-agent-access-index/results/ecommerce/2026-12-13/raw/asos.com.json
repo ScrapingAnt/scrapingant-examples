@@ -1,101 +1,112 @@
 {
  "domain": "asos.com",
  "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": null,
-  "error": "ReadTimeout",
-  "final_url": "https://asos.com/robots.txt",
-  "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
+  "bytes": 2468,
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "meta-externalagent": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
    }
   },
   "legacy": {
@@ -107,17 +118,38 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.asos.com/sitemap.xml",
+   "https://www.asos.com/product-sitemap-index-COM.xml",
+   "https://www.asos.com/facet-sitemap-index-com.xml",
+   "https://www.asos.com/au/sitemap.xml",
+   "https://www.asos.com/au/product-sitemap-index-AU.xml",
+   "https://www.asos.com/au/facet-sitemap-index-au.xml",
+   "https://www.asos.com/dk/sitemap.xml",
+   "https://www.asos.com/dk/product-sitemap-index-DK.xml",
+   "https://www.asos.com/dk/facet-sitemap-index-dk.xml",
+   "https://www.asos.com/de/sitemap.xml",
+   "https://www.asos.com/de/product-sitemap-index-DE.xml",
+   "https://www.asos.com/de/facet-sitemap-index-de.xml",
+   "https://www.asos.com/es/sitemap.xml",
+   "https://www.asos.com/es/product-sitemap-index-ES.xml",
+   "https://www.asos.com/es/facet-sitemap-index-es.xml",
+   "https://www.asos.com/fr/sitemap.xml",
+   "https://www.asos.com/fr/product-sitemap-index-FR.xml",
+   "https://www.asos.com/fr/facet-sitemap-index-fr.xml",
+   "https://www.asos.com/it/sitemap.xml",
+   "https://www.asos.com/it/product-sitemap-index-IT.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\r\n\r\n# FR product legislation pages\r\nDisallow: */web/pages/*\r\n\r\n# Shared Boards Exclusion\r\nDisallow: */shared-board/*\r\n\r\n# Form Exclusions\r\nDisallow: */security-issues*\r\nDisallow: */report-a-legal-concern*\r\n\r\n# no-results-page\r\nDisallow: */discover/no-results-page/*\r\n\r\n# Legacy PDP\r\nDisallow: */Prod/*\r\n\r\n# ScrollTo\r\nDisallow: *scrollTo=\r\nDisallow: *scrollto=\r\n\r\nUser-agent: AdsBot-Google\r\n\r\n# Block unnecessary requests to bag API\r\nDisallow: /api/commerce/bag/*/total\r\n\r\n#Shared Boards Exceptions\r\nUser-agent: Twitterbot\r\nUser-agent: Snapbot\r\nAllow: */shared-board/*\r\n\r\n# Sitemap Index Files\r\nSitemap: https://www.asos.com/sitemap.xml\r\nSitemap: https://www.asos.com/product-sitemap-index-COM.xml\r\nSitemap: https://www.asos.com/facet-sitemap-index-com.xml\r\nSitemap: https://www.asos.com/au/sitemap.xml\r\nSitemap: https://www.asos.com/au/product-sitemap-index-AU.xml\r\nSitemap: https://www.asos.com/au/facet-sitemap-index-au.xml\r\nSitemap: https://www.asos.com/dk/sitemap.xml\r\nSitemap: https://www.asos.com/dk/product-sitemap-index-DK.xml\r\nSitemap: https://www.asos.com/dk/facet-sitemap-index-dk.xml\r\nSitemap: https://www.asos.com/de/sitemap.xml\r\nSitemap: https://www.asos.com/de/product-sitemap-index-DE.xml\r\nSitemap: https://www.asos.com/de/facet-sitemap-index-de.xml\r\nSitemap: https://www.asos.com/es/sitemap.xml\r\nSitemap: https://www.asos.com/es/product-sitemap-index-ES.xml\r\nSitemap: https://www.asos.com/es/facet-sitemap-index-es.xml\r\nSitemap: https://www.asos.com/fr/sitemap.xml\r\nSitemap: https://www.asos.com/fr/product-sitemap-index-FR.xml\r\nSitemap: https://www.asos.com/fr/facet-sitemap-index-fr.xml\r\nSitemap: https://www.asos.com/it/sitemap.xml\r\nSitemap: https://www.asos.com/it/product-sitemap-index-IT.xml\r\nSitemap: https://www.asos.com/it/facet-sitemap-index-it.xml\r\nSitemap: https://www.asos.com/nl/sitemap.xml\r\nSitemap: https://www.asos.com/nl/product-sitemap-index-NL.xml\r\nSitemap: https://www.asos.com/nl/facet-sitemap-index-nl.xml\r\nSitemap: https://www.asos.com/pl/sitemap.xml\r\nSitemap: https://www.asos.com/pl/product-sitemap-index-PL.xml\r\nSitemap: https://www.asos.com/pl/facet-sitemap-index-pl.xml\r\nSitemap: https://www.asos.com/se/sitemap.xml\r\nSitemap: https://www.asos.com/se/product-sitemap-index-SE.xml\r\nSitemap: https://www.asos.com/se/facet-sitemap-index-se.xml\r\nSitemap: https://www.asos.com/us/sitemap.xml\r\nSitemap: https://www.asos.com/us/product-sitemap-index-US.xml\r\nSitemap: https://www.asos.com/us/facet-sitemap-index-us.xml",
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.asos.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.38,
+  "elapsed": 0.11,
   "words": 1630,
   "title": "ASOS | Online Shopping for the Latest Clothes & FashionSearch",
   "jsonld_types": [
@@ -162,7 +194,7 @@
   "final_url": "https://asos.com/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.11,
+  "elapsed": 20.06,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -180,9 +212,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": null
+  "source": "robots.txt",
+  "present": true,
+  "count": 33
  },
  "developer_portal_hint": [],
  "home_browser": {

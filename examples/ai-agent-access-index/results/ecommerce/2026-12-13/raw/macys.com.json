@@ -1,101 +1,117 @@
 {
  "domain": "macys.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.macys.com/robots.txt",
-  "bytes": 0,
-  "basis": "4xx: allow all",
+  "bytes": 2492,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "ClaudeBot": {
-    "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 5
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 72
    }
   },
   "legacy": {
@@ -107,17 +123,21 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex.xml",
+   "https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex_labs.xml",
+   "https://www.macys.com/stores/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: AdsBot-Google\r\nDisallow:\r\n\r\nUser-agent: adidxbot\r\nDisallow:\r\n\r\nUser-agent: *\r\nDisallow: /compare\r\nDisallow: /registry/wedding/compare\r\nDisallow: /search*\r\nDisallow: /shop/search*\r\nDisallow: /shop/registry/wedding/search*\r\nDisallow: *natuzzi*\r\nDisallow: *Natuzzi*\r\nDisallow: /bag/add*\r\nDisallow: /bag/atbpage*\r\nDisallow: /shop/feedback*\r\nDisallow: /buy/*\r\nDisallow: /my/bag*\r\nDisallow: /*|*\r\nDisallow: /*%7C*\r\nDisallow: /*,*,*/*,*,*\r\nDisallow: /shop/b/*/*,*/*,*\r\nDisallow: *nocrawl*\r\nDisallow: *?ss=true\r\nDisallow: /shop/featured/*/*\r\nDisallow: /shop/sports-fan-shop/*/*,*/*,*\r\nDisallow: /shop/similar-products\r\nDisallow: */Sortby/*\r\nDisallow: *Price_discount_range\r\nDisallow: *Shipping_method\r\nDisallow: *Price/*\r\nDisallow: *Upc_bops_purchasable\r\nDisallow: *Custratings\r\nDisallow: *Productsperpage\r\nDisallow: /shop/all/*\r\nDisallow: *ids=\r\nDisallow: /sdp/rto/request/recommendations\r\nDisallow: /sitemonetization/\r\nDisallow: /userEventsConsumer/*\r\nDisallow: /EventsWar/*\r\nDisallow: /reviews/myReviews*\r\nDisallow: /catalog*\r\nDisallow: /pricingpolicy.ognc*\r\nDisallow: /account-xapi/*\r\nDisallow: /nosessioncookie.jsp\r\nDisallow: /cms/slp/2/*\r\nDisallow: /wgl/*\r\nDisallow: /v1/*\r\nDisallow: /campaign/affiliate*\r\nDisallow: /regsvc/*\r\nDisallow: /career-advice/*\r\nDisallow: /jobs*\r\nDisallow: /swipe/*\r\nDisallow: /shop/registry/wedding/product/*\r\nDisallow: *Available_for_registry*\r\nDisallow: /shop/*,*,*,*,*?*\r\nAllow: /shop/*/*,*,Pageindex/*,*\r\nDisallow: /shop/*/*,*,*,Pageindex/*,*\r\nDisallow: /*&*&*&*&*&*\r\nDisallow: /shop/own-your-style/*/*\r\nDisallow: /shop/the-workshop-at-macys/*/*\r\nDisallow: /contemporary*\r\nDisallow: *old-categories*\r\nDisallow: *old-dnu*\r\nDisallow: *isDlp=true*\r\nDisallow: */review/add*\r\nDisallow: /shop/new-trending/*,*\r\nDisallow: /shop/new-trending/*,*,Pageindex/*\r\nAllow: /shop/new-trending/*,Pageindex/*\r\nDisallow: /shop/wedding-shop*\r\nDisallow: *Upc-bops-purchasable\r\nDisallow: *Upc_sdd_purchasable\r\nDisallow: *Special_offers\r\nDisallow: *cm_re=*\r\nDisallow: *edge=*\r\nDisallow: *search/v1/conversation/get-token/public*\r\nDisallow: /2026/08/*\r\nDisallow: /commonlocations/v1/locations/*\r\n\r\nUser-agent: Twitterbot\r\nDisallow: /\r\nAllow: /shop/product\r\n\r\nUser-agent: ClaudeBot\r\nCrawl-delay: 5\r\nDisallow: /\r\nAllow: /$\r\nAllow: /shop/*\r\nAllow: /s/*\r\nAllow: /customer-service/*\r\n\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex.xml\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex_labs.xml\r\nSitemap: https://www.macys.com/stores/sitemap.xml",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.macys.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.4,
+  "elapsed": 0.22,
   "words": 39,
   "title": "Access Denied - Macy's",
   "jsonld_types": [],
@@ -136,7 +156,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.6b743617.1797198660.55821157"
+   "akamai-grn": "0.8609c617.1797199466.207be75d"
   },
   "cookie_names": [
    "GCs",
@@ -157,7 +177,7 @@
   "final_url": "https://www.macys.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.38,
+  "elapsed": 0.29,
   "words": 39,
   "title": "Access Denied - Macy's",
   "jsonld_types": [],
@@ -176,7 +196,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.6b743617.1797198661.558220eb"
+   "akamai-grn": "0.8609c617.1797199467.207bf92e"
   },
   "cookie_names": [
    "GCs",
@@ -198,9 +218,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 403
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
  },
  "developer_portal_hint": [],
  "home_browser": {

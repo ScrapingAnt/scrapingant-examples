@@ -1,123 +1,151 @@
 {
  "domain": "bestbuy.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "Chrome UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": null,
-  "error": "ReadTimeout",
-  "final_url": "https://bestbuy.com/robots.txt",
-  "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
+  "bytes": 15266,
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 184
    },
    "meta-externalagent": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 184
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 184
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 140
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 184
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 184
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "partial",
+    "source": "named",
+    "rules": 184
    }
   },
   "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
+   "anthropic-ai": "partial",
+   "Claude-Web": "partial",
    "cohere-ai": "allowed",
-   "Diffbot": "allowed",
+   "Diffbot": "partial",
    "Omgilibot": "allowed",
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://sitemaps.bestbuy.com/sitemaps_discover_learn.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_pdp.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_promos.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_qna.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_rnr.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_search_plps.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_standalone_qa.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_browse_plps.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_manually_curated_pages.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_combos.xml",
+   "https://sitemaps.bestbuy.com/sitemaps_bsin.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "# --------------------------------------------------\r\n# BEST BUY OFFICIAL ENTERPRISE ROBOTS.TXT\r\n# Optimized for search engines, AI discovery, ads, and crawl control\r\n# --------------------------------------------------\r\n\r\n# ==================================================\r\n# BUCKET 1: AI SEARCH & DISCOVERY BOT ACCESS\r\n# Allows conversational answer engines to securely access clean landing pages.\r\n# Mirrors explicit production parameters to protect long-tail revenue.\r\n# ==================================================\r\nUser-agent: OAI-SearchBot\r\nUser-agent: ChatGPT-User\r\nUser-agent: perplexity-user\r\nUser-agent: GPTBot\r\nUser-agent: Claude-User\r\nUser-agent: Claudebot\r\nUser-agent: PerplexityBot\r\nUser-agent: Applebot\r\nUser-agent: Applebot-Extended\r\nUser-agent: Google-Extended\r\nUser-agent: Gemini-AI\r\nUser-agent: Gemini-Deep-Research\r\nUser-agent: GoogleAgent-Mariner\r\nUser-agent: AmazonBot\r\nUser-agent: GrokBot\r\nUser-agent: xAI-Grok\r\nUser-agent: Diffbot\r\nUser-agent: Meta-ExternalAgent\r\nUser-agent: Meta-ExternalFetcher\r\nUser-agent: DuckAssistBot\r\nUser-agent: Brightbot\r\nUser-agent: webzio\r\n\r\nAllow: /\r\nAllow: /site/\r\nAllow: /discover-learn/\r\n\r\n# System Application Blockouts\r\nDisallow: /nex/\r\nDisallow: /m/e/*\r\nDisallow: /browse-api/*\r\nDisallow: /api/*.json\r\nDisallow: /availability/*\r\nDisallow: /cart\r\nDisallow: /cart/*\r\nDisallow: /cartitems/*\r\nDisallow: /fulfillment/*\r\nDisallow: /location/*\r\nDisallow: /pricing/*\r\nDisallow: /productfulfillment/*\r\nDisallow: /profile/*\r\nDisallow: /services/plans/*\r\nDisallow: /services/shoppingscheduler*\r\nDisallow: /site/builder/*\r\nDisallow: /site/modals/*\r\nDisallow: /site/dni/*\r\nDisallow: /site/offerbuilder/*\r\n\r\n# User Dynamic Input Paths\r\nDisallow: /site/questions/submission*\r\nDisallow: /site/answers/submission*\r\nDisallow: /site/reviews/submission*\r\n\r\n# Production-Safe Explicit Tab Fragments\r\nDisallow: /*template=_gameDetailsTab\r\nDisallow: /*template=_movieDetailsTab\r\nDisallow: /*template=_musicDetailsTab\r\nDisallow: /*template=_softwareDetailsTab\r\nDisallow: /*template=_accessoriesTab\r\nDisallow: /*template=_castAndCrewTab\r\nDisallow: /*template=_editorialTab\r\nDisallow: /*template=_episodesTab\r\nDisallow: /*template=_protectionAndServicesTab\r\nDisallow: /*template=_specificationsTab\r\nDisallow: /*template=_featuresSpoke\r\nDisallow: /*template=_buyingOptionsNewTab\r\n\r\n# Production-Safe Explicit Core Facet Controls (Brand/Category left open)\r\nDisallow: *armodelformat_facet*\r\nDisallow: *awardtype_facet*\r\nDisallow: *awardwinner_facet*\r\nDisallow: *awardyear_facet*\r\nDisallow: *blenderfunctions_facet*\r\nDisallow: *boxdesign_facet*\r\nDisallow: *cast_facet*\r\nDisallow: *cleaningpathwidthrange_facet*\r\nDisallow: *consumerlifestage_facet*\r\nDisallow: *decade_facet*\r\nDisallow: *defrosttype_facet*\r\nDisallow: *departmentid_facet*\r\nDisallow: *depthtype_facet*\r\nDisallow: *displayport_facet*\r\nDisallow: *doorstylesv_facet*\r\nDisallow: *drawertype_facet*\r\nDisallow: *dynamiccategory_facet*\r\nDisallow: *effectivemegapixels_facet*\r\nDisallow: *flashmodesmv_facet*\r\nDisallow: *framematerialmv_facet*\r\nDisallow: *giftcardthemesv_facet*\r\nDisallow: *handletype_facet*\r\nDisallow: *headsetstylesv_facet*\r\nDisallow: *heatingsource_facet*\r\nDisallow: *imagesensorsize_facet*\r\nDisallow: *imagesensortype11_facet*\r\nDisallow: *includedcolors_facet*\r\nDisallow: *inkmodelcompatibilitymv_facet*\r\nDisallow: *internalorexternal_facet*\r\nDisallow: *laptopuse_facet*\r\nDisallow: *lengthofcable_facet*\r\nDisallow: *mattressmaterial_facet*\r\nDisallow: *maximumsensitivity_facet*\r\nDisallow: *minfocallengthrange_facet*\r\nDisallow: *mobileinternalmemory_facet*\r\nDisallow: *monitorresponsetimerange_facet*\r\nDisallow: *monitorsnumberofusb30typecports_facet*\r\nDisallow: *monitorsnumberofusb31typecports_facet*\r\nDisallow: *mountmaterial_facet*\r\nDisallow: *networkingcabletype_facet*\r\nDisallow: *numberofbedroomsef_facet*\r\nDisallow: *numberofburnerssv_facet*\r\nDisallow: *numberofbuttons_facet*\r\nDisallow: *numberofdryingcycles_facet*\r\nDisallow: *numberoffanspeedssv_facet*\r\nDisallow: *numberofhdmiinputssv_facet*\r\nDisallow: *numberoflanports_facet*\r\nDisallow: *numberofspeakers_facet*\r\nDisallow: *numberofspeedssv_facet*\r\nDisallow: *numberofthunderbolt_ports_facet*\r\nDisallow: *numberofwashrinsecycle_facet*\r\nDisallow: *papersize_facet*\r\nDisallow: *playbackformatsmv_facet*\r\nDisallow: *productcategories_facet*\r\nDisallow: *screensizediagonalrange_facet*\r\nDisallow: *securityconnectivity_facet*\r\nDisallow: *securityresolution_facet*\r\nDisallow: *securitystoragetype_facet*\r\nDisallow: *softwareformat_facet*\r\nDisallow: *sqbprocessormodel_facet*\r\nDisallow: *sqbtotalstoragecapacity_facet*\r\nDisallow: *stringtype_facet*\r\nDisallow: *subclassid_facet*\r\nDisallow: *subgenre_facet*\r\nDisallow: *thruthedoordispenser_facet*\r\nDisallow: *toastingslotssv_facet*\r\nDisallow: *totaltechdeals_facet*\r\nDisallow: *touchscreentype_facet*\r\nDisallow: *transferrate_facet*\r\nDisallow: *transistorsize_facet*\r\nDisallow: *transmitterdistance_facet*\r\nDisallow: *treeheight_facet*\r\nDisallow: *treelightbulbcolor_facet*\r\nDisallow: *tubfinishmv_facet*\r\nDisallow: *varyinganglescreen_facet*\r\nDisallow: *vendorcollection_facet*\r\nDisallow: *videomemory_facet*\r\nDisallow: *viewfindertypemv_facet*\r\nDisallow: *virtualrealitycompatibility_facet*\r\nDisallow: *wanportssv_facet*\r\nDisallow: *wearingstyle_facet*\r\nDisallow: *currentprice2_facet*\r\nDisallow: *customerreviews_facet*Customer*Rating*5*\r\nDisallow: *customerreviews_facet*Customer*Rating*4*\r\nDisallow: *customerreviews_facet*Customer*Rating*3*\r\nDisallow: *customerreviews_facet*Customer*Rating*2*\r\nDisallow: *customerreviews_facet*Customer*Rating*1*\r\nDisallow: *soldout_facet*\r\nDisallow: */site/promo/*?*_facet*\r\nDisallow: */product/list/*\r\nDisallow: */awacs-ingestor/*\r\n\r\n# Exact Pagination Safeguards\r\nDisallow: *cp=1*\r\nDisallow: *cp=20*\r\nDisallow: *cp=6*\r\nDisallow: *cp=7*\r\nDisallow: *cp=8*\r\nDisallow: *cp=9*\r\nDisallow: *?*page=*&page=*$\r\n\r\n# Malformed URL Traps (Universal Protection)\r\nDisallow: *==$\r\nDisallow: */-?\r\nDisallow: */undefined$\r\nDisallow: */null$\r\nDisallow: *javascript:winopengld*\r\n\r\n# ==================================================\r\n# BUCKET 2: AI TRAINING / DATA INGESTION FIREWALL\r\n# Completely blocks models from scraping copy assets for foundational training.\r\n# ==================================================\r\nUser-agent: GPTBot-Web\r\nUser-agent: CCBot\r\nUser-agent: Anthropic-AI\r\nUser-agent: Claude-Web\r\nUser-agent: Bytespider\r\n\r\n# ==================================================\r\n# BUCKET 3: UNIFIED WEB ENGINES & UNIVERSAL DEFAULTS\r\n# Consolidated grouping ensures zero functional divergence between indexing bots.\r\n# ==================================================\r\nUser-agent: Googlebot\r\nUser-agent: Bingbot\r\nUser-agent: DuckDuckBot\r\nUser-agent: Slurp\r\nUser-agent: *\r\n\r\n# Standard Asset Pathways\r\nAllow: /~assets/\r\nAllow: /discover-learn/\r\n\r\n# Core System Blockouts\r\nDisallow: /nex/\r\nDisallow: /m/e/*\r\nDisallow: /site/builder/*\r\nDisallow: /browse-api/*\r\nDisallow: /api/*.json\r\nDisallow: /availability/*\r\nDisallow: /cart\r\nDisallow: /cart/*\r\nDisallow: /cartitems/*\r\nDisallow: /fulfillment/*\r\nDisallow: /location/*\r\nDisallow: /pricing/*\r\nDisallow: /productfulfillment/*\r\nDisallow: /profile/*\r\nDisallow: /site/modals/*\r\nDisallow: /services/plans/*\r\nDisallow: /site/dni/*\r\nDisallow: /site/offerbuilder/*\r\nDisallow: /services/shoppingscheduler*\r\n\r\n# Staging, Internal Test, & Promotional Exclusion Matrices\r\nDisallow: /site/clp/test-page/*\r\nDisallow: /site/test-page/*\r\nDisallow: /site/misc/test-pages/*\r\nDisallow: /site/offer/*\r\nDisallow: /site/compare?skus=*\r\nDisallow: /site/clp/conditional-offers/*\r\nDisallow: /site/total-tech-support/*\r\nDisallow: /site/clp/annette-test-listing/*\r\nDisallow: /site/shop-view-test-page/*\r\nDisallow: /site/clp/test/*\r\nDisallow: /site/test-cloud-ready/*\r\nDisallow: /site/clp/mystery-rewards-certificate/pcmcat1524134875052.c?id=pcmcat1524134875052\r\nDisallow: /purchasehistory/gift-receipt*\r\nDisallow: /contact-us?*\r\nDisallow: /ease/email\r\nDisallow: /ihc/invoice*\r\nDisallow: /identity/newAccount?*\r\nDisallow: /identity/signin?*\r\nDisallow: /identity/signin/forgotPassword?*\r\nDisallow: /dossier/service/appointment/*/*-*\r\nDisallow: /dossier/service/appointment/search?*\r\nDisallow: */product-selector/*\r\nDisallow: */email-subscription/*\r\n\r\n# Legacy Template Controller Protections (Parameter Strictness Maintained)\r\nDisallow: /site/olspage.jsp?id=pcat17098*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17098*\r\nDisallow: /site/olspage.jsp?id=pcat17089*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17089*\r\nDisallow: /site/olspage.jsp?id=cat13503*\r\nDisallow: /site/olstemplatemapper.jsp?id=cat13503*\r\nDisallow: /site/olspage.jsp?id=pcat17007*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17007*\r\nDisallow: /site/olspage.jsp?id=pcat17408*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17408*\r\nDisallow: /site/olspage.jsp?id=cat12091*\r\nDisallow: /site/olstemplatemapper.jsp?id=cat12091*\r\nDisallow: /site/olspage.jsp?id=pcat17005*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17005*\r\nDisallow: /site/olspage.jsp?id=cat12076*\r\nDisallow: /site/olstemplatemapper.jsp?id=cat12076*\r\nDisallow: /site/olspage.jsp?id=cat12080*\r\nDisallow: /site/olstemplatemapper.jsp?id=cat12080*\r\nDisallow: /site/olspage.jsp?id=cat12101*\r\nDisallow: /site/olstemplatemapper.jsp?id=cat12101*\r\nDisallow: /site/olstemplatemapper.jsp?id=pcat17006*\r\nDisallow: /site/olspage.jsp?id=pcat17006*\r\nDisallow: */site/olspage.jsp*\r\n\r\n# Asynchronous Layout Fragment Controls\r\nDisallow: /*template=_gameDetailsTab\r\nDisallow: /*template=_movieDetailsTab\r\nDisallow: /*template=_musicDetailsTab\r\nDisallow: /*template=_softwareDetailsTab\r\nDisallow: /*template=_accessoriesTab\r\nDisallow: /*template=_castAndCrewTab\r\nDisallow: /*template=_editorialTab\r\nDisallow: /*template=_episodesTab\r\nDisallow: /*template=_protectionAndServicesTab\r\nDisallow: /*template=_specificationsTab\r\nDisallow: /*template=_featuresSpoke\r\nDisallow: /*template=_buyingOptionsNewTab\r\n\r\n# User Input Paths\r\nDisallow: /site/questions/submission*\r\nDisallow: /site/answers/submission*\r\nDisallow: /site/reviews/submission*\r\n\r\n# Granular Facet Exclusions\r\nDisallow: *armodelformat_facet*\r\nDisallow: *awardtype_facet*\r\nDisallow: *awardwinner_facet*\r\nDisallow: *awardyear_facet*\r\nDisallow: *blenderfunctions_facet*\r\nDisallow: *boxdesign_facet*\r\nDisallow: *cast_facet*\r\nDisallow: *cleaningpathwidthrange_facet*\r\nDisallow: *consumerlifestage_facet*\r\nDisallow: *decade_facet*\r\nDisallow: *defrosttype_facet*\r\nDisallow: *departmentid_facet*\r\nDisallow: *depthtype_facet*\r\nDisallow: *displayport_facet*\r\nDisallow: *doorstylesv_facet*\r\nDisallow: *drawertype_facet*\r\nDisallow: *dynamiccategory_facet*\r\nDisallow: *effectivemegapixels_facet*\r\nDisallow: *flashmodesmv_facet*\r\nDisallow: *framematerialmv_facet*\r\nDisallow: *giftcardthemesv_facet*\r\nDisallow: *handletype_facet*\r\nDisallow: *headsetstylesv_facet*\r\nDisallow: *heatingsource_facet*\r\nDisallow: *imagesensorsize_facet*\r\nDisallow: *imagesensortype11_facet*\r\nDisallow: *includedcolors_facet*\r\nDisallow: *inkmodelcompatibilitymv_facet*\r\nDisallow: *internalorexternal_facet*\r\nDisallow: *laptopuse_facet*\r\nDisallow: *lengthofcable_facet*\r\nDisallow: *mattressmaterial_facet*\r\nDisallow: *maximumsensitivity_facet*\r\nDisallow: *minfocallengthrange_facet*\r\nDisallow: *mobileinternalmemory_facet*\r\nDisallow: *monitorresponsetimerange_facet*\r\nDisallow: *monitorsnumberofusb30typecports_facet*\r\nDisallow: *monitorsnumberofusb31typecports_facet*\r\nDisallow: *mountmaterial_facet*\r\nDisallow: *networkingcabletype_facet*\r\nDisallow: *numberofbedroomsef_facet*\r\nDisallow: *numberofburnerssv_facet*\r\nDisallow: *numberofbuttons_facet*\r\nDisallow: *numberofdryingcycles_facet*\r\nDisallow: *numberoffanspeedssv_facet*\r\nDisallow: *numberofhdmiinputssv_facet*\r\nDisallow: *numberoflanports_facet*\r\nDisallow: *numberofspeakers_facet*\r\nDisallow: *numberofspeedssv_facet*\r\nDisallow: *numberofthunderbolt_ports_facet*\r\nDisallow: *numberofwashrinsecycle_facet*\r\nDisallow: *papersize_facet*\r\nDisallow: *playbackformatsmv_facet*\r\nDisallow: *productcategories_facet*\r\nDisallow: *screensizediagonalrange_facet*\r\nDisallow: *securityconnectivity_facet*\r\nDisallow: *securityresolution_facet*\r\nDisallow: *securitystoragetype_facet*\r\nDisallow: *softwareformat_facet*\r\nDisallow: *sqbprocessormodel_facet*\r\nDisallow: *sqbtotalstoragecapacity_facet*\r\nDisallow: *stringtype_facet*\r\nDisallow: *subclassid_facet*\r\nDisallow: *subgenre_facet*\r\nDisallow: *thruthedoordispenser_facet*\r\nDisallow: *toastingslotssv_facet*\r\nDisallow: *totaltechdeals_facet*\r\nDisallow: *touchscreentype_facet*\r\nDisallow: *transferrate_facet*\r\nDisallow: *transistorsize_facet*\r\nDisallow: *transmitterdistance_facet*\r\nDisallow: *treeheight_facet*\r\nDisallow: *treelightbulbcolor_facet*\r\nDisallow: *tubfinishmv_facet*\r\nDisallow: *varyinganglescreen_facet*\r\nDisallow: *vendorcollection_facet*\r\nDisallow: *videomemory_facet*\r\nDisallow: *viewfindertypemv_facet*\r\nDisallow: *virtualrealitycompatibility_facet*\r\nDisallow: *wanportssv_facet*\r\nDisallow: *wearingstyle_facet*\r\nDisallow: *currentprice2_facet*\r\nDisallow: *customerreviews_facet*Customer*Rating*5*\r\nDisallow: *customerreviews_facet*Customer*Rating*4*\r\nDisallow: *customerreviews_facet*Customer*Rating*3*\r\nDisallow: *customerreviews_facet*Customer*Rating*2*\r\nDisallow: *customerreviews_facet*Customer*Rating*1*\r\nDisallow: *soldout_facet*\r\nDisallow: */site/promo/*?*_facet*\r\nDisallow: */product/list/*\r\n\r\n# Pagination Crawl Trap Controls\r\nDisallow: *cp=1*\r\nDisallow: *cp=20*\r\nDisallow: *cp=6*\r\nDisallow: *cp=7*\r\nDisallow: *cp=8*\r\nDisallow: *cp=9*\r\nDisallow: *?*page=*&page=*$\r\n\r\n# Malformed URL Traps\r\nDisallow: *==$\r\nDisallow: */-?\r\nDisallow: */undefined$\r\nDisallow: */null$\r\nDisallow: *javascript:winopengld*\r\n\r\n# ==================================================\r\n# BUCKET 4: PAID SEARCH / ADS / MEDIA BOTS\r\n# Leaves pathways unobstructed for digital advertising synchronization.\r\n# ==================================================\r\nUser-agent: AdsBot-Google\r\nUser-agent: Googlebot-Image\r\nUser-agent: Mediapartners-Google\r\nUser-agent: Google-Display-Ads-Bot\r\nDisallow:\r\n\r\n# ==================================================\r\n# BUCKET 5: BLOCKED AGGRESSIVE THIRD-PARTY AGGREGATORS / TOOLS\r\n# Absolute block to preserve server performance and block unauthorized scrapers.\r\n# ==================================================\r\nUser-agent: GetIntentCrawler \r\nUser-agent: DotBot \r\nUser-agent: MJ12bot \r\nUser-agent: thesis-research-bot \r\nUser-agent: TerraCotta\r\nUser-agent: BigSurAI\r\nUser-agent: MyCentralAIScraper\r\nDisallow: /\r\n\r\n# ==================================================\r\n# DATA SITEMAPS\r\n# ==================================================\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_discover_learn.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_pdp.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_promos.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_qna.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_rnr.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_search_plps.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_standalone_qa.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_browse_plps.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_manually_curated_pages.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_combos.xml\r\nSitemap: https://sitemaps.bestbuy.com/sitemaps_bsin.xml",
  "home_chrome": {
   "status": null,
   "final_url": "https://bestbuy.com/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.32,
+  "elapsed": 20.2,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -134,7 +162,7 @@
   "final_url": "https://bestbuy.com/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.14,
+  "elapsed": 20.1,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -152,9 +180,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": null
+  "source": "robots.txt",
+  "present": true,
+  "count": 11
  },
  "developer_portal_hint": [
   {

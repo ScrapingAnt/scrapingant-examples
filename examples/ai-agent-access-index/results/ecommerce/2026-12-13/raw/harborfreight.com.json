@@ -1,11 +1,17 @@
 {
  "domain": "harborfreight.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.harborfreight.com/robots.txt",
-  "bytes": 2684,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2684,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,21 +125,21 @@
   "final_url": "https://harborfreight.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.15,
+  "elapsed": 0.08,
   "words": 0,
   "title": "Access to this page has been denied",
   "jsonld_types": [],
   "has_og": false,
   "hydration_data": false,
   "vendors_edge": [
-   "HUMAN (PerimeterX)",
+   "HUMAN",
    "Fastly"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:px-captcha"
@@ -144,7 +150,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "x-served-by": "cache-dfw-kdfw8210086-DFW",
+   "x-served-by": "cache-iad-khef600033-IAD",
    "x-cache": "MISS"
   },
   "cookie_names": [
@@ -159,21 +165,21 @@
   "final_url": "https://harborfreight.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.12,
+  "elapsed": 0.09,
   "words": 0,
   "title": "Access to this page has been denied",
   "jsonld_types": [],
   "has_og": false,
   "hydration_data": false,
   "vendors_edge": [
-   "HUMAN (PerimeterX)",
+   "HUMAN",
    "Fastly"
   ],
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendor_evidence": {
-   "HUMAN (PerimeterX)": [
+   "HUMAN": [
     "cookie:_px",
     "cookie:_pxhd",
     "body:px-captcha"
@@ -184,7 +190,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "x-served-by": "cache-chi-kmdw8640032-CHI",
+   "x-served-by": "cache-iad-kcgs7200153-IAD",
    "x-cache": "MISS"
   },
   "cookie_names": [
@@ -213,10 +219,10 @@
   "final_url": "https://harborfreight.com/",
   "error": null,
   "vendors_bot": [
-   "HUMAN (PerimeterX)"
+   "HUMAN"
   ],
   "vendors_edge": [
-   "HUMAN (PerimeterX)",
+   "HUMAN",
    "Fastly"
   ]
  }

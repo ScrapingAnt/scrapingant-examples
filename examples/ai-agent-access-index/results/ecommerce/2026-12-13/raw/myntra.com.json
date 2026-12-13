@@ -1,101 +1,117 @@
 {
  "domain": "myntra.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 200,
-  "error": null,
-  "final_url": "https://www.myntra.com/robots.txt",
-  "bytes": 0,
-  "basis": "200 but HTML: ignored",
+  "bytes": 24173,
   "bots": {
    "GPTBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "ClaudeBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Google-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Applebot-Extended": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "CCBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "meta-externalagent": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Bytespider": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Amazonbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "OAI-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Claude-SearchBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "PerplexityBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "DuckAssistBot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "ChatGPT-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Claude-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Perplexity-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "MistralAI-User": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Googlebot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    },
    "Bingbot": {
     "state": "allowed",
-    "source": "none",
-    "rules": 0
+    "source": "wildcard",
+    "rules": 733
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.myntra.com/sitemap-index.xml.gz"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\nAllow: /\nDisallow: */name/\nDisallow: */filters*\nDisallow: */size-chart/*\nDisallow: *duplicate*\nDisallow: *duplication*\nDisallow: *counterfeit*\nDisallow: *counter-feit*\nDisallow: *ajax_search*\nDisallow: *mksystemerror*\nDisallow: *ajaxPDPCouponWidget*\nDisallow: *ajaxPincodeWidget.php*\nDisallow: *avail_ajax_recommendation*\nDisallow: *captcha*\nDisallow: *cart.p*\nDisallow: *checkout-address*\nDisallow: *checkout-login*\nDisallow: *checkout_page_tracker*\nDisallow: *comboController*\nDisallow: *community_contest*\nDisallow: *tracker.p*\nDisallow: *error_message*\nDisallow: *getHeaderCarouselItems*\nDisallow: *getRecentItems*\nDisallow: *microsites/letsvote*\nDisallow: *mkcommoncustomization*\nDisallow: *mkmycart*\nDisallow: *mkproductdetail*\nDisallow: *mkretrievedataforcart*\nDisallow: *mkstartsellinghome*\nDisallow: *caclub/clubindia*\nDisallow: *mrp_landing*\nDisallow: *mymyntra*\nDisallow: *mymyntradashboard*\nDisallow: *ajax_getsizes*\nDisallow: *myntrareturnpolicy*\nDisallow: *reset_password*\nDisallow: *size_scaling*\nDisallow: *store_locator*\nDisallow: */premium/*\nDisallow: */brand/*\nDisallow: */designer/*\nDisallow: */search/track/*\nDisallow: */mystylist/*\nDisallow: */stylist/*\nDisallow: */*/dist\nDisallow: */*/public\nDisallow: */redirect/\nDisallow: */mailers/\nDisallow: *bagsss*\nDisallow: *ssss*\nDisallow: */getTAC/*\nDisallow: /zara/*\nDisallow: /zara\nDisallow: /user/*\nDisallow: /shop/myntrafashionsuperstar\nDisallow: *men-formal-shirts-2-new-micros-fs-bath*\n\nAllow: /pwa/*\nAllow: */distance\nAllow: /distress\nDisallow: /proxy/apify/*\nDisallow: */men-formal-shirts-2-new-micros-fs-bath/*\nDisallow: */men-formal-shirts-2-new-micros-fs-eye/*\nDisallow: */men-formal-shirts-2-new-micros-fs-hair/*\nDisallow: */men-formal-shirts-2-new-micros-fs-perfumes/*\nDisallow: */men-formal-shirts-2-new-micros-fs-shoe/*\nDisallow: */men-tshirts-1-perfect-polos-fs-bath/*\nDisallow: */men-tshirts-1-perfect-polos-fs-eye/*\nDisallow: */men-tshirts-1-perfect-polos-fs-laptop/*\nDisallow: */men-tshirts-1-perfect-polos-fs-maternity/*\nDisallow: */men-tshirts-1-perfect-polos-fs-perfume/*\nDisallow: */men-tshirts-1-perfect-polos-fs-shoe/*\nDisallow: */men-watches-2-classic-timepieces-fs/*\nDisallow: */men-watches-2-classic-timepieces-fs-bath/*\nDisallow: */men-watches-2-classic-timepieces-fs-bed/*\nDisallow: */men-watches-2-classic-timepieces-fs-hair/*\nDisallow: */men-watches-2-classic-timepieces-fs-lip/*\nDisallow: */men-watches-2-classic-timepieces-fs-tshirts/*\nDisallow: */standard-chartered-bank-offer-maternity/*\nDisallow: */standard-chartered-bank-offer-salwar/*\nDisallow: */standard-chartered-bank-offer-saree/*\nDisallow: */standard-chartered-bank-offer-sports/*\nDisallow: */standard-chartered-bank-offer-sunglasses/*\nDisallow: */standard-chartered-bank-offer-thermal/*\nDisallow: */women-watches-2-pink-bling-fs-laptop/*\nDisallow: */women-watches-2-pink-bling-fs-patiala/*\nDisallow: */-bags-bags-bags/*\nDisallow: */-bf-/*\nDisallow: */-bf-film/*\nDisallow: */-mk-clear-all-filters-/*\nDisallow: */-sex-/*\nDisallow: */amazon/*\nDisallow: */3gp-king/*\nDisallow: */<num>-percent-cashback/*\nDisallow: */aawrun/*\nDisallow: */abuse/*\nDisallow: */adidas-and-adidas-/*\nDisallow: */adidas-fastrack-perfume-and-body-mist-wallets/*\nDisallow: */aiyx/*\nDisallow: */ajio/*\nDisallow: */all-time-favourites/*\nDisallow: */anushka-sharma/*\nDisallow: */apparel-line-up/*\nDisallow: */arrow-and-arrow/*\nDisallow: */arrow-collection-/*\nDisallow: */bagsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss/*\nDisallow: */beauty-xxx/*\nDisallow: */best-/*\nDisallow: */best-of-west-sale-/*\nDisallow: */bf/*\nDisallow: */bf-picture/*\nDisallow: */bf-picture-bf/*\nDisallow: */bf-film/*\nDisallow: */bf-film-/*\nDisallow: */big-boobs/*\nDisallow: */blu-film/*\nDisallow: */blu-film-com/*\nDisallow: */blue-film/*\nDisallow: */blue-film-sexy/*\nDisallow: */blue-film/*\nDisallow: */bobby-brown/*\nDisallow: */bp-sexy/*\nDisallow: */bp-video/*\nDisallow: */brazzer/*\nDisallow: */brazzers/*\nDisallow: */buy1-get1-offer/*\nDisallow: */cheap/*\nDisallow: */chut/*\nDisallow: */citibank/*\nDisallow: */citibank-bath/*\nDisallow: */citibank-beauty/*\nDisallow: */citibank-bed/*\nDisallow: */citibank-churidar/*\nDisallow: */citibank-compact/*\nDisallow: */citibank-duvet/*\nDisallow: */citibank-eye/*\nDisallow: */citibank-face/*\nDisallow: */citibank-foot/*\nDisallow: */citibank-hair/*\nDisallow: */citibank-hand/*\nDisallow: */citibank-innerwear/*\nDisallow: */citibank-laptop/*\nDisallow: */citibank-lip/*\nDisallow: */citibank-lounge/*\nDisallow: */citibank-make-up/*\nDisallow: */citibank-maternity/*\nDisallow: */citibank-multi/*\nDisallow: */citibank-nail/*\nDisallow: */citibank-nail-polish/*\nDisallow: */citibank-patiala/*\nDisallow: */citibank-perfume/*\nDisallow: */citibank-salwar/*\nDisallow: */citibank-shoe/*\nDisallow: */citibank-sports/*\nDisallow: */citibank-sunglasses/*\nDisallow: */citibank-thermal/*\nDisallow: */citibank-ties/*\nDisallow: */citibank-tshirts/*\nDisallow: */clothing-offers-/*\nDisallow: */cobblerz/*\nDisallow: */coffee-tinted/*\nDisallow: */colour-coded/*\nDisallow: */colour-of-the-year/*\nDisallow: */colour-of-the-year-churidar/*\nDisallow: */colourblock/*\nDisallow: */colourblocking/*\nDisallow: */couples-in-chennai-online-shopping-keychain/*\nDisallow: */couples-in-chennai-online-shopping-photo/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain-concealer-foundation/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain-concealer-foundation-compact/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain-foundation/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain-frames/*\nDisallow: */couples-in-chennai-online-shopping-photo-keychain-jerseys/*\nDisallow: */create-online-photo-calendar-free/*\nDisallow: */create-your-own-online-in-hyderabad-photo/*\nDisallow: */create-your-own-online-in-hyderabad-photo-blusher/*\nDisallow: */create-your-own-online-in-hyderabad-photo-blusher-compact/*\nDisallow: */create-your-own-online-in-hyderabad-photo-concealer/*\nDisallow: */create-your-own-online-in-hyderabad-photo-foundation/*\nDisallow: */create-your-own-online-in-hyderabad-photo-foundation-blusher-compact/*\nDisallow: */create-your-own-online-in-hyderabad-photo-foundation-blusher-concealer/*\nDisallow: */daily-prizes/*\nDisallow: */daily-prizes-bath/*\nDisallow: */daily-prizes-beauty/*\nDisallow: */daily-prizes-bed/*\nDisallow: */daily-prizes-churidar/*\nDisallow: */daily-prizes-compact/*\nDisallow: */daily-prizes-duvet/*\nDisallow: */daily-prizes-eye/*\nDisallow: */daily-prizes-face/*\nDisallow: */daily-prizes-foot/*\nDisallow: */daily-prizes-hair/*\nDisallow: */daily-prizes-hand/*\nDisallow: */daily-prizes-innerwear/*\nDisallow: */daily-prizes-laptop/*\nDisallow: */daily-prizes-lip/*\nDisallow: */daily-prizes-lounge/*\nDisallow: */daily-prizes-make-up/*\nDisallow: */daily-prizes-maternity/*\nDisallow: */daily-prizes-multi/*\nDisallow: */daily-prizes-nail/*\nDisallow: */daily-prizes-patiala/*\nDisallow: */daily-prizes-perfume/*\nDisallow: */daily-prizes-pyjama/*\nDisallow: */daily-prizes-rain/*\nDisallow: */daily-prizes-rucksacks/*\nDisallow: */daily-prizes-salwar/*\nDisallow: */daily-prizes-saree/*\nDisallow: */daily-prizes-shoe/*\nDisallow: */daily-prizes-sports/*\nDisallow: */daily-prizes-sunglasses/*\nDisallow: */daily-prizes-thermal/*\nDisallow: */daily-prizes-ties/*\nDisallow: */daily-prizes-tshirts/*\nDisallow: */decathlon/*\nDisallow: */deepika-padukone-nude/*\nDisallow: */desi-video.com/*\nDisallow: */desi-xx/*\nDisallow: */desi-baba-/*\nDisallow: */desi.-com/*\nDisallow: */desixx/*\nDisallow: */dhwani/*\nDisallow: */dick/*\nDisallow: */dorall-collection/*\nDisallow: */dunhill/*\nDisallow: */electronics-online-shopping-sites-in-india/*\nDisallow: */erke/*\nDisallow: */exclusivelane/*\nDisallow: */facit/*\nDisallow: */flat66-sale/*\nDisallow: */floor-coverings/*\nDisallow: */fnf/*\nDisallow: */footfun/*\nDisallow: */footwear-offers-/*\nDisallow: */free-gift-offers/*\nDisallow: */g-divas/*\nDisallow: */genelia-must-haves/*\nDisallow: */genesis/*\nDisallow: */gifts-for-christmas/*\nDisallow: */gliders/*\nDisallow: */gosf/*\nDisallow: */gosf-bath/*\nDisallow: */gosf-bed/*\nDisallow: */hairy/*\nDisallow: */happy-24april/*\nDisallow: */happy-hour-3may/*\nDisallow: */happy-hour-april10/*\nDisallow: */happy-hour-april24/*\nDisallow: */happy-hour-womens-day/*\nDisallow: */hidekraft/*\nDisallow: */homme/*\nDisallow: */hooker/*\nDisallow: */hot-sexy/*\nDisallow: */hot-sxe/*\nDisallow: */hot-clips/*\nDisallow: */hot-desi-pakistani-mujra-bollywood-babe-/*\nDisallow: */hot-sexi-/*\nDisallow: */html/*\nDisallow: */http-www/*\nDisallow: */https://www.myntra.com/x-video/*\nDisallow: */i-love-white/*\nDisallow: */inaya/*\nDisallow: */india-sax/*\nDisallow: */india-xx/*\nDisallow: */indian-bf/*\nDisallow: */indian-mms/*\nDisallow: */indian-mms-sandal/*\nDisallow: */indian-sexy-movie/*\nDisallow: */indian-sx/*\nDisallow: */indian-sxe/*\nDisallow: */indian-xx/*\nDisallow: */indian-xx-movie/*\nDisallow: */indian-xx-movies-online-watch-tshirts/*\nDisallow: */indian-xxx.com/*\nDisallow: */indian-bf-film/*\nDisallow: */indian-hot-movie-online-shorts/*\nDisallow: */indian-mms/*\nDisallow: */indian-mms-sandal/*\nDisallow: */indian-mms-scandals/*\nDisallow: */indian-sexy-movie/*\nDisallow: */indian-xx-movies-online-watch-tshirts/*\nDisallow: */indianxx/*\nDisallow: */interest-free-emi/*\nDisallow: */interest-free-emi-/*\nDisallow: */ipanema/*\nDisallow: */kajal-ka-sex/*\nDisallow: */kajal-sex/*\nDisallow: */kajal-sex-kajal-sex/*\nDisallow: */kajal-xnxx/*\nDisallow: */kajal-xx/*\nDisallow: */keralabluefilm/*\nDisallow: */laptopes-/*\nDisallow: */largest-online-fashion/*\nDisallow: */latest-bollywood-movie-online-for-free/*\nDisallow: */latest-hindi-bollywood-movies-online/*\nDisallow: */latest-hindi-bollywood-movies-online-pencil-box/*\nDisallow: */mature-milf-bollywood-/*\nDisallow: */meesho/*\nDisallow: */men-formal-shirts-2-new-micros-fs/*\nDisallow: */men-formal-shirts-2-new-micros-fs-bed/*\nDisallow: */men-formal-shirts-2-new-micros-fs-churidar/*\nDisallow: */men-formal-shirts-2-new-micros-fs-compact/*\nDisallow: */men-formal-shirts-2-new-micros-fs-earring/*\nDisallow: */men-formal-shirts-2-new-micros-fs-face/*\nDisallow: */men-formal-shirts-2-new-micros-fs-laptop/*\nDisallow: */men-formal-shirts-2-new-micros-fs-lip/*\nDisallow: */men-formal-shirts-2-new-micros-fs-lounge/*\nDisallow: */men-formal-shirts-2-new-micros-fs-maternity/*\nDisallow: */men-formal-shirts-2-new-micros-fs-nail/*\nDisallow: */men-formal-shirts-2-new-micros-fs-patiala/*\nDisallow: */men-formal-shirts-2-new-micros-fs-salwar/*\nDisallow: */men-formal-shirts-2-new-micros-fs-sports/*\nDisallow: */men-formal-shirts-2-new-micros-fs-thermal/*\nDisallow: */men-formal-shirts-2-new-micros-fs-ties/*\nDisallow: */men-formal-shirts-2-new-micros-fs-tshirts/*\nDisallow: */men-tshirts-1-perfect-polos-fs/*\nDisallow: */men-tshirts-1-perfect-polos-fs-bed/*\nDisallow: */men-tshirts-1-perfect-polos-fs-churidar/*\nDisallow: */men-tshirts-1-perfect-polos-fs-compact/*\nDisallow: */men-tshirts-1-perfect-polos-fs-face/*\nDisallow: */men-tshirts-1-perfect-polos-fs-hair/*\nDisallow: */men-tshirts-1-perfect-polos-fs-innerwear/*\nDisallow: */men-tshirts-1-perfect-polos-fs-lip/*\nDisallow: */men-tshirts-1-perfect-polos-fs-lounge/*\nDisallow: */men-tshirts-1-perfect-polos-fs-make-up/*\nDisallow: */men-tshirts-1-perfect-polos-fs-nail/*\nDisallow: */men-tshirts-1-perfect-polos-fs-patiala/*\nDisallow: */men-tshirts-1-perfect-polos-fs-salwar/*\nDisallow: */men-tshirts-1-perfect-polos-fs-sports/*\nDisallow: */men-tshirts-1-perfect-polos-fs-thermal/*\nDisallow: */men-tshirts-1-perfect-polos-fs-ties/*\nDisallow: */men-watches-2-classic-timepieces-fs-churidar/*\nDisallow: */men-watches-2-classic-timepieces-fs-compact/*\nDisallow: */men-watches-2-classic-timepieces-fs-eye/*\nDisallow: */men-watches-2-classic-timepieces-fs-face/*\nDisallow: */men-watches-2-classic-timepieces-fs-innerwear/*\nDisallow: */men-watches-2-classic-timepieces-fs-laptop/*\nDisallow: */men-watches-2-classic-timepieces-fs-lounge/*\nDisallow: */men-watches-2-classic-timepieces-fs-maternity/*\nDisallow: */men-watches-2-classic-timepieces-fs-nail/*\nDisallow: */men-watches-2-classic-timepieces-fs-patiala/*\nDisallow: */men-watches-2-classic-timepieces-fs-salwar/*\nDisallow: */men-watches-2-classic-timepieces-fs-shoe/*\nDisallow: */men-watches-2-classic-timepieces-fs-sports/*\nDisallow: */men-watches-2-classic-timepieces-fs-thermal/*\nDisallow: */mid-summer-sale-/*\nDisallow: */milf/*\nDisallow: */myntra-coupons-/*\nDisallow: */nalli/*\nDisallow: */nallis/*\nDisallow: */nnnx/*\nDisallow: */nude-women/*\nDisallow: */nvxx/*\nDisallow: */nxcc/*\nDisallow: */online-fashion-store/*\nDisallow: */online-indian-bf-/*\nDisallow: */online-indian-bf-film/*\nDisallow: */online-indian-bf-film-/*\nDisallow: */online-indian-bf-film-mugs-kajal/*\nDisallow: */out-of-stock-/*\nDisallow: */paris-calling/*\nDisallow: */paris-calling-/*\nDisallow: */paris-calling-bath/*\nDisallow: */paris-calling-beauty/*\nDisallow: */paris-calling-bed/*\nDisallow: */penis-/*\nDisallow: */pernia/*\nDisallow: */pernia%27/*\nDisallow: */pernia%27s/*\nDisallow: */pernia's/*\nDisallow: */pink-world/*\nDisallow: */porn/*\nDisallow: */pronhub/*\nDisallow: */rape/*\nDisallow: */real-life-mein-aisa-hota-hai-kya/*\nDisallow: */resort-vacation/*\nDisallow: */rmkv/*\nDisallow: */saxc/*\nDisallow: */saxcy/*\nDisallow: */saxxy/*\nDisallow: */seaxy/*\nDisallow: */sec-video/*\nDisallow: */selected-/*\nDisallow: */sex-kajal-sex/*\nDisallow: */sexv/*\nDisallow: */sexy-bf/*\nDisallow: */sexy-blue-film/*\nDisallow: */sexy-film/*\nDisallow: */sexy-online/*\nDisallow: */sexyvideos-of-bollywood-/*\nDisallow: */special-/*\nDisallow: */splurge-and-save-/*\nDisallow: */spring-summer-/*\nDisallow: */spring-summer-12/*\nDisallow: */ssis-469/*\nDisallow: */ssmms/*\nDisallow: */standard-chartered-bank-offer/*\nDisallow: */standard-chartered-bank-offer-bath/*\nDisallow: */standard-chartered-bank-offer-beauty/*\nDisallow: */standard-chartered-bank-offer-bed/*\nDisallow: */standard-chartered-bank-offer-churidar/*\nDisallow: */standard-chartered-bank-offer-compact/*\nDisallow: */standard-chartered-bank-offer-earring/*\nDisallow: */standard-chartered-bank-offer-eye/*\nDisallow: */standard-chartered-bank-offer-face/*\nDisallow: */standard-chartered-bank-offer-foot/*\nDisallow: */standard-chartered-bank-offer-hair/*\nDisallow: */standard-chartered-bank-offer-hand/*\nDisallow: */standard-chartered-bank-offer-innerwear/*\nDisallow: */standard-chartered-bank-offer-laptop/*\nDisallow: */standard-chartered-bank-offer-lip/*\nDisallow: */standard-chartered-bank-offer-lounge/*\nDisallow: */standard-chartered-bank-offer-multi/*\nDisallow: */standard-chartered-bank-offer-nail/*\nDisallow: */standard-chartered-bank-offer-patiala/*\nDisallow: */standard-chartered-bank-offer-rain/*\nDisallow: */standard-chartered-bank-offer-rucksacks/*\nDisallow: */standard-chartered-bank-offer-shoe/*\nDisallow: */standard-chartered-bank-offer-ties/*\nDisallow: */standard-chartered-bank-offer-tshirts/*\nDisallow: */summer-day-men-/*\nDisallow: */summer-day-women-/*\nDisallow: */survey-thank-you/*\nDisallow: */survey-thank-you-/*\nDisallow: */sxee/*\nDisallow: */sxse/*\nDisallow: */sxsi/*\nDisallow: */sxxn/*\nDisallow: */test-combo-offerz/*\nDisallow: */top-sellers-/*\nDisallow: */ufo/*\nDisallow: */ufo-clothing/*\nDisallow: */ufym/*\nDisallow: */up-to-100-percent-rebate/*\nDisallow: */up-to-100-percent-rebate-bath/*\nDisallow: */up-to-100-percent-rebate-beauty/*\nDisallow: */up-to-100-percent-rebate-bed/*\nDisallow: */up-to-100-percent-rebate-churidar/*\nDisallow: */up-to-100-percent-rebate-duvet/*\nDisallow: */up-to-100-percent-rebate-eye/*\nDisallow: */up-to-100-percent-rebate-face/*\nDisallow: */up-to-100-percent-rebate-fragrance/*\nDisallow: */up-to-100-percent-rebate-hair/*\nDisallow: */up-to-100-percent-rebate-hand/*\nDisallow: */up-to-100-percent-rebate-innerwear/*\nDisallow: */up-to-100-percent-rebate-laptop/*\nDisallow: */up-to-100-percent-rebate-lip/*\nDisallow: */up-to-100-percent-rebate-lounge/*\nDisallow: */up-to-100-percent-rebate-make-up/*\nDisallow: */up-to-100-percent-rebate-maternity/*\nDisallow: */up-to-100-percent-rebate-multi/*\nDisallow: */up-to-100-percent-rebate-nail/*\nDisallow: */up-to-100-percent-rebate-patiala/*\nDisallow: */up-to-100-percent-rebate-rain/*\nDisallow: */up-to-100-percent-rebate-rucksacks/*\nDisallow: */up-to-100-percent-rebate-salwar/*\nDisallow: */up-to-100-percent-rebate-saree/*\nDisallow: */up-to-100-percent-rebate-shoe/*\nDisallow: */up-to-100-percent-rebate-sports/*\nDisallow: */up-to-100-percent-rebate-sunglasses/*\nDisallow: */up-to-100-percent-rebate-thermal/*\nDisallow: */up-to-100-percent-rebate-ties/*\nDisallow: */up-to-100-percent-rebate-tshirts/*\nDisallow: */vacation-shop/*\nDisallow: */vfxx/*\nDisallow: */video-bp/*\nDisallow: */virat-kohli/*\nDisallow: */wa-best-spring-summer-/*\nDisallow: */watch-indian-bf-film/*\nDisallow: */where-do-change-my-name-after-marriage-/*\nDisallow: */who-to-inform-of-name-change-after-marriage-/*\nDisallow: */who-to-inform-of-name-change-after-marriage-greeting-cards-card-/*\nDisallow: */why-change-your-name-after-marriage-/*\nDisallow: */women-watches-2-pink-bling-fs/*\nDisallow: */women-watches-2-pink-bling-fs-bath/*\nDisallow: */women-watches-2-pink-bling-fs-bed/*\nDisallow: */women-watches-2-pink-bling-fs-churidar/*\nDisallow: */women-watches-2-pink-bling-fs-compact/*\nDisallow: */women-watches-2-pink-bling-fs-cushion/*\nDisallow: */women-watches-2-pink-bling-fs-eye/*\nDisallow: */women-watches-2-pink-bling-fs-face/*\nDisallow: */women-watches-2-pink-bling-fs-hair/*\nDisallow: */women-watches-2-pink-bling-fs-innerwear/*\nDisallow: */women-watches-2-pink-bling-fs-lip/*\nDisallow: */women-watches-2-pink-bling-fs-lounge/*\nDisallow: */women-watches-2-pink-bling-fs-maternity/*\nDisallow: */women-watches-2-pink-bling-fs-nail/*\nDisallow: */women-watches-2-pink-bling-fs-salwar/*\nDisallow: */women-watches-2-pink-bling-fs-shoe/*\nDisallow: */women-watches-2-pink-bling-fs-sports/*\nDisallow: */women-watches-2-pink-bling-fs-thermal/*\nDisallow: */women-watches-2-pink-bling-fs-tshirts/*\nDisallow: */worst/*\nDisallow: */x-mast/*\nDisallow: */x-vi/*\nDisallow: */x-video/*\nDisallow: */x-videos/*\nDisallow: */x-videos-duffle-bag/*\nDisallow: */x2xx/*\nDisallow: */x6xx/*\nDisallow: */xnxx/*\nDisallow: */xny/*\nDisallow: */xnzx/*\nDisallow: */xoxx/*\nDisallow: */Xvideos/*\nDisallow: */xviedo/*\nDisallow: */xvod/*\nDisallow: */xwwx/*\nDisallow: */xx-india/*\nDisallow: */xx-indian/*\nDisallow: */xx-kajal/*\nDisallow: */xx-photo/*\nDisallow: */xx18/*\nDisallow: */xx18+/*\nDisallow: */xxdg/*\nDisallow: */xxdq/*\nDisallow: */xxev/*\nDisallow: */xxs/*\nDisallow: */xxx/*\nDisallow: */xxx-com/*\nDisallow: */xxx.-com/*\nDisallow: */xxzc/*\nDisallow: */xzxx/*\nDisallow: */year-end-sale/*\nDisallow: */zara/*\nDisallow: */zcxx/*\nDisallow: */znxx/*\nDisallow: */znzx/*\nDisallow: */zxx4/*\nDisallow: */zzxn/*\nDisallow: */xx-hindi/*\nDisallow: */desi-blue/*\nDisallow: */xx-hindi-movie/*\nDisallow: */indian-xx-film/*\nDisallow: */indian-pussy/*\nDisallow: */xx-moves/*\nDisallow: */xx-indian-movie/*\nDisallow: */xxvy/*\nDisallow: */bollywood-xx/*\nDisallow: */indian-movie-xx/*\nDisallow: */xx-hindi-film/*\nDisallow: */xx-bf-hindi/*\nDisallow: */xx-blue-movie/*\nDisallow: */blue-desi/*\nDisallow: */black-xx/*\nDisallow: */blue-sexy-dress/*\nDisallow: */indian-xx-movies/*\nDisallow: */indian-sexy-blue-film/*\nDisallow: */indian-blue-film/*\nDisallow: */desi-blue-film/*\nDisallow: */desi-s********/*\nDisallow: */xx-video-hindi-mein/*\nDisallow: */indian-xxx-movies/*\nDisallow: */desi-big-tits/*\nDisallow: */xx-hindi-video/*\nDisallow: */xx-hindi-bf/*\nDisallow: */indiansex.com/*\nDisallow: */indian-bf-film/*\nDisallow: */indian-xnx/*\nDisallow: */bf-xxl-shirt-price-agra/*\nDisallow: */blue-flim/*\nDisallow: */xxwv/*\nDisallow: */xx-movies/*\nDisallow: */xxx-lipstick/*\nDisallow: */xx-indian-video/*\nDisallow: */xx-video-indian/*\nDisallow: */xx-boy-girl/*\nDisallow: */xxnx-indian/*\nDisallow: */sexy-bf-movie/*\nDisallow: */bollywood-actress-sexy-videos/*\nDisallow: */xx-movie-indian/*\nDisallow: */hindi-xx-video/*\nDisallow: */xx-indian-xx/*\nDisallow: */deshi-bhabhi-xxx/*\nDisallow: */xx-video-hindi/*\nDisallow: */xx.com/*\nDisallow: */indian-actress-mms/*\nDisallow: */hindi-bf-xx/*\nDisallow: */blue-film-xx/*\nDisallow: */sexy-dresses/*\nDisallow: */xxx-indian-bhabhi/*\nDisallow: */xx-desi/*\nDisallow: */girl-boy-xx/*\nDisallow: */xx-movie-hindi-mein/*\nDisallow: */indian-film-xx/*\nDisallow: */boy-and-girl-xx/*\nDisallow: */xx-indian-movies/*\nDisallow: */xxx-bp-videos/*\nDisallow: */xx-hd-movie/*\nDisallow: */xx-indian-bf/*\nDisallow: */desi-xxx-bhabhi/*\nDisallow: */india-xx.com/*\nDisallow: */desi-bhabhi-xxx/*\nDisallow: */sexy-blue-dresses/*\nDisallow: */indian-actress-hot-video/*\nDisallow: */bollywood-actress-sexy-video/*\nDisallow: */bollywood-heroine-sexy-video/*\nDisallow: */bf-xx-hindi/*\nDisallow: */xxvz/*\nDisallow: */boy-girl-xx/*\nDisallow: */indian-actress-sexy-video/*\nDisallow: */bf-blue/*\nDisallow: */w-sexy/*\nDisallow: */sexy-w/*\nDisallow: */online-sexy/*\nDisallow: */bf-xx-movie/*\nDisallow: */xx-girl-boy/*\nDisallow: */indian-xx.com/*\nDisallow: */india-xx-video/*\nDisallow: */xx81/*\nDisallow: */xx.n/*\nDisallow: */new-xx-movie/*\nDisallow: */desivideo.com/*\nDisallow: */xxx-night-dress/*\nDisallow: */indian-xx-video/*\nDisallow: */xx-bf-film/*\nDisallow: */sexy-lingerie-for-women/*\nDisallow: */indian-actress-nipple-slip/*\nDisallow: */xx-black/*\nDisallow: */www-xx-com/*\nDisallow: */xxqx/*\nDisallow: */xxnx-india/*\nDisallow: */xx.-com/*\nDisallow: */indian-hot-movies/*\nDisallow: */xx-vidi/*\nDisallow: */xxww-women's-dress-shoes/*\nDisallow: */xx-bollywood/*\nDisallow: */xx-n/*\nDisallow: */desi-bhabi-xxx/*\nDisallow: */girl-and-boy-xx/*\nDisallow: */xxx-bp-video/*\nDisallow: */xx-blue-film/*\nDisallow: */lipstick-xxx/*\nDisallow: */kajol-xx/*\nDisallow: */xxx-desi-bhabhi/*\nDisallow: */indian-actress-hot-videos/*\nDisallow: */indian-bf-movie/*\nDisallow: */hindi-xx-movie/*\nDisallow: */xxmoves/*\nDisallow: */xx-hindi-mein/*\nDisallow: */blueflim/*\nDisallow: */sofy-xxl-pads/*\nDisallow: */xx-bf-movie/*\nDisallow: */xx-movie/*\nDisallow: */sexy-bp/*\nDisallow: */xx-com/*\nDisallow: *first-cry*\nDisallow: *firstcry*\nDisallow: *firstcry.com*\nDisallow: *ajio.com*\nDisallow: *meesho.com*\nDisallow: *tatacliq.com*\nDisallow: *nykaa.com*\nDisallow: *flipkart.com*\nDisallow: *etsy.com*\nDisallow: *hm.com*\nDisallow: *westside.com*\nDisallow: *zara.com*\nDisallow: *amazon.in*\nDisallow: *maxfashion.in*\nDisallow: *jiomart.com*\nDisallow: *zepto.com*\nDisallow: *purplle.com*\nDisallow: *bigbasket.com*\nDisallow: *dgmindia.in*\nDisallow: *decathlon.in*\nDisallow: *indiamart.com*\nDisallow: *pinterest.com*\nDisallow: *blinkit.com*\nDisallow: *limeroad.com*\nDisallow: *firstcry.com*\nDisallow: *nykaafashion.com*\nDisallow: *ebay.com*\nDisallow: *lifestylestores.com*\nDisallow: *shopsy.in*\nDisallow: *pantaloons.com*\nDisallow: *libas.in*\nDisallow: *tirabeauty.com*\nDisallow: *manyavar.com*\nDisallow: *azafashions.com*\nDisallow: *amazon.com*\nDisallow: *nike.com*\nDisallow: *tradeindia.com*\nDisallow: *uniqlo.com*\nDisallow: *nykaaman.com*\nDisallow: *bewakoof.com*\nDisallow: *reddit.com*\nDisallow: *puma.com*\nDisallow: *buyhatke.com*\nDisallow: *smytten.com*\nDisallow: *shoppersstop.com*\nDisallow: *aachho.com*\nDisallow: *utsavfashion.com*\nDisallow: *fabindia.com*\nDisallow: *mirraw.com*\nDisallow: *jockey.in*\nDisallow: *andaazfashion.com*\nDisallow: *adidas.co.in*\nDisallow: *vishalmegamart.com*\nDisallow: *houseofindya.com*\nDisallow: *kalkifashion.com*\nDisallow: *snapdeal.com*\nDisallow: *apollopharmacy.in*\nDisallow: *thesouledstore.com*\nDisallow: *croma.com*\nDisallow: *levi.in*\nDisallow: *whowhatwear.com*\nDisallow: *soch.com*\nDisallow: *caratlane.com*\nDisallow: *clovia.com*\nDisallow: *vogue.com*\nDisallow: *1mg.com*\nDisallow: *metroshoes.com*\nDisallow: *byrdie.com*\nDisallow: *koskii.com*\nDisallow: *homecentre.in*\nDisallow: *louisvuitton.com*\nDisallow: *shutterstock.com*\nDisallow: *marksandspencer.in*\nDisallow: *zivame.com*\nDisallow: *walmart.com*\nDisallow: *ikea.com*\nDisallow: *mochishoes.com*\nDisallow: *nordstrom.com*\nDisallow: *pharmeasy.in*\nDisallow: *bluestone.com*\nDisallow: *biba.in*\nDisallow: *deyga.in*\nDisallow: *tanishq.co.in*\nDisallow: *mamaearth.in*\nDisallow: *cashkaro.com*\nDisallow: *www.swiggy.com*\n\n\nSitemap: https://www.myntra.com/sitemap-index.xml.gz",
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.myntra.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.25,
+  "elapsed": 0.17,
   "words": 8,
   "title": "Site Maintenance",
   "jsonld_types": [],
@@ -135,14 +153,14 @@
   "headers": {
    "content-type": "text/html",
    "server": "Apache/2.4.1 (Unix)",
-   "akamai-grn": "0.2ba42617.1797198644.3d27fef5"
+   "akamai-grn": "0.58643717.1797199446.5291ab2e"
   },
   "cookie_names": []
  },
  "home_research": {
   "status": 200,
   "final_url": "https://www.myntra.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
   "elapsed": 0.22,
   "words": 8,
@@ -162,7 +180,7 @@
   "headers": {
    "content-type": "text/html",
    "server": "Apache/2.4.1 (Unix)",
-   "akamai-grn": "0.2ba42617.1797198645.3d280f2e"
+   "akamai-grn": "0.68643017.1797199447.b769c377"
   },
   "cookie_names": []
  },
@@ -172,14 +190,14 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": 200
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {
   "status": 200,
-  "outcome": "ok",
+  "outcome": "empty",
   "words": 8,
   "title": "Site Maintenance",
   "final_url": "https://www.myntra.com/",

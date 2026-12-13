@@ -1,11 +1,17 @@
 {
  "domain": "homecenter.com.co",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.homecenter.com.co/robots.txt",
-  "bytes": 2263,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2263,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -119,7 +125,7 @@
   "final_url": "https://www.homecenter.com.co/homecenter-co/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.14,
+  "elapsed": 0.11,
   "words": 682,
   "title": "Homecenter Colombia: ahorro en todo para tu hogarloader",
   "jsonld_types": [],
@@ -140,7 +146,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6983220dd29acf0-MSP",
+   "cf-ray": "a69845c1feddd64f-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [
@@ -162,7 +168,7 @@
   "final_url": "https://www.homecenter.com.co/homecenter-co/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.17,
+  "elapsed": 0.11,
   "words": 682,
   "title": "Homecenter Colombia: ahorro en todo para tu hogarloader",
   "jsonld_types": [],
@@ -183,7 +189,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=utf-8",
-   "cf-ray": "a6983228cb065122-MSP",
+   "cf-ray": "a69845c9ee4c1555-IAD",
    "server": "cloudflare"
   },
   "cookie_names": [

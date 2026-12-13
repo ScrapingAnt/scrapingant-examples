@@ -1,101 +1,117 @@
 {
  "domain": "zozo.jp",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": null,
-  "error": "ReadTimeout",
-  "final_url": "https://zozo.jp/robots.txt",
-  "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
+  "bytes": 4738,
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "meta-externalagent": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 133
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://zozo.jp/sitemapindex.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-agent: *\r\nDisallow: /_mail/\r\nDisallow: /sp/_mail/\r\nDisallow: /sp/_member/mag.html\r\nDisallow: /_onetimebuy/\r\nDisallow: /sp/_onetimebuy/\r\nDisallow: /_mailmag/\r\nDisallow: /enquete/\r\nDisallow: /sp/enquete/\r\nDisallow: /enquetec/\r\nDisallow: /joker/\r\nDisallow: /outstanding/\r\nDisallow: /reviewc/\r\nDisallow: /real/\r\nDisallow: /smart/\r\nDisallow: /macromill/\r\nDisallow: /sp/macromill/\r\nDisallow: /guide_img/\r\nAllow: /guide_img/*.jpg$\r\nDisallow: /*request_mail.html\r\nDisallow: /_member/logout.html\r\nDisallow: /sp/_member/logout.html\r\nDisallow: /_cart/\r\nDisallow: /sp/_cart/\r\nDisallow: /_contact/\r\nDisallow: /sp/_contact/\r\nDisallow: /_center/\r\nDisallow: /fix/\r\nAllow: /fix/header/*.gif$\r\nDisallow: /jumbo/\r\nDisallow: /sp/jumbo/\r\nDisallow: /timesale/\r\nDisallow: /sp/timesale/\r\nDisallow: /mig_cj/\r\nDisallow: /profile/\r\nDisallow: /share/\r\nDisallow: /sp/share/\r\nAllow: /share/*.gif$\r\nDisallow: /rsc/\r\nAllow: /rsc/css/*.css$\r\nAllow: /rsc/img/*.gif$\r\nAllow: /rsc/js/*.js$\r\nDisallow: /*requestrearrival.html\r\nDisallow: /_member/default.html\r\nDisallow: /sp/_member/default.html\r\nDisallow: /sp/_member/member.html\r\nDisallow: /_member/login.html?bkurl=\r\nDisallow: /sp/_member/login.html?bkurl=\r\nDisallow: /_member/regist/\r\nDisallow: /sp/_member/regist/\r\nDisallow: /_member/modify/\r\nDisallow: /sp/_member/modify/\r\nDisallow: /_member/deliveryaddress/\r\nDisallow: /sp/_member/deliveryaddress/\r\nDisallow: /sp/_member/delivery.html\r\nDisallow: /_member/point/\r\nDisallow: /sp/_member/point/\r\nDisallow: /sp/_member/giftcard/\r\nDisallow: /_member/creditcard/\r\nDisallow: /sp/_member/creditcard/\r\nDisallow: /sp/_member/credit.html\r\nDisallow: /_member/orderhistory/\r\nDisallow: /sp/_member/orderhistory/\r\nDisallow: /_member/collabo/\r\nDisallow: /sp/_member/collabo/\r\nDisallow: /_member/forget/\r\nDisallow: /sp/_member/forget/\r\nDisallow: /_member/leave/\r\nDisallow: /sp/_member/leave/\r\nDisallow: /_member/favoritelist/\r\nDisallow: /sp/_member/favoritelist/\r\nDisallow: /_member/goodshistory/\r\nDisallow: /sp/_member/goodshistory/\r\nDisallow: /zozoslot/\r\nDisallow: /sp/zozoslot/\r\nDisallow: /notice/\r\nDisallow: /sp/notice/\r\nDisallow: /*.swf$\r\nDisallow: /*.pdf$\r\nDisallow: /*?c=logout\r\nDisallow: /mig_laboo/\r\nDisallow: /sp/mig_laboo/\r\nDisallow: /*viewerHTML5.html\r\nDisallow: /sp/*viewerHTML5.html\r\nDisallow: /*viewerSimple.html\r\nDisallow: /sp/*viewerSimple.html\r\nDisallow: /sp/_search/searchlist.html\r\nDisallow: /event/iframe-dior-shop-category/\r\nDisallow: /sp/event/iframe-dior-shop-category/\r\nDisallow: /shipping/iframe-modal.html\r\nDisallow: /sp/shipping/iframe-modal.html\r\nDisallow: /_card/campaign/iframe-modal/\r\nDisallow: /sp/_card/campaign/iframe-modal/\r\nDisallow: /*?search_keyword_limit=true\r\nDisallow: /*?*&search_keyword_limit=true\r\nDisallow: /event/zozocard-pointcampaign-iframe-modal/\r\nDisallow: /sp/event/zozocard-pointcampaign-iframe-modal/\r\nDisallow: /event/zozocard-pointcampaign-1-iframe-modal/\r\nDisallow: /sp/event/zozocard-pointcampaign-1-iframe-modal/\r\nDisallow: /_card/presentcampaign/iframe-modal/\r\nDisallow: /sp/_card/presentcampaign/iframe-modal/\r\nDisallow: /event/tradein-pointpresent-iframe-modal/\r\nDisallow: /sp/event/tradein-pointpresent-iframe-modal/\r\nDisallow: /event/cosme-pointpresent-iframe-modal/\r\nDisallow: /sp/event/cosme-pointpresent-iframe-modal/\r\nDisallow: /giftwrapping/iframe-modal.html\r\nDisallow: /sp/giftwrapping/iframe-modal.html\r\nDisallow: /event/zozocard-paymentcampaign-1-iframe-modal/\r\nDisallow: /sp/event/zozocard-paymentcampaign-1-iframe-modal/\r\nSitemap: https://zozo.jp/sitemapindex.xml\r\nDisallow: /event/kids-pointpresent-1-iframe-modal/\r\nDisallow: /sp/event/kids-pointpresent-1-iframe-modal/\r\nDisallow: /paypay/iframe-modal.html\r\nDisallow: /sp/paypay/iframe-modal.html\r\nDisallow: /event/businessstyle/entry/\r\nDisallow: /sp/event/businessstyle/entry/\r\nDisallow: /event/cosme-pointcampaign-iframe-modal/\r\nDisallow: /sp/event/cosme-pointcampaign-iframe-modal/\r\nDisallow: /shipping/shop/*/?modal=true\r\nDisallow: /shipping/shop/*/?*&modal=true\r\nDisallow: /sp/shipping/shop/*/?modal=true\r\nDisallow: /sp/shipping/shop/*/?*&modal=true\r\nDisallow: /event/musinsa-freeshipping-iframe-modal/\r\nDisallow: /sp/event/musinsa-freeshipping-iframe-modal/\r\nDisallow: /_card/disney/iframe-modal/\r\nDisallow: /sp/_card/disney/iframe-modal/\r\nDisallow: /event/zozocard-paymentcampaign-iframe-modal/\r\nDisallow: /sp/event/zozocard-paymentcampaign-iframe-modal/\r\nDisallow: /event/zozocard-newmember-campaign/iframe-modal/\r\nDisallow: /sp/event/zozocard-newmember-campaign/iframe-modal/\r\nDisallow: /event/youth-iframe-status/\r\nDisallow: /sp/event/youth-iframe-status/\r\nDisallow: /event/zozocard-paymentcampaign-iframe-modal/?pattern=1\r\nDisallow: /sp/event/zozocard-paymentcampaign-iframe-modal/?pattern=1\r\nDisallow: /_contact/common/mail-response-time.html\r\n",
  "home_chrome": {
   "status": 403,
   "final_url": "https://zozo.jp/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.16,
+  "elapsed": 0.17,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -136,7 +154,7 @@
   "headers": {
    "server": "AkamaiGHost",
    "content-type": "text/html",
-   "akamai-grn": "0.19aa2c17.1797198668.8a36f98"
+   "akamai-grn": "0.1859c817.1797199471.251a62bc"
   },
   "cookie_names": [
    "akaalb_web_front_202611192",
@@ -149,7 +167,7 @@
   "final_url": "https://zozo.jp/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.11,
+  "elapsed": 20.07,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -167,9 +185,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": null
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

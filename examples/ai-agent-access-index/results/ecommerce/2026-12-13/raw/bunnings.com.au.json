@@ -1,112 +1,120 @@
 {
  "domain": "bunnings.com.au",
  "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": null,
+    "error": "api 423"
+   }
+  ],
   "status": 403,
-  "error": null,
-  "final_url": "https://www.bunnings.com.au/robots.txt",
   "bytes": 0,
-  "basis": "4xx: allow all",
   "bots": {
    "GPTBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ClaudeBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Google-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Applebot-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "CCBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "meta-externalagent": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bytespider": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Amazonbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "OAI-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "PerplexityBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "DuckAssistBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ChatGPT-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Perplexity-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "MistralAI-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Googlebot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bingbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    }
   },
-  "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
-   "cohere-ai": "allowed",
-   "Diffbot": "allowed",
-   "Omgilibot": "allowed",
-   "ImagesiftBot": "allowed",
-   "Timpibot": "allowed"
-  },
+  "legacy": {},
   "sitemaps": [],
   "content_signals": [],
   "cloudflare_managed": false
@@ -117,7 +125,7 @@
   "final_url": "https://www.bunnings.com.au/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.6,
+  "elapsed": 0.71,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -142,7 +150,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69831f849b3efcf-MSP"
+   "cf-ray": "a6984579a8b2bacc-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -157,7 +165,7 @@
   "final_url": "https://www.bunnings.com.au/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.58,
+  "elapsed": 0.59,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -182,7 +190,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69832021f53ae26-MSP"
+   "cf-ray": "a6984583af640c9f-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -199,7 +207,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 403
  },
  "developer_portal_hint": [],

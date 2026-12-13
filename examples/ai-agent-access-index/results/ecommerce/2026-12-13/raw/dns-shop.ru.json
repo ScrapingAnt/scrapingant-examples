@@ -1,11 +1,17 @@
 {
  "domain": "dns-shop.ru",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.dns-shop.ru/robots.txt",
-  "bytes": 2212,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2212,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://dns-shop.ru/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.53,
+  "elapsed": 0.35,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -145,7 +151,7 @@
   "final_url": "https://dns-shop.ru/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 2.57,
+  "elapsed": 0.03,
   "words": 0,
   "title": "",
   "jsonld_types": [],

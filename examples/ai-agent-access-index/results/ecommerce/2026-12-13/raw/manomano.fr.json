@@ -1,11 +1,17 @@
 {
  "domain": "manomano.fr",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.manomano.fr:443/robots.txt",
-  "bytes": 1708,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1708,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -119,7 +125,7 @@
   "final_url": "https://www.manomano.fr:443/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.42,
+  "elapsed": 0.3,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -144,7 +150,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69832502aacffae-MSP"
+   "cf-ray": "a698461e8be00595-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -159,7 +165,7 @@
   "final_url": "https://www.manomano.fr:443/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.51,
+  "elapsed": 0.36,
   "words": 0,
   "title": "Just a moment...",
   "jsonld_types": [],
@@ -184,7 +190,7 @@
    "content-type": "text/html; charset=UTF-8",
    "cf-mitigated": "challenge",
    "server": "cloudflare",
-   "cf-ray": "a69832598f673cdb-MSP"
+   "cf-ray": "a698462719078651-IAD"
   },
   "cookie_names": [
    "__cf_bm",

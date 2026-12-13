@@ -1,11 +1,17 @@
 {
  "domain": "menards.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.menards.com/robots.txt",
-  "bytes": 1287,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1287,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -117,9 +123,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.menards.com/main/home.html",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.41,
+  "elapsed": 0.33,
   "words": 22,
   "title": "Home at Menards\u00ae",
   "jsonld_types": [],
@@ -144,12 +150,12 @@
    "server": "nginx",
    "content-type": "text/html;charset=UTF-8",
    "x-cdn": "Imperva",
-   "x-iinfo": "18-17145209-17145053 PNNN RT(1797198736615 27) q(0 0 0 0) r(0 0) U12"
+   "x-iinfo": "39-35107959-35103387 PNNy RT(1797199525808 6) q(0 0 0 3) r(0 0) U12"
   },
   "cookie_names": [
    "dtCookie",
-   "incap_ses_1007_145735",
-   "incap_ses_408_145735",
+   "incap_ses_1010_145735",
+   "incap_ses_1025_145735",
    "nlbi_145735",
    "visid_incap_145735",
    "Domain",
@@ -161,9 +167,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://www.menards.com/main/home.html",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.5,
+  "elapsed": 0.33,
   "words": 22,
   "title": "Home at Menards\u00ae",
   "jsonld_types": [],
@@ -188,12 +194,12 @@
    "server": "nginx",
    "content-type": "text/html;charset=UTF-8",
    "x-cdn": "Imperva",
-   "x-iinfo": "26-35343062-35343065 NNNY CT(31 66 0) RT(1797198738239 27) q(0 0 0 0) r(1 1) U12"
+   "x-iinfo": "40-38586928-38585001 PNNN RT(1797199527398 10) q(0 0 0 2) r(0 0) U12"
   },
   "cookie_names": [
    "dtCookie",
-   "incap_ses_1007_145735",
-   "incap_ses_1014_145735",
+   "incap_ses_1010_145735",
+   "incap_ses_1025_145735",
    "nlbi_145735",
    "visid_incap_145735",
    "Domain",
@@ -216,7 +222,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 1335,
+  "words": 1327,
   "title": "Home at Menards\u00ae",
   "final_url": "https://www.menards.com/main/home.html",
   "error": null,

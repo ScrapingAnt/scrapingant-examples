@@ -1,11 +1,17 @@
 {
  "domain": "rakuten.co.jp",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.rakuten.co.jp/robots.txt",
-  "bytes": 490,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 490,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -115,9 +121,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.rakuten.co.jp/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 10.61,
+  "elapsed": 10.67,
   "words": 5,
   "title": "",
   "jsonld_types": [],
@@ -141,9 +147,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://www.rakuten.co.jp/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 5.72,
+  "elapsed": 6.04,
   "words": 5,
   "title": "\u3010\u697d\u5929\u5e02\u5834\u3011Shopping is Entertainment! \uff1a \u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u6700\u5927\u7d1a\u306e\u901a\u4fe1\u8ca9\u58f2\u3001\u901a\u8ca9\u30aa\u30f3\u30e9\u30a4\u30f3\u30b7\u30e7\u30c3\u30d4\u30f3\u30b0\u30b3\u30df\u30e5\u30cb\u30c6\u30a3",
   "jsonld_types": [
@@ -175,7 +181,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 7337,
+  "words": 7605,
   "title": "\u3010\u697d\u5929\u5e02\u5834\u3011Shopping is Entertainment! \uff1a \u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u6700\u5927\u7d1a\u306e\u901a\u4fe1\u8ca9\u58f2\u3001\u901a\u8ca9\u30aa\u30f3\u30e9\u30a4\u30f3\u30b7\u30e7\u30c3\u30d4\u30f3\u30b0\u30b3\u30df\u30e5\u30cb\u30c6\u30a3",
   "final_url": "https://www.rakuten.co.jp/",
   "error": null,

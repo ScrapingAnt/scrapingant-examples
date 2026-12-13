@@ -1,11 +1,17 @@
 {
  "domain": "ebay.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.ebay.com/robots.txt",
-  "bytes": 24164,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 24164,
   "bots": {
    "GPTBot": {
     "state": "blocked",
@@ -125,7 +131,7 @@
   "final_url": "https://www.ebay.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.51,
+  "elapsed": 0.39,
   "words": 24,
   "title": "Error Page | eBay",
   "jsonld_types": [],
@@ -159,7 +165,7 @@
   "final_url": "https://www.ebay.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.28,
+  "elapsed": 0.39,
   "words": 24,
   "title": "Error Page | eBay",
   "jsonld_types": [],

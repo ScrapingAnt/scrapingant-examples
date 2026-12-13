@@ -1,112 +1,120 @@
 {
  "domain": "puma.com",
  "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": 200,
-  "error": null,
-  "final_url": "https://us.puma.com/us/en",
   "bytes": 0,
-  "basis": "200 but HTML: ignored",
   "bots": {
    "GPTBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ClaudeBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Google-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Applebot-Extended": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "CCBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "meta-externalagent": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bytespider": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Amazonbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "OAI-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-SearchBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "PerplexityBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "DuckAssistBot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "ChatGPT-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Claude-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Perplexity-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "MistralAI-User": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Googlebot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    },
    "Bingbot": {
-    "state": "allowed",
-    "source": "none",
+    "state": "unknown",
+    "source": "unavailable",
     "rules": 0
    }
   },
-  "legacy": {
-   "anthropic-ai": "allowed",
-   "Claude-Web": "allowed",
-   "cohere-ai": "allowed",
-   "Diffbot": "allowed",
-   "Omgilibot": "allowed",
-   "ImagesiftBot": "allowed",
-   "Timpibot": "allowed"
-  },
+  "legacy": {},
   "sitemaps": [],
   "content_signals": [],
   "cloudflare_managed": false
@@ -117,7 +125,7 @@
   "final_url": "https://us.puma.com/us/en",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.31,
+  "elapsed": 0.14,
   "words": 856,
   "title": "PUMA.com | Clothing, Shoes, Accessories | PUMA US",
   "jsonld_types": [
@@ -150,9 +158,9 @@
   "headers": {
    "content-type": "text/html; charset=utf-8",
    "server": "Google Frontend",
-   "via": "1.1 google, 1.1 varnish, 1.1 varnish",
-   "x-served-by": "cache-iad-kcgs7200133-IAD, cache-dfw-kdfw8210077-DFW",
-   "x-cache": "HIT, HIT"
+   "via": "1.1 google, 1.1 varnish",
+   "x-served-by": "cache-iad-khef600041-IAD",
+   "x-cache": "HIT"
   },
   "cookie_names": [
    "qrMkgBTgsQh",
@@ -166,7 +174,7 @@
   "final_url": "https://us.puma.com/us/en",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.23,
+  "elapsed": 0.14,
   "words": 856,
   "title": "PUMA.com | Clothing, Shoes, Accessories | PUMA US",
   "jsonld_types": [
@@ -199,9 +207,9 @@
   "headers": {
    "content-type": "text/html; charset=utf-8",
    "server": "Google Frontend",
-   "via": "1.1 google, 1.1 varnish, 1.1 varnish",
-   "x-served-by": "cache-iad-kcgs7200133-IAD, cache-chi-kmdw8640091-CHI",
-   "x-cache": "HIT, HIT"
+   "via": "1.1 google, 1.1 varnish",
+   "x-served-by": "cache-iad-kiad7000190-IAD",
+   "x-cache": "HIT"
   },
   "cookie_names": [
    "qrMkgBTgsQh",
@@ -224,7 +232,7 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 964,
+  "words": 996,
   "title": "PUMA.com | Clothing, Shoes, Accessories | PUMA US",
   "final_url": "https://us.puma.com/us/en",
   "error": null,

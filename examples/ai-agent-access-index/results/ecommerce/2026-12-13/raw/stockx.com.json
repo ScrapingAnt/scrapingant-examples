@@ -1,11 +1,17 @@
 {
  "domain": "stockx.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://stockx.com/robots.txt",
-  "bytes": 7321,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7321,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -130,7 +136,7 @@
   "final_url": "https://stockx.com/",
   "outcome": "blocked",
   "error": null,
-  "elapsed": 0.08,
+  "elapsed": 0.04,
   "words": 38,
   "title": "Error",
   "jsonld_types": [],
@@ -148,7 +154,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "cf-ray": "a69831e49e945108-MSP",
+   "cf-ray": "a69845226919cb4a-IAD",
    "server": "cloudflare"
   },
   "cookie_names": []
@@ -176,7 +182,7 @@
   },
   "headers": {
    "content-type": "text/html",
-   "cf-ray": "a69831eb79571345-MSP",
+   "cf-ray": "a698452919964114-IAD",
    "server": "cloudflare"
   },
   "cookie_names": []

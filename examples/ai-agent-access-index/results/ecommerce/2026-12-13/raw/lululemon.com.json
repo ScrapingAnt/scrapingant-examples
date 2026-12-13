@@ -1,101 +1,117 @@
 {
  "domain": "lululemon.com",
  "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": null,
-  "error": "ReadTimeout",
-  "final_url": "https://lululemon.com/robots.txt",
-  "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
+  "bytes": 488,
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "meta-externalagent": {
     "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "source": "named",
+    "rules": 1
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
    }
   },
   "legacy": {
@@ -107,17 +123,19 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://shop.lululemon.com/sitemap.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-Agent: *\nDisallow: /search?Ntt=\nDisallow: /*/search?Ntt=\nDisallow: /shop/gadgets/\nDisallow: /cartridges/FeaturesResultsList/\nDisallow: /search/\nDisallow: /*?Ns=price*\nDisallow: /*?Ns=RATINGS*\nDisallow: /*?Ns=product*\nDisallow: /api/c/*\nDisallow: /c/*/*z*z*z*\nDisallow: /*/c/*/*z*z*z*\nDisallow: /dcp/api/*\nAllow: /c/*/*?*icid=*\nAllow: /*/c/*/*?*icid=*\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: meta-webindexer\nDisallow: /\nSitemap: https://shop.lululemon.com/sitemap.xml\n ",
  "home_chrome": {
   "status": 403,
   "final_url": "https://lululemon.com/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.08,
+  "elapsed": 0.05,
   "words": 27,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -143,7 +161,7 @@
   "final_url": "https://lululemon.com/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.07,
+  "elapsed": 20.08,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -161,9 +179,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": null
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
  },
  "developer_portal_hint": [],
  "home_browser": {

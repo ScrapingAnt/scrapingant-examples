@@ -1,11 +1,17 @@
 {
  "domain": "nike.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.nike.com/robots.txt",
-  "bytes": 3503,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3503,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -125,7 +131,7 @@
   "final_url": "https://www.nike.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.04,
+  "elapsed": 0.59,
   "words": 1218,
   "title": "Nike. Just Do It. Nike.com",
   "jsonld_types": [
@@ -156,7 +162,7 @@
   "headers": {
    "server": "unified-edge-router",
    "content-type": "text/html; charset=UTF-8",
-   "akamai-grn": "0.8e51c317.1797198625.d5672d78"
+   "akamai-grn": "0.e7c83017.1797199428.1e45973f"
   },
   "cookie_names": [
    "AKA_A2",
@@ -184,7 +190,7 @@
   "final_url": "https://www.nike.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.73,
+  "elapsed": 0.68,
   "words": 1218,
   "title": "Nike. Just Do It. Nike.com",
   "jsonld_types": [
@@ -215,7 +221,7 @@
   "headers": {
    "server": "unified-edge-router",
    "content-type": "text/html; charset=UTF-8",
-   "akamai-grn": "0.a651c317.1797198627.5f3ce987"
+   "akamai-grn": "0.f3c83017.1797199430.2ae7c59e"
   },
   "cookie_names": [
    "AKA_A2",

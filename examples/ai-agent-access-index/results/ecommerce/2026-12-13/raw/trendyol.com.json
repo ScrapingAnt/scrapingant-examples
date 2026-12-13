@@ -1,11 +1,17 @@
 {
  "domain": "trendyol.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.trendyol.com/robots.txt",
-  "bytes": 16158,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 16158,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -115,9 +121,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.trendyol.com/en/select-country",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.48,
+  "elapsed": 0.61,
   "words": 0,
   "title": "Online Al\u0131\u015fveri\u015f Sitesi, T\u00fcrkiye'nin Trend Yolu | Trendyol",
   "jsonld_types": [],
@@ -141,7 +147,7 @@
    "content-type": "text/html; charset=utf-8",
    "x-robots-tag": "noindex, nofollow",
    "server": "cloudflare",
-   "cf-ray": "a6982f81ad80a1e5-MSP"
+   "cf-ray": "a69843162b09a5d9-IAD"
   },
   "cookie_names": [
    "AZ_SELECTED",
@@ -162,9 +168,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://www.trendyol.com/en/select-country",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.79,
+  "elapsed": 0.46,
   "words": 0,
   "title": "Online Al\u0131\u015fveri\u015f Sitesi, T\u00fcrkiye'nin Trend Yolu | Trendyol",
   "jsonld_types": [],
@@ -188,7 +194,7 @@
    "content-type": "text/html; charset=utf-8",
    "x-robots-tag": "noindex, nofollow",
    "server": "cloudflare",
-   "cf-ray": "a6982f8b2d8b9181-MSP"
+   "cf-ray": "a69843205ea06e5f-IAD"
   },
   "cookie_names": [
    "AZ_SELECTED",
@@ -213,7 +219,7 @@
  },
  "sitemap": {
   "source": "/sitemap.xml",
-  "present": false,
+  "present": null,
   "status": 403
  },
  "developer_portal_hint": [],

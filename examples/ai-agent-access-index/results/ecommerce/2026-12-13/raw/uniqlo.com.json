@@ -1,101 +1,112 @@
 {
  "domain": "uniqlo.com",
  "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": null,
+    "error": "ReadTimeout"
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
   "status": null,
-  "error": "ReadTimeout",
-  "final_url": "https://uniqlo.com/robots.txt",
-  "bytes": 0,
-  "basis": "unreachable: disallow all (RFC 9309)",
+  "bytes": 17820,
   "bots": {
    "GPTBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "ClaudeBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Google-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Applebot-Extended": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "CCBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "meta-externalagent": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Bytespider": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Amazonbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "OAI-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Claude-SearchBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "PerplexityBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "DuckAssistBot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "ChatGPT-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Claude-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Perplexity-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "MistralAI-User": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Googlebot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    },
    "Bingbot": {
-    "state": "blocked",
-    "source": "unreachable",
-    "rules": 0
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
    }
   },
   "legacy": {
@@ -107,17 +118,38 @@
    "ImagesiftBot": "allowed",
    "Timpibot": "allowed"
   },
-  "sitemaps": [],
+  "sitemaps": [
+   "https://www.uniqlo.com/au/en/sitemap_au-en_index.xml",
+   "https://www.uniqlo.com/au/sitemap_au-en_l1l2_hreflang.xml",
+   "https://www.uniqlo.com/au/sitemap_au-en_l3_hreflang.xml",
+   "https://www.uniqlo.com/au/en/stylingbook/sitemap_uniqlo_au_en_stylingbook_index.xml",
+   "https://www.uniqlo.com/be/en/sitemap_be-en_index.xml",
+   "https://www.uniqlo.com/be/sitemap_be-en_l1l2_hreflang.xml",
+   "https://www.uniqlo.com/be/sitemap_be-en_l3_hreflang.xml",
+   "https://www.uniqlo.com/be/en/stylingbook/sitemap_uniqlo_be_en_stylingbook_index.xml",
+   "https://www.uniqlo.com/be/fr/sitemap_be-fr_index.xml",
+   "https://www.uniqlo.com/be/sitemap_be-fr_l1l2_hreflang.xml",
+   "https://www.uniqlo.com/be/sitemap_be-fr_l3_hreflang.xml",
+   "https://www.uniqlo.com/be/fr/stylingbook/sitemap_uniqlo_be_fr_stylingbook_index.xml",
+   "https://www.uniqlo.com/be/nl/sitemap_be-nl_index.xml",
+   "https://www.uniqlo.com/be/sitemap_be-nl_l1l2_hreflang.xml",
+   "https://www.uniqlo.com/be/sitemap_be-nl_l3_hreflang.xml",
+   "https://www.uniqlo.com/be/nl/stylingbook/sitemap_uniqlo_be_nl_stylingbook_index.xml",
+   "https://www.uniqlo.com/ca/en/sitemap_ca-en_index.xml",
+   "https://www.uniqlo.com/ca/sitemap_ca-en_l1l2_hreflang.xml",
+   "https://www.uniqlo.com/ca/sitemap_ca-en_l3_hreflang.xml",
+   "https://www.uniqlo.com/ca/en/stylingbook/sitemap_uniqlo_ca_en_stylingbook_index.xml"
+  ],
   "content_signals": [],
   "cloudflare_managed": false
  },
- "robots_txt": "",
+ "robots_txt": "User-Agent: *\n\n#Common Rules for All Countries and Languages\n#Common Rules - CMS Admin\nDisallow: /*/*/cms/\n\n#Common Rules - Shopping Cart\nAllow: /customize/tairyo/cart\nDisallow: /*/*/cart\n\n#Common Rules - Search\nDisallow: /*/*/news/search\nDisallow: /*/*/news/sp/search\nDisallow: /*/*/search?q=\n\n#Common Rules - PLP filter parameters\n#Common Rules - PLP filter parameters - block follow=no added for multiple filter combinations\nDisallow: /*?follow=no\nDisallow: /*&follow=no\n\n#Common Rules - PLP filter parameters - crawl not needed for search\nDisallow: /*?categoryIds=\nDisallow: /*?flagCodes=\nDisallow: /*?inventoryCondition=\nDisallow: /*?priceRanges=\nDisallow: /*?sizeCodes=\nDisallow: /*?storeId=\nDisallow: /*&categoryIds=\nDisallow: /*&flagCodes=\nDisallow: /*&inventoryCondition=\nDisallow: /*&priceRanges=\nDisallow: /*&sizeCodes=\nDisallow: /*&storeId=\n\n#Common Rules - PLP filter parameters - blocking additional parameters for /feature/ pages\nDisallow: /*/*/feature/*?colorCodes=\nDisallow: /*/*/feature/*?tagBottomsSilhouette=\nDisallow: /*/*/feature/*?tagCollar=\nDisallow: /*/*/feature/*?tagDesign=\nDisallow: /*/*/feature/*?tagFabric=\nDisallow: /*/*/feature/*?tagLength=\nDisallow: /*/*/feature/*?tagSleeveLength=\nDisallow: /*/*/feature/*?tagTopsSilhouette=\nDisallow: /*/*/feature/*?tagUt=\nDisallow: /*/*/feature/*&colorCodes=\nDisallow: /*/*/feature/*&tagBottomsSilhouette=\nDisallow: /*/*/feature/*&tagCollar=\nDisallow: /*/*/feature/*&tagDesign=\nDisallow: /*/*/feature/*&tagFabric=\nDisallow: /*/*/feature/*&tagLength=\nDisallow: /*/*/feature/*&tagSleeveLength=\nDisallow: /*/*/feature/*&tagTopsSilhouette=\nDisallow: /*/*/feature/*&tagUt=\n\n#Common Rules - other - products-in-image\nDisallow: /*/*/products/*/products-in-image\n\n#Common Rules - other\nDisallow: /*/*/*?avoidNextModelRedirect=true\nDisallow: /*/*/size/\nDisallow: /*/*/*/reviews/new\n\n\n#AU\nSitemap: https://www.uniqlo.com/au/en/sitemap_au-en_index.xml\nSitemap: https://www.uniqlo.com/au/sitemap_au-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/au/sitemap_au-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/au/en/stylingbook/sitemap_uniqlo_au_en_stylingbook_index.xml\n\n#BE\nSitemap: https://www.uniqlo.com/be/en/sitemap_be-en_index.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/be/en/stylingbook/sitemap_uniqlo_be_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/be/fr/sitemap_be-fr_index.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-fr_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-fr_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/be/fr/stylingbook/sitemap_uniqlo_be_fr_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/be/nl/sitemap_be-nl_index.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-nl_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/be/sitemap_be-nl_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/be/nl/stylingbook/sitemap_uniqlo_be_nl_stylingbook_index.xml\n\n#CA\nSitemap: https://www.uniqlo.com/ca/en/sitemap_ca-en_index.xml\nSitemap: https://www.uniqlo.com/ca/sitemap_ca-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/ca/sitemap_ca-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/ca/en/stylingbook/sitemap_uniqlo_ca_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/ca/fr/sitemap_ca-fr_index.xml\nSitemap: https://www.uniqlo.com/ca/sitemap_ca-fr_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/ca/sitemap_ca-fr_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/ca/fr/stylingbook/sitemap_uniqlo_ca_fr_stylingbook_index.xml\n\n#DE\nSitemap: https://www.uniqlo.com/de/de/sitemap_de-de_index.xml\nSitemap: https://www.uniqlo.com/de/sitemap_de-de_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/de/sitemap_de-de_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/de/de/stylingbook/sitemap_uniqlo_de_de_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/de/en/sitemap_de-en_index.xml\nSitemap: https://www.uniqlo.com/de/sitemap_de-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/de/sitemap_de-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/de/en/stylingbook/sitemap_uniqlo_de_en_stylingbook_index.xml\n\n#DK\nSitemap: https://www.uniqlo.com/dk/da/sitemap_dk-da_index.xml\nSitemap: https://www.uniqlo.com/dk/sitemap_dk-da_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/dk/sitemap_dk-da_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/dk/da/stylingbook/sitemap_uniqlo_dk_da_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/dk/en/sitemap_dk-en_index.xml\nSitemap: https://www.uniqlo.com/dk/sitemap_dk-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/dk/sitemap_dk-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/dk/en/stylingbook/sitemap_uniqlo_dk_en_stylingbook_index.xml\n\n#ES\nSitemap: https://www.uniqlo.com/es/en/sitemap_es-en_index.xml\nSitemap: https://www.uniqlo.com/es/sitemap_es-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/es/sitemap_es-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/es/en/stylingbook/sitemap_uniqlo_es_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/es/es/sitemap_es-es_index.xml\nSitemap: https://www.uniqlo.com/es/sitemap_es-es_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/es/sitemap_es-es_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/es/es/stylingbook/sitemap_uniqlo_es_es_stylingbook_index.xml\n\n#EU\nSitemap: https://www.uniqlo.com/eu-at/en/sitemap_eu-at-en_index.xml\nSitemap: https://www.uniqlo.com/eu-at/sitemap_at-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-at/sitemap_at-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-at/en/stylingbook/sitemap_uniqlo_at_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-bg/en/sitemap_eu-bg-en_index.xml\nSitemap: https://www.uniqlo.com/eu-bg/sitemap_bg-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-bg/sitemap_bg-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-bg/en/stylingbook/sitemap_uniqlo_bg_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-cz/en/sitemap_eu-cz-en_index.xml\nSitemap: https://www.uniqlo.com/eu-cz/sitemap_cz-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-cz/sitemap_cz-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-cz/en/stylingbook/sitemap_uniqlo_cz_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-ee/en/sitemap_eu-ee-en_index.xml\nSitemap: https://www.uniqlo.com/eu-ee/sitemap_ee-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ee/sitemap_ee-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ee/en/stylingbook/sitemap_uniqlo_ee_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-fi/en/sitemap_eu-fi-en_index.xml\nSitemap: https://www.uniqlo.com/eu-fi/sitemap_fi-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-fi/sitemap_fi-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-fi/en/stylingbook/sitemap_uniqlo_fi_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-gr/en/sitemap_eu-gr-en_index.xml\nSitemap: https://www.uniqlo.com/eu-gr/sitemap_gr-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-gr/sitemap_gr-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-gr/en/stylingbook/sitemap_uniqlo_gr_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-hr/en/sitemap_eu-hr-en_index.xml\nSitemap: https://www.uniqlo.com/eu-hr/sitemap_hr-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-hr/sitemap_hr-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-hr/en/stylingbook/sitemap_uniqlo_hr_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-hu/en/sitemap_eu-hu-en_index.xml\nSitemap: https://www.uniqlo.com/eu-hu/sitemap_hu-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-hu/sitemap_hu-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-hu/en/stylingbook/sitemap_uniqlo_hu_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-ie/en/sitemap_eu-ie-en_index.xml\nSitemap: https://www.uniqlo.com/eu-ie/sitemap_ie-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ie/sitemap_ie-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ie/en/stylingbook/sitemap_uniqlo_ie_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-lt/en/sitemap_eu-lt-en_index.xml\nSitemap: https://www.uniqlo.com/eu-lt/sitemap_lt-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lt/sitemap_lt-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lt/en/stylingbook/sitemap_uniqlo_lt_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-lu/en/sitemap_eu-lu-en_index.xml\nSitemap: https://www.uniqlo.com/eu-lu/sitemap_lu-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lu/sitemap_lu-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lu/en/stylingbook/sitemap_uniqlo_lu_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-lv/en/sitemap_eu-lv-en_index.xml\nSitemap: https://www.uniqlo.com/eu-lv/sitemap_lv-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lv/sitemap_lv-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-lv/en/stylingbook/sitemap_uniqlo_lv_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-pl/en/sitemap_eu-pl-en_index.xml\nSitemap: https://www.uniqlo.com/eu-pl/sitemap_pl-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-pl/sitemap_pl-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-pl/en/stylingbook/sitemap_uniqlo_pl_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-pt/en/sitemap_eu-pt-en_index.xml\nSitemap: https://www.uniqlo.com/eu-pt/sitemap_pt-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-pt/sitemap_pt-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-pt/en/stylingbook/sitemap_uniqlo_pt_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-ro/en/sitemap_eu-ro-en_index.xml\nSitemap: https://www.uniqlo.com/eu-ro/sitemap_ro-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ro/sitemap_ro-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-ro/en/stylingbook/sitemap_uniqlo_ro_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-si/en/sitemap_eu-si-en_index.xml\nSitemap: https://www.uniqlo.com/eu-si/sitemap_si-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-si/sitemap_si-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-si/en/stylingbook/sitemap_uniqlo_si_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/eu-sk/en/sitemap_eu-sk-en_index.xml\nSitemap: https://www.uniqlo.com/eu-sk/sitemap_sk-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-sk/sitemap_sk-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/eu-sk/en/stylingbook/sitemap_uniqlo_sk_en_stylingbook_index.xml\n\n#FR\nSitemap: https://www.uniqlo.com/fr/en/sitemap_fr-en_index.xml\nSitemap: https://www.uniqlo.com/fr/sitemap_fr-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/fr/sitemap_fr-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/fr/en/stylingbook/sitemap_uniqlo_fr_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/fr/fr/sitemap_fr-fr_index.xml\nSitemap: https://www.uniqlo.com/fr/sitemap_fr-fr_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/fr/sitemap_fr-fr_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/fr/fr/stylingbook/sitemap_uniqlo_fr_fr_stylingbook_index.xml\n\n#HK\nDisallow: /hk/news/search\nDisallow: /hk/news/sp/search\n\n#ID\nSitemap: https://www.uniqlo.com/id/en/sitemap_id-en_index.xml\nSitemap: https://www.uniqlo.com/id/sitemap_id-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/id/sitemap_id-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/id/en/stylingbook/sitemap_uniqlo_id_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/id/id/sitemap_id-id_index.xml\nSitemap: https://www.uniqlo.com/id/sitemap_id-id_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/id/sitemap_id-id_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/id/id/stylingbook/sitemap_uniqlo_id_id_stylingbook_index.xml\n\n#IN\nSitemap: https://www.uniqlo.com/in/en/sitemap_in-en_index.xml\nSitemap: https://www.uniqlo.com/in/sitemap_in-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/in/sitemap_in-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/in/en/stylingbook/sitemap_uniqlo_in_en_stylingbook_index.xml\n\n#IT\nSitemap: https://www.uniqlo.com/it/en/sitemap_it-en_index.xml\nSitemap: https://www.uniqlo.com/it/sitemap_it-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/it/sitemap_it-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/it/en/stylingbook/sitemap_uniqlo_it_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/it/it/sitemap_it-it_index.xml\nSitemap: https://www.uniqlo.com/it/sitemap_it-it_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/it/sitemap_it-it_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/it/it/stylingbook/sitemap_uniqlo_it_it_stylingbook_index.xml\n\n#JP\n#JP - IQ Chat support\nDisallow: /jp/ja/iq/\n\nSitemap: https://www.uniqlo.com/jp/ja/sitemap_jp-ja_index.xml\nSitemap: https://www.uniqlo.com/jp/sitemap_jp-ja_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/jp/sitemap_jp-ja_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/jp/ja/stylingbook/sitemap_uniqlo_jp_ja_stylingbook_index.xml\n\n#KR\nSitemap: https://www.uniqlo.com/kr/ko/sitemap_kr-ko_index.xml\nSitemap: https://www.uniqlo.com/kr/sitemap_kr-ko_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/kr/sitemap_kr-ko_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/kr/ko/stylingbook/sitemap_uniqlo_kr_ko_stylingbook_index.xml\n\n#MY\n#MY - Styling detail page for PDP\nDisallow: /my/en/stylehint/\nDisallow: /my/en/stylebook/\n\nSitemap: https://www.uniqlo.com/my/en/sitemap_my-en_index.xml\nSitemap: https://www.uniqlo.com/my/sitemap_my-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/my/sitemap_my-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/my/en/stylingbook/sitemap_uniqlo_my_en_stylingbook_index.xml\n\n#NL\nSitemap: https://www.uniqlo.com/nl/en/sitemap_nl-en_index.xml\nSitemap: https://www.uniqlo.com/nl/sitemap_nl-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/nl/sitemap_nl-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/nl/en/stylingbook/sitemap_uniqlo_nl_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/nl/nl/sitemap_nl-nl_index.xml\nSitemap: https://www.uniqlo.com/nl/sitemap_nl-nl_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/nl/sitemap_nl-nl_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/nl/nl/stylingbook/sitemap_uniqlo_nl_nl_stylingbook_index.xml\n\n#PH\nSitemap: https://www.uniqlo.com/ph/en/sitemap_ph-en_index.xml\nSitemap: https://www.uniqlo.com/ph/sitemap_ph-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/ph/sitemap_ph-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/ph/en/stylingbook/sitemap_uniqlo_ph_en_stylingbook_index.xml\n\n#RU\nDisallow: /ru/estore/ru_RU/account\nDisallow: /ru/estore/ru_RU/*description=\nDisallow: /ru/estore/ru_RU/inbox.html\nDisallow: /ru/estore/ru_RU/register.html?redirect_url=\nDisallow: /ru/estore/ru_RU/login.html?redirect_url=\nDisallow: /ru/estore/en_GB/\n\n#SE\nSitemap: https://www.uniqlo.com/se/en/sitemap_se-en_index.xml\nSitemap: https://www.uniqlo.com/se/sitemap_se-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/se/sitemap_se-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/se/en/stylingbook/sitemap_uniqlo_se_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/se/sv/sitemap_se-sv_index.xml\nSitemap: https://www.uniqlo.com/se/sitemap_se-sv_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/se/sitemap_se-sv_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/se/sv/stylingbook/sitemap_uniqlo_se_sv_stylingbook_index.xml\n\n#SG\nSitemap: https://www.uniqlo.com/sg/en/sitemap_sg-en_index.xml\nSitemap: https://www.uniqlo.com/sg/sitemap_sg-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/sg/sitemap_sg-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/sg/en/stylingbook/sitemap_uniqlo_sg_en_stylingbook_index.xml\n\n#TH\nSitemap: https://www.uniqlo.com/th/sitemap_th-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/th/sitemap_th-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/th/en/stylingbook/sitemap_uniqlo_th_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/th/sitemap_th-th_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/th/sitemap_th-th_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/th/th/stylingbook/sitemap_uniqlo_th_th_stylingbook_index.xml\n\n#TW\nDisallow: /tw/news/search\nDisallow: /tw/news/sp/search\nSitemap: https://www.uniqlo.com/tw/sitemap_pc_l1l2_tw.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_pc_l3_tw.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_pc_other&spl_tw.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_pc_other_01_tw.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_pc_stylingbook.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_stylingbook.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_tw-zh_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/tw/sitemap_tw-zh_spl_hreflang.xml\nSitemap: https://www.uniqlo.com/tw/zh_TW/stylingbook/sitemap_uniqlo_tw_zh_TW_stylingbook_index.xml\n\n#UK\nSitemap: https://www.uniqlo.com/uk/en/sitemap_uk-en_index.xml\nSitemap: https://www.uniqlo.com/uk/sitemap_gb-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/uk/sitemap_gb-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/uk/en/stylingbook/sitemap_uniqlo_uk_en_stylingbook_index.xml\n\n#US\nSitemap: https://www.uniqlo.com/us/en/sitemap_us-en_index.xml\nSitemap: https://www.uniqlo.com/us/sitemap_us-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/us/sitemap_us-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/us/en/stylingbook/sitemap_uniqlo_us_en_stylingbook_index.xml\n\n#VN\nSitemap: https://www.uniqlo.com/vn/en/sitemap_vn-en_index.xml\nSitemap: https://www.uniqlo.com/vn/sitemap_vn-en_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/vn/sitemap_vn-en_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/vn/en/stylingbook/sitemap_uniqlo_vn_en_stylingbook_index.xml\nSitemap: https://www.uniqlo.com/vn/vi/sitemap_vn-vi_index.xml\nSitemap: https://www.uniqlo.com/vn/sitemap_vn-vi_l1l2_hreflang.xml\nSitemap: https://www.uniqlo.com/vn/sitemap_vn-vi_l3_hreflang.xml\nSitemap: https://www.uniqlo.com/vn/vi/stylingbook/sitemap_uniqlo_vn_vi_stylingbook_index.xml\n",
  "home_chrome": {
   "status": 403,
   "final_url": "https://www.uniqlo.com/us/en/",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 0.97,
+  "elapsed": 0.87,
   "words": 30,
   "title": "Access Denied",
   "jsonld_types": [],
@@ -160,7 +192,7 @@
   "final_url": "https://uniqlo.com/",
   "outcome": "error",
   "error": "ReadTimeout",
-  "elapsed": 20.63,
+  "elapsed": 20.67,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -178,9 +210,9 @@
   "bytes": 0
  },
  "sitemap": {
-  "source": "/sitemap.xml",
-  "present": false,
-  "status": null
+  "source": "robots.txt",
+  "present": true,
+  "count": 211
  },
  "developer_portal_hint": [],
  "home_browser": {

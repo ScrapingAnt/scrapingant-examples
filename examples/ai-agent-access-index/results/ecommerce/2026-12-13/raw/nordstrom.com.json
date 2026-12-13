@@ -1,11 +1,17 @@
 {
  "domain": "nordstrom.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.nordstrom.com/robots.txt",
-  "bytes": 2685,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2685,
   "bots": {
    "GPTBot": {
     "state": "allowed",
@@ -117,9 +123,9 @@
  "home_chrome": {
   "status": 200,
   "final_url": "https://www.nordstrom.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.38,
+  "elapsed": 0.13,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -140,7 +146,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=UTF-8",
-   "x-served-by": "cache-chi-kmdw8640029-CHI, cache-chi-kmdw8640029-CHI, cache-chi-kmdw8640029-CHI",
+   "x-served-by": "cache-iad-khef600040-IAD, cache-iad-khef600040-IAD, cache-iad-khef600040-IAD",
    "x-cache": "MISS, MISS",
    "via": "1.1 google, 1.1 varnish, 1.1 varnish"
   },
@@ -154,9 +160,9 @@
  "home_research": {
   "status": 200,
   "final_url": "https://www.nordstrom.com/",
-  "outcome": "ok",
+  "outcome": "empty",
   "error": null,
-  "elapsed": 0.25,
+  "elapsed": 0.16,
   "words": 0,
   "title": "",
   "jsonld_types": [],
@@ -177,7 +183,7 @@
   },
   "headers": {
    "content-type": "text/html; charset=UTF-8",
-   "x-served-by": "cache-chi-kmdw8640054-CHI, cache-chi-kmdw8640054-CHI, cache-chi-kmdw8640054-CHI",
+   "x-served-by": "cache-iad-khef600031-IAD, cache-iad-khef600031-IAD, cache-iad-khef600031-IAD",
    "x-cache": "MISS, MISS",
    "via": "1.1 google, 1.1 varnish, 1.1 varnish"
   },

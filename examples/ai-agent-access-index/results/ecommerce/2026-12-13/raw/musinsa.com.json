@@ -1,11 +1,17 @@
 {
  "domain": "musinsa.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.musinsa.com/robots.txt",
-  "bytes": 2205,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2205,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -126,7 +132,7 @@
   "final_url": "https://global.musinsa.com/choose-location",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 1.82,
+  "elapsed": 1.75,
   "words": 27,
   "title": "MUSINSA",
   "jsonld_types": [
@@ -154,7 +160,7 @@
   "headers": {
    "content-type": "text/html;charset=UTF-8",
    "server": "cloudflare",
-   "cf-ray": "a6983222198028fe-MSP"
+   "cf-ray": "a69845998fe89b27-IAD"
   },
   "cookie_names": [
    "__cf_bm",
@@ -171,7 +177,7 @@
   "final_url": "https://global.musinsa.com/choose-location",
   "outcome": "challenge",
   "error": null,
-  "elapsed": 1.32,
+  "elapsed": 1.69,
   "words": 27,
   "title": "MUSINSA",
   "jsonld_types": [
@@ -199,7 +205,7 @@
   "headers": {
    "content-type": "text/html;charset=UTF-8",
    "server": "cloudflare",
-   "cf-ray": "a6983230bbc8511c-MSP"
+   "cf-ray": "a69845aa4b4f805e-IAD"
   },
   "cookie_names": [
    "__cf_bm",

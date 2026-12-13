@@ -1,11 +1,17 @@
 {
  "domain": "temu.com",
  "robots": {
-  "status": 200,
-  "error": null,
-  "final_url": "https://www.temu.com/robots.txt",
-  "bytes": 8239,
   "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8239,
   "bots": {
    "GPTBot": {
     "state": "partial",
@@ -119,8 +125,8 @@
   "final_url": "https://www.temu.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 1.39,
-  "words": 371,
+  "elapsed": 1.23,
+  "words": 385,
   "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & MoreBest-Selling Items5-Star RatedLocal Warehouse",
   "jsonld_types": [
    "Answer",
@@ -166,8 +172,8 @@
   "final_url": "https://www.temu.com/",
   "outcome": "ok",
   "error": null,
-  "elapsed": 0.53,
-  "words": 550,
+  "elapsed": 0.42,
+  "words": 564,
   "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & MoreBest-Selling Items5-Star RatedLocal Warehouse",
   "jsonld_types": [
    "Answer",
@@ -222,9 +228,9 @@
  "home_browser": {
   "status": 200,
   "outcome": "ok",
-  "words": 29,
+  "words": 273,
   "title": "Security verification",
-  "final_url": "https://www.temu.com/bgn_verification.html?verifyCode=aDHyIoKEfLv_v9tLWDtF1w3a7e730212c5b5d04&from=https%3A%2F%2Fwww.temu.com%2F&refer_page_name=home&refer_page_id=10005_1797198853399_7dto4tak5r&refer_page_sn=10005&_x_sessn_id=kj6ni2fh8i",
+  "final_url": "https://www.temu.com/bgn_verification.html?verifyCode=l8fw24s_TCzyXqBEVAQhYA992a007a3c345f4c3&from=https%3A%2F%2Fwww.temu.com%2F&refer_page_name=home&refer_page_id=10005_1797199702230_sqf3fmur1n&refer_page_sn=10005&_x_sessn_id=6v9bjr55mu",
   "error": null,
   "vendors_bot": [
    "Cloudflare"
