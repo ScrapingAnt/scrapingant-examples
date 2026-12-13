@@ -1,0 +1,176 @@
+{
+ "domain": "jcpenney.com",
+ "robots": {
+  "status": null,
+  "error": "ReadTimeout",
+  "final_url": "https://jcpenney.com/robots.txt",
+  "bytes": 0,
+  "basis": "unreachable: disallow all (RFC 9309)",
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "blocked",
+    "source": "unreachable",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://jcpenney.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": null,
+  "final_url": "https://jcpenney.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.24,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": null,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": null
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "Error"
+ }
+}

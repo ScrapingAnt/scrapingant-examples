@@ -1,0 +1,12 @@
+{
+ "started_utc": "2026-12-13T21:50:17+00:00",
+ "finished_utc": "2026-12-13T21:57:34+00:00",
+ "sites": 100,
+ "python": "3.12.16",
+ "requests": "2.32.3",
+ "runner": "GitHub Actions 1000004876",
+ "github_run": "49168455884",
+ "research_user_agent": "Mozilla/5.0 (compatible; ScrapingAntResearch/1.0; +https://github.com/ScrapingAnt/scrapingant-examples/tree/main/examples/ai-agent-access-index)",
+ "chrome_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+ "browser_step": true
+}

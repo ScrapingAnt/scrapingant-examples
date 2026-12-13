@@ -1,0 +1,209 @@
+{
+ "domain": "coach.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.coach.com/robots.txt",
+  "bytes": 6378,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 22
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.coach.com/sitemap_index.xml",
+   "https://www.coach.com/stores/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nDisallow: */search*\r\nDisallow: */wishlist* \r\nDisallow: */account-login*\r\nDisallow: */account*\r\nDisallow: */order*\r\nDisallow: */address-book*\r\nDisallow: */account-profile*\r\nDisallow: */account-edit-password*\r\nDisallow: */reset-password*\r\nDisallow: */account-communication-preferences*\r\nDisallow: */shopping-bag*\r\nDisallow: */checkout*\r\nDisallow: */checkout-begin*\r\nDisallow: */order-confirmation*\r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\nDisallow: */shop/coach-as-seen-on-screen*\r\n\r\nUser-agent: ChatGPT-User \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: GPTBot \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: PerplexityBot \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: Claude-User  \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: ClaudeBot  \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: OAI-SearchBot \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: OAI-AdsBot\r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: BingAI  \r\n\r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nUser-agent: Google-Extended \r\nAllow: /search \r\nDisallow: /wishlist  \r\nDisallow: /account-login \r\nDisallow: /account \r\nDisallow: /order \r\nDisallow: /address-book \r\nDisallow: /account-profile \r\nDisallow: /account-edit-password \r\nDisallow: /reset-password \r\nDisallow: /account-communication-preferences \r\nDisallow: /shopping-bag \r\nDisallow: /checkout \r\nDisallow: /checkout-begin \r\nDisallow: /order-confirmation \r\nDisallow: /review-a-product \r\nDisallow: /*index=0 \r\nDisallow: /Search-UpdateGrid \r\nDisallow: */shop/employee*\r\nDisallow: */employee-brandclosetpage*\r\nDisallow: */shop/hidden*\r\nAllow: /api/inventory\r\nDisallow: */api/*\r\n\r\nSitemap: https://www.coach.com/sitemap_index.xml\r\nSitemap: https://www.coach.com/stores/sitemap.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://coach.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.9a5bca17.1797198753.34eb83f4"
+  },
+  "cookie_names": [
+   "akacd_coach-na-prd-new-us",
+   "Expires",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://coach.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.19,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.9a5bca17.1797198755.34eb8e3d"
+  },
+  "cookie_names": [
+   "akacd_coach-na-prd-new-us",
+   "Expires",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 27,
+  "title": "Access Denied",
+  "final_url": "https://coach.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

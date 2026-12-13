@@ -1,0 +1,190 @@
+{
+ "domain": "ozon.ru",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.ozon.ru/robots.txt?__rr=1",
+  "bytes": 12940,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 68
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Yandex\n## lang ##\nDisallow: /*?hl=\n## Custom_rules ##\nDisallow: /ai/share*\nDisallow: /aiConversation*\nAllow: /category/*/?miniapp=supermarket\nAllow: /highlight/*/?miniapp=supermarket\nDisallow: /app-com/\nDisallow: */likezone-100986204/*\nDisallow: /achievements/\nDisallow: /search/\nDisallow: /%\nDisallow: /*.aspx\nDisallow: /*.cfm\nDisallow: /*.html\nDisallow: /*catalog_select\nDisallow: /*_catalog/\nDisallow: /*?context=\nDisallow: /action/*/?\nDisallow: /auth/\nDisallow: /amp/\nDisallow: /brand/[0-9]+$/     \nDisallow: /brand/*/category\nDisallow: /collection/\nDisallow: /category/*/sub$\nDisallow: /category/*/product$\nDisallow: /category/*=\nDisallow: /category/*?\nDisallow: /category/smt-\nDisallow: /my/set\nDisallow: /my/chat\nAllow: /category/*/?page=\nDisallow: /context/client_opinion/\nDisallow: /flashsale\nDisallow: /my/favorites/shared*\nDisallow: /ozonid\nDisallow: /o/\nDisallow: /publisher/*/category\nDisallow: /publisher/*=\nDisallow: /publisher/*?\nDisallow: /series/\nDisallow: /seller/*/profile\nDisallow: /seller/*/*text=\nDisallow: /reviews/*/*text=\nDisallow: /nuxt\nDisallow: /webapi/\nDisallow: /ozonid/account\nDisallow: /travel/flight/search\nDisallow: /travel/accountMergeAuth\nDisallow: /travel/corporate/form/\nDisallow: /travel/railway/search\nDisallow: /travel/hotels/search\nDisallow: /travel/tours/search\nDisallow: /travel/guides\nDisallow: /travel/hotels/page\nDisallow: /travel/*?\nDisallow: /travel/routes\nDisallow: */href/\nDisallow: */buyAgain/\nDisallow: /social/tags/\nDisallow: /my/travel/favorites\n## Single_pages ##\nDisallow: /context/cart\nDisallow: /context/compare\nDisallow: /context/favourites\nDisallow: /context/login\nDisallow: /context/myadvice\nDisallow: /context/orderdone\nDisallow: /context/orderlist\nDisallow: /highlight/*?*\n##Delete##\nDisallow: /club/article/trendy-pitaniya-segodnya-i-zavtra-1619960/\nDisallow: /club/article/papy-v-instagrame-5-blogov-ob-ottsovstve-bez-filtrov-359628/\nDisallow: /club/article/kak-otkryt-punkt-vydachi-zakazov-ozon-48321/\nDisallow: /club/article/rassrochka-na-ozon-kak-oformit-46908/\nDisallow: /brand/sdelano-v-respublike-belarus-100096910/\n## Global ##\nDisallow: /brand/global-27923354\nDisallow: /series/global-136263489\nDisallow: /seller/global-4279\nDisallow: /brand/global-87313963\nDisallow: /seller/ozon-global-shop-140981\nDisallow: /geo/sankt-peterburg/*00000000/\n## Clean-param ##\nClean-param: utm&ref&partner&advert&stat&page&from&_bctx&partneragentid&sort&brand&type&code&gsaid&_gs_ref&_gs_cttl&asb&sh&tab&page_key\nClean-param: hs /context/detail/id\nClean-param: hs /product/\nClean-param: product_id /search/\nClean-param: asb2&actor&ID&carier&CID&_&dimentionn&material&sex2&opticalpower&item&comm&cid&userid&partnerAgentId&ectx&subid2&pid&is_retargeting&sub_id&rich&c&gclsrc&keywords&af_click_lookback\nClean-param: hs&bundle&utm_content&utm_source&utm_medium&utm_term&tab&ads_part_id&asb2&deny_category_prediction&hideEmail&token&shortlink&is_supermarket&vqWTa&gbraid&channel&seller_id&context&sku&layout_container&layout_page_index&addrbookid&pp&ppex&prv&regular&google_aid&android_id&clickid&partnerId&key&step&routes&dates&ServiceClass&Dlts&interface&HzcTd&fr&useRedirect&fromSku&price&is_ozon_delivery&point&order&redirect_query&classCodes&fareBasis\nClean-param: clid&shipment&posting&group&subid&subid1&newpartner&sa&ved&pvid&utm_partner&a&subscribe&action&bid&img&partnerAgentid&artner&partner-info21&cvredirect&changeCurrency&gilmour&iitt&source&nid&hid&track&sub_id2&partne&isspecialprice&russianlanguage&GV7E6uSmart_Books&ncid&isbn&parthner&userstyle&bt&gclid&partnerid&atm_marketing&apsource&CgLEo&cstrackid&ScpjX&hyperid&grhow&pa&perehod&show-uid&partner_baby_club&filtersizehght&sexmaster&reviewsVariantMode\nClean-param: lfrom&rcode&reviewId&reviewPid&is_retarget&login&reviewsFilters&addressbook_delivery_method_id&addressbook_id&create_address&keywor&keywo&buffer_share&parner&sms_ss&at_xt&chelovekci&Partner&tl&d079e63c&parther&kamnevn&martovskaya&utm_brand&p&qxpid&parnter&refresh&af_dp&partnar&DStOE&smartleads_src&smartleads_pid&smartleads_sid&category&isdiscount&filter&flock&pcat&ptype&fromapp&xcode&af_adset&areaId&AKNwC&route&XyBAL&YLTyO&dcWNo&dqYsQ&foreapp&id\nClean-param: orderId&pORVJ&pzkzw&qty&ytixn&vw&src&deep_link_value&message&RedirectURL&patner&2851ee80&g&fid&prdct&pt&no_js&widht&height&timezone&partnerizd_vk&reviewVid&merchant&acmode&chucktype&rating&new&features&color&bests&store&marketingcode&constructivefeatures&anons&is_discounted&modesoperation&sale&powervcol&security&newperiod&edition&foreignlanguage&movie&scid&writer&agesport&brakerear&framesize&brakefront&materialframe&biketype&wheeldiameter&sexvelo\nClean-param: sporttype&forktype&suspension&numsprocketsystem&numsprocketcassette&pedaltype&floatage&age&aspectratio&year&director&sound&personage&region&subtitles&captypecol&materialfunction&country&destination&lxw&fillermaterial&mount&powerv&purpose&ages&dieteticfood&animalsize&authorwork&tastetype&packagetype&recommendations&holidays&kit&ageconsumer&os&isdigital&packing&platform&statuette&publisher&seria&connector&intsource&pointId&keyword&elire_ru&bVhfJ&product\nClean-param: qXnPE&gcmes&gcmlg&idfa&number&bYjrL&af_reengagement_window&af_c_id&xLqkn&tcrrb&ke&filtersizeru&BrMsF&Children&Infants&fref&dti&ai&utm_c&fromprt_xml_facet&content&vero_id&vero_conv&click_id&bg&fbclid&start&VkrMN&ta&gcl&yEFsD&5f24edbd&tta&description-tab&gcli&weaponstoy&utm_cont&_bct&part&partner_potystorony_books&rimwidth&pcd&partn&pencaseview&utm_&ponymobook&itemDetail&filmpurpose&upsvolume&interfaces&coffeemakertype&coffeebrewtype&microwavemodes\nClean-param: managementtype&scalestype&units&functions&gpu&cpufamily&socket&cpuline&typeram&upspower&cookingprograms&location_audio&areause2&skintype&agerange&notdiscounted&pureetype&sortfolders&printformat&pentype&accpurpose&connectors&formfactor&dustcollectortype&nozzlestype&rigidity&sheetsize&exactmodels&casekind&feedsetup&animalclothes&animalseason&animalclothessize&period&maintheme&num&ageos&embroiderytype&subtype&sex&penform&bctx&simpleapparelcollection\nClean-param: russiansizeshoes&home_board&mobile_style&styledesign&utmsource&utmmedium&bvi2009&schweik&taste&agb77&targetUrl&8f401453&inside_admin&av&category_id&lang&centerholediameter&rimdiameter&offset&diameter&loadindex&materialsingle&numhole&season&sizesport&typerim&utm_medi&dclid&skrap_9&best_hit&epi&utm_so&size&vehicle&CFJxM&beauty&zDjSb&Tkwjl&af_ad&gt&newDesign&lpt&orderNumber&wiWIV&r&actual-format&banner-sizes&banner-test-tags&clickX&clickY&format-type\nClean-param: pcode-active-testids&pcodever&stat-id&test-tag&width&seller&startsku&ageo&bx_sender_conversion_id&ltclid&bagcategory&PAGEN_1&PAGEN_2&PAGEN_3&PAGEN_4&backurl&newfeatures&typefloor&typeheating&innermaterial&swingkind&ininterface&interfaceout&setkind&berrieskind&tyreheight&pastaadd&bouncemode&wallmount&viewprints&lookinside&gamestype&technologymatrix&partnersearch&giftrec&aging&typesport&areause_healthandbeauty&skindestination&texture&featuresconstitution\nClean-param: bound_cleaned&russiansizeclothes&split_address&path&product_id&QIBvU&byeducationalmaterialtype&bysubject&modelclothing&filters_key&commercialtype&orthopedicsize&shortagetype&platforms&driedfruitskind&search&screenresolution&tvtuner&structure&colorbase&dogsbreed&WGEEI&classificationpasta&jewerlymodel&wwsize&oaCRe&ifwFi&form&pastatype&effect&powerw&paymentToken&heightsetup&typehair&UHChG&media&dCsRE&toystheme&delete&TgMQX&cardkind&massagekind&FYsHA&MlSFv&sDgSP\nClean-param: carseatinstalltype&citytransport&url&nmtOR&exactmodelspump&deny_type_prediction&usBnu&specialtech&license&typeapparel&location_room&kMxPF&init&lat&long&switchTab&split_key&FRES&I&progdesc&referer1&referer2&compid&site&SIZEN_1&POLL_ID&SID&act&filter[category]&filter[os]&q&go&alias&bannerId&param&by&chsph&ARCHIVE&sphid&showprog&discount_code&ndcn&showall&singleOID&preview&COMPANY_ID&aid&datetime&hash&event_type&prodid&added&block&position&view_type&MESS_ID&THREAD\nClean-param: OPTION_ID&RCID&ORDER_ID&adv&buy&quantity&dtype&f&query&find_id&find_category_id&find_text&flt_TYPE&flt_PERIOD&forgot_password&noreg&clear&referer4&referer5&cc&logout&change_password&checkword&open&x&y&print&printable&referer3&where&show&letter&company&xnpe_cmp&k50id&musickind&filtersizeacs&style&eusize&accessoriesjewelrykind&uncheck&embeddedram&stovecompatibility&gref&organization&isbest&treespecies&k&keyw&lsOug&forceSwitch\nClean-param: checkIn&checkOut&cityOrRegionId&hotelId&tf_state&category_was_predicted&from_global&text&avtc&avte&avts&from_sku&from_url&oos_search&utm_campaign&amp&from_sku&oos_search&sh&requestId&searchRawQuery&NameLocation&fromCity&night&nightRound&startDate&toCountry&tourId&dayRound&dimensionshort&miniapp&sorting&erid&prev_collection&_fr&campaignId\nClean-param: source_caller&opened&af_keywords&att&share&rr1&pge&page_key&promocode&in&reviewVuuid&_rr&at&rel_scan&__rr&pgid&itemId&af_xp&selectedExpressCategory&reviewPuuid&utm_mid&suggestion_type&force_spell&utm_medim&v&utm_mid&utm_medim&haad&Erid&products_subpage&utm_erid&clckid&yabizcmpgn&strollermat&adrclid&short&abt_att&undefined&achievement_id&short&title&utm_text&reviewUuid&is_apparel_size_selected&term&is_apparel_size_selected&utm_text&hideable_rating\n\nUser-agent: Googlebot\n## lang ##\nDisallow: /*?hl=\n## Custom_rules ##\nDisallow: /ai/share*\nDisallow: /aiConversation*\nAllow: /category/supermarket-25000/review/\nAllow: /category/supermarket-25000/*/review/\nDisallow: /category/supermarket-25000/*/\nAllow: /highlight/*/?miniapp=supermarket\nAllow: /category/*/?miniapp=supermarket\nDisallow: /app-com/\nDisallow: */likezone-100986204/*\nDisallow: /achievements/\nDisallow: /search/\nDisallow: /category/*/?page=*&tf_state\nDisallow: /%\nDisallow: /*.aspx\nDisallow: /*.cfm\nDisallow: /*.html\nDisallow: /*catalog_select\nDisallow: /*_catalog/\nDisallow: /action/*/?\nDisallow: /auth/\nDisallow: /brand/[0-9]+$/ \nDisallow: */add-to-cart-modal/\nDisallow: /collection/\nDisallow: /seller/*/*text=\nDisallow: /reviews/*/*text=\nDisallow: /video\nAllow: /category/*/?page=\nDisallow: /context/client_opinion/\nDisallow: /flashsale\nDisallow: /modal/\nDisallow: /my/chat\nDisallow: /ozonid\nDisallow: /o/\nDisallow: /series/\nDisallow: /seller/*/profile\nDisallow: /nuxt\nDisallow: /webapi/\nDisallow: /ozonid/account\nDisallow: /travel/flight/search\nDisallow: /travel/accountMergeAuth\nDisallow: /travel/corporate/form/\nDisallow: /travel/railway/search\nDisallow: /travel/hotels/search\nDisallow: /travel/tours/search\nDisallow: /my/favorites/shared*\nDisallow: /travel/guides\nDisallow: /travel/hotels/page\nDisallow: /travel/*?\nDisallow: /travel/routes\nDisallow: */href/\nDisallow: */buyAgain/\nDisallow: /social/tags/\nDisallow: /my/travel/favorites\n## Single_pages ##\nDisallow: /context/cart\nDisallow: /context/compare\nDisallow: /context/favourites\nDisallow: /context/login\nDisallow: /context/myadvice\nDisallow: /context/orderdone\nDisallow: /context/orderlist\nDisallow: /highlight/*?*\n## Global ##\nDisallow: /brand/global-27923354\nDisallow: /series/global-136263489\nDisallow: /seller/global-4279\nDisallow: /brand/global-87313963\nDisallow: /seller/ozon-global-shop-140981\n##Delete##\nDisallow: /brand/sdelano-v-respublike-belarus-100096910/\n\n\nUser-agent: *\n## lang ##\nDisallow: /*?hl=\n## Custom_rules ##\nDisallow: /ai/share*\nDisallow: /aiConversation*\nDisallow: /app-com/\nDisallow: */likezone-100986204/*\nDisallow: /achievements/\nDisallow: /%\nDisallow: /*.aspx\nDisallow: /*.cfm\nDisallow: /*.html\nDisallow: /*catalog_select\nDisallow: /*_catalog/\nDisallow: /*?context=\nDisallow: /action/*/?\nDisallow: /amp/\nDisallow: /auth/\nDisallow: /brand/*/category\nDisallow: /collection/\nDisallow: /category/*/sub$\nDisallow: /category/*/product$\nDisallow: /category/smt-\nDisallow: /my/set\nDisallow: /my/chat\nAllow: /category/*/?page=\nDisallow: /context/client_opinion/\nDisallow: /flashsale\nDisallow: /ozonid\nDisallow: /o/\nDisallow: /publisher/*/category\nDisallow: /search\nDisallow: /series/\nDisallow: /seller/*/profile\nDisallow: /seller/*/*text=\nDisallow: /reviews/*/*text=\nDisallow: /nuxt\nDisallow: /my/favorites/shared*\nDisallow: /webapi/\nDisallow: /ozonid/account\nDisallow: /travel/flight/search\nDisallow: /travel/accountMergeAuth\nDisallow: /travel/corporate/form/\nDisallow: /travel/railway/search\nDisallow: /travel/hotels/search\nDisallow: /travel/tours/search\nDisallow: /travel/guides\nDisallow: /travel/hotels/page\nDisallow: /travel/*?\nDisallow: /travel/routes\nDisallow: */href/\nDisallow: */buyAgain/\nDisallow: /social/tags/\nDisallow: /my/travel/favorites\n## Single_pages ##\nDisallow: /context/cart\nDisallow: /context/compare\nDisallow: /context/favourites\nDisallow: /context/login\nDisallow: /context/myadvice\nDisallow: /context/orderdone\nDisallow: /context/orderlist\nDisallow: /highlight/*?*\nAllow: /highlight/*/?miniapp=supermarket\n## Global ##\nDisallow: /brand/global-27923354\nDisallow: /series/global-136263489\nDisallow: /seller/global-4279\nDisallow: /brand/global-87313963\nDisallow: /seller/ozon-global-shop-140981\n##Delete##\nDisallow: /brand/sdelano-v-respublike-belarus-100096910/\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://ozon.ru/?__rr=1",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.93,
+  "words": 30,
+  "title": "\u00d0\u009f\u00d0\u00be\u00d1 \u00d0\u00be\u00d0\u00b6\u00d0\u00b5, \u00d0\u00bd\u00d0\u00b5\u00d1\u0082 \u00d1\u0081\u00d0\u00be\u00d0\u00b5\u00d0\u00b4\u00d0\u00b8\u00d0\u00bd\u00d0\u00b5\u00d0\u00bd\u00d0\u00b8\u00d1\u008f",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "__Secure-ETC",
+   "abt_data",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://ozon.ru/?__rr=1",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.85,
+  "words": 30,
+  "title": "\u00d0\u009f\u00d0\u00be\u00d1 \u00d0\u00be\u00d0\u00b6\u00d0\u00b5, \u00d0\u00bd\u00d0\u00b5\u00d1\u0082 \u00d1\u0081\u00d0\u00be\u00d0\u00b5\u00d0\u00b4\u00d0\u00b8\u00d0\u00bd\u00d0\u00b5\u00d0\u00bd\u00d0\u00b8\u00d1\u008f",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "__Secure-ETC",
+   "abt_data",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 23,
+  "title": "It seems there is no connection",
+  "final_url": "https://ozon.ru/?__rr=1",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "sites": 100,
+ "blocked_pct_by_bot": {
+  "GPTBot": 18.0,
+  "ClaudeBot": 17.0,
+  "Google-Extended": 16.0,
+  "Applebot-Extended": 14.0,
+  "CCBot": 17.0,
+  "meta-externalagent": 14.0,
+  "Bytespider": 17.0,
+  "Amazonbot": 18.0,
+  "OAI-SearchBot": 13.0,
+  "Claude-SearchBot": 13.0,
+  "PerplexityBot": 15.0,
+  "DuckAssistBot": 14.0,
+  "ChatGPT-User": 14.0,
+  "Claude-User": 14.0,
+  "Perplexity-User": 14.0,
+  "MistralAI-User": 15.0
+ },
+ "sites_blocking_any_ai_bot_pct": 22.0,
+ "sites_blocking_all_ai_bots_pct": 12.0,
+ "median_ai_bots_blocked": 0,
+ "outcomes": {
+  "home_chrome_outcome": {
+   "ok": 45,
+   "blocked": 14,
+   "challenge": 33,
+   "error": 8
+  },
+  "home_research_outcome": {
+   "ok": 41,
+   "blocked": 14,
+   "challenge": 33,
+   "error": 12
+  },
+  "home_browser_outcome": {
+   "ok": 40,
+   "blocked": 17,
+   "challenge": 31,
+   "error": 12
+  }
+ },
+ "bot_vendor_sites": {
+  "DataDome": 7,
+  "Cloudflare": 28,
+  "Akamai": 23,
+  "F5": 3,
+  "HUMAN": 6,
+  "(PerimeterX)": 6,
+  "Kasada": 3,
+  "Imperva": 1,
+  "Vercel": 1,
+  "AWS": 1
+ },
+ "js_dependence": {
+  "js-required": 9,
+  "unknown": 66,
+  "static": 18,
+  "partial": 7
+ },
+ "llms_txt_pct": 19.0,
+ "sitemap_pct": 50.0,
+ "quadrants": {
+  "closed-policy|access": 2,
+  "open|no-access": 44,
+  "open|access": 43,
+  "closed-policy|no-access": 11
+ }
+}

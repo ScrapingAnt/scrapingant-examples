@@ -1,0 +1,202 @@
+{
+ "domain": "costco.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.costco.com/robots.txt",
+  "bytes": 3997,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.costco.com/sitemap_lw_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt for https://www.costco.com\n\nUser-agent: *\n# Disallow: /*AboutUsView*\n# Disallow: /*CTOProductChooserView*\n# Disallow: /*CTOProductConfigurationView*\n# Disallow: /*CTOProductSummaryView*\n# Disallow: /*CashCardBalanceDisplayView*\n# Disallow: /*CashCardBalanceInquiry*\n# Disallow: /*CatalogAttachmentView*\n# Disallow: /*CatalogSearch*\n# Disallow: /*CatalogSearchInkJsonView*\n# Disallow: /*CatalogSearchResultView*\n# Disallow: /*CategoryDisplay*\n# Disallow: /*CategoryDisplayView*\n# Disallow: /*CategoryOnlyResultsDisplayView*\n# Disallow: /*ClickInfo*\n# Disallow: /*CompareProductsDisplay*\n# Disallow: /*ContactUsSendMessageView*\n# Disallow: /*ContactUsView*\n# Disallow: /*CostcoCashCardProcess*\n# Disallow: /*CostcoWarehouseListDisplayView*\n# Disallow: /*CreateStoreView*\n# Disallow: /*DefaultSitemapView*\n# Disallow: /*FaqView*\n# Disallow: /*GetCatalogEntryDetailsByID*\n# Disallow: /*GetCatalogEntryInventoryData*\n# Disallow: /*HelpContactUsView*\n# Disallow: /*NavigationView*\n# Disallow: /*OrderByItemsDisplayView*\n# Disallow: /*PrivacyView*\n# Disallow: /*ProductDisplay*\n# Disallow: /*ProductDisplayErrorView*\n# Disallow: /*ProductDisplayView*\n# Disallow: /*SharedWishListView*\n# Disallow: /*SiteMapView*\n# Disallow: /*StoreCatalogDisplay*\n# Disallow: /*StoreCatalogDisplayView*\n# Disallow: /*StoreView*\n# Disallow: /*SubCatListDisplayView*\n# Disallow: /*TopCategoriesDisplay*\n# Disallow: /*TopCategoriesDisplayView*\nDisallow: /*WarehouseLocatorBrowseView*\n# Disallow: /*WarehouseLocatorDetailsView*\n# Disallow: /*WarehouseLocatorDirectionsView*\n# Disallow: /*WarehouseLocatorJSView*\n# Disallow: /*WarehouseLocatorView*\n# Disallow: /*WarehouseTiresLocatorView*\n# Disallow: /*WelcomeView*\n# Disallow: /*WishListDetailView*\n# Disallow: /*WishListResultDisplayView*\n# Disallow: /*dynamicJs*\n# Disallow: /*dynamic_css*\n\n# Account Management\nDisallow: /*AddressBookDisplayView*\nDisallow: /*ChangePassword*\nDisallow: /*CommunicationPreferenceView*\nDisallow: /*NonAjaxAddressBook*\nDisallow: /*OrderStatusCmd*\nDisallow: /*PaymentMethodDisplayView*\nDisallow: /*UserAccountView*\nDisallow: /*UserRegistrationErrorView*\nDisallow: /*CashCardBalanceInquiry*\nDisallow: /*CashCardFormView*\n\n# Checkout Flow\nDisallow: /*BillingPaymentDisplayView*\nDisallow: /*CheckoutReviewDisplayView*\nDisallow: /*CostcoOrderReview*\nDisallow: /*MultipleShipmentOrderSummaryView*\nDisallow: /*OrderBillingView*\nDisallow: /*OrderConfirmationView*\n\n# Error Pages\nDisallow: /*AccessControlErrorView*\nDisallow: /*AuthenticationPolicyErrorView*\nDisallow: /*CrossSiteRequestForgeryErrorView*\nDisallow: /*GenericApplicationError*\nDisallow: /*GenericError*\nDisallow: /*GenericSystemError*\nDisallow: /*InvalidInputErrorView*\nDisallow: /*InvalidProductView*\nDisallow: /*PasswordReEnterErrorView*\nDisallow: /*PreviewExclusionView*\nDisallow: /*ProductNotFoundView*\nDisallow: /*ProhibitedCharacterErrorView*\n\n# Sort and Filtering Query Parameters\n#Disallow: /*?*refine=*\nDisallow: /*?*pageSize=*\nAllow: /*?currentPage=*pageSize=*\nDisallow: /*?*sortBy=*\n\n# Logon/Logoff Flow\n# Disallow: /*LogonForm*\nDisallow: /RegisterAccount*\nDisallow: /UserRegistrationForm*\nDisallow: /*ResetPassword*\nDisallow: /Logoff*\n\n# Order History\nDisallow: /*ListOrdersDisplayTableView*\nDisallow: /*ListOrdersDisplayView*\nDisallow: /*OrderStatusDetailsView*\nDisallow: /*OrderStatusSummaryFSAView*\nDisallow: /*OrderStatusSummaryView*\nDisallow: /*OrderStatusTableDetailsDisplay*\n\n# Legacy References\nDisallow: /Browse/\nDisallow: /Common/\nDisallow: /Warehouse/\nDisallow: /CatalogSearch*\n\n# Email Pages \n# Added for story stry0143138\n#Disallow: /EmailFriendView*\n\n# Mobile optimization\n# Added for story stry0143140\nDisallow: /*AjaxManageShoppingCartCmd*\nDisallow: /*CTOConfigureCmd*\nDisallow: /*WarehouseLocatorDirectionsView*\nDisallow: /Pharmacy/AccountRegister\nDisallow: /SiteMap$\nDisallow: /SiteMap?*\nDisallow: /*OrderByItemsDisplayView*\nDisallow: /*OrderDefinitionView*\nDisallow: /*SharedWishListView*\n\nSitemap: https://www.costco.com/sitemap_lw_index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.costco.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.18,
+  "words": 608,
+  "title": "Welcome to Costco Wholesale",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "BCO",
+   "C_LOC",
+   "client-zip-short",
+   "f_as",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.costco.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.17,
+  "words": 608,
+  "title": "Welcome to Costco Wholesale",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "BCO",
+   "C_LOC",
+   "client-zip-short",
+   "f_as",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 343,
+  "title": "Welcome to Costco Wholesale",
+  "final_url": "https://www.costco.com/",
+  "error": null,
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendors_edge": [
+   "Kasada"
+  ]
+ }
+}

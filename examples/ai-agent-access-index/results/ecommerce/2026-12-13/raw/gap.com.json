@@ -1,0 +1,249 @@
+{
+ "domain": "gap.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.gap.com/robots.txt",
+  "bytes": 871,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "CCBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "meta-externalagent": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Amazonbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.gap.com/native-sitemap.xml",
+   "https://www.gap.com/shop/native-custom-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Crafted for https://www.gap.com\n\nUser-agent: Googlebot\nUser-agent: Googlebot-image\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: PerplexityBot\nUser-agent: Amazonbot\nUser-agent: Meta-ExternalAgent\nUser-agent: ClaudeBot\nUser-agent: YouBot\nUser-agent: CCBot\nUser-agent: Bingbot\nUser-agent: *\nAllow: /\nDisallow: /*InternalServerError.do\nDisallow: /*GeneralNoResults.do\nDisallow: /*OutOfStockNoResults.do\nDisallow: /*InvalidIdNoResults.do\nDisallow: /*PageNotFound.do\nDisallow: /*BadRequest.do\nDisallow: /*SystemError.do\nDisallow: /*productData.do\nDisallow: /browse/search.do\nDisallow: /*cookieFailure.do\nDisallow: /buy/\nDisallow: /checkout/\nDisallow: /profile/\nDisallow: /shopping-bag\nDisallow: /my-account/\nDisallow: /resources/\n\nSitemap: https://www.gap.com/native-sitemap.xml\nSitemap: https://www.gap.com/shop/native-custom-sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.gap.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.65,
+  "words": 94,
+  "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing",
+  "jsonld_types": [
+   "ContactPoint",
+   "Corporation",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.ac51c317.1797198694.93884e0c"
+  },
+  "cookie_names": [
+   "ABSeg",
+   "CustomSeg",
+   "_abck",
+   "ak_bot_analytics",
+   "bm_s",
+   "bm_so",
+   "bm_sz",
+   "chartis-canary-ui",
+   "locale",
+   "unknownShopperId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.gap.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.37,
+  "words": 94,
+  "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing",
+  "jsonld_types": [
+   "ContactPoint",
+   "Corporation",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.9751c317.1797198696.2564adf3"
+  },
+  "cookie_names": [
+   "_abck",
+   "ak_bot_analytics",
+   "bm_s",
+   "bm_so",
+   "bm_sz",
+   "chartis-canary-ui",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 145,
+  "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing",
+  "final_url": "https://www.gap.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

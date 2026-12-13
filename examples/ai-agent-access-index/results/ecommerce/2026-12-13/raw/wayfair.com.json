@@ -1,0 +1,233 @@
+{
+ "domain": "wayfair.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.wayfair.com/robots.txt",
+  "bytes": 3224,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.wayfair.com/seo-category-index.xml",
+   "https://www.wayfair.com/seo-keyword-index.xml",
+   "https://www.wayfair.com/seo-sb0-index.xml",
+   "https://www.wayfair.com/seo-sb1-index.xml",
+   "https://www.wayfair.com/seo-sb2-index.xml",
+   "https://www.wayfair.com/seo-pdp-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /*/sb0/\r\nAllow: /*/sb1/\r\nAllow: /*/sb2/\r\nDisallow: /*/sb*/\r\nAllow: /v/business_account/trade_program/home\r\nDisallow: /ajax/\r\nDisallow: /filter/\r\nDisallow: /filters/\r\nDisallow: */filters/\r\nNoindex: /filters/\r\nNoindex: */filters/\r\nNoindex: /*quick_view\r\nDisallow: /hl_landing.php\r\nDisallow: /imgview/\r\nDisallow: /logodownload.php\r\nDisallow: /popups/\r\nDisallow: /shop/\r\nDisallow: /v/account/\r\nDisallow: /vmlt.php\r\nAllow: /shop-the-look/$\r\nAllow: /shop-the-look/slp/\r\nAllow: /shop-the-look/dsp/\r\nAllow: /shop-the-look/sl0\r\nAllow: /shop-the-look/sl1/\r\nAllow: /shop-the-look/sl2/\r\nDisallow: /shop-the-look/\r\nDisallow: /v/get_the_look/\r\nDisallow: /v/product_review_page/\r\nDisallow: /product_review_page/\r\nDisallow: /session/secure/\r\nDisallow: /asp/\r\nDisallow: /ib/\r\nDisallow: /param.xml\r\nDisallow: /return_sales_items.php\r\nDisallow: /session/public/board\r\nDisallow: /Staples/\r\nDisallow: /v/category/show\r\nDisallow: /a/favorites/list/is_favorited\r\nDisallow: /a/performance_timing/log\r\nDisallow: /b/batch\r\nDisallow: /gateway.php\r\nDisallow: /pixel/!crd_prm!.gif\r\nDisallow: /set_location.php\r\nDisallow: /v/category/get_top_level_categories\r\nDisallow: /v/inventory/load\r\nDisallow: /v/product_image_group/get_images\r\nDisallow: /session/public/submit_review.php\r\nDisallow: /session/public/basket.php\r\nDisallow: /v/checkout/\r\nDisallow: /registry/browse/\r\nDisallow: /registry/checklist/\r\nDisallow: /v/ideaboards/\r\nDisallow: /v/favorites/\r\nDisallow: /compare.php\r\nDisallow: /visual_search/\r\nDisallow: /finds\r\nDisallow: /flashdeals\r\nNoindex : /roomplanner/*\r\nDisallow: /roomplanner/\r\nNoindex : /decorator/*\r\nDisallow: /decorator/\r\nDisallow: /service_worker.js\r\nDisallow: /registry/*/pdp/\r\nAllow: /roomplanner3d/$\r\nNoindex: /roomplanner3d/*\r\nDisallow: /roomplanner3d/\r\nDisallow: /a/category/category_page/lazy_load_category_tree\r\nDisallow: /*?*curpage=*\r\nAllow: /shop/o/\r\n\r\nSitemap: https://www.wayfair.com/seo-category-index.xml\r\nSitemap: https://www.wayfair.com/seo-keyword-index.xml\r\nSitemap: https://www.wayfair.com/seo-sb0-index.xml\r\nSitemap: https://www.wayfair.com/seo-sb1-index.xml\r\nSitemap: https://www.wayfair.com/seo-sb2-index.xml\r\nSitemap: https://www.wayfair.com/seo-pdp-index.xml\r\n#\r\n#   ______     __                 __           ____\r\n#  / ____/__  / /_   ____  __  __/ /_   ____  / __/\r\n# / / __/ _ / __/  / __ / / / / __/  / __ / /_\r\n#/ /_/ /  __/ /_   / /_/ / /_/ / /_   / /_/ / __/\r\n#\\_____\\___/\\__/   \\____/\\__,_/\\__/   \\____/_/\r\n#   / /_  ___  ________     __  ______  __  __\r\n#  / __ / _ / ___/ _ \\   / / / / __ / / / /\r\n# / / / /  __/ /  /  __/  / /_/ / /_/ / /_/ /\r\n#/_/ /_/\\___/_/   \\___/   \\__, /\\____/\\__,_/\r\n#                       _/____/____                __   _     __\r\n#   ____ ___  ___  ____/ /___/ / (_)___  ____ _   / /__(_)___/ /____\r\n#  / __ `__ / _ / __  / __  / / / __ / __ `/  / //_/ / __  / ___/\r\n# / / / / / /  __/ /_/ / /_/ / / / / / / /_/ /  / , / / /_/ (__  ) _ _\r\n#/_/ /_/ /_/\\___/\\__,_/\\__,_/_/_/_/ /_/\\__, /  /_/|_/_/\\__,_/____(_|_|_)\r\n#                                     /____/\r\n# If you're here because you're a curious programmer, engineer, or SEO,\r\n# make sure to check out our job board for open positions on our team!\r\n# https://www.aboutwayfair.com/careers\r\n#\r\n#",
+ "home_chrome": {
+  "status": 429,
+  "final_url": "https://www.wayfair.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.26,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "HUMAN (PerimeterX)"
+  ],
+  "vendors_bot": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ],
+   "HUMAN (PerimeterX)": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "cloudflare",
+   "cf-ray": "a6983000bab91e27-MSP"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 429,
+  "final_url": "https://www.wayfair.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.29,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "HUMAN (PerimeterX)"
+  ],
+  "vendors_bot": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ],
+   "HUMAN (PerimeterX)": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "cloudflare",
+   "cf-ray": "a6983008acbc502f-MSP"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 6
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.wayfair.io/posts/introduction",
+   "title": "Documentation | Wayfair Developer Portal"
+  }
+ ],
+ "home_browser": {
+  "status": 429,
+  "outcome": "challenge",
+  "words": 20,
+  "title": "Access to this page has been denied",
+  "final_url": "https://www.wayfair.com/",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "HUMAN (PerimeterX)"
+  ]
+ }
+}

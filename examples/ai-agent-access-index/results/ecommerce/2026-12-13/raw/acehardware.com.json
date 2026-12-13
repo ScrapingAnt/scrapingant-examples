@@ -1,0 +1,222 @@
+{
+ "domain": "acehardware.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.acehardware.com/robots.txt",
+  "bytes": 444,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.acehardware.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Googlebot\nDisallow:\n\nUser-agent: Googlebot-image\nDisallow:\n\nUser-agent: Storebot-Google\nDisallow:\n\nUser-agent: Google-Extended\nDisallow:\n\nUser-agent: *\nDisallow: /cart$\nDisallow: /user\nDisallow: /*sortBy=\nDisallow: /search\nNoindex: /search\nDisallow: /*facetValueFilter\nNoindex: /*facetValueFilter\nDisallow: /*undefined$\nNoindex: /*undefined$\nDisallow: /write-a-review\n\nSitemap: https://www.acehardware.com/sitemap.xml\nCrawl-delay: 5",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.acehardware.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.19,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698323f69f707d1-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.acehardware.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.23,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69832471c0eacff-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 7286
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 37,
+  "title": "Just a moment...",
+  "final_url": "https://www.acehardware.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

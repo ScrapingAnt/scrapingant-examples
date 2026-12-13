@@ -1,0 +1,222 @@
+{
+ "domain": "manomano.fr",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.manomano.fr:443/robots.txt",
+  "bytes": 1708,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 34
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.manomano.fr/sitemap.xml.gz"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: baiduspider\nUser-agent: buenibot\nUser-agent: etaospider\nUser-agent: yandex\nDisallow: /\n\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nAllow: /co/\nDisallow: *ls_filter=false\nDisallow: *page=*\nDisallow: /*.htm\nDisallow: /api/v1/regenerate-kc-tokens\nDisallow: /cart/\nDisallow: /cdn-cgi/\nDisallow: /checkout/\nDisallow: /commerciante/\nDisallow: /files/invoices/\nDisallow: /filter/\nDisallow: /haendler/\nDisallow: /index.php/\nDisallow: /marchand/\nDisallow: /noindex/\nDisallow: /oauth/token\nDisallow: /order/\nDisallow: /polyfill.io/\nDisallow: /product/allproviders/\nDisallow: /sdk.privacy-center.org/\nDisallow: /seller/\nDisallow: /users/\nDisallow: /vendedor/\n\nUser-agent: *\nDisallow: */commande-client/\nDisallow: *?*&attributes*\nDisallow: *?*&sort=*\nDisallow: *?attributes*\nDisallow: *?sort=*\nDisallow: *ls_filter=false\nDisallow: *model_id=*&page=*\nDisallow: /*.htm\nDisallow: /api/auth/session\nDisallow: /api/v1/regenerate-kc-tokens\nDisallow: /assistance-en-ligne/\nDisallow: /assistant\nDisallow: /cart/\nDisallow: /cdn-cgi/\nDisallow: /checkout/\nDisallow: /commande/\nDisallow: /data/utep_ad.js\nDisallow: /data/yzfdmoan.js\nDisallow: /demande-de-retour/\nDisallow: /files/invoices/\nDisallow: /filter/\nDisallow: /index.php/\nDisallow: /marchand/\nDisallow: /noindex/\nDisallow: /oauth/token\nDisallow: /order/\nDisallow: /polyfill.io/\nDisallow: /pro/nos-engagements\nDisallow: /product/allproviders/\nDisallow: /recherche/\nDisallow: /sdk.privacy-center.org/\nDisallow: /se-connecter?callbackUrl*\nDisallow: /users/\nDisallow: /web/api/v1/product-page/product-cards*\n\nSitemap: https://www.manomano.fr/sitemap.xml.gz\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.manomano.fr:443/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.42,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69832502aacffae-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.manomano.fr:443/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69832598f673cdb-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 9585
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 37,
+  "title": "Just a moment...",
+  "final_url": "https://www.manomano.fr/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

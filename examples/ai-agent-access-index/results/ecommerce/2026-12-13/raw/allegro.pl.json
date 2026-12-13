@@ -1,0 +1,196 @@
+{
+ "domain": "allegro.pl",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://allegro.pl/robots.txt",
+  "bytes": 1440,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "CCBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://allegro.pl/sitemap-canary.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Sitemaps\nSitemap: https://allegro.pl/sitemap-canary.xml\n\nuser-agent: *\ndisallow: /showcase.php/\ndisallow: /SendMailToUser.php*\ndisallow: /report_item.php*\ndisallow: /events/clicks\ndisallow: /offer/\ndisallow: /ape\ndisallow: /payments\ndisallow: /recommendations/\ndisallow: /cart-aggregator/\ndisallow: /favourites/\ndisallow: /usertraits/\ndisallow: /mediation/\ndisallow: *snapshot=*\ndisallow: /language-dispatcher\ndisallow: *&source=allegro.com&welcome=1&shippingCountry=US*\ndisallow: /login/auth\ndisallow: /auth/oauth/authorize\ndisallow: /produkt/warianty/\ndisallow: /uzytkownik*&*\ndisallow: /opinie-produktowe/\ndisallow: /zglos-naruszenie/\ndisallow: /uzytkownik/*SHOP-TAG*\ndisallow: /magazyn-allegro/\ndisallow: /szukaj/multi?phrases*\ndisallow: /promowane/\ndisallow: /kampanie/*&*\ndisallow: *reco_id=*\ndisallow: *preco_id=*\ndisallow: /*?*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*\ndisallow: /kategoria/*?*=*&*=*&*=*&*=*&*=*&*=*&*\ndisallow: /moje-allegro/\ndisallow: /transakcja/\ndisallow: /z-drugiej-reki\nallow: /uzytkownik/notfound?string*\nallow: /uzytkownik/*bi_s=archiwum_allegro*\nallow: /kategoria/*bi_s=archiwum_allegro*\n\nuser-agent: Mediapartners-Google\ndisallow: *origin_url=*\ndisallow: /transakcja/\n\nUser-agent: CCBot\nAllow: /robots.txt$\nDisallow: /*robots.txt\nDisallow: /*bmatch=*\nDisallow: /*gclid=*\nDisallow: /*utm_campaign=*\nDisallow: /*bi_s=*\nDisallow: /logowanie*\nDisallow: /auth/\nDisallow: /uzytkownik/notfound*\nDisallow: /*.php*",
+ "home_chrome": {
+  "status": null,
+  "final_url": "https://allegro.pl/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.51,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://allegro.pl/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.56,
+  "words": 8,
+  "title": "allegro.pl",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "cookie_names": [
+   "_cmuid",
+   "datadome",
+   "wdctx",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 13629
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.allegro.pl/",
+   "title": "Allegro Developer Portal - baza wiedzy o Allegro REST API"
+  }
+ ],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

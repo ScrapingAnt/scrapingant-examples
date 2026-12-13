@@ -1,0 +1,243 @@
+{
+ "domain": "walmart.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.walmart.com/robots.txt",
+  "bytes": 3479,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 60
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.walmart.com/sitemap_category.xml",
+   "https://www.walmart.com/sitemap_store_main.xml",
+   "https://www.walmart.com/help/sitemap_gm.xml",
+   "https://www.walmart.com/sitemap_browse_fst.xml",
+   "https://www.walmart.com/sitemap_store_dept.xml",
+   "https://www.walmart.com/sitemap_tp_legacy.xml",
+   "https://www.walmart.com/sitemap_tp_at.xml",
+   "https://www.walmart.com/sitemap_tp_br.xml",
+   "https://www.walmart.com/sitemap_tp_kp.xml",
+   "https://www.walmart.com/sitemap_brp_02.xml",
+   "https://www.walmart.com/sitemap_brp_03.xml",
+   "https://www.walmart.com/sitemap_brp_04.xml",
+   "https://www.walmart.com/sitemap_brp_05.xml",
+   "https://www.walmart.com/sitemap_brp_06.xml",
+   "https://www.walmart.com/sitemap_brp_07.xml",
+   "https://www.walmart.com/sitemap_brp_08.xml",
+   "https://www.walmart.com/sitemap_brp_09.xml",
+   "https://www.walmart.com/sitemap_itp_01.xml",
+   "https://www.walmart.com/sitemap_itp_02.xml",
+   "https://www.walmart.com/sitemap_product_03.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#Sitemaps-https\n\nSitemap: https://www.walmart.com/sitemap_category.xml\nSitemap: https://www.walmart.com/sitemap_store_main.xml\n\nSitemap: https://www.walmart.com/help/sitemap_gm.xml\nSitemap: https://www.walmart.com/sitemap_browse_fst.xml\nSitemap: https://www.walmart.com/sitemap_store_dept.xml\n\nSitemap: https://www.walmart.com/sitemap_tp_legacy.xml\nSitemap: https://www.walmart.com/sitemap_tp_at.xml\nSitemap: https://www.walmart.com/sitemap_tp_br.xml\nSitemap: https://www.walmart.com/sitemap_tp_kp.xml\n\nSitemap: https://www.walmart.com/sitemap_brp_02.xml\nSitemap: https://www.walmart.com/sitemap_brp_03.xml\nSitemap: https://www.walmart.com/sitemap_brp_04.xml\nSitemap: https://www.walmart.com/sitemap_brp_05.xml\nSitemap: https://www.walmart.com/sitemap_brp_06.xml\nSitemap: https://www.walmart.com/sitemap_brp_07.xml\nSitemap: https://www.walmart.com/sitemap_brp_08.xml\nSitemap: https://www.walmart.com/sitemap_brp_09.xml\n\nSitemap: https://www.walmart.com/sitemap_itp_01.xml\nSitemap: https://www.walmart.com/sitemap_itp_02.xml\nSitemap: https://www.walmart.com/sitemap_product_03.xml\n\nSitemap: https://www.walmart.com/sitemap_rp_01.xml\nSitemap: https://www.walmart.com/sitemap_rp_02.xml\nSitemap: https://www.walmart.com/sitemap_rp_03.xml\nSitemap: https://www.walmart.com/sitemap_rp_04.xml\nSitemap: https://www.walmart.com/sitemap_rp_05.xml\n\nSitemap: https://www.walmart.com/sitemap_auto_dir.xml\n\nSitemap: https://www.walmart.com/sitemap_brndshp_brand.xml\n\nSitemap: https://www.walmart.com/sitemap_sp.xml\n\nSitemap: https://www.walmart.com/sitemap_hi_ip.xml\nSitemap: https://www.walmart.com/sitemap_hi_tp.xml\nSitemap: https://www.walmart.com/sitemap_hi_bp.xml\nSitemap: https://www.walmart.com/sitemap_hi_mp.xml\n\n\n#Disallow select URLs\nUser-agent: *\nDisallow: /0/\nDisallow: /55875582/walmart-us/catalog/\nDisallow: /account/\nDisallow: /api/\nDisallow: /collection/api/logger\nDisallow: /cp/-201\nDisallow: /cp/-302\nDisallow: /cp/-306\nDisallow: /cp/-309\nDisallow: /cp/-506\nDisallow: /cp/-509\nDisallow: /cp/api/logger\nDisallow: /cp/api/wpa\nDisallow: /cservice/\nDisallow: /cservice/ya_index.gsp\nDisallow: /electrode/api/logger\nDisallow: /email_collect/\nDisallow: /giftregistry/\nDisallow: /msp\nDisallow: /nonConfig/api/wpa\nDisallow: /popup_security.jsp\nDisallow: /product/electrode/api/logger\nDisallow: /product/electrode/api/wpa\nAllow: /reviews/product/\nAllow: /reviews/seller/\nDisallow: /search\nDisallow: /search/api/wpa\nDisallow: */api/wpa\nDisallow: */midas/*\nDisallow: /search/search-ng.do\nDisallow: /solutions/\nDisallow: /store/ajax/detail-navigation\nDisallow: /store/ajax/local-store\nDisallow: /store/ajax/preferred\nDisallow: /store/ajax/search\nDisallow: /store/ajax/visited-store\nDisallow: /store/category/\nDisallow: /store/electrode/api/fetch-coupons\nDisallow: /store/electrode/api/logger\nDisallow: /store/electrode/api/p13n\nDisallow: /store/electrode/api/search\nDisallow: /store/electrode/api/stores\nAllow: /store/finder\nDisallow: /store/popular_in_grade/\nDisallow: /storeLocator/\nDisallow: /storeLocator/ca_storefinder_results.do\nDisallow: /tealeaf\nDisallow: /topic/electrode/api/logger\nDisallow: /topic/electrode/api/wpa\nDisallow: /typeahead/\nDisallow: /wmflows/\nDisallow: */undefined/*\nDisallow: /store/*/search\nDisallow: /c/kp/*/page/*\nDisallow: /feeds/*\nDisallow: /orders\nDisallow: /es/\nDisallow: /swag/*\nDisallow: /dad/trk\nDisallow: /sp/*\n\n#Crawler specific settings\nUser-agent: Adsbot-Google\n\nUser-agent: Mediapartners-Google\n\n# slow down Yahoo\nUser-agent: Slurp\nCrawl-delay: 5\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.walmart.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 470,
+  "title": "Walmart | Save Money. Live better.",
+  "jsonld_types": [
+   "EntryPoint",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendors_bot": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendor_evidence": {
+   "HUMAN (PerimeterX)": [
+    "body:window\\._pxAppId"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "akavpau_p2",
+   "isoLoc",
+   "Path",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.walmart.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 470,
+  "title": "Walmart | Save Money. Live better.",
+  "jsonld_types": [
+   "EntryPoint",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendors_bot": [
+   "HUMAN (PerimeterX)"
+  ],
+  "vendor_evidence": {
+   "HUMAN (PerimeterX)": [
+    "body:window\\._pxAppId"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "akavpau_p2",
+   "isoLoc",
+   "Path",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 32
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 700,
+  "title": "Walmart | Save Money. Live better.",
+  "final_url": "https://www.walmart.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai",
+   "HUMAN (PerimeterX)",
+   "F5"
+  ],
+  "vendors_edge": [
+   "Akamai",
+   "HUMAN (PerimeterX)",
+   "F5"
+  ]
+ }
+}

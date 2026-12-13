@@ -1,0 +1,190 @@
+{
+ "domain": "dns-shop.ru",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.dns-shop.ru/robots.txt",
+  "bytes": 2212,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 41
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 44
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.dns-shop.ru/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nClean-param: finalize&unused&code&city\nAllow: /\nAllow: /*?city\nAllow: /*?page=\nAllow: /*utm_source=google\nAllow: /assets/*.css\nAllow: /assets/*.js\nAllow: /catalog/markdown/$\nAllow: /configurator/$\nAllow: /custompc/$\nAllow: /custompc/user-pc/$\nAllow: /product/accessories/*\nAllow: /product/analog/*\nAllow: /product/characteristics/*\nAllow: /product/opinion/*\nAllow: /product/service-rating/*\nAllow: /product/similar-design/*\nAllow: /short/\nDisallow: /*.woff2\nDisallow: /*?\nDisallow: /actionMarketing/\nDisallow: /actionsOnTV/\nDisallow: /cart/\nDisallow: /catalog/actions/\nDisallow: /catalog/collection/*\nDisallow: /catalog/markdown/*\nDisallow: /check-invoice/\nDisallow: /checkout/\nDisallow: /configurator/*\nDisallow: /custompc/\nDisallow: /custompc/user-pc/configuration/*\nDisallow: /mobile-app/\nDisallow: /opinion-page/\nDisallow: /order/\nDisallow: /preorder/\nDisallow: /product/*/*/description\nDisallow: /profile/feedback/\nDisallow: /profile/mail-change/\nDisallow: /search/\nDisallow: /similar-design/\nDisallow: /survey/checkout-order/*\nDisallow: /survey/delivery/*\nDisallow: /survey/pickup-store/*\nDisallow: /survey/smart-consultant/\nDisallow: /wishlist/*\n\nUser-agent: Googlebot\nAllow: /\nAllow: /*?page=\nAllow: /*?from=gmc\nAllow: /assets/*.css\nAllow: /assets/*.js\nAllow: /catalog/markdown/$\nAllow: /configurator/$\nAllow: /custompc/$\nAllow: /custompc/user-pc/$\nAllow: /*utm_source=google\nAllow: /*?city\nAllow: /search/\nAllow: /order/\nAllow: /custompc/\nAllow: /catalog/actions/\nAllow: /opinion-page/\nAllow: /actionMarketing/\nAllow: /similar-design/\nAllow: /gift-card/\nAllow: /short/\nDisallow: /*.woff2\nDisallow: /*?\nDisallow: /actionsOnTV/\nDisallow: /cart/\nDisallow: /catalog/collection/*\nDisallow: /catalog/markdown/*\nDisallow: /check-invoice/\nDisallow: /checkout/\nDisallow: /configurator/*\nDisallow: /custompc/user-pc/configuration/*\nDisallow: /mobile-app/\nDisallow: /preorder/\nDisallow: /product/*/*/description\nDisallow: /profile/feedback/\nDisallow: /profile/mail-change/\nDisallow: /similar-design/\nDisallow: /survey/checkout-order/*\nDisallow: /survey/delivery/*\nDisallow: /survey/pickup-store/*\nDisallow: /survey/smart-consultant/\nDisallow: /wishlist/*\n\nSitemap: https://www.dns-shop.ru/sitemap.xml",
+ "home_chrome": {
+  "status": 401,
+  "final_url": "https://dns-shop.ru/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.53,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "QRATOR",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "qrator_jsr",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 401,
+  "final_url": "https://dns-shop.ru/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 2.57,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "QRATOR",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "qrator_jsr",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 6125
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 401,
+  "outcome": "blocked",
+  "words": 38,
+  "title": "HTTP 403",
+  "final_url": "https://dns-shop.ru/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

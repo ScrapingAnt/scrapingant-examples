@@ -1,0 +1,270 @@
+{
+ "domain": "nike.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.nike.com/robots.txt",
+  "bytes": 3503,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.nike.com/sitemap-us-help.xml",
+   "https://www.nike.com/sitemap-v2-landingpage-index.xml",
+   "https://www.nike.com/sitemap-v2-pdp-index.xml",
+   "https://www.nike.com/sitemap-v2-snkrsweb-index.xml",
+   "https://www.nike.com/sitemap-v2-gridwall-index.xml",
+   "https://www.nike.com/sitemap-v2-article-index.xml",
+   "https://www.nike.com/sitemap-locator-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# www.nike.com robots.txt -- just crawl it.\n\nUser-agent: *\n\nDisallow: */member/inbox\nDisallow: */member/settings\nDisallow: */p/\nDisallow: */checkout/\nDisallow: /*.swf$\nDisallow: /*.pdf$\nDisallow: /pdf/\nDisallow: /ar/help/\nDisallow: /br/help/\nDisallow: /hk/help/\nDisallow: /uy/help/\nDisallow: /xf/help/\nDisallow: /xl/help/\nDisallow: /xm/help/\nDisallow: /fragments/recommendations-carousel\nDisallow: /kr/en$\nDisallow: /kr/en/\nDisallow: */w/*-*z*z*z*z*z\n\nUser-agent: Baiduspider\nAllow: /cn$\nAllow: /cn/\nAllow: /CN$\nAllow: /CN/\nAllow: /assets/\nAllow: /static/\nAllow: /styleguide/\nDisallow: */w?q=\nDisallow: */w/?q=\nDisallow: /\n \nUser-agent: HaoSouSpider\nAllow: /cn$\nAllow: /cn/\nAllow: /CN$\nAllow: /CN/\nAllow: /assets/\nAllow: /static/\nAllow: /styleguide/\nDisallow: */w?q=\nDisallow: */w/?q=\nDisallow: /\n\nUser-agent: Sogou web spider\nAllow: /cn$\nAllow: /cn/\nAllow: /CN$\nAllow: /CN/\nAllow: /assets/\nAllow: /static/\nAllow: /styleguide/\nDisallow: */w?q=\nDisallow: */w/?q=\nDisallow: /\n\nUser-agent: Sogou inst spider\nAllow: /cn$\nAllow: /cn/\nAllow: /CN$\nAllow: /CN/\nAllow: /assets/\nAllow: /static/\nAllow: /styleguide/\nDisallow: */w?q=\nDisallow: */w/?q=\nDisallow: /\n\nUser-agent: Sogou spider2\nAllow: /cn$\nAllow: /cn/\nAllow: /CN$\nAllow: /CN/\nAllow: /assets/\nAllow: /static/\nAllow: /styleguide/\nDisallow: */w?q=\nDisallow: */w/?q=\nDisallow: /\n\nSitemap: https://www.nike.com/sitemap-us-help.xml\nSitemap: https://www.nike.com/sitemap-v2-landingpage-index.xml\nSitemap: https://www.nike.com/sitemap-v2-pdp-index.xml\nSitemap: https://www.nike.com/sitemap-v2-snkrsweb-index.xml\nSitemap: https://www.nike.com/sitemap-v2-gridwall-index.xml\nSitemap: https://www.nike.com/sitemap-v2-article-index.xml\nSitemap: https://www.nike.com/sitemap-locator-index.xml\n\n#                                                                                                    \n#                 ``                                                                        ```.`    \n#               `+/                                                                 ``.-/+o+:-.      \n#             `/mo                                                          ``.-:+syhdhs/-`          \n#            -hMd                                                    `..:+oyhmNNmds/-`               \n#          `oNMM/                                            ``.-/oyhdmMMMMNdy+:.                    \n#         .hMMMM-                                     `.-/+shdmNMMMMMMNdy+:.                         \n#        :mMMMMM+                             `.-:+sydmNMMMMMMMMMNmho:.`                             \n#       :NMMMMMMN:                    `.-:/oyhmmNMMMMMMMMMMMNmho:.`                                  \n#      .NMMMMMMMMNy:`          `.-/oshdmNMMMMMMMMMMMMMMMmhs/-`                                       \n#      hMMMMMMMMMMMMmhysooosyhdmNMMMMMMMMMMMMMMMMMMmds/-`                                            \n#     .MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNdy+-.`                                                \n#     -MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNdy+-.`                                                     \n#     `NMMMMMMMMMMMMMMMMMMMMMMMMMMMMMmyo:.`                                                          \n#      /NMMMMMMMMMMMMMMMMMMMMMMMmho:.`                                                               \n#       .yNMMMMMMMMMMMMMMMMmhs/.`                                                                    \n#         ./shdmNNmmdhyo/-``                                                                         \n#              `````                 \n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.nike.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.04,
+  "words": 1218,
+  "title": "Nike. Just Do It. Nike.com",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "Kasada"
+  ],
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ],
+   "Kasada": [
+    "body:kpsdk"
+   ]
+  },
+  "headers": {
+   "server": "unified-edge-router",
+   "content-type": "text/html; charset=UTF-8",
+   "akamai-grn": "0.8e51c317.1797198625.d5672d78"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "at_lp_exp",
+   "geoloc",
+   "kndctr_F0935E09512D2C270A490D4D_AdobeOrg_cluster",
+   "kndctr_F0935E09512D2C270A490D4D_AdobeOrg_identity",
+   "ni_d",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "la",
+   "lo",
+   "path",
+   "rc",
+   "tp",
+   "tz"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.nike.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.73,
+  "words": 1218,
+  "title": "Nike. Just Do It. Nike.com",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "Kasada"
+  ],
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ],
+   "Kasada": [
+    "body:kpsdk"
+   ]
+  },
+  "headers": {
+   "server": "unified-edge-router",
+   "content-type": "text/html; charset=UTF-8",
+   "akamai-grn": "0.a651c317.1797198627.5f3ce987"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "at_lp_exp",
+   "geoloc",
+   "kndctr_F0935E09512D2C270A490D4D_AdobeOrg_cluster",
+   "kndctr_F0935E09512D2C270A490D4D_AdobeOrg_identity",
+   "ni_d",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "la",
+   "lo",
+   "path",
+   "rc",
+   "tp",
+   "tz"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 536,
+  "title": "Nike. Just Do It. Nike.com",
+  "final_url": "https://www.nike.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "Akamai",
+   "Kasada"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai",
+   "Kasada"
+  ]
+ }
+}

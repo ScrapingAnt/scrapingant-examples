@@ -1,0 +1,230 @@
+{
+ "domain": "menards.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.menards.com/robots.txt",
+  "bytes": 1287,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.menards.com/sitemap/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /scrip.html\nDisallow: /500errorPage.html\nDisallow: /main/error404.html\nDisallow: /main/error500.html\nDisallow: /main/shoppinglist.html\nDisallow: /main/flyerselectstore.html\nDisallow: /main/removeStore.html\nDisallow: /main/login.html\nDisallow: /main/logout.html\nDisallow: /main/accountoverview.html\nDisallow: /main/vieworder.html\nDisallow: /main/receiptInquiry.html\nDisallow: /main/accountinfo.html\nDisallow: /main/addressbook.html\nDisallow: /main/paymentoptions.html\nDisallow: /main/savedDesign.html\nDisallow: /main/retrievedesign.html\nDisallow: /main/cart.html\nDisallow: /main/orderDetails.html\nDisallow: /main/orderList.html\nDisallow: /main/compare.html\nDisallow: /main/register.html\nDisallow: /main/shipping.html\nDisallow: /main/payment.html\nDisallow: /main/reviewOrder.html\nDisallow: /main/search.html\nDisallow: /main/find.html?*\nDisallow: /main/registryprint.html?*\nDisallow: /main/login.html?*\nDisallow: /main/createMyList.html?*\nDisallow: /main/applicationLogin.html?*\nDisallow: /main/giftCardBalance.html\nDisallow: /main/rebate-form.html\nDisallow: /main/searchsds.html\nDisallow: /main/storeAvailability.html\nDisallow: /main/rayslist.html?*search*\nDisallow: /form/*\nDisallow: *.pdf\nDisallow: *?tptm=pf\n\nSitemap: https://www.menards.com/sitemap/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.menards.com/main/home.html",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.41,
+  "words": 22,
+  "title": "Home at Menards\u00ae",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Imperva"
+  ],
+  "vendors_bot": [
+   "Imperva"
+  ],
+  "vendor_evidence": {
+   "Imperva": [
+    "header:x-cdn",
+    "header:x-iinfo",
+    "cookie:incap_ses_",
+    "cookie:visid_incap_",
+    "cookie:nlbi_"
+   ]
+  },
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html;charset=UTF-8",
+   "x-cdn": "Imperva",
+   "x-iinfo": "18-17145209-17145053 PNNN RT(1797198736615 27) q(0 0 0 0) r(0 0) U12"
+  },
+  "cookie_names": [
+   "dtCookie",
+   "incap_ses_1007_145735",
+   "incap_ses_408_145735",
+   "nlbi_145735",
+   "visid_incap_145735",
+   "Domain",
+   "Path",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.menards.com/main/home.html",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.5,
+  "words": 22,
+  "title": "Home at Menards\u00ae",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Imperva"
+  ],
+  "vendors_bot": [
+   "Imperva"
+  ],
+  "vendor_evidence": {
+   "Imperva": [
+    "header:x-cdn",
+    "header:x-iinfo",
+    "cookie:incap_ses_",
+    "cookie:visid_incap_",
+    "cookie:nlbi_"
+   ]
+  },
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html;charset=UTF-8",
+   "x-cdn": "Imperva",
+   "x-iinfo": "26-35343062-35343065 NNNY CT(31 66 0) RT(1797198738239 27) q(0 0 0 0) r(1 1) U12"
+  },
+  "cookie_names": [
+   "dtCookie",
+   "incap_ses_1007_145735",
+   "incap_ses_1014_145735",
+   "nlbi_145735",
+   "visid_incap_145735",
+   "Domain",
+   "Path",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1335,
+  "title": "Home at Menards\u00ae",
+  "final_url": "https://www.menards.com/main/home.html",
+  "error": null,
+  "vendors_bot": [
+   "Imperva"
+  ],
+  "vendors_edge": [
+   "Imperva"
+  ]
+ }
+}

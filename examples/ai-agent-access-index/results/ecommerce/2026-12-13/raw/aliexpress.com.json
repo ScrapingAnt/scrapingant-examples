@@ -1,0 +1,207 @@
+{
+ "domain": "aliexpress.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.aliexpress.com/robots.txt",
+  "bytes": 3025,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P1-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-commercial-local-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-informational-localsitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-brand-local-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-p-transactional-local-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-mlh-2026-sitemap-index.xml",
+   "https://www.aliexpress.com/sitemap/en-https-spot-2026-sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nDisallow: /items/*\r\nDisallow: /bin/*\r\nDisallow: /search/*\r\nAllow: /wholesale.html$\r\nAllow: /wholesale-page-*.html\r\nDisallow: /productdetail/*\r\nAllow: /api/data_homepage.do\r\nDisallow: /api/*\r\nDisallow: /api*.do\r\nDisallow: /apps/*\r\nDisallow: /downloads/*\r\nDisallow: /wishlist/*\r\nDisallow: /shopcart/*\r\nDisallow: /brands/*\r\nDisallow: /cp/*\r\nDisallow: /item-img/*\r\nDisallow: /product/*\r\nDisallow: /p4p*list.html\r\nDisallow: /orderList.html\r\nDisallow: /ws*api-server.html$\r\nDisallow: /*mmend.htm$\r\nDisallow: /*Ajax.htm$\r\nDisallow: /*ajax.htm$\r\nDisallow: /store/*ajax.htm$\r\nDisallow: /detail/*Ajax.do$\r\nDisallow: /ajax*.do$\r\nDisallow: /__pc/*\r\nDisallow: /__mobile/*\r\nDisallow: /seo/*\r\nDisallow: /cross-domain/*\r\nDisallow: /*store/group/*\r\nDisallow: /*store/sale-items/*\r\nDisallow: /store/all-wholesale-products/* \r\nDisallow: /*store/top-rated-products/*\r\nAllow: /i/api/reviews\r\nDisallow: /i/api/*\r\nDisallow: /gcp/300000414/regulatedinformation\r\nDisallow: /img/wsproduct/sku/*\r\nDisallow: */aeglodetailweb/api/msite/item?productId*\r\n\r\nUser-agent: YandexBot\r\nCrawl-delay: 0.5\r\nDisallow: /bin/*\r\nDisallow: /search/*\r\nDisallow: /wholesale*\r\nDisallow: /productdetail/*\r\nDisallow: /api/*\r\nDisallow: /api*.do\r\nDisallow: /apps/*\r\nDisallow: /downloads/*\r\nDisallow: /wishlist/*\r\nDisallow: /shopcart/*\r\nDisallow: /brands/*\r\nDisallow: /cp/*\r\nDisallow: /item-img/*\r\nDisallow: /product/*\r\nDisallow: /p4p*list.html\r\nDisallow: /orderList.html\r\nDisallow: /ws*api-server.html$\r\nDisallow: /*mmend.htm$\r\nDisallow: /*Ajax.htm$\r\nDisallow: /*ajax.htm$\r\nDisallow: /store/*ajax.htm$\r\nDisallow: /detail/*Ajax.do$\r\nDisallow: /ajax*.do$\r\nDisallow: /__pc/*\r\nDisallow: /__mobile/*\r\nDisallow: /seo/*\r\nDisallow: /cross-domain/*\r\nDisallow: /*store/group/*\r\nDisallow: /*store/sale-items/*\r\nDisallow: /store/all-wholesale-products/* \r\nDisallow: /*store/top-rated-products/*\r\nDisallow: /i/api/*\r\nDisallow: /gcp/300000414/regulatedinformation\r\nDisallow: /img/wsproduct/sku/*\r\nDisallow: */aeglodetailweb/api/msite/item?productId*\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: Amazonbot\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\n\nSitemap: https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-item-item-2026-P1-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-commercial-local-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-informational-localsitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-brand-local-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-wholesale-2025-p-transactional-local-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-mlh-2026-sitemap-index.xml\nSitemap: https://www.aliexpress.com/sitemap/en-https-spot-2026-sitemap-index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.aliexpress.us/?gatewayAdapt=glo2usa&_randl_shipto=US",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.62,
+  "words": 751,
+  "title": "AliExpress - Affordable Chinese Stores & Free Shipping - Online Shopping",
+  "jsonld_types": [
+   "EntryPoint",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "server": "Tengine"
+  },
+  "cookie_names": [
+   "_ga",
+   "acs_usuc_t",
+   "aep_usuc_f",
+   "xman_f",
+   "xman_t",
+   "xman_us_f",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite",
+   "intl_common_forever",
+   "intl_locale"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://aliexpress.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.82,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Tengine/AServer-Ingress",
+   "content-type": "text/html;charset=UTF-8"
+  },
+  "cookie_names": [
+   "x5secdata",
+   "Domain",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 4882,
+  "title": "AliExpress - Affordable Chinese Stores & Free Shipping - Online Shopping",
+  "final_url": "https://www.aliexpress.us/?gatewayAdapt=glo2usa",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "domain": "shein.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.shein.com/robots.txt",
+  "bytes": 279,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.shein.com/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\n\nDisallow: /user/\nAllow: /user/auth/login\nAllow: /user/auth/login/\nDisallow: /cart/\nDisallow: /geetest/\nDisallow: /atomic/\nDisallow: /abt/userinfo\nDisallow: /aimtell-worker.js\nDisallow: /coupon/getCouponListForOrder\n\nSitemap: https://www.shein.com/sitemap-index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.22,
+  "words": 140,
+  "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
+  "jsonld_types": [
+   "OnlineStore",
+   "SearchAction"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a6982f189d2a9181-MSP",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "AT",
+   "__cf_bm",
+   "_cfuvid",
+   "armorUuid",
+   "language",
+   "sessionID_shein",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "max-age",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.97,
+  "words": 140,
+  "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
+  "jsonld_types": [
+   "OnlineStore",
+   "SearchAction"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a6982f26099329c6-MSP",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "AT",
+   "__cf_bm",
+   "_cfuvid",
+   "armorUuid",
+   "sessionID_shein",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "max-age",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 63743
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 319,
+  "title": "Women's Clothing, Women Fashion Sale | SHEIN USA",
+  "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

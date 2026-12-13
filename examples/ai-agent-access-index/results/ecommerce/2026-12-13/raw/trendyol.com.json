@@ -1,0 +1,234 @@
+{
+ "domain": "trendyol.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.trendyol.com/robots.txt",
+  "bytes": 16158,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 620
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 620
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nUser-agent: Googlebot\nDisallow: /*?bc=\nDisallow: /*?bl=\nDisallow: /*?bu=\nDisallow: /*?cb=\nDisallow: /*?ci=\nDisallow: /*&ci=\nDisallow: /*?cid=\nDisallow: /*?da=\nDisallow: /*?fc=\nDisallow: /*?fe=\nDisallow: /*?fl=\nDisallow: /*?gag=\nDisallow: /*?hsm=\nDisallow: /*?id=\nDisallow: /*?lid=\nDisallow: /*?lp=\nDisallow: /*?mid=\nDisallow: /*?os=\nDisallow: /*?pa=\nDisallow: /*?pid=\nDisallow: /*?pr=\nDisallow: /*?prc=\nDisallow: /*?prf=\nDisallow: /*?prm=\nDisallow: /*?q=\nDisallow: /*?qf=\nDisallow: /*?qs=\nDisallow: /*?qt=\nDisallow: /*?rd=\nDisallow: /*?sid=\nDisallow: /*?sk=\nDisallow: /*?sst=\nDisallow: /*?st=\nDisallow: /*?tag\nDisallow: /*?vr=\nDisallow: /*?wb=\nDisallow: /*?wc=\nDisallow: /*?wcl=\nDisallow: /*?wg=\nDisallow: /*&bc=\nDisallow: /*&bl=\nDisallow: /*&bu=\nDisallow: /*&cb=\nDisallow: /*&cid=\nDisallow: /*&da=\nDisallow: /*&fc=\nDisallow: /*&fe=\nDisallow: /*&fl=\nDisallow: /*&gag=\nDisallow: /*&hsm=\nDisallow: /*&id=\nDisallow: /*&lid=\nDisallow: /*&lp=\nDisallow: /*&mid=\nDisallow: /*&os=\nDisallow: /*&pa=\nDisallow: /*&pid=\nDisallow: /*&pr=\nDisallow: /*&prc=\nDisallow: /*&prf=\nDisallow: /*&prm=\nDisallow: /*&q=\nDisallow: /*&qf=\nDisallow: /*&qs=\nDisallow: /*&qt=\nDisallow: /*&rd=\nDisallow: /*&sid=\nDisallow: /*&sk=\nDisallow: /*&sst=\nDisallow: /*&st=\nDisallow: /*&tag\nDisallow: /*&vr=\nDisallow: /*&wb=\nDisallow: /*&wc=\nDisallow: /magaza/X-m-*\nDisallow: /magaza/x-m-*\nDisallow: /*store/X-m-*\nDisallow: /*store/x-m-*\nDisallow: /*&wcl=\nDisallow: /*&wg=\nDisallow: /*attr=\nDisallow: /*beden=\nDisallow: /*/*-p-*/benzer-urunler\nDisallow: /*butik=\nDisallow: /*cdn-cgi\nDisallow: /*disablemerchant=\nDisallow: /*disableMerchant=\nDisallow: /*etiket=\nDisallow: /*_escaped_fragment_=\nDisallow: /*filtreler=\nDisallow: /*filters=\nDisallow: /*fiyat=\nDisallow: /*gclid=\nDisallow: /*label=\nDisallow: /*liveChat=\nDisallow: /*pop_up=\nDisallow: /*price=\nDisallow: /*promotions=\nDisallow: /*referrer=\nDisallow: /*returnUrl=\nDisallow: /*rushdelivery=\nDisallow: /*satici=\nDisallow: /*seller=\nDisallow: /*siralama=\nDisallow: /*source=\nDisallow: /*tag=\nDisallow: /*yasgrubu=\nDisallow: /*/butikdetay/\nDisallow: /*/ask-question\nDisallow: /*/*-p-*/satici-sorulari\nDisallow: /*/*/*-p-*/merchant-questions\nDisallow: /*/*-p-*/saticilar\nDisallow: /*/*-p-*/saticiya-sor\nDisallow: /*/*-p-*/yorum-yap\nDisallow: /*/*/*-p-*/add-review\nDisallow: /*/store/profile/*\nDisallow: /afet-yardim/\nDisallow: /authentication/logout\nDisallow: /basket/getbasketitemcountasync\nDisallow: /Basket/GetBasketItemCountAsync\nDisallow: /c/sepetim\nDisallow: /cevir-kazan\nDisallow: /configr\nDisallow: /cardfinans-trendyol-kredi-karti\nDisallow: /diger-saticilar\nDisallow: /dispatch\nDisallow: /emlak\nDisallow: /exposed-fragment-info\nDisallow: /fiyat-gecmisi\nDisallow: /form/\nDisallow: /flas-indirimler\nDisallow: /giris\nDisallow: /gw/\nDisallow: /hesabim\nDisallow: /Hesabim\nDisallow: /kredi\nDisallow: /login\nDisallow: /Login\nDisallow: /magaza/profil\nDisallow: /onceden-gezdiklerim\nDisallow: /pd?\nDisallow: /pd/\nDisallow: */pd/*\nDisallow: /pd$\nDisallow: /sanaozel\nDisallow: /sepet$\nDisallow: /Sepet$\nDisallow: /sepet-oneri\nDisallow: /sepetim\nDisallow: /Sepetim\nDisallow: /siparislerim\nDisallow: /sirali-urunler\nDisallow: /sr?\nDisallow: /sr/\nDisallow: /sr$\nDisallow: /s/form/\nDisallow: /tekrar-al\nDisallow: /topla-kazan\nDisallow: /topla-kazan-kuponlari\nDisallow: /tum--urunler\nDisallow: */gw/*gads=true*\nDisallow: /*product-p-*gads=true*\nDisallow: */justforyou/\nDisallow: */listing/\nDisallow: /*?productInfoModalEnabled=\nDisallow: /*?subPathStrategy=*\nDisallow: */*-x-b*-a*-v*\nDisallow: */sr/*-x-b*-c*-a*-v*\nDisallow: /koleksiyonlar/\nDisallow: /koleksiyonlar$\nDisallow: /koleksiyonlar?\nDisallow: /*/generic-brand*\nDisallow: /*/genel-markalar*\nAllow: /*-x-b*-c*-a*-v*\nAllow: /*gads=true\n\n# Pagination Rules\nDisallow: /cs/*pi=*\nDisallow: /sk/*pi=*\nDisallow: /hu/*pi=*\nDisallow: /de/*pi=*\nDisallow: /en/*-y-*pi=*\nDisallow: /*-x-*-a*-v*?pi=\n\n# GULF rules\n\n# Kuwait\nDisallow: /ar-kw/*\nAllow: /ar-kw/*gads=true\nDisallow: /en-kw/*\nAllow: /en-kw/*gads=true\n\n# Qatar\nDisallow: /ar-qa/*\nAllow: /ar-qa/*gads=true\nDisallow: /en-qa/*\nAllow: /en-qa/*gads=true\n\n# Oman\nDisallow: /ar-om/*\nAllow: /ar-om/*gads=true\nDisallow: /en-om/*\nAllow: /en-om/*gads=true\n\n# Bahrain\nDisallow: /ar-bh/*\nAllow: /ar-bh/*gads=true\nDisallow: /en-bh/*\nAllow: /en-bh/*gads=true\n\n# Iraq\nDisallow: /ar-iq/*\nAllow: /ar-iq/*gads=true\nDisallow: /en-iq/*\nAllow: /en-iq/*gads=true\n\n# Jordan\nDisallow: /ar-jo/*\nAllow: /ar-jo/*gads=true\nDisallow: /en-jo/*\nAllow: /en-jo/*gads=true\n\n# Lebanon\nDisallow: /ar-lb/*\nAllow: /ar-lb/*gads=true\nDisallow: /en-lb/*\nAllow: /en-lb/*gads=true\n\n# DE rules\nDisallow: /de/account\nDisallow: /de/collections/\nDisallow: /de/login\nDisallow: /de/register\nDisallow: /de/change-password\nDisallow: /de/cart$\nDisallow: /de/cart/\nDisallow: /de/cart?\nDisallow: /de/*-p-*/product-features\nDisallow: /de/sr?\nDisallow: /de/sr/\nDisallow: /de/sr$\nDisallow: /de/get/api/search/slicing-attributes/*\nDisallow: /de/get/api/popup/*\nDisallow: /de/get/api/review/*\nDisallow: /de/store/\nDisallow: /de/*-x-b*-r*-g*-c*\nDisallow: /de/*-x-b*-g*\nDisallow: /de/*-x-b*-r*\nDisallow: /de/*-x-b*-r*-g*\nDisallow: /de/*-x-*-a*-v*\nDisallow: /de/*-x-b*-r686230-c*\nDisallow: /de/*-x-b*-r438536-c*\nDisallow: /de/*-x-b*-r307676-c*\nDisallow: /de/*-x-b*-r311371-c*\nDisallow: /de/*-x-r686230-c*\nDisallow: /de/*-x-r438536-c*\nDisallow: /de/*-x-r307676-c*\nDisallow: /de/*-x-r311371-c*\nDisallow: /de/sr/*-x-b*-g*-c*\nDisallow: /de/sr/*-x-b*-r*-c*\nDisallow: /de/*/*-p-*/reviews\nAllow: /de/*-x-b*-g*-c*\nAllow: /de/*-x-b*-r*-c*\nAllow: /de/*gads=true\n\n# EN rules\nDisallow: /en/account\nDisallow: /en/login\nDisallow: /en/register\nDisallow: /en/change-password\nDisallow: /en/cart$\nDisallow: /en/cart/\nDisallow: /en/cart?\nDisallow: /en/*-p-*/product-features\nDisallow: /en/sr?\nDisallow: /en/sr/\nDisallow: /en/sr$\nDisallow: /en/get/api/search/slicing-attributes/*\nDisallow: /en/get/api/popup/*\nDisallow: /en/get/api/review/*\nDisallow: /en/store/\nDisallow: /en/*/*-p-*/reviews\nDisallow: /en/*-x-b*-r*-g*-c*\nDisallow: /en/*-x-b*-g*\nDisallow: /en/*-x-b*-r*\nDisallow: /en/*-x-b*-r*-g*\nDisallow: /en/*-x-*-a*-v*\nDisallow: /en/*-x-b*-r686230-c*\nDisallow: /en/*-x-b*-r438536-c*\nDisallow: /en/*-x-b*-r307676-c*\nDisallow: /en/*-x-b*-r311371-c*\nDisallow: /en/*-x-r686230-c*\nDisallow: /en/*-x-r438536-c*\nDisallow: /en/*-x-r307676-c*\nDisallow: /en/*-x-r311371-c*\nDisallow: /en/sr/*-x-b*-g*-c*\nDisallow: /en/sr/*-x-b*-r*-c*\nAllow: /en/*-x-b*-g*-c*\nAllow: /en/*-x-b*-r*-c*\nAllow: /en/*gads=true\n\n# AR rules\nDisallow: /ar/account\nDisallow: /ar/login\nDisallow: /ar/register\nDisallow: /ar/change-password\nDisallow: /ar/cart\nDisallow: /ar/*-p-*/product-features\nDisallow: /ar/sr?\nDisallow: /ar/sr/\nDisallow: /ar/sr$\nDisallow: /ar/get/api/search/slicing-attributes/*\nDisallow: /ar/get/api/popup/*\nDisallow: /ar/get/api/review/*\nDisallow: /ar/*/*-p-*/reviews\nDisallow: /ar/store/\nDisallow: /ar/*-x-b*-r*-g*-c*\nDisallow: /ar/*-x-b*-g*\nDisallow: /ar/*-x-b*-r*\nDisallow: /ar/*-x-b*-r*-g*\nDisallow: /ar/*-x-*-a*-v*\nDisallow: /ar/*-x-b*-r686230-c*\nDisallow: /ar/*-x-b*-r438536-c*\nDisallow: /ar/*-x-b*-r307676-c*\nDisallow: /ar/*-x-b*-r311371-c*\nDisallow: /ar/*-x-r686230-c*\nDisallow: /ar/*-x-r438536-c*\nDisallow: /ar/*-x-r307676-c*\nDisallow: /ar/*-x-r311371-c*\nDisallow: /ar/sr/*-x-b*-g*-c*\nDisallow: /ar/sr/*-x-b*-r*-c*\nAllow: /ar/*-x-b*-g*-c*\nAllow: /ar/*-x-b*-r*-c*\nAllow: /ar/*gads=true\n\n# SK rules\nDisallow: /sk/account\nDisallow: /sk/collections/\nDisallow: /sk/login\nDisallow: /sk/register\nDisallow: /sk/change-password\nDisallow: /sk/cart$\nDisallow: /sk/cart/\nDisallow: /sk/cart?\nDisallow: /sk/*-p-*/product-features\nDisallow: /sk/sr?\nDisallow: /sk/sr/\nDisallow: /sk/sr$\nDisallow: /sk/get/api/search/slicing-attributes/*\nDisallow: /sk/get/api/popup/*\nDisallow: /sk/get/api/review/*\nDisallow: /sk/*/*-p-*/reviews\nDisallow: /sk/store/\nDisallow: /sk/*-x-b*-r*-g*-c*\nDisallow: /sk/*-x-b*-g*\nDisallow: /sk/*-x-b*-r*\nDisallow: /sk/*-x-b*-r*-g*\nDisallow: /sk/*-x-*-a*-v*\nDisallow: /sk/*-x-b*-r686230-c*\nDisallow: /sk/*-x-b*-r438536-c*\nDisallow: /sk/*-x-b*-r307676-c*\nDisallow: /sk/*-x-b*-r311371-c*\nDisallow: /sk/*-x-r686230-c*\nDisallow: /sk/*-x-r438536-c*\nDisallow: /sk/*-x-r307676-c*\nDisallow: /sk/*-x-r311371-c*\nDisallow: /sk/sr/*-x-b*-g*-c*\nDisallow: /sk/sr/*-x-b*-r*-c*\nAllow: /sk/*-x-b*-g*-c*\nAllow: /sk/*-x-b*-r*-c*\nAllow: /sk/*gads=true\n\n# RO rules\nDisallow: /ro/account\nDisallow: /ro/collections/\nDisallow: /ro/login\nDisallow: /ro/register\nDisallow: /ro/change-password\nDisallow: /ro/cart$\nDisallow: /ro/cart/\nDisallow: /ro/cart?\nDisallow: /ro/*-p-*/product-features\nDisallow: /ro/sr?\nDisallow: /ro/sr/\nDisallow: /ro/sr$\nDisallow: /ro/get/api/search/slicing-attributes/*\nDisallow: /ro/get/api/popup/*\nDisallow: /ro/get/api/review/*\nDisallow: /ro/*-x-b*-r*-g*-c*\nDisallow: /ro/*-x-b*-g*\nDisallow: /ro/*-x-b*-r*\nDisallow: /ro/*-x-b*-r*-g*\nDisallow: /ro/*-x-b*-r686230-c*\nDisallow: /ro/*-x-b*-r438536-c*\nDisallow: /ro/*-x-b*-r307676-c*\nDisallow: /ro/*-x-b*-r311371-c*\nDisallow: /ro/*-x-r686230-c*\nDisallow: /ro/*-x-r438536-c*\nDisallow: /ro/*-x-r307676-c*\nDisallow: /ro/*-x-r311371-c*\nDisallow: /ro/sr/*-x-b*-g*-c*\nDisallow: /ro/sr/*-x-b*-r*-c*\nAllow: /ro/*-x-b*-g*-c*\nAllow: /ro/*-x-b*-r*-c*\nAllow: /ro/*gads=true\n\n# CS rules\nDisallow: /cs/account\nDisallow: /cs/collections/\nDisallow: /cs/login\nDisallow: /cs/register\nDisallow: /cs/change-password\nDisallow: /cs/cart$\nDisallow: /cs/cart/\nDisallow: /cs/cart?\nDisallow: /cs/*-p-*/product-features\nDisallow: /cs/sr?\nDisallow: /cs/sr/\nDisallow: /cs/sr$\nDisallow: /cs/get/api/search/slicing-attributes/*\nDisallow: /cs/get/api/popup/*\nDisallow: /cs/get/api/review/*\nDisallow: /cs/*/*-p-*/reviews\nDisallow: /cs/store/\nDisallow: /cs/*-x-b*-r*-g*-c*\nDisallow: /cs/*-x-b*-g*\nDisallow: /cs/*-x-b*-r*\nDisallow: /cs/*-x-b*-r*-g*\nDisallow: /cs/*-x-*-a*-v*\nDisallow: /cs/*-x-b*-r686230-c*\nDisallow: /cs/*-x-b*-r438536-c*\nDisallow: /cs/*-x-b*-r307676-c*\nDisallow: /cs/*-x-b*-r311371-c*\nDisallow: /cs/*-x-r686230-c*\nDisallow: /cs/*-x-r438536-c*\nDisallow: /cs/*-x-r307676-c*\nDisallow: /cs/*-x-r311371-c*\nDisallow: /cs/sr/*-x-b*-g*-c*\nDisallow: /cs/sr/*-x-b*-r*-c*\nAllow: /cs/*-x-b*-g*-c*\nAllow: /cs/*-x-b*-r*-c*\nAllow: /cs/*gads=true\n\n# EL rules\nDisallow: /el/account\nDisallow: /el/collections/\nDisallow: /el/login\nDisallow: /el/register\nDisallow: /el/change-password\nDisallow: /el/cart$\nDisallow: /el/cart/\nDisallow: /el/cart?\nDisallow: /el/*-p-*/product-features\nDisallow: /el/sr?\nDisallow: /el/sr/\nDisallow: /el/sr$\nDisallow: /el/get/api/search/slicing-attributes/*\nDisallow: /el/get/api/popup/*\nDisallow: /el/get/api/review/*\nDisallow: /el/*/*-p-*/reviews\nDisallow: /el/store/\nDisallow: /el/*-x-b*-r*-g*-c*\nDisallow: /el/*-x-b*-g*\nDisallow: /el/*-x-b*-r*\nDisallow: /el/*-x-b*-r*-g*\nDisallow: /el/*-x-b*-r686230-c*\nDisallow: /el/*-x-b*-r438536-c*\nDisallow: /el/*-x-b*-r307676-c*\nDisallow: /el/*-x-b*-r311371-c*\nDisallow: /el/*-x-r686230-c*\nDisallow: /el/*-x-r438536-c*\nDisallow: /el/*-x-r307676-c*\nDisallow: /el/*-x-r311371-c*\nDisallow: /el/sr/*-x-b*-g*-c*\nDisallow: /el/sr/*-x-b*-r*-c*\nAllow: /el/*-x-b*-g*-c*\nAllow: /el/*-x-b*-r*-c*\nAllow: /el/*gads=true\n\n# HU rules\nDisallow: /hu/account\nDisallow: /hu/collections/\nDisallow: /hu/login\nDisallow: /hu/register\nDisallow: /hu/change-password\nDisallow: /hu/cart$\nDisallow: /hu/cart/\nDisallow: /hu/cart?\nDisallow: /hu/*-p-*/product-features\nDisallow: /hu/sr?\nDisallow: /hu/sr/\nDisallow: /hu/sr$\nDisallow: /hu/get/api/search/slicing-attributes/*\nDisallow: /hu/get/api/popup/*\nDisallow: /hu/get/api/review/*\nDisallow: /hu/*/*-p-*/reviews\nDisallow: /hu/store/\nDisallow: /hu/*-x-b*-r*-g*-c*\nDisallow: /hu/*-x-b*-g*\nDisallow: /hu/*-x-b*-r*\nDisallow: /hu/*-x-b*-r*-g*\nDisallow: /hu/*-x-*-a*-v*\nDisallow: /hu/*-x-b*-r686230-c*\nDisallow: /hu/*-x-b*-r438536-c*\nDisallow: /hu/*-x-b*-r307676-c*\nDisallow: /hu/*-x-b*-r311371-c*\nDisallow: /hu/*-x-r686230-c*\nDisallow: /hu/*-x-r438536-c*\nDisallow: /hu/*-x-r307676-c*\nDisallow: /hu/*-x-r311371-c*\nDisallow: /hu/sr/*-x-b*-g*-c*\nDisallow: /hu/sr/*-x-b*-r*-c*\nAllow: /hu/*-x-b*-g*-c*\nAllow: /hu/*-x-b*-r*-c*\nAllow: /hu/*gads=true\n\n# PL rules\nDisallow: /pl/account\nDisallow: /pl/collections/\nDisallow: /pl/login\nDisallow: /pl/register\nDisallow: /pl/change-password\nDisallow: /pl/cart$\nDisallow: /pl/cart/\nDisallow: /pl/cart?\nDisallow: /pl/*-p-*/product-features\nDisallow: /pl/sr?\nDisallow: /pl/sr/\nDisallow: /pl/sr$\nDisallow: /pl/get/api/search/slicing-attributes/*\nDisallow: /pl/get/api/popup/*\nDisallow: /pl/get/api/review/*\nDisallow: /pl/*/*-p-*/reviews\nDisallow: /pl/store/\nDisallow: /pl/*-x-b*-r*-g*-c*\nDisallow: /pl/*-x-b*-g*\nDisallow: /pl/*-x-b*-r*\nDisallow: /pl/*-x-b*-r*-g*\nDisallow: /pl/*-x-*-a*-v*\nDisallow: /pl/*-x-b*-r686230-c*\nDisallow: /pl/*-x-b*-r438536-c*\nDisallow: /pl/*-x-b*-r307676-c*\nDisallow: /pl/*-x-b*-r311371-c*\nDisallow: /pl/*-x-r686230-c*\nDisallow: /pl/*-x-r438536-c*\nDisallow: /pl/*-x-r307676-c*\nDisallow: /pl/*-x-r311371-c*\nDisallow: /pl/sr/*-x-b*-g*-c*\nDisallow: /pl/sr/*-x-b*-r*-c*\nAllow: /pl/*-x-b*-g*-c*\nAllow: /pl/*-x-b*-r*-c*\nAllow: /pl/*gads=true\n\n# BG rules\nDisallow: /bg/account\nDisallow: /bg/collections/\nDisallow: /bg/login\nDisallow: /bg/register\nDisallow: /bg/change-password\nDisallow: /bg/cart$\nDisallow: /bg/cart/\nDisallow: /bg/cart?\nDisallow: /bg/*-p-*/product-features\nDisallow: /bg/sr?\nDisallow: /bg/sr/\nDisallow: /bg/sr$\nDisallow: /bg/get/api/search/slicing-attributes/*\nDisallow: /bg/get/api/popup/*\nDisallow: /bg/get/api/review/*\nDisallow: /bg/*/*-p-*/reviews\nDisallow: /bg/store/\nDisallow: /bg/*-x-b*-r*-g*-c*\nDisallow: /bg/*-x-b*-g*\nDisallow: /bg/*-x-b*-r*\nDisallow: /bg/*-x-b*-r*-g*\nDisallow: /bg/*-x-b*-r686230-c*\nDisallow: /bg/*-x-b*-r438536-c*\nDisallow: /bg/*-x-b*-r307676-c*\nDisallow: /bg/*-x-b*-r311371-c*\nDisallow: /bg/*-x-r686230-c*\nDisallow: /bg/*-x-r438536-c*\nDisallow: /bg/*-x-r307676-c*\nDisallow: /bg/*-x-r311371-c*\nDisallow: /bg/sr/*-x-b*-g*-c*\nDisallow: /bg/sr/*-x-b*-r*-c*\nAllow: /bg/*-x-b*-g*-c*\nAllow: /bg/*-x-b*-r*-c*\nAllow: /bg/*gads=true\n\n# UK rules\nDisallow: /uk/account\nDisallow: /uk/collections/\nDisallow: /uk/login\nDisallow: /uk/register\nDisallow: /uk/change-password\nDisallow: /uk/cart$\nDisallow: /uk/cart/\nDisallow: /uk/cart?\nDisallow: /uk/*-p-*/product-features\nDisallow: /uk/sr?\nDisallow: /uk/sr/\nDisallow: /uk/sr$\nDisallow: /uk/get/api/search/slicing-attributes/*\nDisallow: /uk/get/api/popup/*\nDisallow: /uk/get/api/review/*\nDisallow: /uk/*/*-p-*/reviews\nDisallow: /uk/store/\nDisallow: /uk/*-x-b*-r*-g*-c*\nDisallow: /uk/*-x-b*-g*\nDisallow: /uk/*-x-b*-r*\nDisallow: /uk/*-x-b*-r*-g*\nDisallow: /uk/*-x-*-a*-v*\nDisallow: /uk/*-x-b*-r686230-c*\nDisallow: /uk/*-x-b*-r438536-c*\nDisallow: /uk/*-x-b*-r307676-c*\nDisallow: /uk/*-x-b*-r311371-c*\nDisallow: /uk/*-x-r686230-c*\nDisallow: /uk/*-x-r438536-c*\nDisallow: /uk/*-x-r307676-c*\nDisallow: /uk/*-x-r311371-c*\nDisallow: /uk/sr/*-x-b*-g*-c*\nDisallow: /uk/sr/*-x-b*-r*-c*\nAllow: /uk/*-x-b*-g*-c*\nAllow: /uk/*-x-b*-r*-c*\nAllow: /uk/*gads=true\n\n# RS rules\nDisallow: /rs/account\nDisallow: /rs/collections/\nDisallow: /rs/login\nDisallow: /rs/register\nDisallow: /rs/change-password\nDisallow: /rs/cart$\nDisallow: /rs/cart/\nDisallow: /rs/cart?\nDisallow: /rs/*-p-*/product-features\nDisallow: /rs/sr?\nDisallow: /rs/sr/\nDisallow: /rs/sr$\nDisallow: /rs/get/api/search/slicing-attributes/*\nDisallow: /rs/get/api/popup/*\nDisallow: /rs/get/api/review/*\nDisallow: /rs/*/*-p-*/reviews\nDisallow: /rs/store/\nDisallow: /rs/*-x-b*-r*-g*-c*\nDisallow: /rs/*-x-b*-g*\nDisallow: /rs/*-x-b*-r*\nDisallow: /rs/*-x-b*-r*-g*\nDisallow: /rs/*-x-*-a*-v*\nDisallow: /rs/*-x-b*-r686230-c*\nDisallow: /rs/*-x-b*-r438536-c*\nDisallow: /rs/*-x-b*-r307676-c*\nDisallow: /rs/*-x-b*-r311371-c*\nDisallow: /rs/*-x-r686230-c*\nDisallow: /rs/*-x-r438536-c*\nDisallow: /rs/*-x-r307676-c*\nDisallow: /rs/*-x-r311371-c*\nDisallow: /rs/sr/*-x-b*-g*-c*\nDisallow: /rs/sr/*-x-b*-r*-c*\nAllow: /rs/*-x-b*-g*-c*\nAllow: /rs/*-x-b*-r*-c*\nAllow: /rs/*gads=true\n\n# UA rules\nUser-agent: Googlebot-Image\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google\nDisallow:\nUser-agent: ia_archiver\nUser-agent: archive.org_bot\nUser-agent: ia_archiver-web.archive.org\nDisallow: /\nDisallow: /de/\nDisallow: /en/\nDisallow: /ar/\nDisallow: /sk/\nDisallow: /ro/\nDisallow: /cs/\nDisallow: /bg/\nDisallow: /el/\nDisallow: /rs/\n\n\nUser-agent: AhrefsBot\nDisallow: /*ButikDetay*/",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.trendyol.com/en/select-country",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.48,
+  "words": 0,
+  "title": "Online Al\u0131\u015fveri\u015f Sitesi, T\u00fcrkiye'nin Trend Yolu | Trendyol",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "cookie:__cflb"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noindex, nofollow",
+   "server": "cloudflare",
+   "cf-ray": "a6982f81ad80a1e5-MSP"
+  },
+  "cookie_names": [
+   "AZ_SELECTED",
+   "__cf_bm",
+   "__cflb",
+   "_cfuvid",
+   "anonUserId",
+   "platform",
+   "ty-lb-vid",
+   "AZ_ELIGIBLE",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.trendyol.com/en/select-country",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.79,
+  "words": 0,
+  "title": "Online Al\u0131\u015fveri\u015f Sitesi, T\u00fcrkiye'nin Trend Yolu | Trendyol",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "cookie:__cflb"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noindex, nofollow",
+   "server": "cloudflare",
+   "cf-ray": "a6982f8b2d8b9181-MSP"
+  },
+  "cookie_names": [
+   "AZ_SELECTED",
+   "__cf_bm",
+   "__cflb",
+   "_cfuvid",
+   "anonUserId",
+   "platform",
+   "ty-lb-vid",
+   "AZ_ELIGIBLE",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 4520
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 0,
+  "title": "",
+  "final_url": "https://www.trendyol.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

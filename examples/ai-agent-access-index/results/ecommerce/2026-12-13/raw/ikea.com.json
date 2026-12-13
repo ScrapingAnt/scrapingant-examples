@@ -1,0 +1,222 @@
+{
+ "domain": "ikea.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.ikea.com/robots.txt",
+  "bytes": 4089,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 95
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.ikea.com/sitemaps/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@#                              #@@@@@@@@@\n# @@@@@@+                                    =@@@@@@\n# @@@@                                          @@@@\n# @@+    @@@@@ @@@@ @@@@  @@@@@@@@   @@@@@@      -@@\n# @+     @@@@@ @@@@.@@@@  @@@@@@@@  -@@@@@@-      :@\n# @      @@@@@ @@@@@@@@   @@@@      @@@@@@@@       @\n# @      @@@@@ @@@@@@@@   @@@@@@@   @@@:@@@@.      @\n# @      @@@@@ @@@@@@@@@  @@@@     .@@@@@@@@@      @\n# @+     @@@@@ @@@@.@@@@- @@@@@@@@ @@@@ =@@@@.    :@\n# @@+    @@@@@ @@@@ @@@@@ @@@@@@@@ @@@:  @@@@@   -@@\n# @@@@                                          @@@@\n# @@@@@@+                                    -@@@@@@\n# @@@@@@@@@*                              +@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n\n#\n#  Our vision is to create a better everyday life for the many people. Fancy joining our mission at IKEA?\n#\n#  Check out our jobs at the link below:\n#\n#  https://jobs.ikea.com/en\n\nUser-Agent: AdsBot-Google\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-Agent: AdsBot-Google-Mobile\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-agent: AmazonProductDiscoverybot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: *\nDisallow: */search/?q=*\nDisallow: */search/products/?q=*\nDisallow: */search/content/?q=*\nDisallow: */search/?category=*\nDisallow: */search/all/?q=*\nDisallow: /compare*\nDisallow: *?filter=*\nDisallow: *?priceFilter*\nDisallow: *?sorting=*\nDisallow: *&sorting=*\nDisallow: *?storeId=*\nDisallow: /catalog/packagepopup/\nDisallow: /iows/\nDisallow: *OrderItemDisplay*\nDisallow: *StockAvailSearchForm*\nDisallow: *preferedui=desktop*\nDisallow:  /catalog/productAlternative/\nDisallow:  *bvroute=Review*\nDisallow:  *bvtab*\nDisallow:  *bvrrp*\nDisallow: /retail/\nDisallow: *?krypto=*\nDisallow: */ideas/tags/\nDisallow:  *compare=*\nDisallow:  *krypto=*\nDisallow:  *max_price=*\nDisallow:  *maxprice=*\nDisallow: *min_price=*\nDisallow: *minprice=*\nDisallow: *OrderItemDisplay=*\nDisallow: *partNumber=*\nDisallow: *preferedui=*\nDisallow:  *priceFilter=*\nDisallow:  *printView=*\nDisallow:  *productid=*\nDisallow:  *range_chapter=*\nDisallow:  *range_subcategory=*\nDisallow: *StockAvailSearchForm=*\nDisallow: *tblang=*\nDisallow: *catalogId=*\nDisallow:  /se/sv/sok/?q=*\nDisallow: /*-fragment.html\nDisallow: /*-fragment-recursive.html\nDisallow: /*-fragment-dynamic.html\nDisallow: /*-fragment/\nDisallow: /*-fragment-recursive/\nDisallow: */fragments/*\nDisallow: /*-fragments/*\nDisallow: */energy-fragments/*\nDisallow: */navigation/\nDisallow: /products/container.html\nDisallow: */rl/\nDisallow: *productId=*\nDisallow: */browse-history/\nDisallow: */shoppingcart/\nDisallow: */order/\nDisallow: */energy-services/web/modules/*\nDisallow: */3daas-rotera/*\nDisallow: */global/assets/rotera/*\nDisallow: */watch/*\nDisallow: */cart/*\nDisallow: */favourites/*\nDisallow: */profile/*\nDisallow: */checkout/*\nDisallow: */ikea-family/home-project-planner/*\nDisallow: */ramavtal/*\nDisallow: */buyback/*\nDisallow: */asisonline/*\nDisallow: */asisonline\nDisallow: */nudge/*\nDisallow: */ces/web/modules/*\nDisallow: *filters=*\nDisallow: */apply-for-finance/fragments/simulator/\nDisallow: */electricity-app/\nDisallow: */watch-fragments/*\nDisallow: */editorial-components/*\nDisallow: */monthlyfragments/*\nDisallow: */gcbalance/*\nDisallow: */home-design/share/*\nDisallow: */ikea-family/cancel-signup/\nDisallow: */returns/*?*&liteToken=\nDisallow: */returns/*?liteToken=\nDisallow: */returns/*?ref=\nDisallow: */returns/*?*&ref=\nDisallow: */hri-fragments/*\nDisallow: */business-store/*\nDisallow: */rewards-experience/*\nDisallow: */energy-insights/*\nDisallow: /cdn-cgi/\nDisallow: */recommendations/*\nDisallow: /m3/*\nDisallow: /global/api/episod/collect\nAllow: */recommendations/*.js\nAllow: */recommendations/*.css\nAllow: */ces/web/modules/*.css\n\nSitemap: https://www.ikea.com/sitemaps/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.ikea.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.38,
+  "words": 952,
+  "title": "Hej! Welcome to IKEA Global",
+  "jsonld_types": [
+   "Organization",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a6982f2b2b8eff48-MSP",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.ikea.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 952,
+  "title": "Hej! Welcome to IKEA Global",
+  "jsonld_types": [
+   "Organization",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a6982f337b2b5114-MSP",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1155,
+  "title": "Hej! Welcome to IKEA Global",
+  "final_url": "https://www.ikea.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "domain": "jd.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://jd.com/robots.txt",
+  "bytes": 786,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /*?\n\nUser-agent: Googlebot\nAllow: /*?\n\nUser-agent: Googlebot-Image\nAllow: /*?\n\nUser-agent: Googlebot-Mobile\nAllow: /*?\n\nUser-agent: Googlebot-Video\nAllow: /*?\n\nUser-agent: Googlebot-News\nAllow: /*?\n\nUser-agent: Bingbot\nAllow: /*?\n\nUser-agent: msnbot\nAllow: /*?\n\nUser-agent: bingbot-mobile\nAllow: /*?\n\nUser-agent: Baiduspider\nAllow: /*?\n\nUser-agent: Baiduspider-image\nAllow: /*?\n\nUser-agent: Baiduspider-video\nAllow: /*?\n\nUser-agent: YandexBot\nAllow: /*?\n\nUser-agent: YandexBot-Image\nAllow: /*?\n\nUser-agent: YandexBot-Mobile\nAllow: /*?\n\nUser-agent: Sogou web spider\nAllow: /*?\n\nUser-agent: Sogou Pic Spider\nAllow: /*?\n\nUser-agent: 360Spider\nAllow: /*?\n\nUser-agent: HaosouSpider\nAllow: /*?\n\nUser-agent: Sosoimagespider\nAllow: /*?\n\nUser-agent: Sosospider\nAllow: /*?",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://corporate.jd.com/home",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.24,
+  "words": 0,
+  "title": "JoyGen",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html",
+   "server": "jfe"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://corporate.jd.com/home",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.49,
+  "words": 0,
+  "title": "JoyGen",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html",
+   "server": "jfe"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 200
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.jd.com/",
+   "title": "api.joybuy.com"
+  }
+ ],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 273,
+  "title": "JD.com, Inc.",
+  "final_url": "https://corporate.jd.com/home",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

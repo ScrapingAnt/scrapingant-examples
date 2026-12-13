@@ -1,0 +1,198 @@
+{
+ "domain": "kabum.com.br",
+ "robots": {
+  "status": 403,
+  "error": null,
+  "final_url": "https://kabum.com.br/robots.txt",
+  "bytes": 0,
+  "basis": "4xx: allow all",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://kabum.com.br/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 75,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 0a1a5dbc2a73812eb4a541d40128c566.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "zEtSZbNL3c82yHbplpJJh7N_i1l3NE-8sLEahnhN7fQaHsWPnRFQ6w=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://kabum.com.br/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 74,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 5ef611491466ae93dde0cdf47e15f8fa.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "JOPBAnbrvbTMd7G9wE2DapkO8b6FNq53p6AIan4dvCNTJlgo_q5cHA=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 76,
+  "title": "ERROR: The request could not be satisfied",
+  "final_url": "https://kabum.com.br/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

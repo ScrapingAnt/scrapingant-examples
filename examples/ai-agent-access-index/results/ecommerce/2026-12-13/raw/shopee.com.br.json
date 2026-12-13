@@ -1,0 +1,189 @@
+{
+ "domain": "shopee.com.br",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://shopee.com.br/robots.txt",
+  "bytes": 3642,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 90
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 90
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://sitemap.shopee.com.br/sitemap.items.typeA1.xml",
+   "https://sitemap.shopee.com.br/sitemap.items.typeA2.xml",
+   "https://sitemap.shopee.com.br/sitemap.items.typeB1.xml",
+   "https://sitemap.shopee.com.br/sitemap.items.typeB2.xml",
+   "https://sitemap.shopee.com.br/sitemap.items.typeC1.xml",
+   "https://sitemap.shopee.com.br/sitemap.items.typeC2.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeA1.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeA2.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeB1.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeB2.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeC1.xml",
+   "https://sitemap.shopee.com.br/sitemap.image.items.typeC2.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-Agent:Googlebot\nUser-Agent:Googlebot-Mobile\nUser-Agent:Bingbot\nCrawl-delay:0.1\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /buyer/login/otp\nDisallow: /user/\nDisallow: /me/\nDisallow: /order/\nDisallow: /daily_discover/\nDisallow: /oficial/just-for-you/\nDisallow: /oficial/*-cat.\nDisallow: /from_same_shop/\nDisallow: /you_may_also_like/\nDisallow: *-i.*/similar?from=flash_sale\nDisallow: /find_similar_products/\nDisallow: /top_products\nDisallow: /search*searchPrefill\nDisallow: /index.html\nDisallow: /search*hashtag=\nDisallow: /search?shop=\nDisallow: /buyer/*/rating/\nDisallow: *-cat.*?category=\nDisallow: /shop/*/search\nDisallow: /shop/*/details\nDisallow: /search/?\nDisallow: /search?brands=\nDisallow: /search?originalCategoryId=\nDisallow: /addon-deal-selection/\nDisallow: /bundle-deal/\nDisallow: *?sp_atk=\nDisallow: /search_user\nDisallow: /news/article/\nDisallow: /search*\u00e5\u00b0\u0091\u00e5\u00a6\u0087\nDisallow: /search*\u00e4\u00bf\u00a1\nDisallow: /search*\u00e5\u00a6\u00b9\nDisallow: /search*\u00e9\u0085\u0092\u00e5\u00ba\u0097\nDisallow: /search*\u00e6\u009c\u008d\nDisallow: /search*\u00e5\u0090\u008c\u00e5\u009f\u008e\nDisallow: /search*\u00e7\u00ba\u00a6\nDisallow: /search*\u00e5\u00a7\u0090\nDisallow: /search*\u00e4\u00b8\u008a\u00e9\u0097\u00a8\nDisallow: /search*\u00e9\u0082\u0080\u00e8\u00af\u00b7\nDisallow: /search*\u00e5\u00b9\u00b3\u00e5\u008f\u00b0\nDisallow: /search*\u00e6\u008a\u0095\nDisallow: /search*\u00e7\u00bd\u0091\nDisallow: /search*\u00e6\u0080\u008e\nDisallow: /search*\u00e5\u00a5\u0097\nDisallow: /search*\u00e5\u0095\u0086\nDisallow: /search*\u00e5\u00a4\u009a\u00e5\u00b0\u0091\nDisallow: /search*\u00e9\u0092\u00b1\nDisallow: /search*\u00e5\u008d\u009a\nDisallow: /search*\u00e5\u00bd\u00a9\nDisallow: /search*\u00e8\u00b4\u00ad\nDisallow: /search*\u00e5\u00bc\u0080\u00e6\u0088\u00b7\nDisallow: /search*\u00e4\u00bd\u0093\u00e8\u0082\u00b2\nDisallow: /search*\u00e6\u0089\u00be\nDisallow: /search*\u00e5\u00a6\u009e\nDisallow: /search*\u00e7\u0094\u00b5\u00e8\u00af\u009d\nDisallow: /search*\u00e6\u0096\u0087\u00e5\u0087\u00ad\nDisallow: /search*\u00e8\u00af\u0081\nDisallow: /search*\u00e5\u00ad\u00a6\nDisallow: /search*\u00e5\u00a4\u009c\nDisallow: /search*\u00e9\u00b1\u00bc\nDisallow: /search*\u00e5\u0093\u00aa\nDisallow: /search*\u00e7\u00a7\u0081\nDisallow: /search*\u00e6\u00b3\u00a8\u00e5\u0086\u008c\nDisallow: /search*\u00e6\u0080\u008e\nDisallow: /search*\u00e9\u0080\u0089\nDisallow: /search*\u00e6\u0099\u009a\nDisallow: /search*\u00e5\u00ae\u0098\nDisallow: /search*\u00e5\u009b\u00b4\nDisallow: /search*\u00e9\u0099\u0084\u00e8\u00bf\u0091\nDisallow: /search*\u00e6\u00b8\u00b8\u00e6\u0088\u008f\nDisallow: /search*\u00e4\u00b8\u008b\u00e8\u00bd\u00bd\nDisallow: /search*\u00e7\u00bd\u0091\u00e7\u00ba\u00a2\nDisallow: /search*\u00e4\u00bb\u00a3\u00e5\u00ad\u0095\nDisallow: /search*\u00e4\u00b8\u00ad\u00e4\u00bb\u008b\nDisallow: /search*\u00e6\u0088\u00bf\nDisallow: /search*\u00e8\u008d\u00af\nDisallow: /search*.com\nDisallow: /search*\u00e5\u009c\u00a8\u00e7\u00ba\u00bf\nDisallow: /search*\u00e7\u0099\u00bb\u00e5\u00bd\u0095\nDisallow: /search*\u00e5\u0085\u008d\u00e8\u00b4\u00b9\nDisallow: /search*\u00e9\u00b1\u00bc\nDisallow: /search*\u00e7\u0089\u0088\nDisallow: /search*\u00e5\u009c\u00b0\u00e5\u009d\u0080\nDisallow: /search*\u00e7\u0082\u00ae\nDisallow: *utm_source=an_\nDisallow: *utm_medium=affiliates\nDisallow: /*?*srsltid\nDisallow: /*extraParams=\nDisallow: /*display_model_id=\n\nUser-Agent:*\nCrawl-delay:1\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /buyer/login/otp\nDisallow: /user/\nDisallow: /me/\nDisallow: /order/\nDisallow: /daily_discover/\nDisallow: /oficial/just-for-you/\nDisallow: /oficial/*-cat.\nDisallow: /from_same_shop/\nDisallow: /you_may_also_like/\nDisallow: *-i.*/similar\nDisallow: /find_similar_products/\nDisallow: /top_products\nDisallow: /search*searchPrefill\nDisallow: /index.html\nDisallow: /mes.consumidor.ofertas\nDisallow: /ofertas.mes.consumidor\nDisallow: *utm_source=an_\nDisallow: /search?keyword=folha%20de%20fichario$\n\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeA1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeA2.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeB1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeB2.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeC1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.items.typeC2.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeA1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeA2.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeB1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeB2.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeC1.xml\nSitemap: https://sitemap.shopee.com.br/sitemap.image.items.typeC2.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://shopee.com.br/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.27,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "SGW",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://shopee.com.br/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.28,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "SGW",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 12
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1658,
+  "title": "Shopee Brasil | Ofertas incr\u00edveis. Melhores pre\u00e7os do mercado",
+  "final_url": "https://shopee.com.br/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

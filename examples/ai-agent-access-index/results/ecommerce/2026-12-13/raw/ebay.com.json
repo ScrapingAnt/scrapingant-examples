@@ -1,0 +1,214 @@
+{
+ "domain": "ebay.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.ebay.com/robots.txt",
+  "bytes": 24164,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 234
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 223
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 223
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 12
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 234
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 223
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 223
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 234
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 234
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 234
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 216
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.ebay.com/lst/AUCTION-0-index.xml",
+   "https://www.ebay.com/lst/BROWSE-0-index.xml",
+   "https://www.ebay.com/lst/KWSRP-0-index.xml",
+   "https://www.ebay.com/lst/NGS-0-index.xml",
+   "https://www.ebay.com/lst/PRP-0-index.xml",
+   "https://www.ebay.com/lst/VIDEO-0-index.xml",
+   "https://www.ebay.com/lst/VIS-0-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "## BEGIN FILE ###\n#\n# allow-all\n# DR\n#\n# The use of robots or other automated means to access the eBay site\n# without the express permission of eBay is strictly prohibited.\n# Notwithstanding the foregoing, eBay may permit automated access to\n# access certain eBay pages but solely for the limited purpose of\n# including content in publicly available search engines. Any other\n# use of robots or failure to obey the robots exclusion standards set\n# forth at <https://www.robotstxt.org/orig.html> is strictly\n# prohibited.\n#\n# Robots & Agent Policy\n#\n# Checkouts are strictly for human users. \n# * Automated scraping, buy-for-me agents, LLM-driven bots, or any \n#   end-to-end flow that attempts to place orders without human review \n#   is strictly prohibited. \n# * Unauthorized use of automated agents in checkout may result in \n#   legal action under our User Agreement: https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259 \n# * Approved enterprise integrations must use our official API and \n#   comply with our API License Agreement: https://developer.ebay.com/join/api-license-agreement \n#\n# v30.2_COM_August_2026\n### DIRECTIVES ###\n\nUser-agent: *\nDisallow: /*_kw\nDisallow: /*?maspect\nDisallow: /*modules=SEARCH_REFINEMENTS_MODEL_V2\nDisallow: /*redirect=mobile\nDisallow: /*redirect%3Dmobile\nDisallow: /*rt%3Dnc\nDisallow: /*rt=nc\nDisallow: /*src=urllib\nDisallow: /?SSOWebDispatcher&tg=web&ru=\nDisallow: /act/\nDisallow: /adchoice\nDisallow: /buyer-preferences\nDisallow: /motors/diy/blog/*\nDisallow: /motors/fnd/*\nAllow: /ads.txt\nDisallow: /ads\nDisallow: /adsrepository\nDisallow: /afs/\nDisallow: /atc/\nDisallow: /adell-mutfak\nDisallow: /ahu-kadin\nDisallow: /antika-sanat\nDisallow: /arama\nDisallow: */b2ajax/all-filter\nDisallow: /bebek-anne\nDisallow: /bilgisayar-tablet\nDisallow: /cep-telefonu-ve-aksesuar\nDisallow: /delicacy\nDisallow: /ev-bahce\nDisallow: /giyim-aksesuar\nDisallow: /muzik-plak-enstruman\nDisallow: /otomobil-motor-aksesuar\nAllow: /b/adidas-Yeezy-Sneakers-for-Men/15709/bn_86578781?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Collectible-Sneakers/bn_7000259435?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Jordan-Sneakers-for-Men/15709/bn_96541848?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/New-Balance-Sneakers-for-Men/15709/bn_58747?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Sneakers-for-Men/15709/bn_57918?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/*?*_mwBanner\nAllow: /b/*?iid=*&var=\nAllow: /b/*?iid=*&chn=ps\nAllow: /b/*?iid=*&var=*&chn=ps\nDisallow: /b/*,\nDisallow: /b/*?iid=*&var=*&\nDisallow: /b/*?iid=*&*&chn=ps\nDisallow: /b/*?iid=*&var=*&*&chn=ps\nDisallow: /b/*?*_nkw\nDisallow: /b/*?*&\nDisallow: /pe/*\nDisallow: /b/*?*|\nDisallow: /b/*%EF\nDisallow: /b/*LH_\nDisallow: /b/*_dmd=\nDisallow: /b/*_dcat=\nDisallow: /b/*_pgn=\nDisallow: /b/*_sacat=\nDisallow: /b/*_saved\nDisallow: /b/*_sid=\nDisallow: /b/*_sop=\nDisallow: /b/*_stpos=\nDisallow: /b/*DO-NOT-BID\nDisallow: /b/*udhi=\nDisallow: /b/*udlo=\nDisallow: /b/Test-Category\nDisallow: /b/eBay-Use-Only\nDisallow: /b/eBay-Test-Only\nDisallow: /b/LP-Parent\nDisallow: /b/LL-Child\nDisallow: /b/eBay-User-Tools\nDisallow: /b/Test-Auctions\nDisallow: /b/Attributes\nDisallow: /bfl/\nDisallow: /bgmt/\nDisallow: /bin/\nDisallow: /blueberry/\nDisallow: /bo/\nDisallow: /brw/\nDisallow: /c/\nDisallow: /cancel/\nDisallow: /chocolatechip/\nDisallow: /clp/\nDisallow: /clt/store/\nDisallow: /cnt/\nDisallow: /contact/\nDisallow: /csc/\nDisallow: /cta/\nDisallow: /ctg/\nDisallow: /ctm/\nDisallow: /d/graphql\nDisallow: /dsc/\nDisallow: /e/*?\nDisallow: /easy-shop\nDisallow: /ebay/cronus/\nDisallow: /ebaylive/host\nDisallow: /ecaptcha/\nDisallow: /edc/\nDisallow: /experience/fic\nDisallow: /explore\nDisallow: /feed/\nDisallow: /fdbk/\nDisallow: /ficapp/\nDisallow: /fol/\nDisallow: /g/api/\nDisallow: /gh/cart\nDisallow: /gh/collectbehaviorinfo\nDisallow: /gh/collectsysteminfo\nDisallow: /gh/useracquisition\nDisallow: /gh/user_profile\nDisallow: /gsr/\nDisallow: /gss/\nDisallow: /gum/\nDisallow: /gwc/\nDisallow: /hcp/\nDisallow: /heute/\nDisallow: /ico/\nDisallow: /ifh\nDisallow: /ipp/\nDisallow: /itc/\nDisallow: /itemmodules/\nDisallow: /itemnotreceived/\nDisallow: /itempolicy\nDisallow: /itm/*,\nDisallow: /itm/*/%\nDisallow: /itm/*/[\nDisallow: /itm/*/browser.json\nDisallow: /itm/*action=BESTOFFER\nDisallow: /itm/*boolp=\nDisallow: /itm/*_nkw\nDisallow: /itm/*?fits\nDisallow: /itm/*&fits\nDisallow: /itm/*.jpg\nDisallow: /itm/*/%7B%7B\nDisallow: /itm/:/\nDisallow: /itm/*_pgn=\nDisallow: /itm/addToCart\nDisallow: /itm/fetchmodules\nDisallow: /itm/sellerInfoV2\nDisallow: /itm/soi\nDisallow: /itm/variationlogistics\nDisallow: /itm/watch/\nDisallow: /itmhero/\nDisallow: /lit/\nDisallow: /logout\nDisallow: /looking-glass-proxy/graphql\nDisallow: /lstng\nDisallow: /lst/ng/\nDisallow: /lux/\nDisallow: /lvx/\nDisallow: /mbf/\nDisallow: /merchanism/\nDisallow: /mes/\nDisallow: /mla/\nDisallow: /mlt/\nDisallow: /myb\nDisallow: /mye\nDisallow: /myebay\nDisallow: /mys\nDisallow: /nap/\nDisallow: /nectar\nDisallow: /npk/\nDisallow: /p/*thm=\nDisallow: /p/*surveyopen\nDisallow: /p/moduleprovider/\nDisallow: /p/surveyopen\nDisallow: /personalization/\nDisallow: /pgfeapp\nDisallow: /price-guide/\nDisallow: /prp/\nDisallow: /rcm/\nDisallow: /recfb?\nDisallow: /recs/\nDisallow: /res/\nDisallow: /rewards\nDisallow: /rtm*\nDisallow: /rvh/\nDisallow: /rye\nAllow: /sch/ebayadvsearch\nAllow: /sch/allcategories/\nAllow: /sch/*_ul\nAllow: /sch/*_fosrp\nAllow: /sch/*_trksid\nAllow: /sch/i.html?*&mkcid=2\nDisallow: /sch/i.html?_nkw=\nDisallow: /sch/i.html?*_nkw=*&\nDisallow: /sch/\nDisallow: /sch/*_sacat=\nDisallow: /sch/ajax\nDisallow: /sch/ebayadvsearch?_\nDisallow: /sh/onboarding\nDisallow: /sh/str/fvfsavings\nDisallow: /ship/\nDisallow: /shop/*&\nAllow: /signin/$\nDisallow: /signin/\nDisallow: /sio/\nDisallow: /siteminderagent/\nDisallow: /sl/*bn_*?\nDisallow: /sl/*SellLikeItem\nDisallow: /sl/*wnstart\nDisallow: /sl/node\nDisallow: /sl/ipe\nDisallow: /sme/\nDisallow: /smevi/\nDisallow: /sndmsg?\nDisallow: /soc/\nDisallow: /splashui/\nDisallow: /splashui_rc/\nDisallow: /srv/\nDisallow: /str/*_sacat\nDisallow: /str/*modules=STORE_CATEGORIES\nDisallow: /str/beacon/storefrontbeacon\nDisallow: /str/ssdemo\nDisallow: /str/svc\nDisallow: /talk/\nDisallow: /tickets/\nDisallow: /tkt\nDisallow: /today/\nDisallow: /trylater/\nDisallow: /ulk/i/\nDisallow: /ulk/sch/\nDisallow: /ulk/usr/\nAllow: /urw/*/product-reviews/\nDisallow: /urw/\nDisallow: /usr/*/all-follows\nDisallow: /usr/*/followers\nDisallow: /vas\nDisallow: /viitem\nDisallow: /vlabl\nDisallow: /vlt\nDisallow: /vod/\nDisallow: /vplbl/\nDisallow: /vsp/\nDisallow: /.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200\nDisallow: /wcs/\nDisallow: /ws/\n\nUser-agent: Googlebot\nDisallow: /*_kw\nDisallow: /*?maspect\nDisallow: /*modules=SEARCH_REFINEMENTS_MODEL_V2\nDisallow: /*redirect=mobile\nDisallow: /*redirect%3Dmobile\nDisallow: /*rt%3Dnc\nDisallow: /*rt=nc\nDisallow: /*src=urllib\nDisallow: /?SSOWebDispatcher&tg=web&ru=\nDisallow: /act/\nDisallow: /adchoice\nDisallow: /buyer-preferences\nDisallow: /motors/diy/blog/*\nDisallow: /motors/fnd/*\nAllow: /ads.txt\nDisallow: /ads\nDisallow: /adsrepository\nDisallow: /afs/\nDisallow: /atc/\nDisallow: /adell-mutfak\nDisallow: /ahu-kadin\nDisallow: /antika-sanat\nDisallow: /arama\nDisallow: */b2ajax/all-filter\nDisallow: /bebek-anne\nDisallow: /bilgisayar-tablet\nDisallow: /cep-telefonu-ve-aksesuar\nDisallow: /delicacy\nDisallow: /ev-bahce\nDisallow: /giyim-aksesuar\nDisallow: /muzik-plak-enstruman\nDisallow: /otomobil-motor-aksesuar\nAllow: /b/adidas-Yeezy-Sneakers-for-Men/15709/bn_86578781?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Collectible-Sneakers/bn_7000259435?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Jordan-Sneakers-for-Men/15709/bn_96541848?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/New-Balance-Sneakers-for-Men/15709/bn_58747?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Sneakers-for-Men/15709/bn_57918?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/*?*_mwBanner\nAllow: /b/*?iid=*&var=\nAllow: /b/*?iid=*&chn=ps\nAllow: /b/*?iid=*&var=*&chn=ps\nDisallow: /b/*,\nDisallow: /b/*?iid=*&var=*&\nDisallow: /b/*?iid=*&*&chn=ps\nDisallow: /b/*?iid=*&var=*&*&chn=ps\nDisallow: /b/*?*_nkw\nDisallow: /b/*?*&\nDisallow: /pe/*\nDisallow: /b/*?*|\nDisallow: /b/*%EF\nDisallow: /b/*LH_\nDisallow: /b/*_dmd=\nDisallow: /b/*_dcat=\nDisallow: /b/*_pgn=\nDisallow: /b/*_sacat=\nDisallow: /b/*_saved\nDisallow: /b/*_sid=\nDisallow: /b/*_sop=\nDisallow: /b/*_stpos=\nDisallow: /b/*DO-NOT-BID\nDisallow: /b/*udhi=\nDisallow: /b/*udlo=\nDisallow: /b/Test-Category\nDisallow: /b/eBay-Use-Only\nDisallow: /b/eBay-Test-Only\nDisallow: /b/LP-Parent\nDisallow: /b/LL-Child\nDisallow: /b/eBay-User-Tools\nDisallow: /b/Test-Auctions\nDisallow: /b/Attributes\nDisallow: /bfl/\nDisallow: /bgmt/\nDisallow: /bin/\nDisallow: /blueberry/\nDisallow: /bo/\nDisallow: /brw/\nDisallow: /c/\nDisallow: /cancel/\nDisallow: /chocolatechip/\nDisallow: /clp/\nDisallow: /clt/store/\nDisallow: /cnt/\nDisallow: /contact/\nDisallow: /csc/\nDisallow: /cta/\nDisallow: /ctg/\nDisallow: /ctm/\nDisallow: /d/graphql\nDisallow: /dsc/\nDisallow: /e/*?\nDisallow: /easy-shop\nDisallow: /ebay/cronus/\nDisallow: /ebaylive/host\nDisallow: /ecaptcha/\nDisallow: /edc/\nDisallow: /experience/fic\nDisallow: /explore\nDisallow: /feed/\nDisallow: /fdbk/\nDisallow: /ficapp/\nDisallow: /fol/\nDisallow: /g/api/\nDisallow: /gh/cart\nDisallow: /gh/collectbehaviorinfo\nDisallow: /gh/collectsysteminfo\nDisallow: /gh/useracquisition\nDisallow: /gh/user_profile\nDisallow: /gsr/\nDisallow: /gss/\nDisallow: /gum/\nDisallow: /gwc/\nDisallow: /hcp/\nDisallow: /heute/\nDisallow: /ico/\nDisallow: /ifh\nDisallow: /ipp/\nDisallow: /itc/\nDisallow: /itemmodules/\nDisallow: /itemnotreceived/\nDisallow: /itempolicy\nDisallow: /itm/*,\nDisallow: /itm/*/%\nDisallow: /itm/*/[\nDisallow: /itm/*/browser.json\nDisallow: /itm/*action=BESTOFFER\nDisallow: /itm/*boolp=\nDisallow: /itm/*_nkw\nDisallow: /itm/*?fits\nDisallow: /itm/*&fits\nDisallow: /itm/*.jpg\nDisallow: /itm/*/%7B%7B\nDisallow: /itm/:/\nDisallow: /itm/*_pgn=\nDisallow: /itm/addToCart\nDisallow: /itm/fetchmodules\nDisallow: /itm/sellerInfoV2\nDisallow: /itm/soi\nDisallow: /itm/variationlogistics\nDisallow: /itm/watch/\nDisallow: /itmhero/\nDisallow: /lit/\nDisallow: /logout\nDisallow: /looking-glass-proxy/graphql\nDisallow: /lstng\nDisallow: /lst/ng/\nDisallow: /lux/\nDisallow: /lvx/\nDisallow: /mbf/\nDisallow: /merchanism/\nDisallow: /mes/\nDisallow: /mla/\nDisallow: /mlt/\nDisallow: /myb\nDisallow: /mye\nDisallow: /myebay\nDisallow: /mys\nDisallow: /nap/\nDisallow: /nectar\nDisallow: /npk/\nDisallow: /p/*thm=\nDisallow: /p/*surveyopen\nDisallow: /p/moduleprovider/\nDisallow: /p/surveyopen\nDisallow: /personalization/\nDisallow: /pgfeapp\nDisallow: /price-guide/\nDisallow: /prp/\nDisallow: /rcm/\nDisallow: /recfb?\nDisallow: /recs/\nDisallow: /res/\nDisallow: /rewards\nDisallow: /rtm*\nDisallow: /rvh/\nDisallow: /rye\nAllow: /sch/ebayadvsearch\nAllow: /sch/allcategories/\nAllow: /sch/*_ul\nAllow: /sch/*_fosrp\nAllow: /sch/*_trksid\nAllow: /sch/i.html?*&mkcid=2\nDisallow: /sch/i.html?_nkw=\nDisallow: /sch/i.html?*_nkw=*&\nDisallow: /sch/\nDisallow: /sch/*_sacat=\nDisallow: /sch/ajax\nDisallow: /sch/ebayadvsearch?_\nDisallow: /sh/onboarding\nDisallow: /sh/str/fvfsavings\nDisallow: /ship/\nDisallow: /shop/*&\nAllow: /signin/$\nDisallow: /signin/\nDisallow: /sio/\nDisallow: /siteminderagent/\nDisallow: /sl/*bn_*?\nDisallow: /sl/*SellLikeItem\nDisallow: /sl/*wnstart\nDisallow: /sl/node\nDisallow: /sl/ipe\nDisallow: /sme/\nDisallow: /smevi/\nDisallow: /sndmsg?\nDisallow: /soc/\nDisallow: /splashui/\nDisallow: /splashui_rc/\nDisallow: /srv/\nDisallow: /str/*_sacat\nDisallow: /str/*modules=STORE_CATEGORIES\nDisallow: /str/beacon/storefrontbeacon\nDisallow: /str/ssdemo\nDisallow: /str/svc\nDisallow: /talk/\nDisallow: /tickets/\nDisallow: /tkt\nDisallow: /today/\nDisallow: /trylater/\nDisallow: /ulk/i/\nDisallow: /ulk/sch/\nDisallow: /ulk/usr/\nAllow: /urw/*/product-reviews/\nDisallow: /urw/\nDisallow: /usr/*/all-follows\nDisallow: /usr/*/followers\nDisallow: /vas\nDisallow: /viitem\nDisallow: /vlabl\nDisallow: /vlt\nDisallow: /vod/\nDisallow: /vplbl/\nDisallow: /vsp/\nDisallow: /.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200\nDisallow: /wcs/\nDisallow: /ws/\n\nUser-agent: bingbot\nDisallow: /*_kw\nDisallow: /b/*_mwBanner=1*rt=nc\nDisallow: /b/*rt=nc*_mwBanner=1 \nDisallow: /motors/diy/beacon/\nDisallow: /*?maspect\nDisallow: /*modules=SEARCH_REFINEMENTS_MODEL_V2\nDisallow: /*redirect=mobile\nDisallow: /*redirect%3Dmobile\nDisallow: /*rt%3Dnc\nDisallow: /*rt=nc\nDisallow: /*src=urllib\nDisallow: /?SSOWebDispatcher&tg=web&ru=\nDisallow: /act/\nDisallow: /adchoice\nAllow: /ads.txt\nDisallow: /ads\nDisallow: /adsrepository\nDisallow: /afs/\nDisallow: /atc/\nAllow: /b/adidas-Yeezy-Sneakers-for-Men/15709/bn_86578781?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Collectible-Sneakers/bn_7000259435?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Jordan-Sneakers-for-Men/15709/bn_96541848?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/New-Balance-Sneakers-for-Men/15709/bn_58747?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Sneakers-for-Men/15709/bn_57918?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/*?*_mwBanner\nAllow: /b/*?iid=*&var=\nAllow: /b/*?iid=*&chn=ps\nAllow: /b/*?iid=*&var=*&chn=ps\nDisallow: /b/*,\nDisallow: /b/*?iid=*&var=*&\nDisallow: /b/*?iid=*&*&chn=ps\nDisallow: /b/*?iid=*&var=*&*&chn=ps\nDisallow: /b/*?*_nkw\nDisallow: /b/*?*&\nDisallow: /b/*?*|\nDisallow: /b/*%EF\nDisallow: /b/*LH_\nDisallow: /b/*_dmd=\nDisallow: /b/*_dcat=\nDisallow: /b/*_pgn=\nDisallow: /b/*_sacat=\nDisallow: /b/*_saved\nDisallow: /b/*_sid=\nDisallow: /b/*_sop=\nDisallow: /b/*_stpos=\nDisallow: /b/*DO-NOT-BID\nDisallow: /b/*udhi=\nDisallow: /b/*udlo=\nDisallow: /b/Test-Category\nDisallow: /b/eBay-Use-Only\nDisallow: /b/eBay-Test-Only\nDisallow: /b/LP-Parent\nDisallow: /b/LL-Child\nDisallow: /b/eBay-User-Tools\nDisallow: /b/Test-Auctions\nDisallow: /b/Attributes\nDisallow: /bfl/\nDisallow: /bgmt/\nDisallow: /bin/\nDisallow: /blueberry/\nDisallow: /bo/\nDisallow: /brw/\nDisallow: /c/\nDisallow: /cancel/\nDisallow: /chocolatechip/\nDisallow: /clp/\nDisallow: /clt/store/\nDisallow: /contact/\nDisallow: /cnt/\nDisallow: /csc/\nDisallow: /cta/\nDisallow: /ctg/\nDisallow: /ctm/\nDisallow: /d/graphql\nDisallow: /delicacy\nDisallow: /dsc/\nDisallow: /e/*?\nDisallow: /easy-shop\nDisallow: /ebay/cronus/\nDisallow: /ebaylive/host\nDisallow: /ecaptcha/\nDisallow: /edc/\nDisallow: /experience/fic\nDisallow: /explore\nDisallow: /feed/\nDisallow: /fdbk/\nDisallow: /ficapp/\nDisallow: /fol/\nDisallow: /g/api/\nDisallow: /gh/collectbehaviorinfo\nDisallow: /gh/collectsysteminfo\nDisallow: /gh/useracquisition\nDisallow: /gh/user_profile\nDisallow: /gsr/\nDisallow: /gss/\nDisallow: /gwc/\nDisallow: /hcp/\nDisallow: /heute/\nDisallow: /ico/\nDisallow: /ifh\nDisallow: /ipp/\nDisallow: /itc/\nDisallow: /itemmodules/\nDisallow: /itemnotreceived/\nDisallow: /itempolicy\nDisallow: /itm/*,\nDisallow: /itm/*/%\nDisallow: /itm/*/[\nDisallow: /itm/*/browser.json\nDisallow: /itm/*action=BESTOFFER\nDisallow: /itm/*boolp=\nDisallow: /itm/*_nkw\nDisallow: /itm/*?fits\nDisallow: /itm/*&fits\nDisallow: /itm/*.jpg\nDisallow: /itm/*/%7B%7B\nDisallow: /itm/:/\nDisallow: /itm/*_pgn=\nDisallow: /itm/addToCart\nDisallow: /itm/fetchmodules\nDisallow: /itm/sellerInfoV2\nDisallow: /itm/soi\nDisallow: /itm/variationlogistics\nDisallow: /itm/watch/\nDisallow: /itmhero/\nDisallow: /lit/\nDisallow: /looking-glass-proxy/graphql\nDisallow: /logout\nDisallow: /lstng\nDisallow: /lst/ng/\nDisallow: /lux/\nDisallow: /lvx/\nDisallow: /mbf/\nDisallow: /merchanism/\nDisallow: /mes/\nDisallow: /mla/\nDisallow: /mlt/\nDisallow: /myb\nDisallow: /mye\nDisallow: /myebay\nDisallow: /mys\nDisallow: /nap/\nDisallow: /nectar\nDisallow: /npk/\nDisallow: /p/*thm=\nDisallow: /p/*surveyopen\nDisallow: /p/moduleprovider/\nDisallow: /p/surveyopen\nDisallow: /personalization/\nDisallow: /pgfeapp\nDisallow: /price-guide/\nDisallow: /prp/\nDisallow: /rcm/\nDisallow: /recfb?\nDisallow: /recs/\nDisallow: /res/\nDisallow: /rewards\nDisallow: /rtm*\nDisallow: /rvh/\nDisallow: /rye\nAllow: /sch/ebayadvsearch\nAllow: /sch/allcategories/\nAllow: /sch/i.html?*&mkcid=2\nAllow: /sch/i.html*_sop=12\nDisallow: /sch/\nDisallow: /sch/*_sacat=\nDisallow: /sch/ajax\nDisallow: /sch/ebayadvsearch?_\nDisallow: /sch/i.html?_nkw=\nDisallow: /sch/i.html*_sop=12*&\nDisallow: /sh/onboarding\nDisallow: /sh/str/fvfsavings\nDisallow: /ship/\nDisallow: /shop/*&\nAllow: /signin/$\nDisallow: /signin/\nDisallow: /sio/\nDisallow: /siteminderagent/\nDisallow: /sl/*bn_*?\nDisallow: /sl/*SellLikeItem\nDisallow: /sl/*wnstart\nDisallow: /sl/ipe\nDisallow: /sl/node\nDisallow: /sme/\nDisallow: /smevi/\nDisallow: /sndmsg?\nDisallow: /soc/\nDisallow: /splashui/\nDisallow: /splashui_rc/\nDisallow: /srv/\nDisallow: /str/*_sacat\nDisallow: /str/*modules=STORE_CATEGORIES\nDisallow: /str/beacon/storefrontbeacon\nDisallow: /str/ssdemo\nDisallow: /str/svc\nDisallow: /talk/\nDisallow: /tickets/\nDisallow: /tkt\nDisallow: /today/\nDisallow: /trylater/\nDisallow: /ulk/i/\nDisallow: /ulk/sch/\nDisallow: /ulk/usr/\nAllow: /urw/*/product-reviews/\nDisallow: /urw/\nDisallow: /usr/\nDisallow: /vas\nDisallow: /viitem\nDisallow: /vlabl\nDisallow: /vlt\nDisallow: /vod/\nDisallow: /vplbl/\nDisallow: /vsp/\nDisallow: /.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200\nDisallow: /wcs/\nDisallow: /ws/\n\nUser-agent: AdsBot-Google\nDisallow: /*src=urllib\nDisallow: /motors/diy/beacon/\nDisallow: /adell-mutfak\nDisallow: /ahu-kadin\nDisallow: /antika-sanat\nDisallow: /arama\nDisallow: /bebek-anne\nDisallow: /bilgisayar-tablet\nDisallow: /cep-telefonu-ve-aksesuar\nDisallow: /ev-bahce\nDisallow: /giyim-aksesuar\nDisallow: /muzik-plak-enstruman\nDisallow: /nap/\nDisallow: /otomobil-motor-aksesuar\nDisallow: /srv/\n\nUser-agent: AdIdxBot\nDisallow: /*src=urllib\nDisallow: /adell-mutfak\nDisallow: /ahu-kadin\nDisallow: /antika-sanat\nDisallow: /arama\nDisallow: /bebek-anne\nDisallow: /bilgisayar-tablet\nDisallow: /cep-telefonu-ve-aksesuar\nDisallow: /ev-bahce\nDisallow: /giyim-aksesuar\nDisallow: /muzik-plak-enstruman\nDisallow: /nap/\nDisallow: /otomobil-motor-aksesuar\nDisallow: /srv/\n\nUser-agent: Twitterbot\nDisallow: /*src=urllib\nDisallow: /srv/\n\n#\n# LLM / AI bot directives\n#\n\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ClaudeBot\nUser-agent: PerplexityBot\nUser-agent: anthropic-ai\nUser-agent: AmazonBot\nUser-agent: meta-externalagent\nUser-agent: GPTBot\nUser-agent: Applebot-Extended\nDisallow: /\nAllow: /adchoice\nAllow: /authenticity-guarantee\nAllow: /motors/blog\nAllow: /motors/diy\nAllow: /help\nAllow: /sellercenter\nAllow: /ebaylive/seller\nAllow: /sl/sell\nAllow: /sh/landing\nAllow: /giftcards\nAllow: /shp/calc/rates\n\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nDisallow: /*_kw\nDisallow: /*?maspect\nDisallow: /*modules=SEARCH_REFINEMENTS_MODEL_V2\nDisallow: /*redirect=mobile\nDisallow: /*redirect%3Dmobile\nDisallow: /*rt%3Dnc\nDisallow: /*rt=nc\nDisallow: /*src=urllib\nDisallow: /?SSOWebDispatcher&tg=web&ru=\nDisallow: /act/\nDisallow: /adchoice\nDisallow: /buyer-preferences\nDisallow: /motors/diy/blog/*\nDisallow: /motors/fnd/*\nAllow: /ads.txt\nDisallow: /ads\nDisallow: /adsrepository\nDisallow: /afs/\nDisallow: /atc/\nDisallow: /adell-mutfak\nDisallow: /ahu-kadin\nDisallow: /antika-sanat\nDisallow: /arama\nDisallow: */b2ajax/all-filter\nDisallow: /bebek-anne\nDisallow: /bilgisayar-tablet\nDisallow: /cep-telefonu-ve-aksesuar\nDisallow: /delicacy\nDisallow: /ev-bahce\nDisallow: /giyim-aksesuar\nDisallow: /muzik-plak-enstruman\nDisallow: /otomobil-motor-aksesuar\nAllow: /b/adidas-Yeezy-Sneakers-for-Men/15709/bn_86578781?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Collectible-Sneakers/bn_7000259435?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Jordan-Sneakers-for-Men/15709/bn_96541848?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/New-Balance-Sneakers-for-Men/15709/bn_58747?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/Sneakers-for-Men/15709/bn_57918?*_trkparms=*pageci:*|parentrq:*iid:0\nAllow: /b/*?*_mwBanner\nAllow: /b/*?iid=*&var=\nAllow: /b/*?iid=*&chn=ps\nAllow: /b/*?iid=*&var=*&chn=ps\nDisallow: /b/*,\nDisallow: /b/*?iid=*&var=*&\nDisallow: /b/*?iid=*&*&chn=ps\nDisallow: /b/*?iid=*&var=*&*&chn=ps\nDisallow: /b/*?*_nkw\nDisallow: /b/*?*&\nDisallow: /pe/*\nDisallow: /b/*?*|\nDisallow: /b/*%EF\nDisallow: /b/*LH_\nDisallow: /b/*_dmd=\nDisallow: /b/*_dcat=\nDisallow: /b/*_pgn=\nDisallow: /b/*_sacat=\nDisallow: /b/*_saved\nDisallow: /b/*_sid=\nDisallow: /b/*_sop=\nDisallow: /b/*_stpos=\nDisallow: /b/*DO-NOT-BID\nDisallow: /b/*udhi=\nDisallow: /b/*udlo=\nDisallow: /b/Test-Category\nDisallow: /b/eBay-Use-Only\nDisallow: /b/eBay-Test-Only\nDisallow: /b/LP-Parent\nDisallow: /b/LL-Child\nDisallow: /b/eBay-User-Tools\nDisallow: /b/Test-Auctions\nDisallow: /b/Attributes\nDisallow: /bfl/\nDisallow: /bgmt/\nDisallow: /bin/\nDisallow: /blueberry/\nDisallow: /bo/\nDisallow: /brw/\nDisallow: /c/\nDisallow: /cancel/\nDisallow: /chocolatechip/\nDisallow: /clp/\nDisallow: /clt/store/\nDisallow: /cnt/\nDisallow: /contact/\nDisallow: /csc/\nDisallow: /cta/\nDisallow: /ctg/\nDisallow: /ctm/\nDisallow: /dsc/\nDisallow: /e/*?\nDisallow: /easy-shop\nDisallow: /ebay/cronus/\nDisallow: /ebaylive/host\nDisallow: /ecaptcha/\nDisallow: /edc/\nDisallow: /experience/fic\nDisallow: /explore\nDisallow: /feed/\nDisallow: /fdbk/\nDisallow: /ficapp/\nDisallow: /fol/\nDisallow: /g/api/\nDisallow: /gh/cart\nDisallow: /gh/collectbehaviorinfo\nDisallow: /gh/collectsysteminfo\nDisallow: /gh/useracquisition\nDisallow: /gh/user_profile\nDisallow: /gsr/\nDisallow: /gss/\nDisallow: /gum/\nDisallow: /gwc/\nDisallow: /hcp/\nDisallow: /heute/\nDisallow: /ico/\nDisallow: /ifh\nDisallow: /ipp/\nDisallow: /itc/\nDisallow: /itemmodules/\nDisallow: /itemnotreceived/\nDisallow: /itempolicy\nDisallow: /itm/*,\nDisallow: /itm/*/%\nDisallow: /itm/*/[\nDisallow: /itm/*/browser.json\nDisallow: /itm/*action=BESTOFFER\nDisallow: /itm/*boolp=\nDisallow: /itm/*_nkw\nDisallow: /itm/*?fits\nDisallow: /itm/*&fits\nDisallow: /itm/*.jpg\nDisallow: /itm/*/%7B%7B\nDisallow: /itm/:/\nDisallow: /itm/*_pgn=\nDisallow: /itm/addToCart\nDisallow: /itm/fetchmodules\nDisallow: /itm/sellerInfoV2\nDisallow: /itm/soi\nDisallow: /itm/variationlogistics\nDisallow: /itm/watch/\nDisallow: /itmhero/\nDisallow: /lit/\nDisallow: /logout\nDisallow: /lstng\nDisallow: /lst/ng/\nDisallow: /lux/\nDisallow: /lvx/\nDisallow: /mbf/\nDisallow: /merchanism/\nDisallow: /mes/\nDisallow: /mla/\nDisallow: /mlt/\nDisallow: /myb\nDisallow: /mye\nDisallow: /myebay\nDisallow: /mys\nDisallow: /nap/\nDisallow: /nectar\nDisallow: /npk/\nDisallow: /p/*thm=\nDisallow: /p/*surveyopen\nDisallow: /p/moduleprovider/\nDisallow: /p/surveyopen\nDisallow: /personalization/\nDisallow: /pgfeapp\nDisallow: /price-guide/\nDisallow: /prp/\nDisallow: /rcm/\nDisallow: /recfb?\nDisallow: /recs/\nDisallow: /res/\nDisallow: /rewards\nDisallow: /rtm*\nDisallow: /rvh/\nDisallow: /rye\nAllow: /sch/\nDisallow: /sch/ajax\nDisallow: /sch/ebayadvsearch?_\nDisallow: /sh/onboarding\nDisallow: /sh/str/fvfsavings\nDisallow: /ship/\nDisallow: /shop/*&\nAllow: /signin/$\nDisallow: /signin/\nDisallow: /sio/\nDisallow: /siteminderagent/\nDisallow: /sl/*bn_*?\nDisallow: /sl/*SellLikeItem\nDisallow: /sl/*wnstart\nDisallow: /sl/node\nDisallow: /sl/ipe\nDisallow: /sme/\nDisallow: /smevi/\nDisallow: /sndmsg?\nDisallow: /soc/\nDisallow: /splashui/\nDisallow: /splashui_rc/\nDisallow: /srv/\nDisallow: /str/*_sacat\nDisallow: /str/*modules=STORE_CATEGORIES\nDisallow: /str/beacon/storefrontbeacon\nDisallow: /str/ssdemo\nDisallow: /str/svc\nDisallow: /talk/\nDisallow: /tickets/\nDisallow: /tkt\nDisallow: /today/\nDisallow: /trylater/\nDisallow: /ulk/i/\nDisallow: /ulk/sch/\nDisallow: /ulk/usr/\nAllow: /urw/*/product-reviews/\nDisallow: /urw/\nDisallow: /usr/*/all-follows\nDisallow: /usr/*/followers\nDisallow: /vas\nDisallow: /viitem\nDisallow: /vlabl\nDisallow: /vlt\nDisallow: /vod/\nDisallow: /vplbl/\nDisallow: /vsp/\nDisallow: /.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200\nDisallow: /wcs/\nDisallow: /ws/\n\nUser-agent: OAI-AdsBot\nAllow: /b/*?*mkcid=32*\nAllow: /itm/*?*mkcid=32* \nDisallow: /\n\n# AUCTION Sitemaps\nSitemap: https://www.ebay.com/lst/AUCTION-0-index.xml\n\n# BROWSE Sitemaps\nSitemap: https://www.ebay.com/lst/BROWSE-0-index.xml\n\n# KWSRP Sitemaps\nSitemap: https://www.ebay.com/lst/KWSRP-0-index.xml\n\n# NGS Sitemaps\nSitemap: https://www.ebay.com/lst/NGS-0-index.xml\n\n# PRP Sitemaps\nSitemap: https://www.ebay.com/lst/PRP-0-index.xml\n\n# VIDEO Sitemaps\nSitemap: https://www.ebay.com/lst/VIDEO-0-index.xml\n\n# VIS Sitemaps\nSitemap: https://www.ebay.com/lst/VIS-0-index.xml\n\n### END FILE ###",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.ebay.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 24,
+  "title": "Error Page | eBay",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "x-cdn": "Akamai"
+  },
+  "cookie_names": [
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.ebay.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.28,
+  "words": 24,
+  "title": "Error Page | eBay",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "x-cdn": "Akamai"
+  },
+  "cookie_names": [
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 24,
+  "title": "Error Page | eBay",
+  "final_url": "https://www.ebay.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

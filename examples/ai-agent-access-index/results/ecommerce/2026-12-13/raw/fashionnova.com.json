@@ -1,0 +1,224 @@
+{
+ "domain": "fashionnova.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.fashionnova.com/robots.txt",
+  "bytes": 4356,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.fashionnova.com/sitemap.xml",
+   "https://www.fashionnova.com/sitemap.xml",
+   "https://www.fashionnova.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /a/downloads/-/*\nDisallow: /admin\nDisallow: /cart\nDisallow: /orders\nDisallow: /checkouts/\nDisallow: /checkout\nDisallow: /2939277/checkouts\nDisallow: /2939277/orders\nDisallow: /carts\nDisallow: /account\nDisallow: /collections/*sort_by*\nDisallow: /*/collections/*sort_by*\nDisallow: /collections/*+*\nDisallow: /collections/*%2B*\nDisallow: /collections/*%2b*\nDisallow: /*/collections/*+*\nDisallow: /*/collections/*%2B*\nDisallow: /*/collections/*%2b*\nDisallow: */collections/*filter*&*filter*\nDisallow: /blogs/*+*\nDisallow: /blogs/*%2B*\nDisallow: /blogs/*%2b*\nDisallow: /*/blogs/*+*\nDisallow: /*/blogs/*%2B*\nDisallow: /*/blogs/*%2b*\nDisallow: /*?*oseid=*\nDisallow: /*preview_theme_id*\nDisallow: /*preview_script_id*\nDisallow: /policies/\nDisallow: /*/policies/\nDisallow: /*/*?*ls=*&ls=*\nDisallow: /*/*?*ls%3D*%3Fls%3D*\nDisallow: /*/*?*ls%3d*%3fls%3d*\nDisallow: /search\nDisallow: /apple-app-site-association\nDisallow: /.well-known/shopify/monorail\nDisallow: /cdn/wpm/*.js\nDisallow: /recommendations/products\nDisallow: /*/recommendations/products\nDisallow: /collections/*/[_]+[a-zA-Z]*[_]*[a-zA-Z]*[_]*\nDisallow: /collections/*/\\w$\nDisallow: /collections/*/\\d$\nDisallow: /collections/*/\\D$\nDisallow: /collections/*named_tags*\nDisallow: /collections/*price*\nDisallow: /collections/*tags=ColorFam*\nDisallow: /collections/*tags=Sale*\nDisallow: /collections/*tags=Sale*\nDisallow: /search/*tags=Sale*\nDisallow: /*?aa=*\nAllow: /collections/heels?tags=ColorFam*\nDisallow: /collections/heels?tags=ColorFam*&\nDisallow: /collections/heels?tags=ColorFam*ColorFam\nDisallow: /*?price_range=\nDisallow: /*?size=\nDisallow: *colorfam\nDisallow: *sale?filters*\nDisallow: *page=1$\nDisallow: *ReviewsPage\nDisallow: *view=one-image\nDisallow: /metricsa/\nDisallow: /__manifest\nDisallow: /web-pixels\nDisallow: /api/\nDisallow: /scriptpatha/\nDisallow: /*/search?\nDisallow: /*.data\nSitemap: https://www.fashionnova.com/sitemap.xml\n\nUser-agent: adsbot-google\nDisallow: /checkouts/\nDisallow: /checkout\nDisallow: /carts\nDisallow: /orders\nDisallow: /2939277/checkouts\nDisallow: /2939277/orders\nDisallow: /*?*oseid=*\nDisallow: /*preview_theme_id*\nDisallow: /*preview_script_id*\nDisallow: /cdn/wpm/*.js\n\nUser-agent: Nutch\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /a/downloads/-/*\nDisallow: /admin\nDisallow: /cart\nDisallow: /orders\nDisallow: /checkouts/\nDisallow: /checkout\nDisallow: /2939277/checkouts\nDisallow: /2939277/orders\nDisallow: /carts\nDisallow: /account\nDisallow: /collections/*sort_by*\nDisallow: /*/collections/*sort_by*\nDisallow: /collections/*+*\nDisallow: /collections/*%2B*\nDisallow: /collections/*%2b*\nDisallow: /*/collections/*+*\nDisallow: /*/collections/*%2B*\nDisallow: /*/collections/*%2b*\nDisallow: */collections/*filter*&*filter*\nDisallow: /blogs/*+*\nDisallow: /blogs/*%2B*\nDisallow: /blogs/*%2b*\nDisallow: /*/blogs/*+*\nDisallow: /*/blogs/*%2B*\nDisallow: /*/blogs/*%2b*\nDisallow: /*?*oseid=*\nDisallow: /*preview_theme_id*\nDisallow: /*preview_script_id*\nDisallow: /policies/\nDisallow: /*/policies/\nDisallow: /*/*?*ls=*&ls=*\nDisallow: /*/*?*ls%3D*%3Fls%3D*\nDisallow: /*/*?*ls%3d*%3fls%3d*\nDisallow: /search\nDisallow: /apple-app-site-association\nDisallow: /.well-known/shopify/monorail\nDisallow: /cdn/wpm/*.js\nSitemap: https://www.fashionnova.com/sitemap.xml\n\nUser-agent: AhrefsSiteAudit\nDisallow: /a/downloads/-/*\nDisallow: /admin\nDisallow: /cart\nDisallow: /orders\nDisallow: /checkouts/\nDisallow: /checkout\nDisallow: /2939277/checkouts\nDisallow: /2939277/orders\nDisallow: /carts\nDisallow: /account\nDisallow: /collections/*sort_by*\nDisallow: /*/collections/*sort_by*\nDisallow: /collections/*+*\nDisallow: /collections/*%2B*\nDisallow: /collections/*%2b*\nDisallow: /*/collections/*+*\nDisallow: /*/collections/*%2B*\nDisallow: /*/collections/*%2b*\nDisallow: */collections/*filter*&*filter*\nDisallow: /blogs/*+*\nDisallow: /blogs/*%2B*\nDisallow: /blogs/*%2b*\nDisallow: /*/blogs/*+*\nDisallow: /*/blogs/*%2B*\nDisallow: /*/blogs/*%2b*\nDisallow: /*?*oseid=*\nDisallow: /*preview_theme_id*\nDisallow: /*preview_script_id*\nDisallow: /policies/\nDisallow: /*/policies/\nDisallow: /*/*?*ls=*&ls=*\nDisallow: /*/*?*ls%3D*%3Fls%3D*\nDisallow: /*/*?*ls%3d*%3fls%3d*\nDisallow: /search\nDisallow: /apple-app-site-association\nDisallow: /.well-known/shopify/monorail\nDisallow: /cdn/wpm/*.js\nSitemap: https://www.fashionnova.com/sitemap.xml\n\nUser-agent: MJ12bot\n\nUser-agent: Pinterest",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.fashionnova.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.0,
+  "words": 324,
+  "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "cloudflare",
+   "cf-ray": "a6983273982d03f3-MSP"
+  },
+  "cookie_names": [
+   "OptimizelyUserId",
+   "_shopify_essential",
+   "session",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "Priority",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.fashionnova.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.49,
+  "words": 324,
+  "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "cloudflare",
+   "cf-ray": "a69832803d42102a-MSP"
+  },
+  "cookie_names": [
+   "OptimizelyUserId",
+   "_shopify_essential",
+   "session",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "Priority",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 5485
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 382,
+  "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
+  "final_url": "https://www.fashionnova.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

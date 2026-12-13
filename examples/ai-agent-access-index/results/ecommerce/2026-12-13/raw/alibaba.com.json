@@ -1,0 +1,212 @@
+{
+ "domain": "alibaba.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.alibaba.com/atlassitemapsitenet/static/www_alibaba_com/robots.txt",
+  "bytes": 5406,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 53
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 48
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 46
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: /lp/*?\nAllow: /*s=p\nAllow: /*?_escaped_fragment_\nAllow: /*src=sem_ggl\nAllow: *?src=sem_ggl\nAllow: /catalog/*?\nAllow: /product-detail/\nAllow: /showroom/\nAllow: *?spm=\nAllow: *?mark=google_shopping\nDisallow: /bin/\nDisallow: /apps/\nDisallow: /buy/\nDisallow: /memberhome/\nDisallow: /minisite/\nDisallow: /corporations/\nDisallow: /buyers/\nDisallow: /trade/\nDisallow: /product/\nDisallow: /supplier/guide/\nDisallow: /catalogs/corporations/\nDisallow: /rss/*/*.rss\nDisallow: /activities/\nDisallow: /productshowimg/\nDisallow: /member/*/contactinfo.html\nDisallow: /member/*/company_profile.html\nDisallow: /member/*/productlist.html\nDisallow: /searchweb/*.html\nDisallow: /magellan/*.html\nDisallow: /newsuppliers/\nDisallow: /wholesalecheckout/\nDisallow: /buyofferdetail/\nDisallow: /industry-promotion/\nDisallow: /city/\nDisallow: /countrysearch/*/*-importer.html\nDisallow: /countrysearch/*/*/importers/*.html\nDisallow: /search/buyeroffers/*.html \nDisallow: /search/buyeroffers/*/*.html \nDisallow: /buyeroffers/*/*.html\nDisallow: /buyeroffers/*/*/*.html\nDisallow: /detail/ajax/\nDisallow: /ajax/seoRequest/\nDisallow: /event/\nDisallow: /cache/\nDisallow: /catalogs/products/\nDisallow: /products/\nDisallow: /https:/www.alibaba.com/\nDisallow: /compass/\nDisallow: /product-detail/m.alibaba.com/trade/\nDisallow: /messages/\nDisallow: /supplier-report/\nDisallow: /amp/\nDisallow: /showroom/https:/s.alicdn.com/\n\nUser-agent: bingbot\nAllow: /*s=p\nAllow: /*?_escaped_fragment_\nAllow: *?src=sem_ggl\nAllow: /catalog/*?\nAllow: *?mark=google_shopping\nDisallow: /catalogs/products/\nDisallow: /products/\nDisallow: /bin/\nDisallow: /apps/\nDisallow: /buy/\nDisallow: /memberhome/\nDisallow: /minisite/\nDisallow: /corporations/\nDisallow: /buyers/\nDisallow: /trade/\nDisallow: /product/\nDisallow: /catalogs/corporations/\nDisallow: /rss/*/*.rss\nDisallow: /activities/\nDisallow: /productshowimg/\nDisallow: /member/*/contactinfo.html\nDisallow: /member/*/company_profile.html\nDisallow: /member/*/productlist.html\nDisallow: /searchweb/*.html\nDisallow: /magellan/*.html\nDisallow: /newsuppliers/\nDisallow: /wholesalecheckout/\nDisallow: /buyofferdetail/\nDisallow: /industry-promotion/\nDisallow: /city/\nDisallow: /countrysearch/*/*-importer.html\nDisallow: /countrysearch/*/*/importers/*.html\nDisallow: /search/buyeroffers/*.html \nDisallow: /search/buyeroffers/*/*.html \nDisallow: /buyeroffers/*/*.html\nDisallow: /buyeroffers/*/*/*.html\nDisallow: /detail/ajax/\nDisallow: /ajax/seoRequest/\nDisallow: /event/\nDisallow: /cache/\nDisallow: /catalogs/products/\nDisallow: /products/\nDisallow: /https:/www.alibaba.com/\nDisallow:/compass/\nDisallow: /product-detail/alisite-mobile.alibaba.com/\nDisallow:/product-detail/m.alibaba.com/trade/\n\nUser-agent: Googlebot\nAllow: /*s=p\nAllow: /*?_escaped_fragment_\nAllow: *?src=sem_ggl\nAllow: /catalog/*?\nAllow: /product-detail/\nAllow: /showroom/\nAllow: *?spm=\nAllow: *?mark=google_shopping\nAllow: /lp/*?\nDisallow: /bin/\nDisallow: /apps/\nDisallow: /buy/\nDisallow: /memberhome/\nDisallow: /minisite/\nDisallow: /corporations/\nDisallow: /buyers/\nDisallow: /trade/\nDisallow: /product/\nDisallow: /catalogs/corporations/\nDisallow: /rss/*/*.rss\nDisallow: /activities/\nDisallow: /productshowimg/\nDisallow: /member/*/contactinfo.html\nDisallow: /member/*/company_profile.html\nDisallow: /member/*/productlist.html\nDisallow: /searchweb/*.html\nDisallow: /magellan/*.html\nDisallow: /newsuppliers/\nDisallow: /wholesalecheckout/\nDisallow: /buyofferdetail/\nDisallow: /industry-promotion/\nDisallow: /city/\nDisallow: /countrysearch/*/*-importer.html\nDisallow: /countrysearch/*/*/importers/*.html\nDisallow: /search/buyeroffers/*.html \nDisallow: /search/buyeroffers/*/*.html \nDisallow: /buyeroffers/*/*.html\nDisallow: /buyeroffers/*/*/*.html\nDisallow: /detail/ajax/\nDisallow: /ajax/seoRequest/\nDisallow: /event/\nDisallow: /cache/\nDisallow: /catalogs/products/\nDisallow: /products/\nDisallow: /https:/www.alibaba.com/\nDisallow:/compass/\nDisallow: /product-detail/alisite-mobile.alibaba.com/\nDisallow: /product-insights/\n\nUser-agent: Googlebot-image\nAllow: /lp/*?\nAllow: /*s=p\nAllow: /*?_escaped_fragment_\nAllow: /*src=sem_ggl\nAllow: *?src=sem_ggl\nAllow: /catalog/*?\nAllow: /product-detail/\nAllow: /showroom/\nAllow: *?spm=\nAllow: *?mark=google_shopping\nDisallow: /bin/\nDisallow: /apps/\nDisallow: /buy/\nDisallow: /memberhome/\nDisallow: /minisite/\nDisallow: /corporations/\nDisallow: /buyers/\nDisallow: /trade/\nDisallow: /product/\nDisallow: /catalogs/corporations/\nDisallow: /rss/*/*.rss\nDisallow: /activities/\nDisallow: /productshowimg/\nDisallow: /member/*/contactinfo.html\nDisallow: /member/*/company_profile.html\nDisallow: /member/*/productlist.html\nDisallow: /searchweb/*.html\nDisallow: /magellan/*.html\nDisallow: /newsuppliers/\nDisallow: /wholesalecheckout/\nDisallow: /buyofferdetail/\nDisallow: /industry-promotion/\nDisallow: /city/\nDisallow: /countrysearch/*/*-importer.html\nDisallow: /countrysearch/*/*/importers/*.html\nDisallow: /search/buyeroffers/*.html \nDisallow: /search/buyeroffers/*/*.html \nDisallow: /buyeroffers/*/*.html\nDisallow: /buyeroffers/*/*/*.html\nDisallow: /detail/ajax/\nDisallow: /ajax/seoRequest/\nDisallow: /event/\nDisallow: /cache/\nDisallow: /catalogs/products/\nDisallow: /products/\nDisallow: /https:/www.alibaba.com/\nDisallow: /product-detail/alisite-mobile.alibaba.com/\nDisallow:/compass/\nDisallow:/product-detail/m.alibaba.com/trade/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.alibaba.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.16,
+  "words": 11230,
+  "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
+  "jsonld_types": [
+   "EntryPoint",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html;charset=UTF-8"
+  },
+  "cookie_names": [
+   "JSESSIONID",
+   "ali_apache_id",
+   "cna",
+   "sc_g_cfg_f",
+   "ug_se_c",
+   "ug_se_c_tag",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.alibaba.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.77,
+  "words": 11628,
+  "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
+  "jsonld_types": [
+   "EntryPoint",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html;charset=UTF-8"
+  },
+  "cookie_names": [
+   "JSESSIONID",
+   "ali_apache_id",
+   "cna",
+   "sc_g_cfg_f",
+   "ug_se_c",
+   "ug_se_c_tag",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 200
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 327,
+  "title": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace",
+  "final_url": "https://www.alibaba.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "domain": "otto.de",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.otto.de/robots.txt",
+  "bytes": 2121,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Perplexity-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 3
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 5
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.otto.de/category-sitemap/sitemap_index.xml.gz",
+   "https://www.otto.de/products-sitemap/sitemap_einrichten-wohnen_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_fashion-lifestyle_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_gesundheit_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_lebensmittel-drogerie_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_mobilitaet-kfz_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_sonstige_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_sport-freizeit_index.xml",
+   "https://www.otto.de/products-sitemap/sitemap_technik-medien_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_einrichten-wohnen_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_fashion-lifestyle_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_garten-heimwerken_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_gesundheit_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_lebensmittel-drogerie_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_mobilitaet-kfz_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_sonstige_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_sport-freizeit_index.xml",
+   "https://www.otto.de/variations-sitemap/sitemap_technik-medien_index.xml",
+   "https://www.otto.de/unternehmen/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /gate/\nDisallow: /onex/\nDisallow: /cdn-cgi/\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Googlebot-image\nAllow: /\n\nUser-agent: bingbot\nDisallow: /suche/\nDisallow: /gate/\nDisallow: /onex/\nDisallow: /cdn-cgi/\nDisallow: /dcs/cr/reviews/\n\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: OAI-Searchbot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nDisallow: /kundenbewertungen/\nDisallow: /gate/\nDisallow: /onex/\nDisallow: /cdn-cgi/\nDisallow: /dcs/cr/reviews/\n\nSitemap: https://www.otto.de/category-sitemap/sitemap_index.xml.gz\nSitemap: https://www.otto.de/products-sitemap/sitemap_einrichten-wohnen_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_fashion-lifestyle_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_gesundheit_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_lebensmittel-drogerie_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_mobilitaet-kfz_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_sonstige_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_sport-freizeit_index.xml\nSitemap: https://www.otto.de/products-sitemap/sitemap_technik-medien_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_einrichten-wohnen_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_fashion-lifestyle_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_garten-heimwerken_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_gesundheit_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_lebensmittel-drogerie_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_mobilitaet-kfz_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_sonstige_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_sport-freizeit_index.xml\nSitemap: https://www.otto.de/variations-sitemap/sitemap_technik-medien_index.xml\nSitemap: https://www.otto.de/unternehmen/sitemap.xml\nSitemap: https://www.otto.de/jobs/de/google-sitemap2/\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.otto.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.15,
+  "words": 1847,
+  "title": "OTTO - Mode, M\u00c3\u00b6bel & Technik \u00c2\u00bb Zum Online-Shop",
+  "jsonld_types": [
+   "Organization"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Kasada"
+  ],
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendor_evidence": {
+   "Kasada": [
+    "body:kpsdk"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "Edge Proxy",
+   "via": "1.1 www-nondach-live-edge-proxy-56d5778ccc-7pkrj.www.otto.de (Edge Proxy)",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "BrowserId",
+   "csp",
+   "visitorId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "max-age"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.otto.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.15,
+  "words": 1830,
+  "title": "OTTO - Mode, M\u00c3\u00b6bel & Technik \u00c2\u00bb Zum Online-Shop",
+  "jsonld_types": [
+   "Organization"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Kasada"
+  ],
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendor_evidence": {
+   "Kasada": [
+    "body:kpsdk"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "Edge Proxy",
+   "via": "1.1 www-nondach-live-edge-proxy-56d5778ccc-r9f66.www.otto.de (Edge Proxy)",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "BrowserId",
+   "csp",
+   "visitorId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "max-age"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 14947
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 21
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1547,
+  "title": "OTTO - Mode, M\u00f6bel & Technik \u00bb Zum Online-Shop",
+  "final_url": "https://www.otto.de/",
+  "error": null,
+  "vendors_bot": [
+   "Kasada"
+  ],
+  "vendors_edge": [
+   "Kasada"
+  ]
+ }
+}

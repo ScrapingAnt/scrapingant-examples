@@ -1,0 +1,220 @@
+{
+ "domain": "leroymerlin.fr",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.leroymerlin.fr/robots.txt",
+  "bytes": 4919,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 130
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.leroymerlin.fr/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Nutch\r\nDisallow: /\r\nUser-agent: *\r\nAllow: /\r\nDisallow: /*SALEUNIT_PRICE&*=*\r\nDisallow: /v3/mobile/action-search/search.do\r\nDisallow: /v3/p/communaute/charte-d-utilisation/charte-d-utilisation-l1308220708\r\nDisallow: /v3/p/communaute/charte-d-utilisation/comment-participer-l1308221057\r\nDisallow: /*&action=viewmember\r\nDisallow: /*&action=addwatchprocess\r\nDisallow: /*&action=addpost\r\nDisallow: /*&action=addmessage\r\nDisallow: /*&action=printpost\r\nDisallow: /*&action=viewreputation\r\nDisallow: /*&action=vote\r\nDisallow: /*&action=index\r\nDisallow: /*&sort=\r\nDisallow: /*&action=processsearchalbum\r\nDisallow: /*&noIndex=1\r\nDisallow: /down.html\r\nDisallow: /recherche=\r\nDisallow: /v3/search/search.do\r\nDisallow: /v3/search_old/\r\nDisallow: /*typeSearch=\r\nDisallow: /v3/contextualization/store/\r\nDisallow: /v3/diaporama/diaporama.do\r\nDisallow: /v3/compteinternaute/*\r\nDisallow: /v3/lmLogin.do\r\nDisallow: /v3/bazaarvoice/\r\nDisallow: /v3/vad/\r\nDisallow: /mpng2-front/pre?zone=zonestatique&srvstatique-staticpagename=html/alerte-phishing.html\r\nDisallow: /v3/p/produits/materiaux-menuiserie/panneau-bois-tablette-tasseau-moulure-et-plinthe/decoupe-bois-l1400494157\r\nDisallow: /v3/disponibilite/magasin/listStores.do\r\nDisallow: /v3/merch-concept/displayConceptFull.do*\r\nDisallow: /v3/search_old/\r\nDisallow: /recherche*\r\nDisallow: /*showPopup=*\r\nDisallow: /v3/webtv/rechercher.do?keyword=*\r\nDisallow: /v3/products/compare.do*\r\nDisallow: /v3/products/removeProductsToCompare.do\r\nDisallow: /v3/listedecourses/*\r\nDisallow: /*&lsmulticriteria\r\nDisallow: /*&segment\r\nDisallow: /*&mcsegment\r\nDisallow: /*reviews.htm*\r\nDisallow: /v3/mobile/store/listStores.do\r\nDisallow: /v3/p/produits/chauffage-plomberie/poele-a-bois-poele-a-granules-et-cheminee/bois-de-chauffage-pellets-granules-et-buches-calorifiques-l1308223614/buche-a-buche-p.html\r\nDisallow: /*queryredirect=*numpage=*\r\nDisallow: /*category.htm*\r\nDisallow: /*num_sujet*\r\nDisallow: /*display=criteria\r\nDisallow: /*xtor\r\nDisallow: /*rubrique\r\nDisallow: /cart/services/*\r\nDisallow: /*cmcible\r\nDisallow: /*CID\r\nDisallow: /*PHPSESSID\r\nDisallow: /*com=\r\nDisallow: /*SALEUNIT_PRICE&\r\nDisallow: /*zone=\r\nDisallow: /*mpng2-front\r\nDisallow: /*merch-pedago\r\nDisallow: /*trier=\r\nDisallow: /*goForum=\r\nDisallow: /*myRedirectUrl\r\nDisallow: /*getReviews.do\r\nDisallow: /*campusOrigin\r\nDisallow: /*product/complementaires/getByProduct.do*\r\nDisallow: /*product-reviews/getReviews.do*\r\nDisallow: /*rdv\r\nDisallow: /*filters=*\r\nDisallow: /*limit=*\r\nDisallow: /*sort=*\r\nDisallow: */avis/produit/*\r\nDisallow: /*pedagogicalFilters=*\r\nDisallow: /*produits-de-depannage-et-de-premiere-necessite-l1506165935\r\nDisallow: /*produits-de-premiere-necessite*\r\nDisallow: /services/rendez-vous.html\r\nDisallow: */produits/offer/*\r\nDisallow: /big/guides-2014/*\r\nDisallow: */productpageservicesfunctionality/*\r\nDisallow: */*/RME\r\nDisallow: */*/rme\r\nDisallow: */*/rdv\r\nDisallow: */v3/search/search.do?keyword=*\r\nDisallow: */customer/services/userInfos\r\nDisallow: */navigation/api/autocomplete\r\nDisallow: */recherche?page=*\r\nDisallow: */v3/merch-concept/*\r\nDisallow: */questions-reponses/produit/*\r\nDisallow: */v3/compteinternaute/\r\nDisallow: */v3/CDE/*\r\nDisallow: */v3/mobile/*\r\nDisallow: */test/*\r\nDisallow: */productpageservicesfunctionality/*\r\nDisallow: */services/candidatures/supprimer-mes-donnees.html*\r\nDisallow: */papier-peint-hub/*\r\nDisallow: */produits-2/*\r\nDisallow: */nos-produits/*\r\nDisallow: */produits/bonnes-affaires/archive*\r\nDisallow: */services/service-de-prise-de-rendez-vous.html\r\nDisallow: */espace-perso/*\r\nDisallow: */shoppinglist/*\r\nDisallow: */productpageservicesfunctionality/*\r\nDisallow: *goToReviewModule*\r\nDisallow: */gelules-hub-de-gamme/*\r\nDisallow: */produits/bonnes-affaires/*?*\r\nDisallow: */*?*highlightedOfferCode\r\nDisallow: */*?*storeid \r\nDisallow: */questions-nouveau-programme-fidelite\r\nDisallow: */contact-nouveau-programme-fidelite\r\nDisallow: /media/15/5e37ee987eb45f518507d94e/175899224/nouvel-emmenage5e37ee98de91bb0008f1209d.pdf\r\nDisallow: */big2/*\r\nDisallow: /volet-roulant/feasibility/dimensions\r\nDisallow: */finalizeorderapp/*\r\nDisallow: /produits/*/link\r\nDisallow: /produits/decoration-eclairage/decoration-et-eclairage-de-seconde-main/\r\nDisallow: /produits/decoration-eclairage/decoration-et-eclairage-de-seconde-main/*\r\nDisallow: /produits/meuble/meuble-de-seconde-main/\r\nDisallow: /produits/meuble/meuble-de-seconde-main/*\r\nDisallow: /project-booster/api/events/estimate-form-event\r\nDisallow: */evom/*\r\nDisallow: /header-cart/*\r\nDisallow: */v3/p/*\r\nDisallow: /customer-space-no-layout-module/*\r\nDisallow: /page-de-paiement-de-commande-magasin.html*\r\nDisallow: /selection-marque/*\r\nDisallow: *%22*\r\nDisallow: /vendeurs/*/\r\nDisallow: /mystica/web/conf/store-mise-a-dimension-sur-mesure\r\nDisallow: /authentication/oauth2/authorization/reach-five\r\nDisallow: /login.html?error=login*\r\nDisallow: /search?q=*\r\n\r\nSitemap: https://www.leroymerlin.fr/sitemap-index.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.leroymerlin.fr/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 8,
+  "title": "leroymerlin.fr",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "server": "LMCDN"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.leroymerlin.fr/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.17,
+  "words": 8,
+  "title": "leroymerlin.fr",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "server": "LMCDN"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "leroymerlin.fr",
+  "final_url": "https://www.leroymerlin.fr/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome"
+  ]
+ }
+}

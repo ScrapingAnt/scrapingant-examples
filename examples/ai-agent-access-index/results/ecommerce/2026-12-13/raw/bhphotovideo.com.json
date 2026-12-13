@@ -1,0 +1,223 @@
+{
+ "domain": "bhphotovideo.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.bhphotovideo.com/robots.txt",
+  "bytes": 4747,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.bhphotovideo.com/SiteMapIndex.xml",
+   "https://www.bhphotovideo.com/explora/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /upload/\nDisallow: *c/search*\nDisallow: *c/l-search*\nDisallow: ?searchWithin\nDisallow: */search?q*\nDisallow: c/search?q=navigation\nDisallow: *?origSearch*\nDisallow: */print\nDisallow: *html/print\nDisallow: /a/openbox/\nDisallow: /emails/\nDisallow: /email/\nDisallow: /cdn-cgi/l/email-protection\nDisallow: /a/compatible\nDisallow: /c/products*\nDisallow: /3Dimages/\nDisallow: /quick-compare\nDisallow: *?filters=fct\nDisallow: \";jsessionid=\"\nDisallow: /find/shared/\nDisallow: User-agent: CCBot\nDisallow: /question/add\nDisallow: ?pn=\nDisallow: *question/add\nDisallow: /is/USE\nDisallow: /MyAccount.jsp\nDisallow: /bnh/controller/\nDisallow: ?formKey=\nDisallow: ?amount=\nDisallow: ?from=detail\nDisallow: /ask-question\nDisallow: /write-a-review\nDisallow: /federal\nDisallow: */mode/edu*\nDisallow: *mode=edu*\nDisallow: */mode/gsa*\nDisallow: *mode=gsa*\nDisallow: /find/mobile-new/*\nDisallow: /quick-compare*\nDisallow: /add-on-savings*\nDisallow: */add-to-cart/\nAllow: /find/mobile-new/services.jsp\nDisallow: /find/organizational-sales.jsp*\nDisallow: /find/gsa.jsp\nDisallow: /find/SHcalendar.jsp\nDisallow: /find/partnersFrameset.jsp*\nDisallow: /find/EventsFrameset.jsp*\nDisallow: /find/veriSign.jsp\nDisallow: /find/write-review.jsp*\nDisallow: /find/rebateLayer.jsp*\nDisallow: /images/3DImages*\nDisallow: /find/3DImage.jsp*\nDisallow: /find/ApplecareDetails.jsp*\nDisallow: /find/landedCostUnavailable.jsp*\nDisallow: /find/contentCorrectionPop.jsp*\nDisallow: /find/EmailItemPage.jsp*\nDisallow: /find/GreyMarketStatic.jsp*\nDisallow: /find/cartAccessories-iframe.jsp*\nDisallow: /find/itemLiteraturesList.jsp*\nDisallow: /find/itemDemo.jsp*\nDisallow: /find/notifyMe.jsp*\nDisallow: /find/notifyWhenOpen.jsp\nDisallow: /find/NoResultsPage.jsp\nDisallow: /find/pageNotFound.jsp\nDisallow: /find/productListDetail.jsp\nDisallow: /find/tryAgainLater.jsp\nDisallow: /tryagainlater.html\nDisallow: /find/callBackLayer.jsp*\nDisallow: /find/DemoItem.jsp*\nDisallow: /feedback/surveylogin.asp?k=138143139287&Q1*\nDisallow: /careers/framedcontent/index.htm*\nDisallow: /careers/framedcontent/faq.htm* \nDisallow: /careers/framedcontent/benefits.htm* \nDisallow: /find/canadaFreeShipping.jsp*\nDisallow: /find/forgotPassword.jsp*\nDisallow: /find/leasingDetails.jsp*\nDisallow: /find/giftCardBalance.jsp?isWrap=N&&referrer=giftCard*\nDisallow: *ul/P/umse/0*\nDisallow: *home?*\nDisallow: /b2b/B2B_*_Calendar.pdf$\nDisallow: *A=\nallow: *A=getItemDetail*\nDisallow: *addedTroughType=\nDisallow: */fi/\nDisallow: */salescomment\nDisallow: /freeItemSelection.jsp*\nDisallow: *fi=\nDisallow: *print=Y\nDisallow: *UsedConditionEmailRequest.jsp\nDisallow: *fi/STUD*\nDisallow: *fi=STUD*\nDisallow: *bhHome.jsp*\nDisallow: /ctlf11/\nDisallow: /site_notavailable.html\nDisallow: *itemIncDetails.jsp*\nDisallow: *testds.jsp*\nDisallow: /find/admAccesoriesTabs.jsp*\nDisallow: /find/setCurrency.jsp*\nDisallow: */tradeIn/*\nDisallow: */find/customer-also-viewed.jsp*\nDisallow: /find/bundles-adm.jsp*\nDisallow: */kw/search/BI/*\nDisallow: /notifyMe.jsp*\nDisallow: /c/json*\nDisallow: *printPage/N\nDisallow: /find/kitLayer.jsp/\nDisallow: /bh.sph\nDisallow: /spanish*\nDisallow: /insights/taxonomy/\nDisallow: /insights/users/\nDisallow: *encEmail*\nDisallow: /explora/taxonomy/\nDisallow: /explora/*?*\nDisallow: /explora/includes/\nDisallow: /explora/misc/\nDisallow: /explora/modules/\nDisallow: /explora/profiles/\nDisallow: /explora/scripts/\nDisallow: /explora/themes/\nDisallow: /explora/CHANGELOG.txt\nDisallow: /explora/cron.php\nDisallow: /explora/INSTALL.mysql.txt\nDisallow: /explora/INSTALL.pgsql.txt\nDisallow: /explora/INSTALL.sqlite.txt\nDisallow: /explora/install.php\nDisallow: /explora/INSTALL.txt\nDisallow: /explora/LICENSE.txt\nDisallow: /explora/MAINTAINERS.txt\nDisallow: /explora/update.php\nDisallow: /explora/UPGRADE.txt\nDisallow: /explora/xmlrpc.php\nDisallow: /explora/admin/\nDisallow: /explora/comment/reply/\nDisallow: /explora/filter/tips/\nDisallow: /explora/node/add/\nDisallow: /explora/search/\nDisallow: /explora/user/register\nDisallow: /explora/user/password/\nDisallow: /explora/user/login\nDisallow: /explora/user/logout/\nDisallow: /explora/?q=admin/\nDisallow: /explora/?q=comment/reply/\nDisallow: /explora/?q=filter/tips/\nDisallow: /explora/?q=node/add/\nDisallow: /explora/?q=search/\nDisallow: /explora/?q=user/password/\nDisallow: /explora/?q=user/register/\nDisallow: /explora/?q=user/login/\nDisallow: /explora/?q=user/logout/\nDisallow: /explora/search\nDisallow: /explora/?q=search\nDisallow: /tag/\nDisallow: /*?page=*\nDisallow: *fromDisList=y\nDisallow: /*?sort=*\nAllow: /explora/sitemap.xml?page=*\nDisallow: /FrameWork/charts/*\n\nUser-agent: AdsBot-Google-Mobile\nDisallow: *c3api*\n\n\nSitemap: https://www.bhphotovideo.com/SiteMapIndex.xml\nSitemap: https://www.bhphotovideo.com/explora/sitemap.xml\n\n\n\n\n\n\n\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://bhphotovideo.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.05,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69831ff0ecfa1ca-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://bhphotovideo.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69832057ac0a1cd-MSP"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 36,
+  "title": "Just a moment...",
+  "final_url": "https://bhphotovideo.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

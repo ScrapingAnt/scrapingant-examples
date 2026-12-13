@@ -1,0 +1,275 @@
+{
+ "domain": "ugg.com",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "final_url": "https://www.ugg.com/robots.txt",
+  "bytes": 12651,
+  "basis": "parsed",
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.ugg.com/sitemap_1.xml",
+   "https://www.ugg.com/sitemap_index.xml",
+   "https://www.ugg.com/sitemap_index.xml",
+   "https://www.ugg.com/jp/sitemap_index.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-UK-Site/Sites/en_GB/ugg-uk/en_GB-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-JP-Site/Sites/ja_JP/ugg-jp/ja_JP-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-CA-Site/Sites/en_CA/ugg-ca/en_CA-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-CA-Site/Sites/fr_CA/ugg-ca/fr_CA-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-US-Site/Sites/en_US/ugg-us/en_US-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/en_ES/ugg-emea/en_ES-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/en_LU/ugg-emea/en_LU-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/es_ES/ugg-emea/es_ES-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/it_IT/ugg-emea/it_IT-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/nl_BE/ugg-emea/nl_BE-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/nl_NL/ugg-emea/nl_NL-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/de_AT/ugg-emea/de_AT-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/de_DE/ugg-emea/de_DE-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/fr_FR/ugg-emea/fr_FR-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_AD/ugg-globale/en_AD-hreflang.xml",
+   "https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_AE/ugg-globale/en_AE-hreflang.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nDisallow: */SendToFriend-Start\r\nDisallow: */on/demandware.store/Sites-UGG-US-Site/\r\nDisallow: */search/*\r\nDisallow: */Coveo-Show\r\nDisallow: /*+\r\nDisallow: /*Account-PasswordResetDialogForm\r\nDisallow: /*cid=\r\nDisallow: /*dwvar\r\nDisallow: /*icid=\r\nDisallow: /*pid=\r\nDisallow: /*pmax=\r\nDisallow: /*pmin=\r\nDisallow: /*prefn1=\r\nDisallow: /*prefn2=\r\nDisallow: /*prefn3=\r\nDisallow: /*prefn4=\r\nDisallow: /*prefn5=\r\nDisallow: /*prefv1=\r\nDisallow: /*prefv2=\r\nDisallow: /*prefv3=\r\nDisallow: /*prefv4=\r\nDisallow: /*prefv5=\r\nDisallow: /*Product-ShowQuickView\r\nDisallow: /*Product-ShowQuickView?\r\nDisallow: /*Product-SizeChart?\r\nDisallow: /*Product-Variation?\r\nDisallow: /*Search-UpdateGrid?\r\nDisallow: /*srule=\r\nDisallow: /*sz=\r\nDisallow: */cart/*\r\nDisallow: */checkout/*\r\nDisallow: /jp/gilt-exclusive/\r\nDisallow: /jp/gilt-exclusive-women/\r\nDisallow: /jp/gilt-exclusive-men/\r\nDisallow: /jp/gilt-exclusive-kids/\r\nDisallow: /jp/gilt-exclusive-20/\r\nDisallow: /jp/gilt-exclusive-30/\r\nDisallow: /jp/gilt-exclusive-40/\r\nDisallow: /jp/gilt-exclusive-50/\r\nDisallow: /jp/gilt-exclusive-70/\r\nDisallow: /jp/gilt-exclusive-item/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Account-StartRegister/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Wishlist-Show/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Cart-Show/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Chat-Start/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Account-Show/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Counterfeit-XML\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/en_US/EmailOptIn-Save?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Product-FormatPrices?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/en_US/EmailOptIn-Start?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/en_US/Cart-MiniAddProduct?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Counterfeit-XML\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Storelocator-Map\r\nAllow: /uggcloset\r\nDisallow: /private-sale\r\nDisallow: /*crawl=no\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Account-StartRegister\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Wishlist-Show\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Cart-Show\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Chat-Start\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Account-Show\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Counterfeit-XML\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_US/Account-PasswordResetDialog?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_US/EmailOptIn-Save?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Product-FormatPrices?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/EmailOptIn-Start?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/Cart-MiniAddProduct?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/fr/*\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_GB/Order-History\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/fr_CA/*\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_US/Account-PasswordResetDialog?\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/fr/Storelocator-Map\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_US/\r\nDisallow: /ca/on/demandware.store/Sites-UGG-CA-Site/en_CA/\r\nDisallow: /ca/en/chat\r\nDisallow: /ca/chat\r\nDisallow: /fr/*dwvar\r\nDisallow: /fr/*/Product-Variation\r\nDisallow: /nl/*dwvar\r\nDisallow: /nl/*/Product-Variation\r\nDisallow: /eu/*dwvar\r\nDisallow: /eu/*/Product-Variation\r\nDisallow: /jp/*QR-Code/QR-Code,default,pg.cgi\r\nDisallow: /jp/*QR-Code.cgi\r\nDisallow: /jp/others/mailmag_del.cgi\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Account-PasswordResetDialog?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Account-Show/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Account-StartRegister/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Cart-MiniAddProduct?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Cart-Show/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Chat-Start/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Counterfeit-XML\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/EmailOptIn-Save?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/EmailOptIn-Start?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/PowerReviews-WriteReview?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Product-FormatPrices?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/SendToFriend-Start?\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Wishlist-Add/\r\nDisallow: /on/demandware.store/Sites-UGG-US-Site/default/Wishlist-Show/\r\nDisallow: */\u30a4\u30a8\u30ed\u30fc\r\nDisallow: */\u30aa\u30ec\u30f3\u30b8\r\nDisallow: */\u30b0\u30ea\u30fc\u30f3\r\nDisallow: */\u30b0\u30ec\u30fc\r\nDisallow: */\u30d1\u30fc\u30d7\u30eb\r\nDisallow: */\u30d4\u30f3\u30af\r\nDisallow: */\u30d6\u30e9\u30a6\u30f3\r\nDisallow: */\u30d6\u30e9\u30c3\u30af\r\nDisallow: */\u30d6\u30eb\u30fc\r\nDisallow: */\u30db\u30ef\u30a4\u30c8\r\nDisallow: */\u30ec\u30c3\u30c9\r\n\r\nSitemap: https://www.ugg.com/sitemap_1.xml\r\nSitemap: https://www.ugg.com/sitemap_index.xml\r\nSitemap: https://www.ugg.com/sitemap_index.xml\r\nSitemap: https://www.ugg.com/jp/sitemap_index.xml\r\n\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-UK-Site/Sites/en_GB/ugg-uk/en_GB-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-JP-Site/Sites/ja_JP/ugg-jp/ja_JP-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-CA-Site/Sites/en_CA/ugg-ca/en_CA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-CA-Site/Sites/fr_CA/ugg-ca/fr_CA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-US-Site/Sites/en_US/ugg-us/en_US-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/en_ES/ugg-emea/en_ES-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/en_LU/ugg-emea/en_LU-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/es_ES/ugg-emea/es_ES-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/it_IT/ugg-emea/it_IT-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/nl_BE/ugg-emea/nl_BE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/nl_NL/ugg-emea/nl_NL-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/de_AT/ugg-emea/de_AT-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/de_DE/ugg-emea/de_DE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-EMEA-Site/Sites/fr_FR/ugg-emea/fr_FR-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_AD/ugg-globale/en_AD-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_AE/ugg-globale/en_AE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_AL/ugg-globale/en_AL-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_BA/ugg-globale/en_BA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_BG/ugg-globale/en_BG-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_BY/ugg-globale/en_BY-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_CH/ugg-globale/en_CH-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_CY/ugg-globale/en_CY-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_CZ/ugg-globale/en_CZ-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_DK/ugg-globale/en_DK-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_DZ/ugg-globale/en_DZ-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_EE/ugg-globale/en_EE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_FI/ugg-globale/en_FI-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_FI/ugg-globale/en_GR-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_HR/ugg-globale/en_HR-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_HU/ugg-globale/en_HU-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_ID/ugg-globale/en_ID-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_IE/ugg-globale/en_IE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/n_IL/ugg-globale/en_IL-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_IS/ugg-globale/en_IS-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_JE/ugg-globale/en_JE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_KZ/ugg-globale/en_KZ-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_LT/ugg-globale/en_LT-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_LV/ugg-globale/en_LV-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MA/ugg-globale/en_MA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MC/ugg-globale/en_MC-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MD/ugg-globale/en_MD-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_ME/ugg-globale/en_ME-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MK/ugg-globale/en_MK-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MT/ugg-globale/en_MT-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_MY/ugg-globale/en_MY-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_NO/ugg-globale/en_NO-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_PH/ugg-globale/en_PH-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_PL/ugg-globale/en_PL-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_PT/ugg-globale/en_PT-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_QA/ugg-globale/en_QA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_RE/ugg-globale/en_RE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_RO/ugg-globale/en_RO-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_RS/ugg-globale/en_RS-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_SA/ugg-globale/en_SA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_SE/ugg-globale/en_SE-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_SG/ugg-globale/en_SG-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_SI/ugg-globale/en_SI-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_SK/ugg-globale/en_SK-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_TH/ugg-globale/en_TH-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_TN/ugg-globale/en_TN-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_TR/ugg-globale/en_TR-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_UA/ugg-globale/en_UA-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_VN/ugg-globale/en_VN-hreflang.xml\r\nSitemap: https://www.ugg.com/on/demandware.static/Sites-UGG-GLOBALE-Site/Sites/en_ZA/ugg-globale/en_ZA-hreflang.xml\r\n\r\nUser-agent: Googlebot-image Disallow: \r\nUser-agent: Googlebot Disallow: \r\nDisallow: /*|",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.ugg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.32,
+  "words": 8,
+  "title": "ugg.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ],
+   "DataDome": [
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a698327f9eba2e1e-DFW",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-dfw-kdfw8210068-DFW, cache-dfw-kdfw8210057-DFW",
+   "x-cache": "MISS, MISS"
+  },
+  "cookie_names": [
+   "cqcid",
+   "cquid",
+   "datadome",
+   "dwac_93060b8fe2e218bf0e0765de0f",
+   "dwanonymous_9e8dbed24c8074d91f36fc871b59b8d1",
+   "dwsid",
+   "sid",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.ugg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.28,
+  "words": 8,
+  "title": "ugg.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ],
+   "DataDome": [
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a6983287a845f0a8-DFW",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-dfw-kdfw8210087-DFW, cache-dfw-kdfw8210163-DFW",
+   "x-cache": "MISS, MISS"
+  },
+  "cookie_names": [
+   "cqcid",
+   "cquid",
+   "datadome",
+   "dwac_93060b8fe2e218bf0e0765de0f",
+   "dwanonymous_9e8dbed24c8074d91f36fc871b59b8d1",
+   "dwsid",
+   "sid",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 410,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 68
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "ugg.com",
+  "final_url": "https://www.ugg.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome",
+   "Fastly"
+  ]
+ }
+}
