@@ -1,0 +1,216 @@
+{
+ "domain": "zara.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 1840,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 79
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.zara.com/sitemaps/sitemap-index.xml.gz"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nDisallow: /xa/\r\nDisallow: /xt/\r\nDisallow: /xf/\r\nDisallow: /xp/\r\nDisallow: /xh/\r\nDisallow: /xx/\r\nDisallow: /xc/\r\nDisallow: /xu/\r\nDisallow: /xb/\r\nDisallow: /xl/\r\nDisallow: /xm/\r\nDisallow: /xy/\r\nDisallow: /xs/\r\nDisallow: /xw/\r\nDisallow: /xg/\r\nDisallow: /c4/\r\nDisallow: /xz/\r\nDisallow: /xn/\r\nDisallow: /z1/\r\nDisallow: /users/\r\nDisallow: /*/user\r\nDisallow: /*/shop/\r\nDisallow: /*/guest-user/\r\nDisallow: /*/mini-shop-cart\r\nDisallow: */cart/count*\r\nDisallow: /*/*/gift-ticket*\r\nDisallow: /*/*/help-center/GiftCard\r\nDisallow: /mkt/\r\nDisallow: /share/\r\nDisallow: /*/*/share/*pid=*\r\nDisallow: */placement/*\r\nDisallow: /*/size-guide\r\nDisallow: /static/sizeGuide/\r\nDisallow: */availability\r\nDisallow: */category/*/filters*\r\nDisallow: /recom/\r\nDisallow: /stdstatic-recoms/\r\nDisallow: /*/status/*?ajax=true\r\nDisallow: *?amp\r\nDisallow: *?catalogId=\r\nDisallow: *?color=\r\nDisallow: *?colorId=\r\nDisallow: *?donationOnly=\r\nDisallow: *?fts=\r\nDisallow: *?lookDetail=\r\nDisallow: *?ref=\r\nDisallow: *?rows=\r\nDisallow: *initialBlockId=*\r\nDisallow: /?*\r\nDisallow: /*/-pM\r\nDisallow: /*/-c0\r\nDisallow: /*/-c1\r\nDisallow: /*/-c2\r\nDisallow: /*/-c3\r\nDisallow: /*/-c4\r\nDisallow: /*/-c5\r\nDisallow: /*/-c6\r\nDisallow: /*/-c7\r\nDisallow: /*/-c8\r\nDisallow: /*/-c9\r\nDisallow: /search\r\nDisallow: /itxrest/*/search/\r\nDisallow: */integration/chat-static/\r\nDisallow: */integration/chat/\r\nDisallow: */integration/mectitofa/\r\nDisallow: /assets/public/\r\nDisallow: /botfende*\r\nDisallow: */akam/*\r\nDisallow: */8y46UXJ4p/*\r\nDisallow: */B5p-uMw5yh/*\r\nDisallow: */8-Tx/*\r\nDisallow: */QAbIDZliR0d9FROWzQ/*\r\nDisallow: */nNdvzg/*\r\nDisallow: /*-p08533782.html*\r\nDisallow: /*-p05919906.html*\r\nDisallow: /*-p08521797.html*\r\nDisallow: /*-p08529727.html*\r\nDisallow: /*-p08522108.html*\r\nDisallow: /*-p04786909.html*\r\n\r\n\r\nSitemap: https://www.zara.com/sitemaps/sitemap-index.xml.gz\r\n\r\n\r\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.zara.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.17,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-cache-status",
+    "cookie:_abck",
+    "cookie:bm_sz",
+    "cookie:ak_bmsc"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "_abck",
+   "ak_bmsc",
+   "bm_sz",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://zara.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.05,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-cache-status"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 27,
+  "title": "Access Denied",
+  "final_url": "https://zara.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

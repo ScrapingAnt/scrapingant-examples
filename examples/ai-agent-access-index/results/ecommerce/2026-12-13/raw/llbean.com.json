@@ -1,0 +1,238 @@
+{
+ "domain": "llbean.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1972,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 62
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.llbean.com/llbean-sitemap.xml",
+   "https://www.llbean.com/buy/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#\n# robots.txt file for  https://www.llbean.com\n#\n\nUser-agent: *\n\nDisallow: /*ShowRuntimeError\nDisallow: /DTP\nDisallow: /_secure\nDisallow: /api/udal-pci/\nDisallow: /api/udal/account\nDisallow: /api/udal/apple-pay/\nDisallow: /api/udal/carts/\nDisallow: /api/udal/client-logger/log/\nDisallow: /api/udal/email-detail/is-promotable\nDisallow: /api/udal/email-validation\nDisallow: /api/udal/healthy\nDisallow: /api/udal/loyalty/\nDisallow: /api/udal/orders\nDisallow: /api/udal/package-tracking/\nDisallow: /api/udal/shipping-methods/\nDisallow: /api/udal/v1/account\nDisallow: /api/udal/v1/carts/\nDisallow: /api/udal/v2/account\nDisallow: /api/udal/v2/carts/\nDisallow: /api/udal/validators/\nDisallow: /api/udal/version\nDisallow: /api/udal/visitor-cookie/dedupe\nDisallow: /api/udal/wish-list\nDisallow: /bin/\nDisallow: /buttons/\nDisallow: /catalog/thanks\nDisallow: /checkout\nDisallow: /email-a\nDisallow: /email-g\nDisallow: /email-n\nDisallow: /email-p\nDisallow: /flash/\nDisallow: /fs5*/\nDisallow: /fs5/\nDisallow: /fsrscripts/\nDisallow: /jsData/\nDisallow: /kiosk/\nDisallow: /orderThanks\nDisallow: /parksearch/\nDisallow: /pci\nDisallow: /promotions/\nDisallow: /search/\nDisallow: /search*\nDisallow: /llb/search*\nDisallow: /sharedWishList/\nDisallow: /shoppingbag\nDisallow: /tools/\nDisallow: /v1/\nDisallow: /webapp/wcs/stores/servlet/LLBShoppingCartDisplay\nDisallow: /webapp/wcs/stores/servlet/LLBShowOrderThankYou\nDisallow: /webapp/wcs/stores/servlet/LogonForm\nDisallow: /webapp/wcs/stores/servlet/ShowEmailNewsletterThanks\nDisallow: /webapp/wcs/stores/servlet/ShowGCDBalanceLookup\nDisallow: /webapp/wcs/stores/servlet/ShowMonogramming\nDisallow: /webapp/wcs/stores/servlet/ShowReturnLabel\nDisallow: /webapp/wcs/stores/servlet/WishListDisplay\nDisallow: /wishList\nDisallow: /wl/\nDisallow: /mobile/index.html\nDisallow: /llb/shop/20010206\nDisallow: /llb/shop/20010526\nDisallow: /llb/shop/1000010064\n\nSitemap: https://www.llbean.com/llbean-sitemap.xml\nSitemap: https://www.llbean.com/buy/sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.llbean.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.26,
+  "words": 52,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiNetStorage",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "_abck",
+   "akavpau_llbeanVP",
+   "bm_sz",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.llbean.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.78,
+  "words": 1449,
+  "title": "L.L.Bean - Outside Together Since 1912",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "istio-envoy"
+  },
+  "cookie_names": [
+   "LLBEAN",
+   "_abck",
+   "_dyid_server",
+   "_dyjsession",
+   "akavpau_llbeanVP",
+   "bm_sz",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1135,
+  "title": "L.L.Bean - Outside Together Since 1912",
+  "final_url": "https://www.llbean.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

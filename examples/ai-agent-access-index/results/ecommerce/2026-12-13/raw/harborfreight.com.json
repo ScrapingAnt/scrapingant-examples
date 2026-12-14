@@ -1,0 +1,229 @@
+{
+ "domain": "harborfreight.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2684,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.harborfreight.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\r\n################ Harbor Freight Tools Robots.txt File ################\r\n\r\n\r\n#   \r\n#    _   _               _                   ______              _         _      _     _____                _      \r\n#   | | | |             | |                  |  ___|            (_)       | |    | |   |_   _|              | |     \r\n#   | |_| |  __ _  _ __ | |__    ___   _ __  | |_    _ __   ___  _   __ _ | |__  | |_    | |    ___    ___  | | ___ \r\n#   |  _  | / _` || '__|| '_ \\  / _ \\ | '__| |  _|  | '__| / _ \\| | / _` || '_ \\ | __|   | |   / _ \\  / _ \\ | |/ __|\r\n#   | | | || (_| || |   | |_) || (_) || |    | |    | |   |  __/| || (_| || | | || |_    | |  | (_) || (_) || |\\__ \\\r\n#   \\_| |_/ \\__,_||_|   |_.__/  \\___/ |_|    \\_|    |_|    \\___||_| \\__, ||_| |_| \\__|   \\_/   \\___/  \\___/ |_||___/\r\n#                                                                    __/ |                                          \r\n#                                                                   |___/                                           \r\n\r\n#   Welcome! Glad you found us!\r\n#   Wait, you're not a robot. But I guess humans fine. \r\n#   I'm just making sure no disallowed subfolders get through.\r\n#   Here's a joke for you humans. How do robots eat salsa?.... With micro-chips!\r\n#   Looking for a better use of your time? Check out: https://jobs.harborfreight.com/\r\n\r\n\r\n\r\n# Directories & URLs updated 6/24/2026\r\n\r\nUser-agent: * \r\n\r\nDisallow: /catalogsearch/ \r\n \r\nDisallow: /test/ \r\nDisallow: /customer/ \r\nDisallow: /checkout/ \r\nDisallow: /catalog/ \r\nDisallow: /media/ \r\nDisallow: /merchandising-promotions/ \r\nDisallow: /lib/ \r\nDisallow: /*.php$ \r\nDisallow: /pkginfo/ \r\nDisallow: /report/ \r\nDisallow: /var/ \r\nDisallow: /sendfriend/ \r\nDisallow: /review/ \r\nDisallow: /reviews/ \r\nDisallow: /*SID= \r\nDisallow: /parts? \r\n \r\n# Searchbots updated 6/24/2026\r\n \r\nUser-agent: Googlebot \r\nAllow: / \r\n \r\nUser-agent: AdsBot-Google \r\nAllow: / \r\n \r\nUser-agent: Googlebot-Image \r\nAllow: / \r\n \r\nUser-agent: Bingbot \r\nAllow: / \r\nCrawl-Delay: 10 \r\n \r\nUser-agent: Yandex \r\nAllow: / \r\nCrawl-Delay: 10 \r\n \r\nUser-agent: DuckDuckBot \r\nAllow: / \r\n \r\nUser-agent: FacebookBot \r\nAllow: / \r\n \r\nUser-agent: Twitterbot \r\nAllow: / \r\n \r\nUser-agent: AhrefsBot \r\nCrawl-Delay: 10 \r\n \r\nUser-agent: SemrushBot \r\nCrawl-Delay: 10 \r\n\r\n \r\n\r\n# AI Search & GEO \r\n\r\nUser-agent: OAI-SearchBot \r\nAllow: / \r\n\r\nUser-agent: ChatGPT-User \r\nAllow: / \r\n\r\nUser-agent: PerplexityBot \r\nAllow: / \r\n\r\nUser-agent: Claude-SearchBot \r\nAllow: / \r\n\r\n \r\n\r\n# AI Training \r\n\r\nUser-agent: GPTBot \r\nAllow: / \r\n\r\nUser-agent: ClaudeBot \r\nAllow: / \r\n\r\nUser-agent: CCBot \r\nAllow: / \r\n\r\n\r\n# Sitemap updated 6/24/2026\r\n\r\nSitemap: https://www.harborfreight.com/sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://harborfreight.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "x-served-by": "cache-iad-khef600033-IAD",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "Max-Age",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://harborfreight.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "x-served-by": "cache-iad-kcgs7200153-IAD",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "Max-Age",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 20,
+  "title": "Access to this page has been denied",
+  "final_url": "https://harborfreight.com/",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ]
+ }
+}

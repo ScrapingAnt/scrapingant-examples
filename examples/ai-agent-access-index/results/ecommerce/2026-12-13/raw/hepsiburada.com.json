@@ -1,0 +1,219 @@
+{
+ "domain": "hepsiburada.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 3213,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 78
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.hepsiburada.com/sitemaps/product/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/category/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/category-collection/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/brand/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/product-review/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/merchant/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/product-unprocurable/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/filter/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/product-popular/sitemap.xml",
+   "https://www.hepsiburada.com/sitemaps/url-custom/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /hepsiexpress$\r\nDisallow: /m/\r\nDisallow: /mc/\r\nDisallow: /siparis-takip-durumu\r\nDisallow: /kiyasla/\r\nDisallow: /brand/\r\nDisallow: /product/\r\nDisallow: /merchant/\r\nDisallow: /siparislerim/\r\nDisallow: /cuzdanim/\r\nDisallow: /indirimli-urunler?kategori=catalog01_2147483643\r\nDisallow: /kargo-bedavalar?kategori=catalog01_2147483643\r\nDisallow: /cok-satan-urunler?kategori=catalog01_2147483643\r\nDisallow: /super-hizli-gonderiler?kategori=catalog01_2147483643\r\nDisallow: /bugun-teslimatlar?kategori=catalog01_2147483643\r\nDisallow: /product-comment/\r\nDisallow: /ucak-bileti\r\nDisallow: /hepsiexpress\r\nDisallow: /*&siralama=\r\nDisallow: /*-*/*-c-*\r\nDisallow: /*==\r\nDisallow: /?nedir=*&*\r\nDisallow: *?filtreler=basimdili:\r\nDisallow: *?filtreler=watt:\r\nDisallow: *?filtreler=volt:\r\nDisallow: *?filtreler=kumas:\r\nDisallow: *?filtreler=fiyat:\r\nDisallow: *?puan=\r\nDisallow: *TagList.Kuponlu\r\nDisallow: *JetDeliveryCities\r\nDisallow: *?filtreler=bedenler\r\nDisallow: *?filtreler=*,*\r\nDisallow: *?filtreler=satici:\r\nDisallow: *?filtreler=yurtdisindan:\r\nDisallow: *?filtreler=cihazagirligi:\r\nDisallow: *?filtreler=sarjlikullanimsuresi:\r\nDisallow: *?filtreler=fotograf:\r\nDisallow: *?siralama=\r\nDisallow: *?filtreler=gunceldegerlendirme:\r\nDisallow: *VariantListing.DiscountRate:\r\nDisallow: *?filtreler=girisimci:\r\nDisallow: *VariantListing.TagList.hemen\r\nDisallow: *?filtreler=sepetkampanyasi:\r\nDisallow: *?filtreler=portsayisi\r\nDisallow: *?filtreler=VariantList.VariantListing.\r\nDisallow: *?filtreler=genisligi:\r\nDisallow: *?filtreler=otomatikkapanma:\r\nDisallow: *?filtreler=desen:\r\nDisallow: *?filtreler=suseviyesigostergesi:\r\nDisallow: *?filtreler=sesliikaz:\r\nDisallow: *?filtreler=MainCategory.Id:\r\nDisallow: /android-telefonlar-c-60005201?filtreler=telefonmodeli*\r\nDisallow: /cep-telefonlari-c-371965?filtreler=telefonmodeli*\r\nDisallow: /hb-market\r\nDisallow: /api/\r\nDisallow: /*isBot=*\r\nDisallow: /*siralama*\r\nDisallow: /*?filtreler=*&sayfa=*\r\nDisallow: /*pathname=*\r\nDisallow: /*kategori=*\r\nDisallow: /*siparislerim/*\r\nDisallow: /*soru-taleplerim/*\r\nDisallow: /*?filtreler=VariantList.VariantClassification*\r\nDisallow: /*markalar=*\r\nDisallow: /*baseUrl=*\r\nDisallow: /*onlyProducts=*\r\nDisallow: /*onlyIcon=*\r\nDisallow: /*redirectAction*\r\nDisallow: /*/iphone-ios-telefonlar-c-60005202\r\nAllow: /apple/iphone-ios-telefonlar-c-60005202\r\n\r\nDisallow: /en/\r\nDisallow: /az/\r\nDisallow: /ua/\r\nDisallow: /tr/\r\nDisallow: /sw.js*\r\nDisallow: pushnews-sw.js*\r\nDisallow: /{path}?filtreler=*\r\nDisallow: /theme/\r\n\r\nSitemap: https://www.hepsiburada.com/sitemaps/product/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/category/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/category-collection/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/brand/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/product-review/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/merchant/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/product-unprocurable/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/filter/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/product-popular/sitemap.xml\r\nSitemap: https://www.hepsiburada.com/sitemaps/url-custom/sitemap.xml\r\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.hepsiburada.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.63,
+  "words": 0,
+  "title": "Hepsiburada | G\u00c3\u00bcvenlik",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.hepsiburada.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.74,
+  "words": 0,
+  "title": "Hepsiburada | G\u00c3\u00bcvenlik",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 10
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 0,
+  "title": "Hepsiburada | G\u00fcvenlik",
+  "final_url": "https://www.hepsiburada.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

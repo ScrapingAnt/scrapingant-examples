@@ -1,0 +1,234 @@
+{
+ "domain": "depop.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 1340,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.depop.com/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\n#Prevent Bot Crawl of applied search filters\nDisallow: /search/*\n\n#Prevent Bot Crawl of magic-link pages\nDisallow: /magic-link/\nDisallow: /*/magic-link/\nDisallow: /*/signup/magic-link/\nDisallow: /*/signup/email/magic-link/\nDisallow: /*/login/magic-link/\nDisallow: /*/email-change/magic-link/\n\n#Prevent Bot Crawl of deprioritised pages\nDisallow: /*/selling/*\nDisallow: /*/sold/*\nDisallow: /*/likes/*\nDisallow: /*/other/*\n\n#Prevent Bot Crawl of the new shop url during development\nDisallow: /shop/\nDisallow: /*/shop/\n\n#Prevent Bot Crawl of Query Params\nDisallow: *?from=*\n\n#Prevent Bot Crawl category & brand filters\nDisallow: *categories=*\nDisallow: *subcategories=*\nDisallow: *brands=*\nDisallow: *sizes=*\nDisallow: *priceMin=*\nDisallow: *priceMax=*\nDisallow: *hasFreeShipping=*\nDisallow: *isDiscounted=*\nDisallow: *colours=*\nDisallow: *conditions=*\n\nUser-agent: Yandex\nCrawl-delay: 2.0 # sets a 2-second timeout\nDisallow: /search/?q=*&\nDisallow: /shop/\nDisallow: /*/shop/\nDisallow: *categories=*\nDisallow: *subcategories=*\nDisallow: *brands=*\nDisallow: *sizes=*\nDisallow: *priceMin=*\nDisallow: *priceMax=*\nDisallow: *hasFreeShipping=*\nDisallow: *isDiscounted=*\nDisallow: *colours=*\nDisallow: *conditions=*\n\nUser-agent: GemIndexer\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nSitemap: https://www.depop.com/sitemap_index.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.depop.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 54,
+  "title": "Forbidden - Depop",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a69844edfd3ccc77-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.depop.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 54,
+  "title": "Forbidden - Depop",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a69844f4a8cec983-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 54,
+  "title": "Forbidden - Depop",
+  "final_url": "https://www.depop.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

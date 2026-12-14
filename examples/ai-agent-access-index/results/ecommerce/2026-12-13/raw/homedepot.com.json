@@ -1,0 +1,230 @@
+{
+ "domain": "homedepot.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1394,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 46
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.homedepot.com/sitemap/main.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt for https://www.homedepot.com/\nUser-agent: *\nDisallow: /*SiteMapView*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=List*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=A*\nDisallow: /*CheckoutSignIn*\nDisallow: /*OrderItemUpdate*\nDisallow: /*THDLogon*\nDisallow: /*ShippingMethod*\nDisallow: /*OrderItemDisplayViewShiptoAssoc*\nDisallow: /*DeliveryCalendar*\nDisallow: /*OrderItemAdd*\nDisallow: /*MoreViewsPage*\nDisallow: /*Search?*\nDisallow: /*NCNI-5*\nDisallow: /*recordCompareList*\nDisallow: /*PLP_Overlay*\nDisallow: /*Ntt-*\nDisallow: /*Ntk-*\nDisallow: /*AjaxNavigation*\nDisallow: /*Fragments/\nDisallow: /s/\nDisallow: /p/qv/\nDisallow: /*OnlineAccount*\nDisallow: /*mycart*\nDisallow: /*mycheckout*\nDisallow: /*usebeta*\nDisallow: /canvas/\nDisallow: /pep/\nDisallow: /auth/view/signin?redirect=*\nDisallow: /auth/view/createaccount?redirect=*\nDisallow: /clickstream-producer/v1/publish\nDisallow: /l/search/*\nDisallow: /l/detail/*\nDisallow: /b/Featured-Products*\nDisallow: /compare?*\nDisallow: /schedule-a-measure/\nDisallow: /services/*/reviews/page/*\nAllow: /services/*/reviews/page/1$ \nDisallow: /e/\nDisallow: /custom-blinds/Configurator*\nDisallow: /cart$ \nDisallow: /cart/\nDisallow: /cart*\nDisallow: /checkout*\nDisallow: /order-confirmation*\nDisallow: /customer/account/v1/citi/renderFormParameters\nDisallow: /list/view/details/*\n\n\nSitemap: https://www.homedepot.com/sitemap/main.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.homedepot.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.5569dc17.1797199428.26b1150b"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "HD_DC",
+   "_bman",
+   "akacd_usbeta",
+   "akavpau_prod",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.homedepot.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.5769dc17.1797199430.2a781cf9"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "HD_DC",
+   "_bman",
+   "akacd_usbeta",
+   "akavpau_prod",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 624,
+  "title": "The Home Depot",
+  "final_url": "https://www.homedepot.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "Akamai",
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai",
+   "HUMAN"
+  ]
+ }
+}

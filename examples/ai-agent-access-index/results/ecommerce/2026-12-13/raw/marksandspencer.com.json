@@ -1,0 +1,257 @@
+{
+ "domain": "marksandspencer.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4293,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 142
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.marksandspencer.com/sitemap/sitemap_index.xml",
+   "https://www.marksandspencer.com/ie/sitemap/sitemap_index.xml",
+   "https://www.marksandspencer.com/en/sitemap/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "## This is not just a robots.txt file\r\n\r\nUser-agent: *\r\n\r\nDisallow: /eg/\r\nDisallow: /mt/\r\nDisallow: /gg/\r\n\r\nDisallow: /*/just-arrived/\r\nDisallow: /l/lingerie/new-in/\r\nDisallow: /l/lingerie/new-in?\r\nDisallow: /l/women/all-new-in/\r\nDisallow: /l/women/all-new-in?\r\nDisallow: /l/men/new-in/\r\nDisallow: /l/men/new-in?\r\nDisallow: /l/kids/new-in-kids-clothing/\r\nDisallow: /l/kids/new-in-kids-clothing?\r\nDisallow: /l/home-and-furniture/new-in-home-and-furniture/\r\nDisallow: /l/home-and-furniture/new-in-home-and-furniture?\r\nDisallow: /l/furniture/new-in-furniture/\r\nDisallow: /l/furniture/new-in-furniture?\r\nDisallow: /l/beauty/new-in-beauty/\r\nDisallow: /l/beauty/new-in-beauty?\r\nDisallow: /l/men/all-new-in/\r\nDisallow: /l/men/all-new-in?\r\nDisallow: /l/men/mens-new-in/\r\nDisallow: /l/men/mens-new-in?\r\n\r\nDisallow: /c/gift-cards\r\nDisallow: /l/brands/all-*\r\nDisallow: /*/fs5/*/*\r\nDisallow: /*/offers/*fs5\r\nAllow: /*/offers/sale*\r\nDisallow: /*/offers/*/*\r\nDisallow: /*/offers/sale/*fs5*\r\nDisallow: /*/offers/sale/*/*\r\nDisallow: /*5-off*\r\nDisallow: /*0-off*\r\nDisallow: /l/*4-for\r\nDisallow: /l/*3-for\r\nDisallow: /l/*2-for\r\nDisallow: /TealeafTarget\r\nDisallow: /MSItemSalesScrollingProductsESpotView*\r\nDisallow: /*maxparcount\r\nDisallow: /l/*:\r\nDisallow: /ie/l/*:\r\n\r\n\r\nDisallow: /*MSCS\r\nDisallow: /*Logoff\r\nDisallow: /*MSOrder\r\nDisallow: /*Error404\r\nDisallow: /*ErrorView\r\nDisallow: /*ModalView\r\nDisallow: /*MSAccount\r\nDisallow: /*MSPayment\r\nDisallow: /*BasketView\r\nDisallow: /*basket/view\r\nDisallow: /*DisplayCmd\r\nDisallow: /*MS3DSecure\r\nDisallow: /*MSRegister\r\nDisallow: /*NotifyView\r\nDisallow: /*DisplayView\r\nDisallow: /*MSMyAccount\r\nDisallow: /*PrivacyView\r\nDisallow: /*WelcomeView\r\nDisallow: /*InterestItem\r\nDisallow: /*LogonFormView\r\nDisallow: /*MSChangeLogon\r\nDisallow: /*MSUserProfile\r\nDisallow: /*ResetPassword\r\nDisallow: /*ChangePassword\r\nDisallow: /*MSSubscription\r\nDisallow: /*CategoryDisplay\r\nDisallow: /*OrderSummaryView\r\nDisallow: /*MSAgeVerification\r\nDisallow: /*MSHomeStoreOption\r\nDisallow: /*SavedForLaterView\r\nDisallow: /*GenericSystemError\r\nDisallow: /*MSSessionAliveView\r\nDisallow: /*MSWhereMyOrderView\r\nDisallow: /*SharedWishListView\r\nDisallow: /*MSPasswordResetView\r\nDisallow: /*MSEditBillingAddress\r\nDisallow: /*OrderShippingBilling\r\nDisallow: /*MSStaffCardAddEditView\r\nDisallow: /*GenericApplicationError\r\nDisallow: /*MSAjaxAddressChangeView\r\nDisallow: /*NonAjaxTrackOrderStatus\r\nDisallow: /*RegistrationAddFormView\r\nDisallow: /*MSSinglePageCheckoutView\r\nDisallow: /*QuickCheckoutLOCSnippetView\r\nDisallow: /*MSDisplayPaymentErrorMessages\r\nAllow: /webapp/wcs/stores/servlet/MSSparksLandingPage*\r\nAllow: /webapp/wcs/stores/servlet/MSResStoreFinderConfigCmd*\r\nDisallow: /*webapp\r\nDisallow: /*Krypto\r\nDisallow: /*krypto\r\nDisallow: /checkout\r\nDisallow: /content/the-parent-hood/\r\n\r\nDisallow: /analytics/\r\nDisallow: /lightbox/\r\nDisallow: /omniture/\r\nDisallow: /events/\r\nDisallow: /ajax/\r\nDisallow: /allComponentsInitialised/\r\nDisallow: /richRelevance/\r\nDisallow: /sendToFriend/\r\nDisallow: /minibasket/\r\nDisallow: /log/\r\nDisallow: /replaceContent/\r\nDisallow: /IWCat*\r\nDisallow: /*quickView=\r\nDisallow: /*productId=\r\nDisallow: /*firstImage=\r\nDisallow: /*relatedAsins=\r\nDisallow: /*selectedTab=\r\nDisallow: /*mcp_filters_filterPanelOpen=\r\nDisallow: /*stop_mobi=\r\nDisallow: /*facets-1090-1=\r\nDisallow: /*sr%20%20=\r\nDisallow: /*mcp_size_filterPanelOpen=\r\nDisallow: /*pup_c=\r\nDisallow: /*useParentAsinsInResult=\r\nDisallow: /*+Furniture+_PLAHome+=\r\nDisallow: /*dpsrtxl\r\n\r\nDisallow: /*prefn1\r\nDisallow: /*prefv1\r\nDisallow: /*dwvar\r\nDisallow: /*pmin\r\nDisallow: /*pgNumber\r\nDisallow: /*srule=\r\nDisallow: *fh_location\r\n\r\nDisallow: /*/orders$\r\nDisallow: /*/cart$\r\nDisallow: /*/account$\r\nDisallow: /*/registration$\r\nDisallow: /*/*Order-History\r\nDisallow: /*/*Cart-Show\r\nDisallow: /*/*Account-Show\r\nDisallow: /*/*Account-StartRegister\r\nDisallow: /*/*account/*/?next=*\r\nDisallow: */account\r\nDisallow: /*/forgot-password\r\nDisallow: /*/reset-password\r\n\r\nDisallow: /*MSFindItems\r\nDisallow: /*search?q=\r\nDisallow: /*Search-Show\r\nDisallow: */search\r\n\r\nDisallow: /*MSAssocProductDataAjax\r\n\r\n## Sitemaps\r\nSitemap: https://www.marksandspencer.com/sitemap/sitemap_index.xml\r\nSitemap: https://www.marksandspencer.com/ie/sitemap/sitemap_index.xml\r\nSitemap: https://www.marksandspencer.com/en/sitemap/sitemap_index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.marksandspencer.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.18,
+  "words": 2266,
+  "title": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts",
+  "jsonld_types": [
+   "EntryPoint",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "Azure Front Door"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ],
+   "Azure Front Door": [
+    "header:x-azure-ref"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-azure-ref": "20261213T213457Z-158777db957nsshvhC1LONhgc0000000086g000000009sby",
+   "akamai-grn": "0.26c83017.1797199477.3a674037"
+  },
+  "cookie_names": [
+   "MS_ORIGIN_COUNTRY",
+   "_abck",
+   "akacd_PRODHOME",
+   "akavpau_CHP-UK-BROWSE-PROD",
+   "bm_sz",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.marksandspencer.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.18,
+  "words": 2266,
+  "title": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts",
+  "jsonld_types": [
+   "EntryPoint",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "Azure Front Door"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ],
+   "Azure Front Door": [
+    "header:x-azure-ref"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-azure-ref": "20261213T213457Z-158777db957nsshvhC1LONhgc0000000086g000000009sby",
+   "akamai-grn": "0.26c83017.1797199478.3a67491a"
+  },
+  "cookie_names": [
+   "MS_ORIGIN_COUNTRY",
+   "_abck",
+   "akacd_PRODHOME",
+   "akavpau_CHP-UK-BROWSE-PROD",
+   "bm_sz",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": null,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 769,
+  "title": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts",
+  "final_url": "https://www.marksandspencer.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai",
+   "Azure Front Door"
+  ]
+ }
+}

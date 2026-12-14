@@ -1,0 +1,189 @@
+{
+ "domain": "hollisterco.com",
+ "robots": {
+  "basis": "no robots.txt",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 404,
+    "error": null
+   }
+  ],
+  "status": 404,
+  "bytes": 0,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.hollisterco.com/shop/us",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 32,
+  "title": "Client Challenge",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_fs_ch_st_FSBmUei20MqUiJb9",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.hollisterco.com/shop/us",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 1601,
+  "title": "Clothing for Women & Men | Teen Clothing | Hollister Co.",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "MISS, HIT"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 418,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "final_url": "https://www.hollisterco.com/shop/us",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

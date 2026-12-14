@@ -1,0 +1,207 @@
+{
+ "domain": "mercadolivre.com.br",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2947,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 52
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 48
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Amazonbot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: FacebookExternalHit\nUser-agent: FacebookBot\nUser-agent: Twitterbot\nUser-agent: LinkedInBot\nAllow: /\n\nUser-agent: Bingbot\nCrawl-delay: 5\nDisallow: /HOME/\nDisallow: /gz/merch/\nDisallow: /gz/menu\nDisallow: /gz/webdevice/config\nDisallow: /gz/referidos\nDisallow: /*www.siteinfo.cf\nDisallow: /gz/cart/\nDisallow: /gz/checkout/\nDisallow: /gz/user-logged\nDisallow: /gz/shipping-selector\nDisallow: /gz/navigation/searches/last\nDisallow: /pagina/*_id\nDisallow: /tienda/*_id\nDisallow: /p/api/frontend-statsd*\nDisallow: /perfil/vendedor/\nDisallow: /perfil/comprador/\nDisallow: /perfil/profile/\nDisallow: /perfil/jm/profile\nDisallow: /perfil/ALEXSETHMS\nDisallow: /noindex/\nDisallow: /navigation/\nDisallow: /*itemid\nDisallow: /*/jm/item\nDisallow: /recommendations*\nDisallow: /*attributes=\nDisallow: /*quantity=\nDisallow: /org-img/html/\nDisallow: /registration?confirmation_url*\nDisallow: /home/recommendations\nDisallow: /social/\nDisallow: /adn/api*\nDisallow: /product-fe-recommendations/recommendations*\nDisallow: /*.js\nDisallow: /finditem.ml\nDisallow: /afiliados/item/\nDisallow: /*redirect_to_reviews=\nDisallow: /*/p/MLB*/s\nDisallow: /*/p/MLB*/seller-info\nDisallow: /*/p/MLB*/specifications\nDisallow: /anuncie\nDisallow: /gz/\nDisallow: /blog/cg-*\nDisallow: /mais-vendidos/MLB\nDisallow: /ofertas?\nAllow: /tienda/*/clips\nAllow: /pagina/*/clips\nAllow: /loja/*/clips\nAllow: /home/recommendations/pom\n\nUser-agent: *\nDisallow: /HOME/\nDisallow: /gz/merch/\nDisallow: /gz/menu\nDisallow: /gz/webdevice/config\nDisallow: /gz/referidos\nDisallow: /*www.siteinfo.cf\nDisallow: /gz/cart/\nDisallow: /gz/checkout/\nDisallow: /gz/user-logged\nDisallow: /gz/shipping-selector\nDisallow: /gz/navigation/searches/last\nDisallow: /pagina/*_id\nDisallow: /tienda/*_id\nDisallow: /p/api/frontend-statsd*\nDisallow: /perfil/vendedor/\nDisallow: /perfil/comprador/\nDisallow: /perfil/profile/\nDisallow: /perfil/jm/profile\nDisallow: /perfil/ALEXSETHMS\nDisallow: /noindex/\nDisallow: /navigation/\nDisallow: /*itemid\nDisallow: /*/jm/item\nDisallow: /recommendations*\nDisallow: /*attributes=\nDisallow: /*quantity=\nDisallow: /org-img/html/\nDisallow: /registration?confirmation_url*\nDisallow: /home/recommendations\nDisallow: /social/\nDisallow: /adn/api*\nDisallow: /product-fe-recommendations/recommendations*\nDisallow: /*.js\nDisallow: /finditem.ml\nDisallow: /afiliados/item/\nDisallow: /clips?short_id=\nDisallow: /clips?*&short_id=\nDisallow: /clips/?short_id=\nDisallow: /clips/?*&short_id=\nDisallow: /*redirect_to_reviews=\nDisallow: /*/p/MLB*/s\nDisallow: /*/p/MLB*/seller-info\nDisallow: /*/p/MLB*/specifications\nDisallow: /anuncie\nDisallow: /gz/\nDisallow: /blog/cg-*\nDisallow: /mais-vendidos/MLB\nDisallow: /ofertas?\nAllow: /tienda/*/clips\nAllow: /pagina/*/clips\nAllow: /loja/*/clips\nAllow: /home/recommendations/pom\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=7f5c93ae-bf88-451c-9ea8-64ececc98ee3",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.52,
+  "words": 53,
+  "title": "Mercado Libre",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx"
+  },
+  "cookie_names": [
+   "_csrf",
+   "_d2id",
+   "_mldataSessionId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "x-theme"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=48e3d681-59c6-46b6-875f-c3fcd25dcdb1",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.34,
+  "words": 53,
+  "title": "Mercado Libre",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx"
+  },
+  "cookie_names": [
+   "_csrf",
+   "_d2id",
+   "_mldataSessionId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "x-theme"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developers.mercadolivre.com.br/",
+   "title": "Developers"
+  }
+ ],
+ "home_browser": {
+  "status": 200,
+  "outcome": "empty",
+  "words": 39,
+  "title": "Mercado Libre",
+  "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=e322a324-4d5a-4c0d-87e1-e5806c839707",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

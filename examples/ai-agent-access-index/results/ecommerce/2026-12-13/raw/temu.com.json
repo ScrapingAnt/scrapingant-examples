@@ -1,0 +1,242 @@
+{
+ "domain": "temu.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8239,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 103
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.temu.com/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Googlebot\nUser-agent: Googlebot-Image\nUser-agent: Bingbot\nUser-agent: Google-Extended\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nDisAllow: /*oauth_code=\nDisAllow: /*oauth_token=\nDisAllow: /bgp_user_profile.html\nDisAllow: /bgp_personal.html\nDisAllow: /bgp_collect.html\nDisAllow: /bgp_footprint.html\nDisAllow: /bgst_order_success.html\nDisAllow: /bgst_payment_detail.html\nDisAllow: /bgst_express.html\nDisAllow: /personal.html\nDisAllow: /collect.html\nDisAllow: /shopping_cart.html\nDisAllow: /bgp_similar_rec.html\nDisAllow: /bgcp_shipping_add_items.html\nDisAllow: /bgcp_coupon.html\nDisAllow: /bgcp_cart_coupon.html\nDisAllow: /bgcp_coupon_add_items.html\nDisAllow: /bgt_order_checkout.html\nDisAllow: /bgt_bank_foreign_card_info.html\nDisAllow: /bgt_3ds.html\nDisAllow: /bgt_orders.html\nDisAllow: /bgt_order_detail.html\nDisAllow: /bgt_card_list_management.html\nDisAllow: /bgt_bind_card.html\nDisAllow: /address.html\nDisAllow: /create_address.html\nDisAllow: /bgst_order_cancelled.html\nDisAllow: /bgt_reviewed.html\nDisAllow: /bgas_return_application.html\nDisAllow: /bgas_refund_detail.html\nDisAllow: /bgas_return_history.html\nDisAllow: /bgas_refund_success.html\nDisAllow: /bgas_cancel_order.html\nDisAllow: /bgp_redirect.html\nDisAllow: /bgp_setting.html\nDisAllow: /bgp_account_security.html\nDisAllow: /bgn_verification.html\nDisAllow: /bgn_login_verification.html\nDisAllow: /inno_promotion.html\nDisAllow: /student-discount.html\nDisAllow: /moss_product_news.html\nDisAllow: /moss_freelancer_register.html\nDisAllow: /moss_assistant_bonus.html\nDisAllow: /*/*oauth_code=\nDisAllow: /*/*oauth_token=\nDisAllow: /*/bgp_user_profile.html\nDisAllow: /*/bgp_personal.html\nDisAllow: /*/bgp_collect.html\nDisAllow: /*/bgp_footprint.html\nDisAllow: /*/bgst_order_success.html\nDisAllow: /*/bgst_payment_detail.html\nDisAllow: /*/bgst_express.html\nDisAllow: /*/personal.html\nDisAllow: /*/collect.html\nDisAllow: /*/shopping_cart.html\nDisAllow: /*/bgp_similar_rec.html\nDisAllow: /*/bgcp_shipping_add_items.html\nDisAllow: /*/bgcp_coupon.html\nDisAllow: /*/bgcp_cart_coupon.html\nDisAllow: /*/bgcp_coupon_add_items.html\nDisAllow: /*/bgt_order_checkout.html\nDisAllow: /*/bgt_bank_foreign_card_info.html\nDisAllow: /*/bgt_3ds.html\nDisAllow: /*/bgt_orders.html\nDisAllow: /*/bgt_order_detail.html\nDisAllow: /*/bgt_card_list_management.html\nDisAllow: /*/bgt_bind_card.html\nDisAllow: /*/address.html\nDisAllow: /*/create_address.html\nDisAllow: /*/bgst_order_cancelled.html\nDisAllow: /*/bgt_reviewed.html\nDisAllow: /*/bgas_return_application.html\nDisAllow: /*/bgas_refund_detail.html\nDisAllow: /*/bgas_return_history.html\nDisAllow: /*/bgas_refund_success.html\nDisAllow: /*/bgas_cancel_order.html\nDisAllow: /*/bgp_redirect.html\nDisAllow: /*/bgp_setting.html\nDisAllow: /*/bgp_account_security.html\nDisAllow: /*/bgn_verification.html\nDisAllow: /*/bgn_login_verification.html\nDisAllow: /*/inno_promotion.html\nDisAllow: /*/student-discount.html\nDisAllow: /*/moss_product_news.html\nDisAllow: /*/moss_freelancer_register.html\nDisAllow: /*/moss_assistant_bonus.html\nDisAllow: /m/\nDisAllow: /k/\nDisallow: /w/\nDisallow: /s/\nDisallow: /*?*opt_level=*title=*\nDisallow: /*-m-*?goods_id=*\nDisAllow: /blog/*\nDisAllow: /*/blog/*\nDisAllow: /blog-gallery.html*\nDisAllow: /*/blog-gallery.html*\nDisAllow: */c/1418078/1583288/18350*\nDisallow: /*MEDICAL_CONTEXT*\nDisallow: /*US_FEMALE_NAME*\nDisallow: /*US_CENSUS_NAME*\nDisallow: /*tmp0611*\nDisallow: /be/be-fr*\nDisAllow: /*@context*https://schema.org/*\n\nUser-agent: AdsBot-Google\nUser-agent: AdIdxBot\nUser-agent: Applebot\nUser-agent: Pinterestbot\nUser-agent: Twitterbot\nUser-agent: FacebookBot\nDisAllow: /*oauth_code=\nDisAllow: /*oauth_token=\nDisAllow: /bgp_user_profile.html\nDisAllow: /bgp_personal.html\nDisAllow: /bgp_collect.html\nDisAllow: /bgp_footprint.html\nDisAllow: /bgst_order_success.html\nDisAllow: /bgst_payment_detail.html\nDisAllow: /bgst_express.html\nDisAllow: /personal.html\nDisAllow: /collect.html\nDisAllow: /shopping_cart.html\nDisAllow: /bgp_similar_rec.html\nDisAllow: /bgcp_shipping_add_items.html\nDisAllow: /bgcp_coupon.html\nDisAllow: /bgcp_cart_coupon.html\nDisAllow: /bgcp_coupon_add_items.html\nDisAllow: /bgt_order_checkout.html\nDisAllow: /bgt_bank_foreign_card_info.html\nDisAllow: /bgt_3ds.html\nDisAllow: /bgt_orders.html\nDisAllow: /bgt_order_detail.html\nDisAllow: /bgt_card_list_management.html\nDisAllow: /bgt_bind_card.html\nDisAllow: /address.html\nDisAllow: /create_address.html\nDisAllow: /bgst_order_cancelled.html\nDisAllow: /bgt_reviewed.html\nDisAllow: /bgas_return_application.html\nDisAllow: /bgas_refund_detail.html\nDisAllow: /bgas_return_history.html\nDisAllow: /bgas_refund_success.html\nDisAllow: /bgas_cancel_order.html\nDisAllow: /bgp_redirect.html\nDisAllow: /bgp_setting.html\nDisAllow: /bgp_account_security.html\nDisAllow: /bgn_verification.html\nDisAllow: /bgn_login_verification.html\nDisAllow: /inno_promotion.html\nDisAllow: /student-discount.html\nDisAllow: /moss_product_news.html\nDisAllow: /moss_freelancer_register.html\nDisAllow: /moss_assistant_bonus.html\nDisAllow: /m/\nDisAllow: /k/\nDisallow: /w/\nDisallow: /s/\nDisallow: /*?*top_goods=*\nDisallow: /*?*opt_level=*title=*\nDisallow: /*?*top_mall_list=*\nDisallow: /*-m-*?goods_id=*\nDisallow: /channel/*-g-*\nDisallow: /*lightning-deals.html?*top_goods_low_price=*\nDisallow: /*-g-*html?*thumb_url=*\nDisallow: /*-g-*html?*top_gallery_url=*\nDisallow: /*-g-*html?*_oak_page_source=*\nDisAllow: /blog/*\nDisAllow: /*/blog/*\nDisAllow: /blog-gallery.html*\nDisAllow: /*/blog-gallery.html*\nDisAllow: */c/1418078/1583288/18350*\nDisallow: /*MEDICAL_CONTEXT*\nDisallow: /*US_FEMALE_NAME*\nDisallow: /*US_CENSUS_NAME*\nDisallow: /*tmp0611*\nDisallow: /be/be-fr*\nDisAllow: /*@context*https://schema.org/*\n\nUser-agent: facebookexternalhit\nDisAllow: /*oauth_code=\nDisAllow: /*oauth_token=\nDisAllow: /bgp_user_profile.html\nDisAllow: /bgp_personal.html\nDisAllow: /bgp_collect.html\nDisAllow: /bgp_footprint.html\nDisAllow: /bgst_order_success.html\nDisAllow: /bgst_payment_detail.html\nDisAllow: /bgst_express.html\nDisAllow: /personal.html\nDisAllow: /collect.html\nDisAllow: /shopping_cart.html\nDisAllow: /bgp_similar_rec.html\nDisAllow: /bgcp_shipping_add_items.html\nDisAllow: /bgcp_coupon.html\nDisAllow: /bgcp_cart_coupon.html\nDisAllow: /bgcp_coupon_add_items.html\nDisAllow: /bgt_order_checkout.html\nDisAllow: /bgt_bank_foreign_card_info.html\nDisAllow: /bgt_3ds.html\nDisAllow: /bgt_orders.html\nDisAllow: /bgt_order_detail.html\nDisAllow: /bgt_card_list_management.html\nDisAllow: /bgt_bind_card.html\nDisAllow: /address.html\nDisAllow: /create_address.html\nDisAllow: /bgst_order_cancelled.html\nDisAllow: /bgt_reviewed.html\nDisAllow: /bgas_return_application.html\nDisAllow: /bgas_refund_detail.html\nDisAllow: /bgas_return_history.html\nDisAllow: /bgas_refund_success.html\nDisAllow: /bgas_cancel_order.html\nDisAllow: /bgp_redirect.html\nDisAllow: /bgp_setting.html\nDisAllow: /bgp_account_security.html\nDisAllow: /bgn_verification.html\nDisAllow: /bgn_login_verification.html\nDisAllow: /inno_promotion.html\nDisAllow: /student-discount.html\nDisAllow: /moss_product_news.html\nDisAllow: /moss_freelancer_register.html\nDisAllow: /moss_assistant_bonus.html\nDisallow: /w/\nDisallow: /*?*top_goods=*\nDisallow: /*?*opt_level=*title=*\nDisallow: /*?*top_mall_list=*\nDisallow: /*-m-*?goods_id=*\nDisallow: /channel/*-g-*\nDisallow: /*lightning-deals.html?*top_goods_low_price=*\nDisallow: /*-g-*html?*thumb_url=*\nDisallow: /*-g-*html?*top_gallery_url=*\nDisallow: /*-g-*html?*_oak_page_source=*\nDisAllow: /blog/*\nDisAllow: /*/blog/*\nDisAllow: /blog-gallery.html*\nDisAllow: /*/blog-gallery.html*\nDisAllow: */c/1418078/1583288/18350*\nDisallow: /*MEDICAL_CONTEXT*\nDisallow: /*US_FEMALE_NAME*\nDisallow: /*US_CENSUS_NAME*\nDisallow: /*tmp0611*\nDisallow: /be/be-fr*\nDisAllow: /*@context*https://schema.org/*\n\nUser-agent: *\nAllow: /.well-known/\n\nUser-agent: Slurp\nUser-agent: Y!J-BRU/VSIDX\nUser-agent: Y!J-BRW\nUser-agent: Y!J-ASR\nUser-agent: Y!J-MMP/dscv\nUser-agent: Y!J-WSC\nUser-agent: Y!J-DLC\nUser-agent: YJ-BRU/VSIDX\nUser-agent: YJ-BRW\nUser-agent: YJ-ASR\nUser-agent: YJ-MMP/dscv\nUser-agent: YJ-WSC\nUser-agent: YJ-DLC\nUser-agent: Bytespider\nDisAllow: /*\n\nSitemap: https://www.temu.com/sitemap-index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.temu.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.23,
+  "words": 385,
+  "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & MoreBest-Selling Items5-Star RatedLocal Warehouse",
+  "jsonld_types": [
+   "Answer",
+   "EntryPoint",
+   "FAQPage",
+   "Organization",
+   "PostalAddress",
+   "Question",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "server": "Server",
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "api_uid",
+   "currency",
+   "language",
+   "region",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.temu.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.42,
+  "words": 564,
+  "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & MoreBest-Selling Items5-Star RatedLocal Warehouse",
+  "jsonld_types": [
+   "Answer",
+   "EntryPoint",
+   "FAQPage",
+   "Organization",
+   "PostalAddress",
+   "Question",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "server": "Server",
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "api_uid",
+   "currency",
+   "language",
+   "region",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 273,
+  "title": "Security verification",
+  "final_url": "https://www.temu.com/bgn_verification.html?verifyCode=l8fw24s_TCzyXqBEVAQhYA992a007a3c345f4c3&from=https%3A%2F%2Fwww.temu.com%2F&refer_page_name=home&refer_page_id=10005_1797199702230_sqf3fmur1n&refer_page_sn=10005&_x_sessn_id=6v9bjr55mu",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

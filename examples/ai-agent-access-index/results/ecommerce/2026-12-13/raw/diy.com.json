@@ -1,0 +1,214 @@
+{
+ "domain": "diy.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1053,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.diy.com/static/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\n\r\nDisallow: /basket/\r\nDisallow: /checkout/\r\nDisallow: /customer/\r\nDisallow: */dynaTraceMonitor\r\nDisallow: *jsessionid\r\nDisallow: *tab=reviews\r\nDisallow: *_DARGS\r\nDisallow: *_requestid\r\nDisallow: *bvstate\r\nDisallow: *skuId\r\nDisallow: /basket\r\nDisallow: /facets/\r\nDisallow: /filters/\r\nDisallow: */reviews\r\nDisallow: /menu/\r\nDisallow: /search/\r\nDisallow: *?*page=1&*\r\nDisallow: *?*page=1$\r\nDisallow: /search?*\r\nDisallow: /assets/js/healthcheck.js\r\nDisallow: /rb_bf70766xfx\r\nDisallow: /verified-sellers/\r\nDisallow: /featured/*?*\r\nDisallow: /page/*\r\nDisallow: /*?intsrc=\r\nDisallow: /*?fbt1=\r\nDisallow: /*?cab=\r\nDisallow: /*?alt=\r\nDisallow: /*merchanthub*/\r\nDisallow: /home-app-only\r\nDisallow: *foundit_*=\r\nDisallow: /*.ts\r\nDisallow: /*.tsx\r\nAllow: /*utm_*\r\nAllow: /*fi=*\r\n\r\nUser-agent: AdsBot-Google-Mobile\r\n\r\nAllow: /*?utm_*\r\nAllow: /*&utm_*\r\n\r\nUser-agent: AdsBot-Google\r\n\r\nAllow: /*?utm_*\r\nAllow: /*&utm_*\r\n\r\nUser-agent: Yandex\r\nDisallow: /\r\n\r\nUser-agent: Pinterestbot\r\nCrawl-delay: 1\r\n\r\nSitemap: https://www.diy.com/static/sitemap-index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.diy.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.95,
+  "words": 1427,
+  "title": "DIY Products at Everyday Low Prices at B&Q",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 dd02f81d770406d1d5f9d2e199b1cd1a.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "kNaRW2uKxQXAYEHYF55kIfjNXVQVl_-B0InFGSs-X2j3euh2YGW3MQ=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.diy.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.12,
+  "words": 3159,
+  "title": "DIY Products at Everyday Low Prices at B&Q",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 a2cf5f946d8e42ffa4242f7cdf3d17a0.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "jRG2RRVBEF6Pj8Ez0ARxIr4ZlmBqzwFFmfIbwQT0pskUg8JCa_ZnQw=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 894,
+  "title": "DIY Products at Everyday Low Prices at B&Q",
+  "final_url": "https://www.diy.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

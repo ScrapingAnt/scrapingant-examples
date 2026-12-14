@@ -1,0 +1,195 @@
+{
+ "domain": "rakuten.co.jp",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 490,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-Agent: *\nDisallow: /com/\nDisallow: /images/\nDisallow: /backup/\nDisallow: /cgi-bin/\nDisallow: /shops/\nDisallow: /shop/ascosing/\nDisallow: /shop/egs-g/\nDisallow: /shop/tripleo-shop/\nDisallow: /shop/fooody/\nDisallow: /shop/kira-con02/\nDisallow: /*/lightbox_*.html\nDisallow: /aboutus/am/maint/\nAllow: /com/img/home/logo/touch_google.png\nAllow: /com/assets/domain-resources/favicon.ico\n\nUser-Agent: AdsBot-Google\nDisallow: /com/\n\nUser-agent: Googlebot\nDisallow: /*?lang=\nDisallow: /*&lang=\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.rakuten.co.jp/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 10.67,
+  "words": 5,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiNetStorage",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.rakuten.co.jp/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 6.04,
+  "words": 5,
+  "title": "\u3010\u697d\u5929\u5e02\u5834\u3011Shopping is Entertainment! \uff1a \u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u6700\u5927\u7d1a\u306e\u901a\u4fe1\u8ca9\u58f2\u3001\u901a\u8ca9\u30aa\u30f3\u30e9\u30a4\u30f3\u30b7\u30e7\u30c3\u30d4\u30f3\u30b0\u30b3\u30df\u30e5\u30cb\u30c6\u30a3",
+  "jsonld_types": [
+   "Corporation",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Apache",
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 7605,
+  "title": "\u3010\u697d\u5929\u5e02\u5834\u3011Shopping is Entertainment! \uff1a \u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u6700\u5927\u7d1a\u306e\u901a\u4fe1\u8ca9\u58f2\u3001\u901a\u8ca9\u30aa\u30f3\u30e9\u30a4\u30f3\u30b7\u30e7\u30c3\u30d4\u30f3\u30b0\u30b3\u30df\u30e5\u30cb\u30c6\u30a3",
+  "final_url": "https://www.rakuten.co.jp/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

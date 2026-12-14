@@ -1,0 +1,212 @@
+{
+ "domain": "bol.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 6805,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 63
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.bol.com/sitemap/nl-nl/",
+   "https://www.bol.com/sitemap/nl-be/",
+   "https://www.bol.com/sitemap/fr-be/"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# De robots.txt van ons allemaal\n# Served by team SEO\n\nUser-agent: *\nAllow: /\n# Sitemap\nSitemap: https://www.bol.com/sitemap/nl-nl/\nSitemap: https://www.bol.com/sitemap/nl-be/\nSitemap: https://www.bol.com/sitemap/fr-be/\n\nDisallow: /atg/commerce/order/purchase/\nDisallow: /common/error/*\nDisallow: /nl/fr/\nDisallow: /be/fr/p/-/*\nDisallow: /*/account/\nDisallow: /*/ajax/jsLogging.html\nDisallow: /*/albert-heijn-premium\nDisallow: /*/b/*/*+*/\nDisallow: /*/b/*/*/*/\nDisallow: /*/bltg/*\nDisallow: /*/contactformulier*\nDisallow: /*/c/*/*/\nAllow: /*/c/*/*+8299/$\nAllow: /*/c/*/*+3132/$\nAllow: /*/c/*/*+3133/$\nAllow: /*/b/*/*+8299/$\nAllow: /*/b/*/*+3132/$\nAllow: /*/b/*/*+3133/$\nDisallow: /*/ebook/preview.html*\nDisallow: /*/order/\nDisallow: /*/lijstjes/*\nDisallow: /*/pdp-async/preview/\nDisallow: /*/prijsoverzicht/\nDisallow: /*/productaanbevelingen/\nDisallow: /*/producten-vergelijken/\nDisallow: /*/ra/\nDisallow: /*/rnwy/account/\nDisallow: /*/rnwy/ajax/*\nDisallow: /*/rnwy/artikelen/\nDisallow: /*/rnwy/object/objectAsync/\nDisallow: /*/rnwy/product_compare/\nDisallow: /*/rnwy/product/reviews/\nDisallow: /*/rnwy/slots/ajax/*\nDisallow: /*/rnwy/studybooks/\nDisallow: /*/s/\nDisallow: /*/sa/\nDisallow: /*/schrijf-een-review/\nDisallow: /*/sdl/\nAllow: /*/sdl/shop-de-look\nDisallow: /*/select*?*\nDisallow: /*/select-cadeau-sparen/?*\nDisallow: /*/serie/*/\nDisallow: /streaming/\nDisallow: /*/u/\nDisallow: /*/w/*/\nDisallow: /*/v/*/\nDisallow: /*/vaak-samen-gekocht/\nDisallow: /*/*+*+*+*\nDisallow: /*?page=*&promo\nDisallow: /*offerType=refurbished*\nDisallow: /*/url$\nDisallow: /*/@type$\nDisallow: /*/l/*/73367/\nDisallow: /*/l/*/73368/\nDisallow: /*/l/*/73369/\nDisallow: /*/t/*/73367/\nDisallow: /*/t/*/73368/\nDisallow: /*/t/*/73369/\nDisallow: /*/t/*/73367+*/\nDisallow: /*/t/*/73368+*/\nDisallow: /*/t/*/73369+*/\nDisallow: /api/graphql\n\nUser-Agent: Baiduspider\nDisallow: /\nUser-Agent: omgili\nDisallow: /\nUser-Agent: Slurp\nCrawl-delay: 20\nUser-agent: rogerbot\nDisallow: /\nUser-agent: YandexBot\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\n\n#                                          )<<<)))<<<<<<<>>^^\n#                                     <)((((((((((()(()))))<<<<>>^^\n#                                 )((((]((](((((((((((((()))))))<<<<>^\n#                              )(((]]]]]]]]]]]]]]((](((((((()()))))<<<>>^\n#                           ()(]]]]]]]]]]]]]]]]]]]]((((((((((()))))))<<<<>^*\n#                         )(]]]]][][[]]]]]]]]]]]]]]]](((((((((()())))))<<<<>>^\n#                       )(]]]]]]]][]][[]]]]]]]]]]]]]]]]((((((((()(())))<)<<<>>>^\n#                      ((]]]]]][]][][][]]]]]]]]]]]]]]]]]((((((((((())))))<<<<<<>^*\n#                    )(]]]]]][[][[[[[[[[[]]]]]][]]]]]]]]](((((((((()))))))<<<<<<>>^^\n#                  (((]]]]][[[[][[[[[[[][[[]]][[]]]]]]]]]](((((((((()))))))<<<<<<>>^*\n#                 )(]]]][[][[[[[[[[[[[[[[[[]]][]]]]]]]]]]]]((]]((((((()))))<<<<<<<<>>^\n#                )(]]]]]]][[[[[[[[[[[[[[[[[[[[][]]][]]]]]]]((((((((((())))))<))<<<<<>>^^\n#               ((]]]]][][[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]](((((((())()))<)<<<<<<<>>^*\n#              ((]]][]][[[[[[[[[[[[[[[[[[[%@@[[[]]]]]]]]]][%@%[((((((()))()))<)<<<<<<<<>^*\n#            )(]]]]]]][[[[[[[[[[[[[[[[[}@@@[[[[[]][]]]]]]]]][%@@@]((((((()))))<<<<<<<<<<>>*\n#           )((]]]]]]][[[[[[[[[[[[[[[}@@@[[[[[[[]]]]]]]][]]]]][{@@{((((())))))<<<<<<<<<<>>>*\n#           ((]]]][]]][[[[[[[[[[[[}[[@%[[[[[[[[[[]]]]][[]][]]]]][}@](((((()))))))<<<<<<<<<>^*\n#          ((]]]]]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]](((((((())))))<<)<<<<<<>>>^*\n#         )(]]]]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[]]]]]][]]]]]]]]((((((((())))))<)<<<<<<<>>>^*\n#        )((]]]]]][[[[[[[[[[[[[[[[[[[[[[[[[}@@@%}[[]][[}%@@%}]]]]]((]((((((()))))<<<<<<<<<<<>>^\n#       )(]]]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[{@@@%}[[][[[}@@@%][]]]](((((((((()))))))<<<<<<<<<<>>^\n#       ((]]]]]]][[[[[[[[[[[[[[[[[[[[[[[[[[{@@@%}[[[[[[[@@@%[]]]]]]((((((((()())))))<<<<<<<<<<>^*\n#      )(]]]]]]]][[[[[[[[[[[[[[[[[[[[[[[[[}@@@@%[[[[[[[}@@@%[]]]]]]](]((((((()))))))<<<<<<<<<<<>^^\n#     )((]]]]][[][[[[[[[[[[[[[[[[[[[[}[[[[}@@@@%[[[[[[[[@@@@[]]]]]]]](((((](((())()))<<<<<<<<<>>>^\n#     ((]]]]]][[][[[[[[[[[[[[[[[[[[[[[[[[[}{@@@@[[[[[[[[%@@@@][]]]]]]](((](((()))))))<)<<<<<<<<>>^*\n#    )((]]]]]]][[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]((((((()))))))<<<<<<<<<<>>^\n#    (]]]]][[][[[[[[[[[[[[[[[[}}}}[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]](((((((()())))))<<<<<<<>>>*\n#   )(]]]]]]][[[[[[[[[[[[[}[[[}@@%%}}[[[[}[[[[[[[[[[[[[]][]]]]]]]]]][{%@%}(](((((()))))))<<)<<<<<<>^\n#   )(]]][]]][[[[[[[[[[[[[[[[[}}%@@@%%{}[[[[[[[}[[[[[[[[[[][[]]]]]@%%%@%}]((((](((())))))))<<<<<<>>^^\n#   ((]]]][][[[[[[[[[[[[[[[[[[[[}}}%@@@@%%@[[[[[[[[[[[[[[[[[[[%%%@@@%{]]]](](((((((())))))))<<<<<<>>^\n#  )(]]]][][[[[[[[[}[[[[[[[[[[[[[}}}}}{@@@@@@@%%%%%%%%%%%%%@@@@@@%[[]]]]]]]]](((]((((())))))))<)<<<>^\n#  )(]]]][][[[[[[[[[[[[}[[[[[[[[[[[[[[[[}}}{%@@@@@@@@@@@@@@@@}[[[]]]]]]]]]]]((]((((((()))))))))<<<<>^\n#  )(]]]][[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[}[[[[[][[]]]]]]]]]](((((((((((())())))))<<>^\n#  )(]]][[[[[[[[[[[[[}[[[[[[}[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[][]]]]]]]]]]]]]]](((((((((())))))))<<>^\n#  )(]]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[]]][]]]]]]]]]]]((]((((((((()))))<<<>^\n#   (]]]][[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[]]]]]][]]]]]]]]]((((((((()()))))<<>^\n#   )(]]][[[[[[[[[[[[[[}[[[[[[[}[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[][][]]]]]]]]]]]]]((((((((((())))<<>\n#   ((]][[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[][]][]]]]]]]]](((((((((())))<<^\n#    (]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]((((((((())())<>\n#     (]][[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[][]]]]]]]]]]]]]]]]((](((((())<>\n#     ((]]][[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]((((((((())<>\n#      )]]][[[[[[[[[[[[[[[[[}[[[[[}[[[[[[[}[[[[[[[[}[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]](](((((()<>\n#       (]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]((((()()<\n#        ](]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[]]]][[]]]]]]]]](((())<\n#          (]][[[[[[[[[[[[[[[[}[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[][]]]]]]]]]]]]]((()))\n#            (]][[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[]]]]]]]]]((())\n#              (]]][[[[[[[[[[[[[[[[[[[[[}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]](()\n#               %@(]]][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[][]]]]]](({%\n#               %@@@@@}(]]]][[][[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[][[]]]]]](]@@@@@%\n#                @@@@@%@@@@@@@@[]]]]]][[[[[][[[[[[[[[[[[[[[[[][[[][]]]((]{@@@@@@@@@@@@@\n#                    @@@@%@@@@%@@@%@@@@@@@@@@@@@%@%@@@@%%@@@@@@@@@@@@@@@@@@@@@%@@@@\n#                                %%@@@%@%@@@%@@@@@@@@@@@@@@@@@@@@@@@@%@",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.bol.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.21,
+  "words": 178,
+  "title": "bol",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "sbsd",
+   "sbsd_o",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.bol.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 178,
+  "title": "bol",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "sbsd",
+   "sbsd_o",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 178,
+  "title": "bol",
+  "final_url": "https://www.bol.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

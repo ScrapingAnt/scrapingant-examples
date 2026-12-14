@@ -1,0 +1,215 @@
+{
+ "domain": "dunelm.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 580,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.dunelm.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /*f_attributes*\nDisallow: /*search?*\nDisallow: /*/imagezoom*\nDisallow: /*/colourpicker*\nDisallow: /facet/\nDisallow: /product/*?colour*\nDisallow: /*?referrer*\nDisallow: /track\nDisallow: /checkout\nDisallow: /basket\nDisallow: /my-account/\nDisallow: /category/*?page=*&*\nDisallow: /category/*?*&page=*\nAllow: /tracks-poles-and-fixtures\nAllow: /product/*made-to-measure*?colour*\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: AdsBot-Google\nDisallow: /webapp/\n\nUser-agent: AdsBot-Google-Mobile\nDisallow: /webapp/\n\nSitemap: https://www.dunelm.com/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.dunelm.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.5,
+  "words": 496,
+  "title": "Dunelm | The UK's Leading Home Furnishings RetailerVisa LogoMastercard LogoAmerican Express LogoPayPal LogoKlarna LogoApple Pay LogoCreation Logo",
+  "jsonld_types": [
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:fastly-restarts"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "x-cache": "MISS, MISS"
+  },
+  "cookie_names": [
+   "flags_ni",
+   "visitor_id",
+   "domain",
+   "max-age",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.dunelm.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.17,
+  "words": 2200,
+  "title": "Dunelm | The UK's Leading Home Furnishings RetailerVisa LogoMastercard LogoAmerican Express LogoPayPal LogoKlarna LogoApple Pay LogoCreation Logo",
+  "jsonld_types": [
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:fastly-restarts"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "x-cache": "MISS, HIT"
+  },
+  "cookie_names": [
+   "flags_ni",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 639,
+  "title": "Dunelm | The UK's Leading Home Furnishings Retailer",
+  "final_url": "https://www.dunelm.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly"
+  ]
+ }
+}

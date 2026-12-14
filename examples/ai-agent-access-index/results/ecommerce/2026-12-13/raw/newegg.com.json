@@ -1,0 +1,240 @@
+{
+ "domain": "newegg.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4596,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 8
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 72
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA.xml",
+   "https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA_Seller.xml",
+   "https://www.newegg.com/xmlsitemap/ProductListKeywords_USA.xml",
+   "https://www.newegg.com/insider/sitemap_index.xml",
+   "https://www.newegg.com/Shopping-Tools-USA.xml",
+   "https://www.newegg.com/xmlsitemap/sitemaps_promos_USA.xml",
+   "https://www.newegg.com/gamer/community/sitemap.xml",
+   "https://www.newegg.com/xmlsitemap/sitemaps_qa_USA.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "################ Newegg Robots.txt File ################\r\n\r\n\r\n\r\n################ DESKTOP - START ################\r\n\r\nUser-agent: *\r\n\r\n# Original version disallows\r\nDisallow: /Common/BML/\r\nDisallow: /Common/ThirdParty/\r\nDisallow: /App/\r\nDisallow: /Application/\r\nDisallow: /Configuration/\r\nDisallow: /NewMyAccount/\r\nDisallow: /MyNewegg/\r\n\r\n# Allows updated 12/20/21\r\nAllow: /info/newsroomdetail.aspx\r\nAllow: /.well-known/assetlinks.json\r\n\r\n# blog disallows updated 6/11/18\r\nDisallow: /insider/blog/wp-admin/\r\n\r\n# disallows API call 8/2/2022\r\nDisallow: /api/UpdateStorage\r\nDisallow: /api/TrendingNow\r\nDisallow: /mycountry\r\nDisallow: /api/MiniCart\r\nDisallow: /api/GetStorage\r\nDisallow: /areyouahuman\r\n# disallows API call 11/13/2023\r\nDisallow: /api/Common/GBuy\r\n\r\nUser-agent: ChangeDetection\r\nDisallow: /\r\n\r\nUser-agent: 008\r\nDisallow: /  \r\n\r\nUser-agent: Nutch\r\nDisallow: /\r\n\r\n\r\n################ DESKTOP - END ################\r\n\r\n\r\n\r\n################ MOBILE - START ################\r\n\r\n\r\nUser-agent: *\r\nDisallow: /m/ajax/getMiniCartApi\r\nDisallow: /m/ajax/addItemApi\r\nDisallow: /m/product/Overview/Landingpage\r\n# disallows API call 8/2/2022\r\nDisallow: /m/ajax/updateStorageApi\r\nDisallow: /m/home/ajax/updateStorageApi\r\nDisallow: /m/search/ajax/updateStorageApi\r\nDisallow: /m/product/ajax/updateStorageApi\r\nDisallow: /m/mktplace/ajax/updateStorageApi\r\nDisallow: /m/diy/ajax/updateStorageApi\r\nDisallow: /m/account/ajax/updateStorageApi\r\nDisallow: /m/shoppingflow/ajax/updateStorageApi\r\nDisallow: /m/wishlist/ajax/updateStorageApi\r\nDisallow: /m/order/ajax/updateStorageApi\r\nDisallow: /m/notification/ajax/updateStorageApi\r\nDisallow: /m/ajax/getStorageApi\r\nDisallow: /m/home/ajax/getStorageApi\r\nDisallow: /m/search/ajax/getStorageApi\r\nDisallow: /m/product/ajax/getStorageApi\r\nDisallow: /m/mktplace/ajax/getStorageApi\r\nDisallow: /m/store/ajax/getStorageApi\r\nDisallow: /m/account/ajax/getStorageApi\r\nDisallow: /m/shoppingflow/ajax/getStorageApi\r\nDisallow: /m/wishlist/ajax/getStorageApi\r\nDisallow: /m/notification/ajax/getStorageApi\r\nDisallow: /m/ajax/deleteStorageApi\r\nDisallow: /m/home/ajax/deleteStorageApi\r\nDisallow: /m/search/ajax/deleteStorageApi\r\nDisallow: /m/product/ajax/deleteStorageApi\r\nDisallow: /m/shoppingflow/ajax/deleteStorageApi\r\nDisallow: /m/wishlist/ajax/deleteStorageApi\r\nDisallow: /m/ajax/getUnreadList\r\nDisallow: /m/home/ajax/getUnreadList\r\nDisallow: /m/mktplace/ajax/getUnreadList\r\nDisallow: /m/product/ajax/getUnreadList\r\nDisallow: /m/promotion/ajax/getUnreadList\r\nDisallow: /m/search/ajax/getUnreadList\r\nDisallow: /m/store/ajax/getUnreadList\r\nDisallow: /m/diy/ajax/getUnreadList\r\nDisallow: /m/ajax/getTradeIn\r\n\r\n################ MOBILE - END ################\r\n\r\n# disallows cloudflare all updated 7/19/23\r\n\r\nDisallow: /cdn-cgi/\r\n\r\n############# gamer community start #################\r\nUser-agent: mauibot\r\nDisallow: /gamer/community/\r\n\r\nUser-agent: semrushbot\r\nDisallow: /gamer/community/\r\n\r\nUser-agent: ahrefsbot\r\nDisallow: /gamer/community/\r\n\r\nUser-agent: blexbot\r\nDisallow: /gamer/community/\r\n\r\nUser-agent: seo spider\r\nDisallow: /gamer/community/\r\n\r\nUser-agent: *\r\nDisallow: /gamer/community/admin/\r\nDisallow: /gamer/community/auth/\r\nDisallow: /gamer/community/assets/browser-update*.js\r\nDisallow: /gamer/community/email/\r\nDisallow: /gamer/community/session\r\nDisallow: /gamer/community/user-api-key\r\nDisallow: /gamer/community/*?api_key*\r\nDisallow: /gamer/community/*?*api_key*\r\nDisallow: /gamer/community/badges\r\nDisallow: /gamer/community/my\r\nDisallow: /gamer/community/search\r\nDisallow: /gamer/community/tag/*/l\r\nDisallow: /gamer/community/g\r\nDisallow: /gamer/community/t/*/*.rss\r\nDisallow: /gamer/community/c/*.rss\r\n\r\n\r\nUser-agent: Googlebot\r\nDisallow: /gamer/community/admin/\r\nDisallow: /gamer/community/auth/\r\nDisallow: /gamer/community/assets/browser-update*.js\r\nDisallow: /gamer/community/email/\r\nDisallow: /gamer/community/session\r\nDisallow: /gamer/community/user-api-key\r\nDisallow: /gamer/community/*?api_key*\r\nDisallow: /gamer/community/*?*api_key*\r\n############# gamer community end #################\r\n\r\nSitemap: https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA.xml\r\nSitemap: https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA_Seller.xml\r\nSitemap: https://www.newegg.com/xmlsitemap/ProductListKeywords_USA.xml\r\nSitemap: https://www.newegg.com/insider/sitemap_index.xml\r\nSitemap: https://www.newegg.com/Shopping-Tools-USA.xml\r\nSitemap: https://www.newegg.com/xmlsitemap/sitemaps_promos_USA.xml\r\nSitemap: https://www.newegg.com/gamer/community/sitemap.xml\r\nSitemap: https://www.newegg.com/xmlsitemap/sitemaps_qa_USA.xml\r\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.newegg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69844ef1e23c6ef-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.newegg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69844f5cd36391b-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 11960
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.newegg.com/",
+   "title": "Newegg Developer Portal"
+  }
+ ],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 37,
+  "title": "Just a moment...",
+  "final_url": "https://www.newegg.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

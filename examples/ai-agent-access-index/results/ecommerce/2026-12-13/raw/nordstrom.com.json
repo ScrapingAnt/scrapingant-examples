@@ -1,0 +1,221 @@
+{
+ "domain": "nordstrom.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2685,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "meta-externalagent": {
+    "state": "partial",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 47
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.nordstrom.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#Modified:9/8/2026\r\n\r\nUser-agent: AdsBot-Google\r\nDisallow:\r\n\r\nUser-agent: Googlebot-Image\r\nDisallow:\r\n\r\nUser-agent: meta-webindexer/1.1\r\nDisallow: /api/checkout/web/checkout/v1/shopping-bag\r\n\r\nUser-agent: meta-externalagent/1.1\r\nDisallow: /api/checkout/web/checkout/v1/shopping-bag\r\n\r\nUser-agent: Googlebot\r\n#PDP\r\nDisallow: /s/*/*/full*\r\nDisallow: /s/*/*/lite*\r\nDisallow: /s/*/write-review*\r\nDisallow: /s/*/sizeAndFitInfo*\r\nDisallow: /s/-/*\r\nDisallow: /s/*/libs/*\r\nDisallow: /s/an-test*\r\nDisallow: /soajax/Eta$\r\n#Search Results\r\nDisallow: /sr?*\r\nDisallow: /search?*\r\nDisallow: /sr/\r\n#Filter\r\nDisallow: /brands/*filterByBrand*\r\n#Browse/Brands\r\nDisallow: /brands/*/libs/*\r\nDisallow: /browse/*/libs/*\r\n#Account\r\nDisallow: /signout*\r\nDisallow: /checkout*\r\nDisallow: /*shopping-bag*\r\nDisallow: /browse/your-profile*\r\nDisallow: /c/your-profile*\r\nDisallow: /shoppingbag*\r\nDisallow: /my-account*\r\nDisallow: /signin?\r\nDisallow: /signin/order-lookup\r\nDisallow: /signup*\r\nDisallow: /track*\r\n#Other\r\nDisallow: /*vdirs$ \r\nDisallow: /wcm/*\r\nDisallow: /CookieTest.aspx*\r\nDisallow: /m/*\r\nDisallow: /o/*\r\nDisallow: /System/*\r\nDisallow: /ts_s/*\r\nDisallow: /th/*\r\nDisallow: /creditcard*\r\nDisallow: /_bm/*\r\nDisallow: /api/*\r\nAllow: /api/ng-looks/\r\nAllow: /api/recs/\r\nDisallow: /shared/*\r\nDisallow: /Linkshare*\r\nDisallow: /sitemap.axd\r\nDisallow: /src/*\r\nDisallow: /similar/*\r\nDisallow: /styleboard*\r\nDisallow: /curation*\r\nAllow: /styleboard$\r\nDisallow: /stylists/connect*\r\n\r\nUser-agent: *\r\n#PDP\r\nDisallow: /s/*/*/full*\r\nDisallow: /s/*/*/lite*\r\nDisallow: /s/*/write-review*\r\nDisallow: /s/*/sizeAndFitInfo*\r\nDisallow: /s/-/*\r\nDisallow: /s/*/libs/*\r\nDisallow: /s/an-test*\r\nDisallow: /soajax/Eta$\r\n#Search Results\r\nDisallow: /sr?*\r\nDisallow: /search?*\r\nDisallow: /sr/\r\n#Filter\r\nDisallow: /brands/*filterByBrand*\r\n#Browse/Brands\r\nDisallow: /brands/*/libs/*\r\nDisallow: /browse/*/libs/*\r\n#Account\r\nDisallow: /signout*\r\nDisallow: /checkout*\r\nDisallow: /*shopping-bag*\r\nDisallow: /browse/your-profile*\r\nDisallow: /c/your-profile*\r\nDisallow: /shoppingbag*\r\nDisallow: /my-account*\r\nDisallow: /signin?\r\nDisallow: /signin/order-lookup\r\nDisallow: /signup*\r\nDisallow: /track*\r\n#Other\r\nDisallow: /*vdirs$ \r\nDisallow: /wcm/*\r\nDisallow: /CookieTest.aspx*\r\nDisallow: /m/*\r\nDisallow: /o/*\r\nDisallow: /System/*\r\nDisallow: /ts_s/*\r\nDisallow: /th/*\r\nDisallow: /creditcard*\r\nDisallow: /_bm/*\r\nDisallow: /api/*\r\nAllow: /api/ng-looks/\r\nAllow: /api/recs/\r\nDisallow: /shared/*\r\nDisallow: /Linkshare*\r\nDisallow: /sitemap.axd\r\nDisallow: /src/*\r\nDisallow: /similar/*\r\nDisallow: /styleboard*\r\nDisallow: /curation*\r\nDisallow: /styleboard*\r\nAllow: /styleboard$\r\nDisallow: /stylists/connect*\r\n\r\nSitemap: https://www.nordstrom.com/sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.nordstrom.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-iad-khef600040-IAD, cache-iad-khef600040-IAD, cache-iad-khef600040-IAD",
+   "x-cache": "MISS, MISS",
+   "via": "1.1 google, 1.1 varnish, 1.1 varnish"
+  },
+  "cookie_names": [
+   "Ad34bsY56",
+   "Domain",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.nordstrom.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-iad-khef600031-IAD, cache-iad-khef600031-IAD, cache-iad-khef600031-IAD",
+   "x-cache": "MISS, MISS",
+   "via": "1.1 google, 1.1 varnish, 1.1 varnish"
+  },
+  "cookie_names": [
+   "Ad34bsY56",
+   "Domain",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 57,
+  "title": "Nordstrom",
+  "final_url": "https://siteclosed.nordstrom.com/invitation.html",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly",
+   "Google Cloud"
+  ]
+ }
+}

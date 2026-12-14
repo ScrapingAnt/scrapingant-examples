@@ -1,0 +1,224 @@
+{
+ "domain": "hm.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 1027,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Bingbot\r\n\r\nDisallow: /*.html\r\nDisallow: /en_gb\r\nDisallow: /en_in\r\nDisallow: /da_dk\r\nDisallow: /nl_be\r\nDisallow: /nl_nl\r\nDisallow: /en_us\r\nDisallow: /en_ca\r\nDisallow: /es_es\r\nDisallow: /fr_fr\r\n\r\nUser-agent: *\r\n\r\nDisallow: /*login\r\nDisallow: /*cart\r\nDisallow: /*account\r\nDisallow: /*checkout\r\nDisallow: /*/store-locator/*\r\nAllow: /ma/store-locator/morocco/\r\nAllow: /za/store-locator/south-africa/\r\nAllow: /kh/store-locator/cambodia/\r\nAllow: /kz/store-locator/kazakhstan/\r\nAllow: /al/store-locator/albania/\r\nAllow: /ru_ru/store-locator/russia/\r\nAllow: /ba/store-locator/bosnia-and-herzegovina/\r\nAllow: /ge/store-locator/georgia/\r\nAllow: /is/store-locator/iceland/\r\nAllow: /xk/store-locator/kosovo/\r\nAllow: /mk/store-locator/macedonia/\r\nAllow: /ua/store-locator/ukraine/\r\nAllow: /bh/store-locator/bahrain/\r\nAllow: /jo/store-locator/jordan/\r\nAllow: /om/store-locator/oman/\r\nAllow: /cr/store-locator/costa-rica/\r\nAllow: /gt/store-locator/guatemala/\r\nAllow: /pa/store-locator/panama/\r\nAllow: /nz/store-locator/new-zealand/",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://hm.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "HMCORP_locale",
+   "HMCORP_locale_autoassigned",
+   "HMCOUNTRY_name",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://hm.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "HMCORP_locale",
+   "HMCORP_locale_autoassigned",
+   "HMCOUNTRY_name",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": null,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 27,
+  "title": "Access Denied",
+  "final_url": "https://hm.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

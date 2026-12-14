@@ -1,0 +1,250 @@
+{
+ "domain": "screwfix.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 16929,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 424
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.screwfix.com/sitemap-en-gb.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "### robots.txt version 2020-05-15\n### Sitemap file\nSitemap: https://www.screwfix.com/sitemap-en-gb.xml\n\nUser-Agent: *\n\n# Platform specific rules\nAllow: /*?*page_size=20&page_start=\nAllow: /jsp/fuds/\nAllow: /jsp/help/\nAllow: /jsp/landing.jsp\nAllow: /jsp/quickshop/quickShopPage.jsp\nAllow: /stores?_requestid=*\nAllow: /stores/*?_requestid=*\nAllow: /stores/all?_requestid=*\nAllow: /jsp/tradeCounter/\nAllow: /jsp/WelcomeToBrand/\nDisallow: /*?*_DARGS=\nDisallow: /*?*_requestid=\nDisallow: /*?*mi_u=\nDisallow: /*?*page_size=100\nDisallow: /*?*page_size=20\nDisallow: /*?*page_size=20&page_start=0\nDisallow: /*?*msclkid=\nDisallow: /*?*price_from=\nDisallow: /*?*price_to=\nDisallow: /*?*search=\nDisallow: /*?*source=aw&awc=\nDisallow: /*jsessionid\nDisallow: /account$\nDisallow: /account/\nDisallow: /checkout$\nDisallow: /checkout/\nDisallow: /jsp/\nDisallow: /m/\nDisallow: /page/u*\n\n# Facet specific rules\nAllow: /c/auto-cleaning/domestic-pressure-washers/cat810194?price_from=0.0&price_to=100.0$\nAllow: /c/auto-cleaning/vacuum-cleaners/cat810152?price_from=35.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/bathroom-suites/cat7310003?price_from=0.0&price_to=250.0$\nAllow: /c/bathrooms-kitchens/shower-enclosures/cat820268?enclosuretype=full_enclosure$\nAllow: /c/bathrooms-kitchens/shower-enclosures/cat820268?enclosuretype=door_only$\nAllow: /c/bathrooms-kitchens/shower-enclosures/cat820268?price_from=0.0&price_to=230.0$\nAllow: /c/bathrooms-kitchens/shower-enclosures/cat820268?showertraysupplied=shower_tray_supplied$\nAllow: /c/bathrooms-kitchens/showers/cat820272?price_from=0.0&price_to=90.0$\nAllow: /c/bathrooms-kitchens/sinks/cat820366?brand=astracast&price_from=0.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/sinks/cat820366?brand=franke&price_from=0.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/sinks/cat820366?constructionmaterialkitchens=stainless_steel&price_from=0.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/sinks/cat820366?noofsinkbowls=1_5_bowl&price_from=0.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/sinks/cat820366?price_from=0.0&price_to=100.0$\nAllow: /c/bathrooms-kitchens/toilet-seats/cat820048?toiletseatfixingpositions=top_fix$\nAllow: /c/building-doors/doors/cat11180005?doormaterialgroup=upvc&price_from=0.0&price_to=350.0$\nAllow: /c/decorating/brush-singles/cat850148?suitablepainttype=suitable_for_masonry_paints$\nAllow: /c/decorating/emulsion-paints/cat850168?price_from=5.0&price_to=25.0$\nAllow: /c/decorating/gloss-paints/cat850172?price_from=5.0&price_to=25.0$\nAllow: /c/decorating/masonry-paints/cat850176?price_from=5.0&price_to=25.0$\nAllow: /c/decorating/interior-paints/cat850142?brand=dulux|dulux_trade&price_from=5.0&price_to=25.0$\nAllow: /c/decorating/interior-paints/cat850142?price_from=5.0&price_to=25.0$\nAllow: /c/electrical-lighting/cable/cat8960001?cablelength=\nAllow: /c/electrical-lighting/hdmi-cables/cat830552?cablelength=*$\nAllow: /c/heating-plumbing/radiator-valves/cat830962?radiatorvalvetype=thermostatic$\nAllow: /c/outdoor-gardening/chainsaws/cat840736?fueltypegardenpower=cordless&price_from=0.0&price_to=150.0$\nAllow: /c/outdoor-gardening/chainsaws/cat840736?fueltypegardenpower=electric&price_from=0.0&price_to=150.0$\nAllow: /c/outdoor-gardening/chainsaws/cat840736?fueltypegardenpower=petrol&price_from=0.0&price_to=150.0$\nAllow: /c/outdoor-gardening/chainsaws/cat840736?price_from=0.0&price_to=150.0$\nAllow: /c/outdoor-gardening/fence-panels/cat6530005?fencingpattern=double_slat$\nAllow: /c/outdoor-gardening/lawn-mowers/cat840622?fueltypegardenpower=electric&price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/lawn-mowers/cat840622?fueltypegardenpower=manual&price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/lawn-mowers/cat840622?fueltypegardenpower=petrol&price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/lawn-mowers/cat840622?price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/metal-sheds/cat840672?price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/plastic-sheds/cat2430002?price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/sheds/cat3730003?price_from=0.0&price_to=200.0$\nAllow: /c/outdoor-gardening/wooden-sheds/cat1690002?outdoorbuildingdoortype=2_x_doors$\nAllow: /c/outdoor-gardening/wooden-sheds/cat1690002?price_from=0.0&price_to=200.0$\nAllow: /*?*packtype=set\nallow: /*?*radiatorcoatingfinish=brushed\nallow: /*?*radiatorcoatingfinish=matt\nAllow: /*?*radiatorproducttype=convector\nAllow: /*?*radiatorproducttype=lst_convector\nAllow: /*?*radiatorproducttype=convector&radiatortypenumber=*\nAllow: /*?*radiatorproducttype=lst_convector&radiatortypenumber=*\nAllow: /c/safety-workwear/rigger-boots/cat850522?price_from=0.00&price_to=50.0$\nAllow: /c/screws-nails-fixings/self-tapping-screws/cat7270024?constructionmaterialscrews=stainless_steel$\nAllow: /c/security-ironmongery/curtain-poles/cat841030?price_from=0.0&price_to=25.0$\nAllow: /c/security-ironmongery/door-handles/cat6760002?price_from=0.0&price_to=10.0$\nAllow: /c/security-ironmongery/door-hinges/cat840980?hingefeaturetype=ball_bearing$\nAllow: /c/security-ironmongery/padlocks/cat810236?keyedtype=keyed_alike$\nAllow: /c/security-ironmongery/rope/cat840306?price_from=0.0&price_to=10.0$\nAllow: /c/security-ironmongery/seals-draught-excluders/cat840958?suitablelocations=suitable_for_garage___commercial_doors$\nAllow: /c/storage-ladders/step-ladders/cat831476?price_from=0.0&price_to=70.0$\nAllow: /c/tools/bare-units/cat7230005?bareunitproducttype=grease_gun&brand=milwaukee$\nAllow: /c/tools/dust-extractors/cat830940?suitabledustclass=h$\nAllow: /c/tools/dust-extractors/cat830940?suitabledustclass=l$\nAllow: /c/tools/dust-extractors/cat830940?suitabledustclass=m$\nAllow: /c/tools/generators/cat830706?currenttype=dc$\nAllow: /c/tools/tile-cutters/cat831356?bladedescription=wet_cutting_diamond_blade$\nAllow: /c/tools/tile-saws/cat830868?bladedescription=wet_cutting_diamond_blade$\nAllow: /c/screws-nails-fixings/collated-nails/cat840034?collatedangle=angled$\nAllow: /c/screws-nails-fixings/collated-nails/cat840034?collatedangle=straight$\n\nDisallow: /*?*&*&*&*\nDisallow: /*?*5gfiltercompatible=\nDisallow: /*?*absorbencyltr=\nDisallow: /*?*alertmode=\nDisallow: /*?*angledstraighttrv=\nDisallow: /*?*assistedlivinguse=\nDisallow: /*?*backsetsizeimperial=\nDisallow: /*?*backsetsizemetric=\nDisallow: /*?*bareunitproducttype=\nDisallow: /*?*baseincluded=\nDisallow: /*?*basintaptype=standard\nDisallow: /*?*bathroomcabinettype=\nDisallow: /*?*bathroomuse=not_bathroom\nDisallow: /*?*bathscreenglasstype=\nDisallow: /*?*batterytechnology=\nDisallow: /*?*bladedescription=\nDisallow: /*?*bladefittingtype=\nDisallow: /*?*bladelength=\nDisallow: /*?*bladewidthimperial=\nDisallow: /*?*bladewidthmetric=\nDisallow: /*?*boilersparestype=\nDisallow: /*?*bradnailstorage=\nDisallow: /*?*breakerproducttype=\nDisallow: /*?*bsize=\nDisallow: /*?*bscasingmountingtype=\nDisallow: /*?*bsclipscrewspringtype=\nDisallow: /*?*bscombustionexhausttype=\nDisallow: /*?*bselectroniccontroltype=\nDisallow: /*?*bsgasketsealoringtype=\nDisallow: /*?*bsheatexchangertype=\nDisallow: /*?*bshosepipetype=\nDisallow: /*?*bshydraulictype=\nDisallow: /*?*bssensorswitchtype=\nDisallow: /*?*bsserviceaidtype=\nDisallow: /*?*bsvalveconnectiontype=\nDisallow: /*?*btu=\nDisallow: /*?*btuband=\nDisallow: /*?*cableentrypoints=\nDisallow: /*?*cablelength=\nDisallow: /*?*calclightbulbtechnology=supplied_without_bulb\nDisallow: /*?*capacity=\nDisallow: /*?*capacitymasonry=\nDisallow: /*?*carrycasebagincluded=\nDisallow: /*?*cctvconnectiontype=\nDisallow: /*?*cestandardtestedtoen=\nDisallow: /*?*chairarmtype=\nDisallow: /*?*chairbackadjustment=\nDisallow: /*?*chairbacksize=\nDisallow: /*?*chairheadresttype=\nDisallow: /*?*chucktype=\nDisallow: /*?*cisterncapacity=\nDisallow: /*?*cisternsupplied=\nDisallow: /*?*claddingthickness=\nDisallow: /*?*clampingcapacityrange=\nDisallow: /*?*closedheight=\nDisallow: /*?*closedheightband=\nDisallow: /*?*closuretype=\nDisallow: /*?*coatingfinishesdryingtime=\nDisallow: /*?*coilordrum=\nDisallow: /*?*collatedangle=\nDisallow: /*?*colourtemperaturevalue=\nDisallow: /*?*combinedcylinderslength=\nDisallow: /*?*compatibleboilertype=\nDisallow: /*?*conduitlength=\nDisallow: /*?*constructionmaterialaccess=fibreglass\nDisallow: /*?*constructionmaterialcarvan=\nDisallow: /*?*constructionmaterialscrews=\nDisallow: /*?*coverageperlitre=\nDisallow: /*?*coverageperpack=\nDisallow: /*?*csudevice=\nDisallow: /*?*currenttype=\nDisallow: /*?*cuttingbladesize=\nDisallow: /*?*cuttingdepthcapacity=\nDisallow: /*?*cuttingdiameter=\nDisallow: /*?*decoratingbrushbristletype=\nDisallow: /*?*demountable= demountable___reusable\nDisallow: /*?*demountable=demountable_with_key\nDisallow: /*?*demountable=not_demountable\nDisallow: /*?*depthmetres=\nDisallow: /*?*desktopcableports=\nDisallow: /*?*discboresize=\nDisallow: /*?*discfittingtype=\nDisallow: /*?*displaytype=\nDisallow: /*?*doorbellpowergroup=wired\nDisallow: /*?*doorfinishtype=\nDisallow: /*?*doorheight=\nDisallow: /*?*doormaterial=\nDisallow: /*?*doorthickness=\nDisallow: /*?*doorwidth=\nDisallow: /*?*drainerdescription=\nDisallow: /*?*drieroperationtype=\nDisallow: /*?*drillingaction=\nDisallow: /*?*ecopositiveattribute=\nDisallow: /*?*energyrating=\nDisallow: /*?*equivalentwattageband=\nDisallow: /*?*externaldepth=\nDisallow: /*?*externalframecolour=\nDisallow: /*?*externalheight=\nDisallow: /*?*externalwidth=\nDisallow: /*?*extractionrateperday=\nDisallow: /*?*fencepanelshape=\nDisallow: /*?*fencingpattern=\nDisallow: /*?*firegrade=\nDisallow: /*?*firingrate=\nDisallow: /*?*fixedopeningwindows=\nDisallow: /*?*fixingtype=\nDisallow: /*?*footprintdepth=\nDisallow: /*?*footprintwidth=\nDisallow: /*?*footwearsafetycode=\nDisallow: /*?*framecolour=\nDisallow: /*?*frameheight=\nDisallow: /*?*framewidth=\nDisallow: /*?*frequencyband=\nDisallow: /*?*gardenmultitoolattachment=\nDisallow: /*?*glazedunglazed=unglazed\nDisallow: /*?*grasscollectioncapacity=\nDisallow: /*?*greenhouseglasstype=\nDisallow: /*?*greenstar=\nDisallow: /*?*grit=\nDisallow: /*?*guardedunguardedhandle=\nDisallow: /*?*hammeraxeshandletype=\nDisallow: /*?*handed=\nDisallow: /*?*handrailincluded=handrail_not_included\nDisallow: /*?*hatchincluded=hatch_not_included\nDisallow: /*?*headweightband=\nDisallow: /*?*heatefficiency=\nDisallow: /c/heating-plumbing/central-heating-radiators/cat830988?constructionmaterialplumbing=\nDisallow: /*?*heightmetres=\nDisallow: /*?*hingefeaturetype=\nDisallow: /*?*hingegrade=\nDisallow: /*?*hireperiod=\nDisallow: /*?*hoseboresize=\nDisallow: /*?*hoseconnectionsize=\nDisallow: /*?*infrarednightvisionrange=\nDisallow: /*?*insertcolour=\nDisallow: /*?*insertthreadsize=\nDisallow: /*?*integrity=non_high_integrity\nDisallow: /*?*interiordoordescription=traditional\nDisallow: /*?*internalexternalusage=\nDisallow: /*?*internalframecolour=\nDisallow: /*?*keyheadtype=\nDisallow: /*?*keyedtype=\nDisallow: /*?*keytype=\nDisallow: /*?*kitchensfinish=\nDisallow: /*?*laddermaterial=fibreglass\nDisallow: /*?*lashingcapacity=\nDisallow: /*?*ledyesno=\nDisallow: /*?*lengthofsinglepiece=\nDisallow: /*?*lidincluded=\nDisallow: /*?*lightbulbtechnology=supplied_without_bulb\nDisallow: /*?*lineaxis=\nDisallow: /*?*linelength=\nDisallow: /*?*litrecapacity=\nDisallow: /*?*lm=\nDisallow: /*?*lmband=\nDisallow: /*?*lowsmoke=\nDisallow: /*?*manufacturerguarantee=\nDisallow: /*?*manufacturingstandards=\nDisallow: /*?*maxbayloadcapacity=\nDisallow: /*?*maxboxcutlength=\nDisallow: /*?*maxcasetemperature=\nDisallow: /*?*maxcoredrillinginmasonry=\nDisallow: /*?*maxcrosscut=\nDisallow: /*?*maxdistancebetweencentres=\nDisallow: /*?*maxdoorweight=\ndisallow: /*?*maxfilldepth=\nDisallow: /*?*maxheatoutput=\nDisallow: /*?*maxheight=\nDisallow: /*?*maxheightband=\nDisallow: /*?*maxjawopeningband=\nDisallow: /*?*maxnoofconnectableshowers=\nDisallow: /*?*maxnoofpeople=\nDisallow: /*?*maxopenheight=\nDisallow: /*?*maxoveralldrop=\nDisallow: /*?*maxplaningdepth=\nDisallow: /*?*maxpumpheadsize=\nDisallow: /*?*maxshelfloadcapacity=\nDisallow: /*?*maxtilethickness=\nDisallow: /*?*maxtorque=\nDisallow: /*?*maxwatertemperature=\nDisallow: /*?*maxwattage=\nDisallow: /*?*mcbssupplied=no_mcbs_supplied\nDisallow: /*?*measuringaccuracy=\nDisallow: /*?*mesh=\nDisallow: /*?*metricorimperial=\nDisallow: /*?*minimumbarpressure=\nDisallow: /*?*mixcapacity=\nDisallow: /*?*mowercollectioncapacity=\nDisallow: /*?*nohooks=\nDisallow: /*?*noloadspeed=\nDisallow: /*?*nominaldepth=\nDisallow: /*?*noofavailableways=\nDisallow: /*?*noofbars=\nDisallow: /*?*noofbatteriesperpack=\nDisallow: /*?*noofcameras=\nDisallow: /*?*noofchannels=\nDisallow: /*?*noofdoors=\nDisallow: /*?*noofopenings=\nDisallow: /*?*noofphases=\nDisallow: /*?*noofpoles=\nDisallow: /*?*noofpopulatedways=\nDisallow: /*?*noofports=\nDisallow: /*?*noofrailsincluded=\nDisallow: /*?*noofsdsdrillfunctions=\nDisallow: /*?*noofsections=\nDisallow: /*?*noofspraypatterns=\nDisallow: /*?*noofvials=\nDisallow: /*?*noofwindows=\nDisallow: /*?*numberofmodules=\nDisallow: /*?*numberofteeth=\nDisallow: /*?*operatingtime=\nDisallow: /*?*outdoorbuildingdoortype=\nDisallow: /*?*outdoorbuildingframetype=\nDisallow: /*?*ovenproducttype=\nDisallow: /*?*overalldepth=\nDisallow: /*?*overalldrumcapacity=\nDisallow: /*?*overallheight=\nDisallow: /*?*overallwidth=\nDisallow: /*?*packsize=\nDisallow: /*?*packtype=\nDisallow: /*?*padlockbodymaterial=\nDisallow: /*?*paperfasteningtype=\nDisallow: /*?*piecesinpackcase=\nDisallow: /*?*pipecentressizerange=\nDisallow: /*?*platelength=\nDisallow: /*?*platewidth=\nDisallow: /*?*platformheight=\nDisallow: /*?*plierscuttersoveralllengthband=\nDisallow: /*?*pressurewasherflowrate=\nDisallow: /*?*pressurewasherhoselength=\nDisallow: /*?*productdepth=\nDisallow: /*?*productthickness=\ndisallow: /*?*radiatorcoatingfinish=\nDisallow: /*?*radiatorheightband=\nDisallow: /*?*radiatorproducttype=\nDisallow: /*?*radiatorwidthband=\nDisallow: /*?*radioconnectability=\nDisallow: /*?*raillength=\nDisallow: /*?*rcbossupplied=no_rcbos_supplied\nDisallow: /*?*rcdssupplied=no_rcds_supplied\nDisallow: /*?*rebatedepth=\nDisallow: /*?*safetyfootwearproducttype=\nDisallow: /*?*screensize=\nDisallow: /*?*screwdriverbladelengthband=\nDisallow: /*?*screwdrivertipsize=\nDisallow: /*?*sealantadhesivecontainertype=\nDisallow: /*?*sealprofiletype=\nDisallow: /*?*seatheight=\nDisallow: /*?*selfassembly=\nDisallow: /*?*shackletype=\nDisallow: /*?*shortcircuitprotection=\nDisallow: /*?*showerbathorientation=\nDisallow: /*?*showercubiclesglasstype=\nDisallow: /*?*showerhoselength=\nDisallow: /*?*showertraysupplied=\nDisallow: /*?*singledoublegate=\nDisallow: /*?*singleortwinended=\nDisallow: /*?*sliprating=\nDisallow: /*?*smartcompatibility=not_smart\nDisallow: /*?*snrrating=\nDisallow: /*?*soundpressurelevel=\nDisallow: /*?*spdssupplied=no_spds_supplied\nDisallow: /*?*spoutflowtype=standard\nDisallow: /*?*spouttype=\nDisallow: /*?*stackable=non_stackable\nDisallow: /*?*starrating=\nDisallow: /*?*standard=\nDisallow: /*?*storagecapacity=\nDisallow: /*?*suitabledustclass=\nDisallow: /*?*suitableforunderfloorheating=\nDisallow: /*?*suitablegrindingmaterial=\nDisallow: /*?*suitablelocations=\nDisallow: /*?*suitablepainttype=\nDisallow: /*?*suitablerooftype=\nDisallow: /*?*suitablesittingtime=\nDisallow: /*?*suitableusetype=\nDisallow: /*?*suitablewelders=\nDisallow: /*?*suitablewelders=\nDisallow: /*?*suitsscrewsize=\nDisallow: /*?*switchessocketsprofiletype=\nDisallow: /*?*tankcapacity=\nDisallow: /*?*tapemeasurebladewidth=\nDisallow: /*?*teethperinchtpi=\nDisallow: /*?*temperaturerange=\nDisallow: /*?*temperaturescaletype=\nDisallow: /*?*threadsize=\nDisallow: /*?*toilesSeatfixingpositions=\nDisallow: /*?*toiletseatfixingpositions=\nDisallow: /*?*toolstoragetype=\nDisallow: /*?*torquerange=\nDisallow: /*?*totalnomodulespaceswhenempty=\nDisallow: /*?*totalproductweight=\nDisallow: /*?*tracksetlength=\nDisallow: /*?*trimmerlinefeedtype=\nDisallow: /*?*trowelpattern=\nDisallow: /*?*trunkingdepth=\nDisallow: /*?*trunkinglength=\nDisallow: /*?*trvlockshieldincluded=\nDisallow: /*?*typeofcut=\nDisallow: /*?*tyreinflationrate=\nDisallow: /*?*unlockingmechanism=\nDisallow: /*?*usbmaxcurrent=\nDisallow: /*?*valvetype=\nDisallow: /*?*vandoortype=\nDisallow: /*?*vanmanufacturer=\nDisallow: /*?*vanmodelyear=\nDisallow: /*?*vanroofheight=\nDisallow: /*?*vanwheelbasecode=\nDisallow: /*?*ventilationtype=\nDisallow: /*?*viewingangle=\nDisallow: /*?*wastedisposalcapacity=\nDisallow: /*?*waterentrypoints=\nDisallow: /*?*waterresistant=\nDisallow: /*?*webicon=\nDisallow: /*?*wetcapacity=\nDisallow: /*?*widthimperial=\nDisallow: /*?*windowopening=\nDisallow: /*?*windowsizecode=\nDisallow: /*?*withlight=no_light\nDisallow: /*?*workingrange=\nDisallow: /*?*workingwidth=\nDisallow: /*?*workswithamazonalexa=\nDisallow: /*?*wreckingbardescription=\nDisallow: /*?*zoninglevel=\nDisallow: /*?*maxnoofbikesinstore=\nDisallow: /*?*maxgasbottlesize=\nDisallow: /c/decorating/interior-wood-paints/cat850172?paintfinish=gloss*\nDisallow: /c/electrical-lighting/batteries/cat830106?batteryvoltage=9_v\nDisallow: /c/electrical-lighting/hdmi-cables/cat830552?cablelength=*&*\nDisallow: /*sealants-adhesives*?*settingtime=*\nDisallow: /*tiles*/cat15260001*?widthofsinglepiece=*\nDisallow: /*room-thermostats*?*wirelesswired=*",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.screwfix.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.72,
+  "words": 298,
+  "title": "Screwfix | The UK's Leading Retailer of Trade Tools & Hardware | Screwfix",
+  "jsonld_types": [
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS",
+   "F5"
+  ],
+  "vendors_bot": [
+   "AWS",
+   "F5"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "body:awswaf"
+   ],
+   "F5": [
+    "cookie:BIGipServer"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 dd544307ffc0aa911ba150f7ec4bd3b4.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "VJgYxoWzzlmXQ1grYrXezPXjpneeSthePSvMZAukiBKeQEvSNF3czw=="
+  },
+  "cookie_names": [
+   "BIGipServersfx.com_HTTPS_Pool",
+   "JSESSIONID",
+   "__Host-fusionx.sid",
+   "cf_cluster",
+   "cf_feature_flag_user_id",
+   "unsupported_browser",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.screwfix.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.74,
+  "words": 298,
+  "title": "Screwfix | The UK's Leading Retailer of Trade Tools & Hardware | Screwfix",
+  "jsonld_types": [
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": false,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS",
+   "F5"
+  ],
+  "vendors_bot": [
+   "AWS",
+   "F5"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "body:awswaf"
+   ],
+   "F5": [
+    "cookie:BIGipServer"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 83abbdac1eb1a9b7f18f692b71f8efbc.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "k8hJfSWhQ9GLmc5oKE-vaKW_q5JcKgJlIIBoxu_rXIVmUUrEua9zRw=="
+  },
+  "cookie_names": [
+   "BIGipServersfx.com_HTTPS_Pool",
+   "JSESSIONID",
+   "__Host-fusionx.sid",
+   "cf_cluster",
+   "cf_feature_flag_user_id",
+   "unsupported_browser",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 271,
+  "title": "Screwfix | The UK's Leading Retailer of Trade Tools & Hardware | Screwfix",
+  "final_url": "https://www.screwfix.com/",
+  "error": null,
+  "vendors_bot": [
+   "AWS",
+   "F5"
+  ],
+  "vendors_edge": [
+   "AWS",
+   "F5"
+  ]
+ }
+}

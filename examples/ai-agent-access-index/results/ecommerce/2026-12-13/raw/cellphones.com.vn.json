@@ -1,0 +1,208 @@
+{
+ "domain": "cellphones.com.vn",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3196,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://cellphones.com.vn/sitemap/sitemap_index.xml?v=google"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "## GENERAL SETTINGS\n \n## Enable robots.txt rules for all crawlers\nUser-agent: *\nUser-agent: Googlebot\nDisallow:\nUser-agent: Googlebot-image\nDisallow:\n \n## Crawl-delay parameter: number of seconds to wait between successive requests to the same server.\n## Set a custom crawl rate if you're experiencing traffic problems with your server.\n# Crawl-delay: 30\n \n## Magento sitemap: uncomment and replace the URL to your Magento sitemap file\n# Sitemap: http://www.example.com/sitemap/sitemap.xml\n \n## DEVELOPMENT RELATED SETTINGS\n \n## Do not crawl development files and folders: CVS, svn directories and dump files\nDisallow: /CVS\nDisallow: /*.svn$\nDisallow: /*.idea$\nDisallow: /*.sql$\nDisallow: /*.tgz$\n \n## GENERAL MAGENTO SETTINGS\n \n## Do not crawl Magento admin page\nDisallow: /admin/\nDisallow: /index.php/admin/\n \n## Do not crawl common Magento technical folders\nDisallow: /app/\nDisallow: /downloader/\nDisallow: /errors/\nDisallow: /includes/\nDisallow: /lib/\nDisallow: /pkginfo/\nDisallow: /shell/\nDisallow: /var/\n \n## Do not crawl common Magento files\nDisallow: /api.php\nDisallow: /cron.php\nDisallow: /cron.sh\nDisallow: /error_log\nDisallow: /get.php\nDisallow: /install.php\nDisallow: /LICENSE.html\nDisallow: /LICENSE.txt\nDisallow: /LICENSE_AFL.txt\nDisallow: /README.txt\nDisallow: /RELEASE_NOTES.txt\n \n## MAGENTO SEO IMPROVEMENTS\n \n## Do not crawl sub category pages that are sorted or filtered.\nDisallow: /*?*\nDisallow: /*?dir*\nDisallow: /*?dir=desc\nDisallow: /*?dir=asc\nDisallow: /*?limit*\nDisallow: /*?limit=all\nDisallow: /*?mode*\nDisallow: /*?price*\nDisallow: /*?manufacturer*\nDisallow: /*?operating_system*\nDisallow: /*?id*\nDisallow: /?changestore*\nDisallow: /*?loaisp*\nDisallow: /*?model_dienthoai_mtb*\nDisallow: /*?storage*\nDisallow: /*?sim_card*\nDisallow: /*?screen_size*\nDisallow: /*?phone_accessory_brands*\nDisallow: /*?battery_capacity*\nDisallow: /*?chieu_dai_cap*\nDisallow: /*?sound_capacity*\nDisallow: /*?tinh_nang*\nDisallow: /*?product_id\nDisallow: /order/warranty/*\n\nAllow: *?v=*\nDisallow: /sforum/*?utm*\nDisallow: /sforum/page/\n \n## Do not crawl 2-nd home page copy (example.com/index.php/). Uncomment it only if you activated Magento SEO URLs.\nDisallow: /index.php/\n \n## Do not crawl links with session IDs\nDisallow: /*?SID=\n \n## Do not crawl checkout and user account pages\nDisallow: /checkout/\nDisallow: /onestepcheckout/\nDisallow: /customer/\nDisallow: /customer/account/\nDisallow: /customer/account/login/\n \n## Do not crawl seach pages and not-SEO optimized catalog links\nDisallow: /catalogsearch/\nDisallow: /catalog/product_compare/\nDisallow: /catalog/category/view/\nDisallow: /catalog/product/view/\n\n## Disable API \nDisallow: /ltpextra/*\nDisallow: /lapi/*\nDisallow: /ltpg/*\n\n## Test page\nDisallow: /test*\n \n## SERVER SETTINGS\n\n## Do not crawl common server technical folders and files\nDisallow: /cgi-bin/\nDisallow: /cleanup.php\nDisallow: /apc.php\nDisallow: /memcache.php\nDisallow: /phpinfo.php\n \n## IMAGE CRAWLERS SETTINGS\n \n## Extra: Uncomment if you do not wish Google and Bing to index your images\n# User-agent: Googlebot-Image\n# Disallow: /\n# User-agent: msnbot-media\n# Disallow: /\n\n## Cellphones Sitemap \nSitemap: https://cellphones.com.vn/sitemap/sitemap_index.xml?v=google",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://cellphones.com.vn/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.33,
+  "words": 1005,
+  "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
+  "jsonld_types": [
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Byte-nginx",
+   "content-type": "text/html; charset=utf-8",
+   "via": "cache02.oversea-VN-HAN11,cache05.oversea-VN-HCM12"
+  },
+  "cookie_names": [
+   "storefront_ab",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://cellphones.com.vn/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.41,
+  "words": 1005,
+  "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
+  "jsonld_types": [
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Byte-nginx",
+   "content-type": "text/html; charset=utf-8",
+   "via": "cache03.oversea-VN-HAN11,cache13.oversea-VN-HAN4"
+  },
+  "cookie_names": [
+   "storefront_ab",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2578,
+  "title": "CellphoneS - \u0110i\u1ec7n tho\u1ea1i, laptop, tablet, ph\u1ee5 ki\u1ec7n ch\u00ednh h\u00e3ng",
+  "final_url": "https://cellphones.com.vn/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

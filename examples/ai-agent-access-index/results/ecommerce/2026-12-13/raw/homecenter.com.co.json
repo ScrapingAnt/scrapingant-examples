@@ -1,0 +1,234 @@
+{
+ "domain": "homecenter.com.co",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2263,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 28
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 28
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.homecenter.com.co/sodimac-catalyst-bu-prod-browse-sitemaps/soco-browse-sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\n# robots.txt - www.homecenter.com.co\n# Version corregida 30/10/2026 (base: propuesta Corp 22/10/2026 + comentarios agencia)\n# OpenAI Ads ready\n# ------------------------------------------------------------\n# 1. OpenAI Ads: validacion de landing pages (acceso total)\n# ------------------------------------------------------------\nUser-agent: OAI-AdsBot\nAllow: /\n# ------------------------------------------------------------\n# 2. Google-Extended: token de control para Gemini / IA de Google\n#    (no rastrea, solo autoriza el uso del contenido)\n# ------------------------------------------------------------\nUser-agent: Google-Extended\nAllow: /\n# ------------------------------------------------------------\n# 3. Reglas generales: todos los buscadores y crawlers de IA\n#    Los bots de IA se declaran en el mismo grupo para que\n#    respeten las mismas exclusiones (carrito, cuenta, busqueda).\n# ------------------------------------------------------------\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: PerplexityBot\nUser-agent: Bingbot\nUser-agent: *\n# Directorios\nDisallow: /cgi-bin/\nDisallow: /static/files_descarga/\nDisallow: /homecenter-co/CMR/\nDisallow: /homecenter-co/cart/\nDisallow: /homecenter-co/browse/\nDisallow: /homecenter-co/myaccount/\nDisallow: /homecenter-co/search/\nDisallow: https://renderer-staging.homecenter.com.co/\n# Rutas y parametros (URLs no limpias)\nDisallow: /search?\nDisallow: /*/search?\nDisallow: /*N-\nDisallow: /*Ver-todos*/\nDisallow: /*staticContent\nDisallow: /*.aspx$\nDisallow: /noSearchResult\nDisallow: /*/noSearchResult\nDisallow: /no-search-result?\nDisallow: /*/no-search-result?\nDisallow: /*queryId=\nDisallow: /*bvstate=\n# Facetas y marcas permitidas\nAllow: /*f.product.brandName=\nAllow: /*f.product.attribute.Tipo=\nAllow: /*f.product.attribute.Capacidad=\nAllow: /*f.product.attribute.Material=\nAllow: /*f.product.attribute.Color=\nAllow: /*f.product.attribute.Forma=\nAllow: /*f.product.attribute.Voltaje=\nAllow: /*brand/\n# ------------------------------------------------------------\n# 4. Sitemaps\n# ------------------------------------------------------------\nSitemap: https://www.homecenter.com.co/sodimac-catalyst-bu-prod-browse-sitemaps/soco-browse-sitemap-index.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.homecenter.com.co/homecenter-co/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 682,
+  "title": "Homecenter Colombia: ahorro en todo para tu hogarloader",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a69845c1feddd64f-IAD",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__CONTENT_exp",
+   "__CO_exp",
+   "__cf_bm",
+   "experience",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite",
+   "domain",
+   "max-age",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.homecenter.com.co/homecenter-co/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 682,
+  "title": "Homecenter Colombia: ahorro en todo para tu hogarloader",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a69845c9ee4c1555-IAD",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__CONTENT_exp",
+   "__CO_exp",
+   "__cf_bm",
+   "experience",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite",
+   "domain",
+   "max-age",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1395,
+  "title": "Homecenter Colombia: ahorro en todo para tu hogar",
+  "final_url": "https://www.homecenter.com.co/homecenter-co/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "domain": "musinsa.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2205,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "meta-externalagent": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.musinsa.com/sitemap-home.xml",
+   "https://www.musinsa.com/sitemap-snap.xml",
+   "https://www.musinsa.com/influencer/sitemap/index.xml?contentType=xml",
+   "https://www.musinsa.com/static/sitemap/sitemap-brand-group-index.xml",
+   "https://www.musinsa.com/static/sitemap/sitemap-goods-index.xml",
+   "https://www.musinsa.com/static/sitemap/sitemap-keyword-index.xml",
+   "https://www.musinsa.com/static/sitemap/sitemap-category-group-index.xml",
+   "https://www.musinsa.com/static/sitemap/sitemap-content-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "##############################\n# MSS robots.txt\n# Last Updated: 2026.12.07\n##############################\n\n##############################\n# Group 1: Allowed\n# \uac80\ud1a0\ub97c \uac70\uccd0 \uba85\ub2e8\uc5d0 \uc62c\ub9b0 \ubd07. \uc131\uaca9 \ubd84\ub958(\ud504\ub9ac\ubdf0\u00b7\uac80\uc0c9\uc5d4\uc9c4\u00b7AI \uc0ac\uc6a9\u00b7AI \ud559\uc2b5)\ub294\n# shared/constants/userAgents.ts \uc8fc\uc11d\uc5d0 \uc788\uace0 \uc815\ucc45\uc740 \ub098\ub204\uc9c0 \uc54a\ub294\ub2e4.\n# \uacf5\ud1b5 Disallow \ub294 \uc778\uc99d\u00b7\uac1c\uc778\ud654 \uacbd\ub85c\uc640 \uc571 \uc2dc\ud2b8 \uc804\uc6a9 \uacbd\ub85c\ub9cc \ub0a8\uae34\ub2e4 (SHARED_DISALLOWED_PATHS \uc8fc\uc11d \ucc38\uace0).\n##############################\nUser-agent: Applebot\nUser-agent: facebookexternalhit\nUser-agent: Twitterbot\nUser-agent: Daum-Preview\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: Perplexity-User\nUser-agent: Daum-Search\nUser-agent: Googlebot\nUser-agent: Googlebot-Image\nUser-agent: Storebot-Google\nUser-agent: Yeti\nUser-agent: NaverBot\nUser-agent: Daum\nUser-agent: Daumoa\nUser-agent: Bingbot\nUser-agent: ZumBot\nUser-agent: DuckDuckBot\nUser-agent: Yandexbot\nUser-agent: Slurp\nUser-agent: CCBot\nUser-agent: GPTBot\nUser-agent: Meta-WebIndexer\nUser-agent: Google-Extended\nUser-agent: ClaudeBot\nUser-agent: Meta-ExternalAgent\nUser-agent: PerplexityBot\nUser-agent: Amazonbot\nAllow: /\nDisallow: /auth/\nDisallow: /like/\nDisallow: /mypage/\nDisallow: /showcase/\nDisallow: /app/coupon/coupon_result/\nDisallow: /recommend/brand-map\nDisallow: /recommend/brand-carousel\nDisallow: /order/order-detail/\nDisallow: /order/order-form\n\n##############################\n# Group 2: Blocked - Specific Bots\n# wildcard \uaddc\uce59\uc744 \ub530\ub974\uc9c0 \uc54a\ub294 \ubd07 \uba85\uc2dc \ucc28\ub2e8 (Baidu \ub4f1)\n##############################\nUser-agent: Baiduspider\nDisallow: /\n\n##############################\n# Group 3: Blocked - Wildcard Fallback\n# \uba85\ub2e8\uc5d0 \uc5c6\ub294 \uc2e0\uaddc \ubd07\uc740 \uc790\ub3d9\uc73c\ub85c \uc5ec\uae30\uc5d0 \uac78\ub9b0\ub2e4\n##############################\nUser-agent: *\nDisallow: /\n\nSitemap: https://www.musinsa.com/sitemap-home.xml\nSitemap: https://www.musinsa.com/sitemap-snap.xml\nSitemap: https://www.musinsa.com/influencer/sitemap/index.xml?contentType=xml\nSitemap: https://www.musinsa.com/static/sitemap/sitemap-brand-group-index.xml\nSitemap: https://www.musinsa.com/static/sitemap/sitemap-goods-index.xml\nSitemap: https://www.musinsa.com/static/sitemap/sitemap-keyword-index.xml\nSitemap: https://www.musinsa.com/static/sitemap/sitemap-category-group-index.xml\nSitemap: https://www.musinsa.com/static/sitemap/sitemap-content-index.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://global.musinsa.com/choose-location",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 1.75,
+  "words": 27,
+  "title": "MUSINSA",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "cookie:__cflb",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a69845998fe89b27-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "__cflb",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://global.musinsa.com/choose-location",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 1.69,
+  "words": 27,
+  "title": "MUSINSA",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "cookie:__cflb",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a69845aa4b4f805e-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "__cflb",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 112,
+  "title": "Attention Required! | Cloudflare",
+  "final_url": "https://musinsa.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

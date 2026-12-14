@@ -1,0 +1,26 @@
+article_id: ai-agent-access-index
+canonical_url: https://scrapingant.com/blog/   # set per post
+owner: Oleg Kulyk
+examples_repo_commit: ""
+tested_at: ""          # filled from results/<industry>/<date>/run.json of the published run
+requires_api_key: false
+environment:
+  os: ubuntu-latest (GitHub-hosted runner)
+  python: "3.12"
+  browser: playwright chromium 1.49.1
+dependencies:
+  requests: "2.32.3"
+  matplotlib: "3.9.4"
+  playwright: "1.49.1"
+run_command: ./run.sh <industry> "<label>"
+fixtures:
+  - industries/<industry>/candidates.csv
+outputs:
+  - results/<industry>/<date>/sites.csv
+  - results/<industry>/<date>/summary.json
+  - results/<industry>/<date>/charts/
+measurements: []
+limitations:
+  - Homepage only; one network, one day.
+  - Vendor detection sees only what responses expose.
+claims: []

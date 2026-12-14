@@ -1,0 +1,228 @@
+{
+ "domain": "therange.co.uk",
+ "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": null,
+    "error": "api 423"
+   }
+  ],
+  "status": 403,
+  "bytes": 0,
+  "bots": {
+   "GPTBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   }
+  },
+  "legacy": {},
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.therange.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69845b45e14f598-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.therange.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69845baffb6f331-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": null,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 38,
+  "title": "Just a moment...",
+  "final_url": "https://www.therange.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

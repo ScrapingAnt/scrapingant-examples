@@ -1,0 +1,218 @@
+{
+ "domain": "stockx.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7321,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 195
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://stockx.com/sitemap/sitemap-index.xml",
+   "https://stockx.com/it-it/sitemap/sitemap-index.xml",
+   "https://stockx.com/de-de/sitemap/sitemap-index.xml",
+   "https://stockx.com/fr-fr/sitemap/sitemap-index.xml",
+   "https://stockx.com/ja-jp/sitemap/sitemap-index.xml",
+   "https://stockx.com/zh-cn/sitemap/sitemap-index.xml",
+   "https://stockx.com/en-gb/sitemap/sitemap-index.xml",
+   "https://stockx.com/ko-kr/sitemap/sitemap-index.xml",
+   "https://stockx.com/es-es/sitemap/sitemap-index.xml",
+   "https://stockx.com/es-mx/sitemap/sitemap-index.xml",
+   "https://stockx.com/es-us/sitemap/sitemap-index.xml",
+   "https://stockx.com/zh-tw/sitemap/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-Agent: *\nAllow: /about/buying\nAllow: /about/selling\nAllow: /about/zh-cn/buying-zh-cn/\nAllow: /about/zh-cn/selling-zh-cn/\nAllow: /about/zh-tw/buying-zh-tw/\nAllow: /about/zh-tw/selling-zh-tw/\nAllow: /about/ja-jp/buying-ja-jp/\nAllow: /about/ja-jp/selling-ja-jp/\nAllow: /about/ko-kr/buying-ko-kr/\nAllow: /about/ko-kr/selling-ko-kr/\nAllow: /about/es-mx/buying-es-mx/\nAllow: /about/es-mx/selling-es-mx/\nAllow: /about/es-es/buying-es-es/\nAllow: /about/es-es/selling-es-es/\nAllow: /about/it-it/acquistare-it-it/\nAllow: /about/it-it/vendere-it-it/\nAllow: /about/fr-fr/comment-acheter-fr-fr/\nAllow: /about/fr-fr/comment-vendre-fr/\nAllow: /about/de-de/kaufen/\nAllow: /about/de-de/verkaufen/\nAllow: /about/en-gb/buying-en-gb/\nAllow: /about/en-gb/selling-en-gb/\nDisallow: /api/\nDisallow: */profile\nDisallow: */buying\nDisallow: */selling\nDisallow: */following\nDisallow: */settings\nDisallow: */account/wallet\nDisallow: */signout\nDisallow: */login\nDisallow: */signup\nDisallow: */buy/*\nDisallow: */sell/*\nDisallow: */search*\nDisallow: /cdn-cgi/\nDisallow: /listings\nDisallow: /en-gb/listings\nDisallow: /it-it/listings\nDisallow: /de-de/listings\nDisallow: /fr-fr/listings\nDisallow: /zh-cn/listings\nDisallow: /zh-tw/listings\nDisallow: /ja-jp/listings\nDisallow: /ko-kr/listings\nDisallow: /es-mx/listings\nDisallow: /es-us/listings\nDisallow: /es-es/listings\nDisallow: /en-gb/*/listings/\nDisallow: /it-it/*/listings/\nDisallow: /de-de/*/listings/\nDisallow: /fr-fr/*/listings/\nDisallow: /zh-cn/*/listings/\nDisallow: /zh-tw/*/listings/\nDisallow: /ja-jp/*/listings/\nDisallow: /ko-kr/*/listings/\nDisallow: /es-mx/*/listings/\nDisallow: /es-us/*/listings/\nDisallow: /es-es/*/listings/\nDisallow: */available-now=\nDisallow: */below-retail=\nDisallow: */kids-age-group=\nDisallow: */kids-apparel-size=\nDisallow: */kids-shoe-size=\nDisallow: */lowest-ask-range=\nDisallow: */mens-apparel-size=\nDisallow: */mens-shoe-size=\nDisallow: */season=\nDisallow: */shoe-height=\nDisallow: */sort=\nDisallow: */trending-deals=\nDisallow: */womens-apparel-size=\nDisallow: */womens-shoe-size=\nDisallow: */xpress-ship=\nDisallow: */gad_campaignid=\nDisallow: /brands/*&category=\nDisallow: /en-gb/brands/*&category=\nDisallow: /it-it/brands/*&category=\nDisallow: /de-de/brands/*&category=\nDisallow: /fr-fr/brands/*&category=\nDisallow: /zh-cn/brands/*&category=\nDisallow: /zh-tw/brands/*&category=\nDisallow: /ja-jp/brands/*&category=\nDisallow: /ko-kr/brands/*&category=\nDisallow: /es-mx/brands/*&category=\nDisallow: /es-us/brands/*&category=\nDisallow: /es-es/brands/*&category=\nDisallow: /brands/*model=*&product-line=\nDisallow: /en-gb/brands/*model=*&product-line=\nDisallow: /it-it/brands/*model=*&product-line=\nDisallow: /de-de/brands/*model=*&product-line=\nDisallow: /fr-fr/brands/*model=*&product-line=\nDisallow: /zh-cn/brands/*model=*&product-line=\nDisallow: /zh-tw/brands/*model=*&product-line=\nDisallow: /ja-jp/brands/*model=*&product-line=\nDisallow: /ko-kr/brands/*model=*&product-line=\nDisallow: /es-mx/brands/*model=*&product-line=\nDisallow: /es-us/brands/*model=*&product-line=\nDisallow: /es-es/brands/*model=*&product-line=\nDisallow: /brands/*product-line=*&model=\nDisallow: /en-gb/brands/*product-line=*&model=\nDisallow: /it-it/brands/*product-line=*&model=\nDisallow: /de-de/brands/*product-line=*&model=\nDisallow: /fr-fr/brands/*product-line=*&model=\nDisallow: /zh-cn/brands/*product-line=*&model=\nDisallow: /zh-tw/brands/*product-line=*&model=\nDisallow: /ja-jp/brands/*product-line=*&model=\nDisallow: /ko-kr/brands/*product-line=*&model=\nDisallow: /es-mx/brands/*product-line=*&model=\nDisallow: /es-us/brands/*product-line=*&model=\nDisallow: /es-es/brands/*product-line=*&model=\nDisallow: /brands/*activity=*&*\nDisallow: /en-gb/brands/*activity=*&*\nDisallow: /it-it/brands/*activity=*&*\nDisallow: /de-de/brands/*activity=*&*\nDisallow: /fr-fr/brands/*activity=*&*\nDisallow: /zh-cn/brands/*activity=*&*\nDisallow: /zh-tw/brands/*activity=*&*\nDisallow: /ja-jp/brands/*activity=*&*\nDisallow: /ko-kr/brands/*activity=*&*\nDisallow: /es-mx/brands/*activity=*&*\nDisallow: /es-us/brands/*activity=*&*\nDisallow: /es-es/brands/*activity=*&*\nDisallow: /brands/*%2C\nDisallow: /en-gb/brands/*%2C\nDisallow: /it-it/brands/*%2C\nDisallow: /de-de/brands/*%2C\nDisallow: /fr-fr/brands/*%2C\nDisallow: /zh-cn/brands/*%2C\nDisallow: /zh-tw/brands/*%2C\nDisallow: /ja-jp/brands/*%2C\nDisallow: /ko-kr/brands/*%2C\nDisallow: /es-mx/brands/*%2C\nDisallow: /es-us/brands/*%2C\nDisallow: /es-es/brands/*%2C\nDisallow: /category/*?brand=\nDisallow: /en-gb/category/*?brand=\nDisallow: /it-it/category/*?brand=\nDisallow: /de-de/category/*?brand=\nDisallow: /fr-fr/category/*?brand=\nDisallow: /zh-cn/category/*?brand=\nDisallow: /zh-tw/category/*?brand=\nDisallow: /ja-jp/category/*?brand=\nDisallow: /ko-kr/category/*?brand=\nDisallow: /es-mx/category/*?brand=\nDisallow: /es-us/category/*?brand=\nDisallow: /es-es/category/*?brand=\nDisallow: /category/*&brand=\nDisallow: /en-gb/category/*&brand=\nDisallow: /it-it/category/*&brand=\nDisallow: /de-de/category/*&brand=\nDisallow: /fr-fr/category/*&brand=\nDisallow: /zh-cn/category/*&brand=\nDisallow: /zh-tw/category/*&brand=\nDisallow: /ja-jp/category/*&brand=\nDisallow: /ko-kr/category/*&brand=\nDisallow: /es-mx/category/*&brand=\nDisallow: /es-us/category/*&brand=\nDisallow: /es-es/category/*&brand=\nDisallow: /category/*activity=*&*\nDisallow: /en-gb/category/*activity=*&*\nDisallow: /it-it/category/*activity=*&*\nDisallow: /de-de/category/*activity=*&*\nDisallow: /fr-fr/category/*activity=*&*\nDisallow: /zh-cn/category/*activity=*&*\nDisallow: /zh-tw/category/*activity=*&*\nDisallow: /ja-jp/category/*activity=*&*\nDisallow: /ko-kr/category/*activity=*&*\nDisallow: /es-mx/category/*activity=*&*\nDisallow: /es-us/category/*activity=*&*\nDisallow: /es-es/category/*activity=*&*\nDisallow: /category/*gender=*&color=\nDisallow: /en-gb/category/*gender=*&color=\nDisallow: /it-it/category/*gender=*&color=\nDisallow: /de-de/category/*gender=*&color=\nDisallow: /fr-fr/category/*gender=*&color=\nDisallow: /zh-cn/category/*gender=*&color=\nDisallow: /zh-tw/category/*gender=*&color=\nDisallow: /ja-jp/category/*gender=*&color=\nDisallow: /ko-kr/category/*gender=*&color=\nDisallow: /es-mx/category/*gender=*&color=\nDisallow: /es-us/category/*gender=*&color=\nDisallow: /es-es/category/*gender=*&color=\nDisallow: /category/*%2C\nDisallow: /en-gb/category/*%2C\nDisallow: /it-it/category/*%2C\nDisallow: /de-de/category/*%2C\nDisallow: /fr-fr/category/*%2C\nDisallow: /zh-cn/category/*%2C\nDisallow: /zh-tw/category/*%2C\nDisallow: /ja-jp/category/*%2C\nDisallow: /ko-kr/category/*%2C\nDisallow: /es-mx/category/*%2C\nDisallow: /es-us/category/*%2C\nDisallow: /es-es/category/*%2C\n\nSitemap: https://stockx.com/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/it-it/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/de-de/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/fr-fr/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/ja-jp/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/zh-cn/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/en-gb/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/ko-kr/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/es-es/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/es-mx/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/es-us/sitemap/sitemap-index.xml\nSitemap: https://stockx.com/zh-tw/sitemap/sitemap-index.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://stockx.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 38,
+  "title": "Error",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "cf-ray": "a69845226919cb4a-IAD",
+   "server": "cloudflare"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://stockx.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.05,
+  "words": 38,
+  "title": "Error",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "cf-ray": "a698452919964114-IAD",
+   "server": "cloudflare"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 12
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.stockx.com/",
+   "title": "StockX Developer Portal"
+  }
+ ],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 38,
+  "title": "Error",
+  "final_url": "https://stockx.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

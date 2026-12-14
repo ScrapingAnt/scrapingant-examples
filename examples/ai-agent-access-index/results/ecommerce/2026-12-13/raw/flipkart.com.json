@@ -1,0 +1,221 @@
+{
+ "domain": "flipkart.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 529,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 529,
+  "bytes": 3224,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 67
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.flipkart.com/sitemap_v_view-browse.xml.gz",
+   "https://www.flipkart.com/sitemap_s_store-browse.xml.gz",
+   "https://www.flipkart.com/sitemap_q_query-browse.xml.gz",
+   "https://www.flipkart.com/sitemap_o_clp-browse.xml.gz",
+   "https://www.flipkart.com/sitemap_t_tag-browse.xml.gz",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_1.xml",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_2.xml",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_3.xml",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_4.xml",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_5.xml",
+   "https://www.flipkart.com/sitemap_pi_product_index_v2_6.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Mediapartners-Google\nDisallow:\n\nUser-agent: Adsbot-Google\nDisallow:\n\nUser-agent: Googlebot-Image\nDisallow:\n\n# cart\nUser-agent: *\nDisallow: /viewcart\n\n# Allow Store bot\nUser-agent: Storebot-Google\nAllow: /viewcart\n\n# Something related to carousel and recommendation carousel\nUser-agent: *\nDisallow: /dynamic/\n\n# Permanent Link For Individual Review\nUser-agent: *\nDisallow: /reviews/\n\n# Affiliate Widget\nUser-agent: *\nDisallow: /affiliateWidget/\n\n# Social Connect Redirects\nUser-agent: *\nDisallow: /sc/\n\n# Product Seller Pages\nUser-agent: *\nDisallow: /ps/\n\n# Temporary Hack\nUser-agent: *\nDisallow: /ph/search/\n\n#Alliances Pages\nUser-agent: *\nDisallow: /alliances/\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\n# URL parameters blocking for SEO\nUser-agent: *\nDisallow: /*?colorSelected=\nDisallow: /*?layout=\nDisallow: /*?primarySection=\nDisallow: /*?sizeSelected=\nDisallow: /*&colorSelected=\nDisallow: /*&layout=\nDisallow: /*&primarySection=\nDisallow: /*&sizeSelected=\nDisallow: *=facets*\nDisallow: *sort=*\nDisallow: */~cs-*\nDisallow: */1/easysize*\nDisallow: */3/product/*\nDisallow: */answers/*\nDisallow: */immerse?*\nDisallow: */item/product-delivery*\nDisallow: */item/product-warranty*\nDisallow: */item/seller-callout/itemId?*\nDisallow: */login?*\nDisallow: */offer-details*\nDisallow: */payments-callout/*\nDisallow: */pbo-offer*\nDisallow: */pp-protect-promise-fee?*\nDisallow: */pp/*\nDisallow: */product-emi-details?*\nDisallow: */product-questions*\nDisallow: */products-list/bought-together?*\nDisallow: */products-list/recommended-for-you?*\nDisallow: */quick-view?*\nDisallow: */review-image-fullscreen?*\nDisallow: */review-image-grid?*\nDisallow: */review-video-fullscreen*\nDisallow: */review-video-grid*\nDisallow: */review-media-grid*\nDisallow: */rpd-product-details?*\nDisallow: */rv/sizechart?*\nDisallow: */seller-details?*\nDisallow: */sellers?*\nDisallow: */sellers/*\nDisallow: */specifications?*\nDisallow: */swatch/*\nDisallow: */threed-main-compare-view?*\nDisallow: */user-address*\nDisallow: */video-player?*\nDisallow: */write-question/*\nDisallow: */write-review/*\nDisallow: */searchsuggestion*\nDisallow: /search?\nDisallow: /search-book?\nDisallow: /search.php?\nDisallow: *page=*\nDisallow: *search.flipkart.com*\nDisallow: */ratings-reviews-details-page\nDisallow: */affiliate/displayWidget\nDisallow: */product-reviews/*\nDisallow: */all/*\nDisallow: */filters\n\n# AMP Pages\nUser-agent: *\nDisallow: /amp/\n\n# Post Order Pages\nUser-agent: *\nDisallow: /rv/orders/share\n\nSitemap: https://www.flipkart.com/sitemap_v_view-browse.xml.gz\nSitemap: https://www.flipkart.com/sitemap_s_store-browse.xml.gz\nSitemap: https://www.flipkart.com/sitemap_q_query-browse.xml.gz\nSitemap: https://www.flipkart.com/sitemap_o_clp-browse.xml.gz\nSitemap: https://www.flipkart.com/sitemap_t_tag-browse.xml.gz\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_1.xml\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_2.xml\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_3.xml\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_4.xml\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_5.xml\nSitemap: https://www.flipkart.com/sitemap_pi_product_index_v2_6.xml\n",
+ "home_chrome": {
+  "status": 529,
+  "final_url": "https://flipkart.com/",
+  "outcome": "error",
+  "error": null,
+  "elapsed": 15.64,
+  "words": 3,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/plain"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.flipkart.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.88,
+  "words": 3095,
+  "title": "Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!Search IconSearch Icon",
+  "jsonld_types": [
+   "ContactPoint",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "K-ACTION",
+   "SN",
+   "T",
+   "at",
+   "bm_s",
+   "bm_so",
+   "ud",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 529,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 11
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 254,
+  "title": "Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+  "final_url": "https://www.flipkart.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

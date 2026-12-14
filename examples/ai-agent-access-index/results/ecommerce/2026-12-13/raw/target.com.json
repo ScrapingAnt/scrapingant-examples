@@ -1,0 +1,257 @@
+{
+ "domain": "target.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3226,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 114
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.target.com/sitemap_keywords-index.xml.gz",
+   "https://www.target.com/sitemap_stores-index.xml.gz",
+   "https://www.target.com/sitemap_taxonomy-categories-index.xml.gz",
+   "https://www.target.com/sitemap_pdp-index.xml.gz",
+   "https://www.target.com/sitemap_taxonomy-brand-index.xml.gz",
+   "https://www.target.com/sitemap_facet-categories-index.xml.gz"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.target.com/sitemap_keywords-index.xml.gz\nSitemap: https://www.target.com/sitemap_stores-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-categories-index.xml.gz\nSitemap: https://www.target.com/sitemap_pdp-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-brand-index.xml.gz\nSitemap: https://www.target.com/sitemap_facet-categories-index.xml.gz\n\nUser-agent: *\nDisallow: /*/Ntk\nDisallow: /*/Ntt\nDisallow: /*/Ntx\nDisallow: /*%7Cd_\nDisallow: /*/schoollist/\nDisallow: /*BTWN\nDisallow: /[path]/\nDisallow: /7078046/\nDisallow: /7079046/\nDisallow: /AddToList\nDisallow: /AddToRegistry\nDisallow: /admin\nDisallow: /advancedGiftRegistrySearchView\nDisallow: /AjaxSearchNavigationView\nDisallow: /Allons_voter\nDisallow: /bp/c/\nDisallow: /bp/guest_mfg_brand\nDisallow: /bp/p/\nDisallow: /CallToActionModalView\nDisallow: /cgi-bin\nDisallow: /cgi-local\nDisallow: /Checkout\nDisallow: /CheckoutEditItemsDisplayView\nDisallow: /CheckoutOrderBillingView\nDisallow: /CheckoutOrderShippingView\nDisallow: /CheckoutSignInView\nDisallow: /co-\nDisallow: /common\nDisallow: /coupons.\nDisallow: /custom-reviews/\nDisallow: /data\nDisallow: /database/philboard.mdb\nDisallow: /deals/\nDisallow: /dir_on_server/\nDisallow: /EmailCartView\nDisallow: /EnlargedImageView\nDisallow: /ESPDisplayOptionsViewCmd\nDisallow: /ESPModal\nDisallow: /ExitCheckoutCmd\nDisallow: /FeaturedShowMoreOverlay\nDisallow: /FetchProdRefreshContent\nDisallow: /fiats\nDisallow: /FiatsCmd\nDisallow: /file\nDisallow: /FreeGiftDisplayView\nDisallow: /gam-\nDisallow: /GenericRegistryPortalView\nDisallow: /gc?k\nDisallow: /GiftRegistrySearchViewCmd\nDisallow: /gp/\nDisallow: /GuestAsAnonymous\nDisallow: /guestEmailNotificationView\nDisallow: /HelpContent\nDisallow: /icons/\nDisallow: /igp\nDisallow: /index.jhtml\nDisallow: /keyword=\nDisallow: /legal-contact-us/\nDisallow: /list.id=1\nDisallow: /LogonForm\nDisallow: /m/\nDisallow: /ManageOrder\nDisallow: /ManageReturns\nDisallow: /MediaDisplayView\nDisallow: /mm/\nDisallow: /moreinfo.cfm\nDisallow: /news\nDisallow: /np/\nDisallow: /OpenZoomLayer\nDisallow: /OrderItemDisplay\nDisallow: /OtherDisplayView\nDisallow: /p/premium-registry\nDisallow: /PhotoUpload\nDisallow: /pl/\nDisallow: /ProductComparisonCmd\nDisallow: /ProductDetailsTabView\nDisallow: /PromotionDetailsDisplayView\nDisallow: /PromotionDisplayView\nDisallow: /PXGWPp4wUS\nDisallow: /qi/\nDisallow: /QuickInfoView\nDisallow: /ready_sit_read/index.jhtml\nDisallow: /RegistryPortalCmd\nDisallow: /ReportAbuse\nDisallow: /reviewVote\nDisallow: /script\nDisallow: /SearchNavigationView\nDisallow: /shop/\nDisallow: /SingleShipmentOrderSummaryView\nDisallow: /SOImapPriceDisplayView\nDisallow: /SpecificationDefinitionView\nDisallow: /splitOrderItem\nDisallow: /store-locator/search-results-print\nDisallow: /supertarget/index.jhtml\nDisallow: /target_baby/\nDisallow: /target_group\nDisallow: /targetdirect_group/\nDisallow: /TargetListPortalView\nDisallow: /TargetStoreLocatorCmd\nDisallow: /tdir/p/kids-back-to-school/\nDisallow: /tsa/\nDisallow: /VariationSelectionView\nDisallow: /webapp\nDisallow: /winnt/\nDisallow: /WriteComments\nDisallow: /WriteReviews\nDisallow: /XCSA/\nDisallow: /yr\nDisallow: /s?\nDisallow: /cart\nDisallow: /account/\nDisallow: /tracking\nDisallow: /config\nDisallow: /social/\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.target.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 434,
+  "title": "Target : Expect More. Pay Less.",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ListItem",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "HUMAN"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:window\\._pxAppId"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "GuestLocation",
+   "TealeafAkaSid",
+   "_pxhd",
+   "accessToken",
+   "adScriptData",
+   "egsSessionId",
+   "fiatsCookie",
+   "idToken",
+   "onboardingGuest",
+   "refreshToken",
+   "sapphire",
+   "sddStore",
+   "visitorId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.target.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.45,
+  "words": 434,
+  "title": "Target : Expect More. Pay Less.",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ListItem",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "HUMAN"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:window\\._pxAppId"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "GuestLocation",
+   "TealeafAkaSid",
+   "_pxhd",
+   "accessToken",
+   "adScriptData",
+   "egsSessionId",
+   "fiatsCookie",
+   "idToken",
+   "onboardingGuest",
+   "refreshToken",
+   "sapphire",
+   "sddStore",
+   "visitorId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 6158
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 6
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 279,
+  "title": "Target : Expect More. Pay Less.",
+  "final_url": "https://www.target.com/",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "HUMAN"
+  ]
+ }
+}

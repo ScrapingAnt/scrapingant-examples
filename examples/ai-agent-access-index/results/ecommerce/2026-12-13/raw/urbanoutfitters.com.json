@@ -1,0 +1,267 @@
+{
+ "domain": "urbanoutfitters.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 764,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.urbanoutfitters.com/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/en-ca/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/en-gb/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/fr-ca/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/fr-fr/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/de-de/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/es-es/sitemapindex.xml",
+   "https://www.urbanoutfitters.com/it-it/sitemapindex.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-Agent: *\nAllow: /\nDisallow: /wp-content/\nDisallow: *?webview=true\nDisallow: /*search?\nDisallow: /claims\nDisallow: /order-tracking\nDisallow: /order/\nDisallow: /password/reset\nDisallow: /wishlist/\n\nUser-agent: Pinterest\nCrawl-delay: 120\n\n# Sitemap indexes\nSitemap: https://www.urbanoutfitters.com/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/en-ca/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/en-gb/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/fr-ca/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/fr-fr/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/de-de/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/es-es/sitemapindex.xml\nSitemap: https://www.urbanoutfitters.com/it-it/sitemapindex.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.urbanoutfitters.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 8,
+  "title": "urbanoutfitters.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Google Cloud"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "server": "Apache",
+   "x-datadome": "protected",
+   "content-type": "text/html;charset=utf-8",
+   "via": "1.1 google"
+  },
+  "cookie_names": [
+   "SSID",
+   "SSLB",
+   "SSRT",
+   "SSSC",
+   "datadome",
+   "ss-enable-401-reauth-modal",
+   "ss-enable-multi-label-returns",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.urbanoutfitters.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 8,
+  "title": "urbanoutfitters.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Google Cloud"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "server": "Apache",
+   "x-datadome": "protected",
+   "content-type": "text/html;charset=utf-8",
+   "via": "1.1 google"
+  },
+  "cookie_names": [
+   "SSID",
+   "SSLB",
+   "SSRT",
+   "SSSC",
+   "datadome",
+   "ss-enable-401-reauth-modal",
+   "ss-enable-multi-label-returns",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 499294
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "urbanoutfitters.com",
+  "final_url": "https://www.urbanoutfitters.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "Google Cloud"
+  ]
+ }
+}

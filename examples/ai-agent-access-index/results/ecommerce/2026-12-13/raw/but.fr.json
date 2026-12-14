@@ -1,0 +1,238 @@
+{
+ "domain": "but.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 6810,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.but.fr/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\n\n#REPERTOIRES\nDisallow: /commande/\nDisallow: /Purchase/\nDisallow: /proxy/\nDisallow: /panier/\nDisallow: /mentions/\nDisallow: /animations/\nDisallow: /recherche/\nDisallow: /Common/Search/\nDisallow: /Catalog/\nDisallow: /Api/Rest/\nDisallow: /Customer/\nDisallow: /Catalog/Product/LightDetails/*\nDisallow: /api/zone/push-content/\n\n\n#MEDIAS\nAllow: /animations/*.js\nAllow: /animations/*.css\nAllow: /animations/*.png\nAllow: /animations/*.gif\nAllow: /animations/*.jpg\n\n#BOUTIQUES\nDisallow: /themes/*type-de-produits\nDisallow: /themes/*type-de-produit\nDisallow: /themes/*/N-\nDisallow: /themes/*/NW-\nDisallow: /marques/*/NW-\n\n#ouverture des filtres pour la page BF\nAllow: /themes/black-friday-toute-la-selection/index-c501968/NW\n#blocage des filtres combin\u00e9s\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-*/NW-*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-11770-offre-du-moment~nouveaute*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-12099-vendu-par*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-15589-fabrique-en*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-74-prix~*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-6272-avis-clients*\nDisallow: /themes/black-friday-toute-la-selection/index-c501968/NW-14795-availabilityshopidlist*\n\n#TOUTE LOFFRE\nDisallow: /*/toute-l-offre-canape*/index-c*\nDisallow: /*/toute-l-offre-canape*/index-c*/NW-*\n\n#MAGASINS\nDisallow: /magasins/mobile/*?produit=\nDisallow: /magasins/impression/\nDisallow: /magasins/resultats-magasins.php*\nDisallow: /magasins/*store-search.html\nDisallow: /magasins/resultats-magasins?zip_code=\nDisallow: /*/Purchase/\nAllow: /magasins/resultats-magasins?zip_code=59000\nAllow: /magasins/resultats-magasins?zip_code=69001\nAllow: /magasins/resultats-magasins?zip_code=31000\nAllow: /magasins/resultats-magasins?zip_code=69760\nAllow:  /magasins/resultats-magasins?zip_code=75015\n\n#PAGES LITERIE RETAIL MEDIA\nDisallow: /chambre-literie/matelas/matelas-140x190/index-c1161044*\nDisallow: /chambre-literie/matelas/matelas-90x190/index-c1153961*\nDisallow: /chambre-literie/matelas/matelas-160x200/index-c1161691*\nDisallow: /chambre-literie/matelas/matelas-180x200/index-c1161046*\nDisallow: /chambre-literie/matelas/matelas-autres-dimensions/index-c1161048*\n\n#PARAMETRES\nDisallow: /*ModPagespeed=noscript*\nDisallow: /*NotFound\nDisallow: /*bvrrp=*\nDisallow: /*ViewMode=*\nDisallow: /produits/*/Array$\n\n#FILTRES\nDisallow: /*/index-cp\nNoindex: /*/index-c*PageIndex*\nDisallow: /*/index-c*/NW-*/NW-*\n\n#FILTES : OUVERTURE COMBINAISONS\nDisallow: /*/index-c*/NW-*/NW-*/NW-**********************************************\nAllow: /*canape*/index-c*NW-11841-fonctionnalite*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-11841-fonctionnalite*NW-5898-couleur\nAllow: /*canape*/index-c*NW-11841-fonctionnalite*NW-53-revetement\nAllow: /*canape*/index-c*NW-11841-fonctionnalite*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-11842-matiere*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-11842-matiere*NW-5898-couleur\nAllow: /*canape*/index-c*NW-11842-matiere*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-12086-nombre-de-places*NW-5898-couleur\nAllow: /*canape*/index-c*NW-12086-nombre-de-places*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-1222-caracteristique*NW-5898-couleur\nAllow: /*canape*/index-c*NW-1222-caracteristique*NW-6262-matiere-du-fauteuil\nAllow: /*canape*/index-c*NW-4539-type-de-fauteuil*NW-6262-matiere-du-fauteuil\nAllow: /*canape*/index-c*NW-4709-type-de-canape*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-4709-type-de-canape*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-53-revetement*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-53-revetement*NW-5898-couleur\nAllow: /*canape*/index-c*NW-53-revetement*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-53-revetement*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-5898-couleur*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-6248-style*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-6248-style*NW-5898-couleur\nAllow: /*canape*/index-c*NW-6248-style*NW-53-revetement\nAllow: /*canape*/index-c*NW-6248-style*NW-6262-matiere-du-fauteuil\nAllow: /*canape*/index-c*NW-6248-style*NW-6255-longueur-en-cm\nAllow: /*canape*/index-c*NW-6248-style*NW-12086-nombre-de-places\nAllow: /*canape*/index-c*NW-6262-matiere-du-fauteuil*NW-5898-couleur\n\n\nDisallow: /*/NW-11790-taux-de-remise\nDisallow: /*/NW-14795-availabilityshopidlist\nDisallow: /*/NW-5937-classe-energetique\nDisallow: /*/NW-13092-\nDisallow: /*/NW-15589-fabrique-en\nDisallow: /*/NW-17145-basse-consommation\nDisallow: /*/NW-14837-indice-de-reparabilite\n\nDisallow: /*/index-c*/TW-*\nDisallow: /*/index-c*/T-*\nDisallow: /*-prix~\nDisallow: /*-avis-clients~\nDisallow: /*?Filters=\nDisallow: /*/true$\nDisallow: /concepts/*/NW-\nDisallow: /collections/*/NW-\nDisallow: /*/index-c*/NW-12099\nDisallow: /produits/*/Paravent-*-Volets-Toile-Intissee\nDisallow: /*/1000$\nDisallow: /aide?query=\nDisallow: /*.php\n\n#CONFIGURATEUR\nDisallow: /comment-bien-choisir-son-matelas*?xtatc=\nDisallow: /configurateur-3d-cuisine*?xtatc=\nDisallow: /configurateur-canapes*?xtatc=\nDisallow: /configurateur-dressing*?xtatc=\nDisallow: /habitons-mieux*?xtatc=\nDisallow: /location-longue-duree*?xtatc=\n\n#AUTRES BOTS\nUser-agent: TurnitinBot\nDisallow: /\nUser-agent: ConveraCrawler\nDisallow: /\nUser-agent: QuepasaCreep\nDisallow: /\nUser-agent: Jetbot\nDisallow: /\n# update 19-10\nUser-agent: TwengaBot\nDisallow: /\n\nSitemap: https://www.but.fr/sitemap.xml\n\n#SERVICES-RETRAIT\nNoindex: */Services/Page/Retrait-sur-rendez-vous\nNoindex: */Services/Page/Retrait-gratuit\nNoindex: */Services/Page/Retrait-2h\nNoindex: */Services/Page/Camionnette\n\n#SERVICES-LIVRAISON\nNoindex: */Services/Page/Retrait-sur-rendez-vous\nNoindex: */Services/Page/Livraison-soiree\nNoindex: */Services/Page/Point-relais\nNoindex: */Services/Page/Mise-en-service\nNoindex: */Services/Page/Montage\nNoindex: */Services/Page/Reprise-anciens-appareils\nNoindex: */Services/Page/Tarif\n\nNoindex: */Services/Page/Conseil\nNoindex: */Services/Page/Nous-contacter\nNoindex: */Services/Page/Sav-garantie-produit\nNoindex: */Services/Page/Retour-14-jours\nNoindex: */Services/Page/Retour-achats\nNoindex: */Services/Page/Reprise-recyclage\nNoindex: */Services/Page/Retrait-gratuit\nNoindex: */Services/Page/Retrait-2h\nNoindex: */Services/Page/Camionnette\nNoindex: */Services/Page/Livraison-domicile\nNoindex: */Services/Page/Cuisine\nNoindex: */Services/Page/Literie\nNoindex: */Services/Page/Magasins\nNoindex: */Services/Page/Service-camion\nNoindex: */Services/Page/Service-sav\nNoindex: */Services/Page/Service-cuisine\nNoindex: */Services/Page/Service-literie\nNoindex: */Services/Page/Mediation\nNoindex: */Common/Services/DonneesPersonnelles\nNoindex: */Services/Page/Cgv\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.but.fr/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.42,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a6984631caf8d648-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.but.fr/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.44,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698463b1c07289e-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 112,
+  "title": "Attention Required! | Cloudflare",
+  "final_url": "https://www.but.fr/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

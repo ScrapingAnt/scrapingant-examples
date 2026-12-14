@@ -1,0 +1,312 @@
+{
+ "domain": "samsclub.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 448,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.samsclub.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#robots.txt generated for samsclub.com\nUser-agent: *\nDisallow: *SCDC=1*\nDisallow: /*?bvroute\nDisallow: /lists/\nDisallow: */samsclub/0\nDisallow: /checkout/\nDisallow: /cart\nDisallow: /search\nDisallow: /pharmacy/login/\nDisallow: /tracking\nDisallow: /midas/\nDisallow: /buy-it-again\nDisallow: /account\nDisallow: /orders\nDisallow: /r/\nDisallow: /login\nDisallow: /reviews/write-review\nAllow: /ads.txt\n#Sitemap\nSitemap: https://www.samsclub.com/sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.samsclub.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.76,
+  "words": 263,
+  "title": "Sam's Club - Wholesale Prices on Top Brands",
+  "jsonld_types": [
+   "EntryPoint",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "HUMAN",
+   "F5"
+  ],
+  "vendors_bot": [
+   "HUMAN",
+   "F5"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ],
+   "HUMAN": [
+    "body:window\\._pxAppId"
+   ],
+   "F5": [
+    "cookie:TS01"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.8489cc17.1797199482.97f01ae3"
+  },
+  "cookie_names": [
+   "ACID",
+   "AID",
+   "SAMS_WCP2_EXPO_TRCK",
+   "SAMS_WCP_ADN",
+   "SAMS_WCP_CXO",
+   "SAMS_WCP_EZC",
+   "SAMS_WCP_RU",
+   "TS017260c8",
+   "TS017c4a41",
+   "TS01b1959a",
+   "TSbdf847b3027",
+   "WCP_IDENTITY",
+   "akavpau_spa",
+   "bstc",
+   "com.wm.reflector",
+   "exp-ck",
+   "fbs",
+   "hasACID",
+   "isoLoc",
+   "locale_ab",
+   "mhmd",
+   "seqnum",
+   "userAppVersion",
+   "vtc",
+   "xpa",
+   "xpm",
+   "xptc",
+   "xptwj",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "firstNameCookie",
+   "max-age",
+   "path",
+   "xpth"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.samsclub.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.92,
+  "words": 261,
+  "title": "Sam's Club - Wholesale Prices on Top Brands",
+  "jsonld_types": [
+   "EntryPoint",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai",
+   "HUMAN",
+   "F5"
+  ],
+  "vendors_bot": [
+   "HUMAN",
+   "F5"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ],
+   "HUMAN": [
+    "body:window\\._pxAppId"
+   ],
+   "F5": [
+    "cookie:TS01"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.f0c83017.1797199484.baf7a844"
+  },
+  "cookie_names": [
+   "ACID",
+   "AID",
+   "SAMS_WCP2_EXPO_TRCK",
+   "SAMS_WCP_ADN",
+   "SAMS_WCP_CXO",
+   "SAMS_WCP_EZC",
+   "SAMS_WCP_RU",
+   "TS017260c8",
+   "TS017c4a41",
+   "TS01b1959a",
+   "WCP_IDENTITY",
+   "akavpau_spa",
+   "bstc",
+   "com.wm.reflector",
+   "exp-ck",
+   "fbs",
+   "hasACID",
+   "isoLoc",
+   "locale_ab",
+   "mhmd",
+   "seqnum",
+   "userAppVersion",
+   "vtc",
+   "xpa",
+   "xpm",
+   "xptc",
+   "xptwj",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "firstNameCookie",
+   "max-age",
+   "path",
+   "xpth"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "challenge",
+  "words": 29,
+  "title": "Let us know you're not a robot - Sam's Club",
+  "final_url": "https://www.samsclub.com/are-you-human?url=Lw==&uuid=f41cdcb2-f741-11f1-97a8-cf3e7808baf0&vid=&g=b",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "Akamai",
+   "HUMAN"
+  ]
+ }
+}

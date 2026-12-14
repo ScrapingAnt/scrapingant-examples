@@ -1,0 +1,198 @@
+{
+ "domain": "potterybarn.com",
+ "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 0,
+  "bots": {
+   "GPTBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   }
+  },
+  "legacy": {},
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.potterybarn.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.39,
+  "words": 13,
+  "title": "Pottery Barn: 403 - Restricted Access",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "AkamaiNetStorage"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.potterybarn.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.39,
+  "words": 13,
+  "title": "Pottery Barn: 403 - Restricted Access",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html",
+   "server": "AkamaiNetStorage"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": null,
+  "status": 403
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 13,
+  "title": "Pottery Barn: 403 - Restricted Access",
+  "final_url": "https://www.potterybarn.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

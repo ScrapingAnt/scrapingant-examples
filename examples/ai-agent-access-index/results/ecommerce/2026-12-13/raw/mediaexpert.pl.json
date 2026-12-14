@@ -1,0 +1,226 @@
+{
+ "domain": "mediaexpert.pl",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3087,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.mediaexpert.pl/sitemap/sitemap.category_product.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /cart/\nDisallow: /koszyk/\nDisallow: /profile/*\nDisallow: /sledzenie\nDisallow: /login\nDisallow: /search/\nDisallow: /newslettter/\nDisallow: *search?query*\nDisallow: /newletter/\nDisallow: /pdf/*\nDisallow: /akcesoria-koszyk/\nDisallow: /product/\nDisallow: /lp/*\nDisallow: /lp,testsg*\nDisallow: /lp,14346-mad-dog*\nDisallow: /cwicz-forme*\nDisallow: /lp,15401_CCC-gotze&jensen-setti*\nDisallow: /ulubione*\nDisallow: /lp,okazje-1 \nDisallow: /lp,okazje-2\nDisallow: /lp,okazje-3\nDisallow: /lp,dis\nDisallow: /lp,podglad-online*\nDisallow: /r/*\nDisallow: /status-zamowienia/*\nDisallow: /redirect/*\nDisallow: /lp,rezygnacja-off-kod\nDisallow: /lp,rezygnacjazkonta\nDisallow: /lp,rezygnacja-off-kod-oldcode\nDisallow: /lp,rezygnacja-kod\nDisallow: /lp,rezygnacja-off\nDisallow: /lp,rezygnacja-new\nDisallow: /lp,rezygnacja\nDisallow: /lp,podglad-online-newsletter\nDisallow: /lp,newsletter-usun-syn\nDisallow: /lp,newsletter-usun-b2b\nDisallow: /lp,newsletter,s\nDisallow: /lp,newsletter-usun-off\nDisallow: /lp,newsletter-usun-bez-rejestracji\nDisallow: /lp,newsletter-crm\nDisallow: /lp,newsletter-usun-crm\nDisallow: /lp,newsletter-usun\nDisallow: /lp,newsletter-usun-email\nDisallow: /s,ogloszenia-dla*\nDisallow: /payment/wire-transfer*\nDisallow: /payment/details*\nDisallow: /*&filter*\nDisallow: /*&limit*\nDisallow: /*?sort=default*\nDisallow: /*?sort=produce*\nDisallow: /*?sort=price_desc*\nDisallow: /*?sort=opinion_score_desc*\nDisallow: /*?OPINIONS_AVG_STARS*\nDisallow: /*?sellerId*\nDisallow: /*?marketplace_sellers*\n\nUser-agent: ia_archiver\nDisallow: /lp/*\n\nUser-agent: ia_archiver\nDisallow: /lp,*\n\nUser-agent: AdsBot-Google\nAllow: /\nDisallow: /lp,rezygnacja-off-kod\nDisallow: /lp,rezygnacjazkonta\nDisallow: /lp,rezygnacja-off-kod-oldcode\nDisallow: /lp,rezygnacja-kod\nDisallow: /lp,rezygnacja-off\nDisallow: /lp,rezygnacja-new\nDisallow: /lp,rezygnacja\nDisallow: /lp,podglad-online-newsletter\nDisallow: /lp,newsletter-usun-syn\nDisallow: /lp,newsletter-usun-b2b\nDisallow: /lp,newsletter,s\nDisallow: /lp,newsletter-usun-off\nDisallow: /lp,newsletter-usun-bez-rejestracji\nDisallow: /lp,newsletter-crm\nDisallow: /lp,newsletter-usun-crm\nDisallow: /lp,newsletter-usun\nDisallow: /lp,newsletter-usun-email\n\nUser-agent: AdsBot-Google-Mobile\nAllow: /\nDisallow: /lp,rezygnacja-off-kod\nDisallow: /lp,rezygnacjazkonta\nDisallow: /lp,rezygnacja-off-kod-oldcode\nDisallow: /lp,rezygnacja-kod\nDisallow: /lp,rezygnacja-off\nDisallow: /lp,rezygnacja-new\nDisallow: /lp,rezygnacja\nDisallow: /lp,podglad-online-newsletter\nDisallow: /lp,newsletter-usun-syn\nDisallow: /lp,newsletter-usun-b2b\nDisallow: /lp,newsletter,s\nDisallow: /lp,newsletter-usun-off\nDisallow: /lp,newsletter-usun-bez-rejestracji\nDisallow: /lp,newsletter-crm\nDisallow: /lp,newsletter-usun-crm\nDisallow: /lp,newsletter-usun\nDisallow: /lp,newsletter-usun-email\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\n\nAllow: /\n\nUser-agent: OAI-AdsBot\n\nAllow: /\n\nUser-agent:  Googlebot-News\nAllow: /\n\nSitemap: https://www.mediaexpert.pl/sitemap/sitemap.category_product.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://mediaexpert.pl/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 81,
+  "title": "Media ExpertMedia Expert",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a6984346fdefc985-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://mediaexpert.pl/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 81,
+  "title": "Media ExpertMedia Expert",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698434e8c0efc57-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 81,
+  "title": "Just a moment...",
+  "final_url": "https://mediaexpert.pl/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

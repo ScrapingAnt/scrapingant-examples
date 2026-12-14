@@ -1,0 +1,230 @@
+{
+ "domain": "mediamarkt.de",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4268,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 41
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 41
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 41
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.mediamarkt.de/sitemaps/sitemap-index.xml",
+   "https://www.mediamarkt.de/sitemaps/magazin-deals-angebote.xml",
+   "https://www.mediamarkt.de/sitemaps/sitemap-black-friday-2026.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.mediamarkt.de/sitemaps/sitemap-index.xml\n\nSitemap: https://www.mediamarkt.de/sitemaps/magazin-deals-angebote.xml\nSitemap: https://www.mediamarkt.de/sitemaps/sitemap-black-friday-2026.xml\n\nUser-Agent: *\nDisallow: /cdn-cgi/bm/cv/\nDisallow: /cdn-cgi/challenge-platform/\nDisallow: /rde_server/\nDisallow: /cdn-cgi/images/trace/\nDisallow: /cdn-cgi/rum\nDisallow: /cdn-cgi/scripts/\nDisallow: /cdn-cgi/styles/\nDisallow: /cdn-cgi/zaraz/\nDisallow: /api/v1/graphql?operationName=GetPaidBundles\nDisallow: /api/v1/graphql?operationName=GetFreeBundles\nDisallow: /api/v1/msg\nDisallow: /api/v1/mms-sst\nDisallow: /api/v1/partners/\nDisallow: /*shopfallback*\nDisallow: /*MultiChannelMARepairStatusResult*\nDisallow: *de/product/*-weltmusik-cd*\nDisallow: *de/product/*-jazz-cd*\nDisallow: *de/product/*-blues-cd*\nDisallow: *de/product/*-klassik-cd*\nDisallow: *de/product/*-oper-cd*\nDisallow: *de/product/*-folklore-cd*\nDisallow: *de/product/*-country-cd*\nDisallow: *de/product/*-heavy-metal-cd*\nDisallow: *de/product/*-kinder-cd*\nDisallow: *de/list/*_*\nDisallow: /mcs/marketinfo/*\nDisallow: /public/setCookie/\nDisallow: */myaccount/auth*\n\nAllow: /de/product/_bibi-tina-folge-101-%C3%A4rger-mit-dem-grafen-h%C3%B6rspiel-kinder-cd-2694761.html\nAllow: /de/product/_keith-jarrett-budapest-concert-jazz-blues-cd-2683284.html\nAllow: /de/product/_gregory-porter-all-rise-jazz-blues-cd-2628384.html\nAllow: /de/product/_sarah-contradiction-of-happiness-buechi-the-paintress-jazz-blues-cd-2750814.html\nAllow: /de/product/_tony-bennett-and-lady-gaga-love-for-sale-limitierte-deluxe-edition-cd-2755391.html\nAllow: /de/product/_signum-saxophone-quartet-echoes-klassik-cd-2716145.html\nAllow: /de/product/_luciano-pavarotti-pavarotti-the-greatest-hits-oper-cd-2551158.html\nAllow: /de/product/_r%C3%A4uberzivil-tiefensch%C3%A4rfe-pop-international-cd-1957190.html\nAllow: /de/product/_versengold-funkenflug-folk-folklore-cd-2301612.html\nAllow: /de/product/_judas-priest-redeemer-of-souls-rock-international-cd-1849380.html\nAllow: /de/product/_powerwolf-call-of-the-wild-2cd-mediabook-exkl-anh%C3%A4nger-heavy-metal-cd-merchandising-2728783.html\nAllow: /de/product/_rage-the-refuge-years-album-box-fan-box-heavy-metal-cd-2066128.html\nAllow: /de/product/_die-kleine-schnecke-monika-h%C3%A4uschen-55-warum-sind-kuckuckskinder-so-frech-h%C3%B6rspiel-kinder-cd-2615552.html\n\nUser-agent: AdsBot-Google\nUser-agent: Googlebot-Image\nUser-agent: Storebot-Google\nAllow: /\n\n# allowing ai crawlers\n\n# OpenAI\nUser-agent: ChatGPT-User\nAllow: /\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: OAI-AdsBot\nAllow: /\nUser-agent: Operator\nAllow: /\n\n# Anthropic\nUser-agent: Claude-SearchBot\nAllow: /\nUser-agent: Claude-User\nAllow: /\nUser-agent: Claude-Web\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: anthropic-ai\nAllow: /\n\n# Google\nUser-agent: Google-CloudVertexBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\n# Apple\nUser-agent: Applebot\nAllow: /\nUser-agent: Applebot-Extended\nAllow: /\n\n# Meta\nUser-agent: Meta-ExternalAgent\nAllow: /\nUser-agent: Meta-ExternalFetcher\nAllow: /\nUser-agent: Manus-User\nAllow: /\n\n# Perplexity\nUser-agent: Perplexity-User\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\n\n# ByteDance\nUser-agent: Bytespider\nAllow: /\nUser-agent: TikTokSpider\nAllow: /\n\n# disallowing ai crawlers\n\n# Meta\nUser-agent: FacebookBot\nDisallow: /\n\n# Mistral\nUser-agent: MistralAI-User\nDisallow: /\n\n# Amazon\nUser-agent: Amazonbot\nDisallow: /\n\n# Huawei\nUser-agent: PanguBot\nDisallow: /\n\n# SINA Corporation\nUser-agent: iaskspider\nDisallow: /\n\n# Timpi\nUser-agent: Timpibot\nDisallow: /\n\n# Allen Institute\nUser-agent: AI2Bot\nDisallow: /\n\n# Common Crawl\nUser-agent: CCBot\nDisallow: /\n\n# Diffbot Inc\nUser-agent: Diffbot\nDisallow: /\n\n# Cohere\nUser-agent: cohere-ai\nDisallow: /\n\n# DigitalOcean\nUser-agent: DigitalOceanGenAICrawler\nDisallow: /\n\n# Sidetrade\nUser-agent: Sidetrade\nDisallow: /\n\n# ISS (Security)\nUser-agent: ISSCyberRiskCrawler\nDisallow: /\n\n# Image Processing Tools\nUser-agent: img2dataset\nDisallow: /\nUser-agent: imgproxy\nDisallow: /\n\n# Forum Crawler Service\nUser-agent: omgili\nDisallow: /\n\n# Unknown\nUser-agent: Cotoyogi\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\nUser-agent: NovaAct\nDisallow: /\nUser-agent: YouBot\nDisallow: /\nUser-agent: aiHitBot\nDisallow: /\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.mediamarkt.de/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.72,
+  "words": 22,
+  "title": "MediaMarkt",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698451adc515b24-VIE"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.mediamarkt.de/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.81,
+  "words": 22,
+  "title": "MediaMarkt",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:/cdn-cgi/challenge-platform/"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69845262a0fc2e6-VIE"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 18177
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 22,
+  "title": "Just a moment...",
+  "final_url": "https://www.mediamarkt.de/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

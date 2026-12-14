@@ -1,0 +1,264 @@
+{
+ "domain": "ae.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 361,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.ae.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: */favorites\nDisallow: /browse/\nDisallow: /awp-assets/akamai/akamai-sureroute-test-object.html\nDisallow: /cms*\nDisallow: */s/\nDisallow: */search/\nDisallow: /*recently_viewed\nDisallow: /user/session\nDisallow: */x/*?N=*\nDisallow: */email-lp/*\nDisallow: *bvstate=*\nSitemap: https://www.ae.com/sitemap.xml\n\nUser-agent: EtaoSpider\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.ae.com/us/en",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 1485,
+  "title": "Men\u2019s & Women\u2019s Jeans, Clothes & Accessories | American Eagle",
+  "jsonld_types": [
+   "ContactPoint",
+   "Corporation",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "server": "istio-envoy",
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.d9643017.1797199568.f5fad290"
+  },
+  "cookie_names": [
+   "TLTUID",
+   "_abck",
+   "_br_uid_2",
+   "aeoStyliticsSegment",
+   "aeoUserIp",
+   "aeoUserLocation",
+   "akaalb_PROD_ALB",
+   "bm_sz",
+   "optimizelyEndUserId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.ae.com/us/en",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.38,
+  "words": 1485,
+  "title": "Men\u2019s & Women\u2019s Jeans, Clothes & Accessories | American Eagle",
+  "jsonld_types": [
+   "ContactPoint",
+   "Corporation",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed",
+    "cookie:_abck",
+    "cookie:bm_sz"
+   ]
+  },
+  "headers": {
+   "server": "istio-envoy",
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.d9643017.1797199570.f5faeb0c"
+  },
+  "cookie_names": [
+   "TLTUID",
+   "_abck",
+   "_br_uid_2",
+   "aeoStyliticsSegment",
+   "aeoUserIp",
+   "aeoUserLocation",
+   "akaalb_PROD_ALB",
+   "bm_sz",
+   "optimizelyEndUserId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 7142
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1071,
+  "title": "Men\u2019s & Women\u2019s Jeans, Clothes & Accessories | American Eagle",
+  "final_url": "https://www.ae.com/us/en",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "domain": "vinted.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3307,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 18
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://vinted.fr/sitemap-fr.xml"
+  ],
+  "content_signals": [
+   "ai-train=no, search=yes, ai-input=yes",
+   "ai-train=no, search=yes, ai-input=no"
+  ],
+  "cloudflare_managed": true
+ },
+ "robots_txt": "# ===========================================================\n# --- AI USAGE GOVERNANCE ---\n# ===========================================================\n# AI systems may crawl and index publicly available pages\n# for search and discovery purposes only.\n# Use of any content for model training, fine-tuning, dataset creation,\n# or embedding is strictly prohibited.\n\n# As a condition of accessing this website, you agree to\n# abide by the following content signals:\n\n# (a)  If a content-signal = yes, you may collect content\n# for the corresponding use.\n# (b)  If a content-signal = no, you may not collect content\n# for the corresponding use.\n# (c)  If the website operator does not include a content\n# signal for a corresponding use, the website operator\n# neither grants nor restricts permission via content signal\n# with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search: building a search index and providing search\n# results (e.g., returning hyperlinks and short excerpts\n# from your website's contents).  Search does not include\n# providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models\n# (e.g., retrieval augmented generation, grounding, or other\n# real-time taking of content for generative AI search\n# answers).\n# ai-train: training or fine-tuning AI models.\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS\n# RESERVATIONS OF RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN\n# UNION DIRECTIVE 2019/790 ON COPYRIGHT AND RELATED RIGHTS\n# IN THE DIGITAL SINGLE MARKET.\n\n\n\n# ===========================================================\n# --- TRANSACTIONAL GOVERNANCE ---\n# ===========================================================\n# Automated agents, bots, or AI systems are NOT permitted to:\n# - Create, register, or manage user accounts.\n# - Add items to carts or make purchases.\n# - Perform checkouts, payments, or transactions on behalf of humans.\n# - Engage in any activity that simulates a customer interaction.\n# These restrictions apply to all automated systems, regardless of intent.\n# Any automated transactional behavior is considered unauthorized.\n\n\nUser-agent: *\nDisallow: /checkout\nDisallow: /util\nDisallow: /apipie/\nDisallow: /admin_alert/new\nDisallow: /member/\nDisallow: /inbox\nAllow: /member/260829472\nAllow: /member/3130239619\nAllow: /member/3131718172\nAllow: /member/78880052\nAllow: /member/3129891565\nAllow: /member/81130899\nAllow: /member/272186373\nAllow: /member/243195703\nAllow: /member/3158554605\nAllow: /member/170246377\nAllow: /member/3193322601\nAllow: /\nContent-Signal: ai-train=no, search=yes, ai-input=yes\nContent-Usage: train-ai=n\n\nUser-agent: grapeshot\nDisallow: /items\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nUser-agent: Amazonbot\nUser-agent: CCBot\nDisallow: /\nContent-Signal: ai-train=no, search=yes, ai-input=no\nContent-Usage: train-ai=n\n\n\n# ===========================================================\n# --- ENFORCEMENT NOTICE ---\n# ===========================================================\n# Automated systems accessing this site agree to comply with these terms.\n# Any AI, bot, or agent found engaging in unauthorized registration\n# or transactional behavior may be blocked or referred for legal action.\n\n\nSitemap: https://vinted.fr/sitemap-fr.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.vinted.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.73,
+  "words": 753,
+  "title": "Vinted | Sell and buy clothes, shoes and accessories",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ListItem",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ],
+   "DataDome": [
+    "cookie:datadome"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a698433e0fc85414-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "access_token_web",
+   "anon_id",
+   "anonymous-iso-locale",
+   "non_dot_com_www_domain_cookie_buster",
+   "refresh_token_web",
+   "v_udt",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "datadome"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.vinted.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.65,
+  "words": 833,
+  "title": "Vinted | Toute la seconde main dans une seule application",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ListItem",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ],
+   "DataDome": [
+    "cookie:datadome"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a69843490d9fa9ce-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "access_token_web",
+   "anon_id",
+   "anonymous-iso-locale",
+   "non_dot_com_www_domain_cookie_buster",
+   "refresh_token_web",
+   "v_udt",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "datadome"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 357,
+  "title": "Vinted | Sell and buy clothes, shoes and accessories",
+  "final_url": "https://www.vinted.fr/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome"
+  ]
+ }
+}

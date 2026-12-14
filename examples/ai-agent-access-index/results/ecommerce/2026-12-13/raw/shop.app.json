@@ -1,0 +1,231 @@
+{
+ "domain": "shop.app",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2369,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://shop.app/sitemap.xml",
+   "https://shop.app/sitemap_categories.xml",
+   "https://shop.app/cdn/shopifycloud/shop-web/sitemaps/products/sitemap_products.xml",
+   "https://shop.app/cdn/shopifycloud/shop-web/sitemaps/collections/sitemap_collections.xml",
+   "https://shop.app/cdn/shopifycloud/shop-web/sitemaps/storefronts/sitemap_storefronts.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#  \u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n#  \u2503  Shopify robots policy (shop.app)                                    \u2503\n#  \u2523\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u252b\n#  \u2503  Checkouts are for humans.                                           \u2503\n#  \u2503  * Automated scraping, \u201cbuy-for-me\u201d agents, or any end-to-end flow   \u2503\n#  \u2503    that completes payment without a final human review step is not   \u2503\n#  \u2503    permitted.                                                        \u2503\n#  \u2503  * Legitimate integrators must use the official Checkout Kit:        \u2503\n#  \u2503      https://shopify.dev/checkout-kit                                \u2503\n#  \u2503                                                                      \u2503\n#  \u2503  Terms of Service: https://www.shopify.com/legal/terms               \u2503\n#  \u2503  Contact: bots@shopify.com                                           \u2503\n#  \u2517\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u251b\nUser-agent: *\nDisallow: /bag\nDisallow: /cart\nDisallow: /download/\nDisallow: /download-shop-ai\nDisallow: /explore\nDisallow: /home-feed\nDisallow: /interstitial/bag\nDisallow: /interstitial/offers\nDisallow: /offers-compact\nDisallow: /opt-out/confirm\nDisallow: /shop-cash/boosted-shops\nDisallow: /track/\nDisallow: /tracking-number/\nDisallow: /u/download\nDisallow: /u/notifications\nDisallow: /u/order-import\nDisallow: /u/settings\nDisallow: /*?*shpxid=*\nDisallow: /checkout/\nDisallow: /pay/authorize\nDisallow: /pay/wallet\nDisallow: /pay/email-verifications/\nDisallow: /pay/installments/\nDisallow: /pay/phone_verification/\nDisallow: /pay/session\nDisallow: /pay/webauthn_features\nDisallow: /pay/sdk-session\nDisallow: /pay/authentication\nDisallow: /pay/sdk-authorize\nDisallow: /pay/hop\nDisallow: /checkouts/internal\nAllow: /accounts/login$\nAllow: /accounts/login?\nDisallow: /delete-account/confirm\nDisallow: /u/account\nDisallow: /account\nDisallow: /accounts/bounce\nDisallow: /oauth/authorize\nDisallow: /oauth/continue\n\nSitemap: https://shop.app/sitemap.xml\nSitemap: https://shop.app/sitemap_categories.xml\nSitemap: https://shop.app/cdn/shopifycloud/shop-web/sitemaps/products/sitemap_products.xml\nSitemap: https://shop.app/cdn/shopifycloud/shop-web/sitemaps/collections/sitemap_collections.xml\nSitemap: https://shop.app/cdn/shopifycloud/shop-web/sitemaps/storefronts/sitemap_storefronts.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://shop.com/?_m_id=64b79f22-4363-4263-8862-f28c26d99def-1797199424&_m_attempted=1797199425109",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 58,
+  "title": "Shop - Shopping designed around youShop",
+  "jsonld_types": [
+   "ImageObject",
+   "OnlineStore",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "envoy",
+   "via": "1.1 google"
+  },
+  "cookie_names": [
+   "__Host-shop_app_migration_challenge_umeoUc6lr5s",
+   "_shop_app_analytics",
+   "_shop_app_essential",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "Priority",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://shop.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.25,
+  "words": 126,
+  "title": "Shop - Shopping designed around youShop",
+  "jsonld_types": [
+   "ImageObject",
+   "OnlineStore",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "envoy",
+   "via": "1.1 google"
+  },
+  "cookie_names": [
+   "_shop_app_analytics",
+   "_shop_app_essential",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "Priority",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 3638
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 264,
+  "title": "Shop - Shopping designed around you",
+  "final_url": "https://shop.com/?_m_bot=1",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Google Cloud"
+  ]
+ }
+}

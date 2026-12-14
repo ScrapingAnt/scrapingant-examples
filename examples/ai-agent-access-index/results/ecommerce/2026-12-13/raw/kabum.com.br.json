@@ -1,0 +1,218 @@
+{
+ "domain": "kabum.com.br",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 845,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.kabum.com.br/sitemap.xml"
+  ],
+  "content_signals": [
+   "search=yes, ai-input=yes"
+  ],
+  "cloudflare_managed": true
+ },
+ "robots_txt": "User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: /.css\nAllow: /.js\nAllow: /.png\nAllow: /.jpg\nAllow: /.webp\nDisallow: /precarrinho*\nDisallow: /carrinho*\nDisallow: /minha-conta*\nDisallow: /login*\nDisallow: /kabum3/ad/\nDisallow: /kabum3/home/\nDisallow: /manager/\nDisallow: /*ordem\nDisallow: *sort=most_searched\nDisallow: *sort=-offer_products\nDisallow: *sort=manufacturer_name\nDisallow: *sort=-date_product_arrived\nDisallow: *sort=-number_ratings\nDisallow: *sort=-price\nDisallow: *sort=price\nDisallow: /busca/*?\nDisallow: /destaques\nDisallow: /lancamentos\nDisallow: /*?awc=*\nDisallow: *?query=*\nDisallow: *?preview=*\nDisallow: /cgi-local\nDisallow: /link\nDisallow: /conteudo/descricao/\nDisallow: /www.youtube.com/\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\nSitemap: https://www.kabum.com.br/sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://kabum.com.br/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 74,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 455fa93729c4c4e026284f344dc67c68.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "ijvbAEUKl4EjZ_fSHD7k5d3MCNw6x_FnkrTeysj8rMIGKlqUj5g2rA=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://kabum.com.br/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.03,
+  "words": 75,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 e0bed00f7c599b055dc1b21ec2ba7e72.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "4ktITHgoVIAsueH7fsyM9AysTrWKBTPHFw3RSw7oq679QPXC71-0Sg=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 74,
+  "title": "ERROR: The request could not be satisfied",
+  "final_url": "https://kabum.com.br/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

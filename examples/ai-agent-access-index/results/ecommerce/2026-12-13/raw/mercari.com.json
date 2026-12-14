@@ -1,0 +1,228 @@
+{
+ "domain": "mercari.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1973,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 35
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.mercari.com/us-sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: AdsBot-Google-Mobile\nAllow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: AdsBot-Google\nAllow: /\n\nUser-agent: Googlebot\nDisallow: /r/\nDisallow: /tos/\nDisallow: /privacy/\nDisallow: /w9/\nDisallow: /404/\nDisallow: /500/\nDisallow: /reauthenticate/\nDisallow: /password/reset/\nDisallow: /email_confirmation/done/\nDisallow: /id_verification/\nDisallow: /us/agreements/\nDisallow: /security_notifications/feedback/\nDisallow: /us/authorized-reseller/signup/\nDisallow: /consent/\nDisallow: /transaction/\nDisallow: /sell/\nDisallow: /us/selling/\nDisallow: /mypage/\nDisallow: /notification-settings/\nDisallow: /us/gift-card-exchange/\nDisallow: /favorites/\nDisallow: /news/\nDisallow: /events/\nDisallow: /us/personal_data/\nDisallow: /*?ref=\nDisallow: /*&ref=\nDisallow: /*?login_callback=\nDisallow: /*&login_callback=\nDisallow: /*?tracking_ref_id=\nDisallow: /*&tracking_ref_id=\nDisallow: /us/community/\nDisallow: /jp/tos/\nDisallow: /jp/privacy/\nDisallow: /jp/tokutei/\nDisallow: /jp/box/\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: YandexBot\nDisallow: /\n\nUser-agent: *\nDisallow: /r/\nDisallow: /tos/\nDisallow: /privacy/\nDisallow: /w9/\nDisallow: /404/\nDisallow: /500/\nDisallow: /reauthenticate/\nDisallow: /password/reset/\nDisallow: /email_confirmation/done/\nDisallow: /id_verification/\nDisallow: /us/agreements/\nDisallow: /security_notifications/feedback/\nDisallow: /us/authorized-reseller/signup/\nDisallow: /consent/\nDisallow: /transaction/\nDisallow: /sell/\nDisallow: /us/selling/\nDisallow: /mypage/\nDisallow: /notification-settings/\nDisallow: /us/gift-card-exchange/\nDisallow: /favorites/\nDisallow: /news/\nDisallow: /events/\nDisallow: /us/personal_data/\nDisallow: /*?ref=\nDisallow: /*&ref=\nDisallow: /*?login_callback=\nDisallow: /*&login_callback=\nDisallow: /*?tracking_ref_id=\nDisallow: /*&tracking_ref_id=\nDisallow: /us/community/\nDisallow: /jp/tos/\nDisallow: /jp/privacy/\nDisallow: /jp/tokutei/\nDisallow: /jp/box/\n\nSitemap: https://www.mercari.com/us-sitemap-index.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.mercari.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a698444fadba7cb0-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.mercari.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a69844567f0d2796-IAD"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 37,
+  "title": "Just a moment...",
+  "final_url": "https://www.mercari.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}
