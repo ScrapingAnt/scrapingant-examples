@@ -101,7 +101,7 @@ def chart_matrix(rows, out, industry, note):
                                        edgecolor="#cccccc" if st == "unknown" else "none", hatch="///" if st == "unknown" else None))
     ax.set_xlim(0, len(tokens))
     ax.set_ylim(0, n)
-    ax.set_xticks([j + 0.46 for j in range(len(tokens))], tokens, rotation=60, ha="right", fontsize=8.5)
+    ax.set_xticks([j + 0.46 for j in range(len(tokens))], tokens, rotation=60, ha="left", rotation_mode="anchor", fontsize=8.5)
     ax.set_yticks([n - 1 - i + 0.42 for i in range(n)], [f"{r['position']}. {r['domain']}" for r in rows], fontsize=7)
     ax.tick_params(length=0)
     for s in ax.spines.values():
@@ -185,7 +185,8 @@ def chart_js(rows, out, industry, note):
             ("js-required", "Needs JavaScript", "#f47230"), ("unknown", "Could not compare", "#d9d9d9")]
     n = len(rows)
     vals = [pct(sum(r["js_dependence"] == k for r in rows), n) for k, _, _ in cats]
-    fig, ax = plt.subplots(figsize=(9, 2.2))
+    fig, ax = plt.subplots(figsize=(9, 2.8))
+    fig.subplots_adjust(bottom=0.3)  # room for the legend above the source footer
     left = 0
     for (k, lbl, col), v in zip(cats, vals):
         ax.barh(0, v, left=left, color=col, height=0.55, edgecolor="white", linewidth=2)
@@ -194,7 +195,7 @@ def chart_js(rows, out, industry, note):
         left += v
     ax.set_xlim(0, 100)
     ax.axis("off")
-    ax.legend(handles=[Patch(color=c, label=l) for _, l, c in cats], loc="upper left", bbox_to_anchor=(0, -0.05), ncol=4, frameon=False, fontsize=9)
+    ax.legend(handles=[Patch(color=c, label=l) for _, l, c in cats], loc="upper left", bbox_to_anchor=(0, -0.02), ncol=4, frameon=False, fontsize=9)
     _title(ax, f"How much of the homepage needs JavaScript, top {n} {industry}", "Words in raw HTML vs words after headless Chrome renders the page")
     _footer(fig, note)
     fig.savefig(out / "js_dependence.png")
