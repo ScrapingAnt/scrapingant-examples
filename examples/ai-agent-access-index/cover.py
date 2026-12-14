@@ -10,7 +10,6 @@ import textwrap
 from datetime import date
 from pathlib import Path
 
-from charts import OUTCOME_COLOR, known, load, plt  # charts sets the Agg backend and fonts
 
 W, H = 1200, 630
 BG, FG, MUTED, ACCENT, SERIES = "#0f2740", "#ffffff", "#9fb3c8", "#fbb315", "#7cc4ff"
@@ -23,7 +22,7 @@ def px(size: float) -> float:
 
 
 def cover_numbers(rows: list[dict]) -> dict:
-    kr = known(rows)
+    kr = [r for r in rows if r["robots_basis"] != "unavailable"]  # same rule as charts.known
     outcomes = {k: sum(r["home_browser_outcome"] == k for r in rows) for k, _ in ORDER}
     blocking = sum(int(r["ai_bots_blocked"]) > 0 for r in kr)
     return {
@@ -43,6 +42,8 @@ def month_label(run: Path, measured: str) -> str:
 
 
 def chart_cover(rows: list[dict], out: Path, industry: str, measured: str = "", run: Path | None = None) -> dict:
+    from charts import OUTCOME_COLOR, plt  # matplotlib only here, so the offline tests need no packages
+
     nums = cover_numbers(rows)
     n = nums["sites"]
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100)
@@ -109,6 +110,8 @@ def main() -> int:
     run = Path(a.run)
     out = run / "charts"
     out.mkdir(exist_ok=True)
+    from charts import load
+
     print(chart_cover(load(run), out, a.industry, a.date, run))
     return 0
 
