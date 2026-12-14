@@ -314,6 +314,8 @@ def main() -> int:
     chart_js(rows, out, a.industry, note)
     quad = chart_quadrant(rows, out, a.industry, note)
     chart_readiness(rows, out, a.industry, note)
+    from cover import chart_cover  # cover imports charts, so import here
+    chart_cover(rows, out, a.industry, a.date, run)
     (run / "summary.json").write_text(json.dumps(summary(rows, quad), indent=1))
     print(json.dumps(summary(rows, quad))[:600])
     return 0

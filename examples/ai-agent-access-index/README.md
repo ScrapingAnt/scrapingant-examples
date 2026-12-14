@@ -23,7 +23,7 @@ python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt && python -m playwright install chromium
 ./run.sh ecommerce "online stores"
 ```
-Results land in `results/<industry>/<date>/`: `sites.csv` (one row per site), `raw/<domain>.json` (robots.txt text, kept headers, cookie names, vendor evidence), `run.json`, `summary.json` and `charts/*.png`.
+Results land in `results/<industry>/<date>/`: `sites.csv` (one row per site), `raw/<domain>.json` (robots.txt text, kept headers, cookie names, vendor evidence), `run.json`, `summary.json` and `charts/*.png`, including `charts/cover.png`, the 1200x630 blog cover for the industry's post (`cover.py` redraws it alone).
 Published runs come from the `AI Agent Access Index` GitHub Actions workflow (GitHub-hosted runner, cloud data-center IP), the same kind of network AI agents run from.
 
 ## Politeness
