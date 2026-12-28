@@ -1,0 +1,210 @@
+{
+ "domain": "wp.pl",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 684,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /kodyrabatowe/*?category=\nDisallow: /kodyrabatowe/*?s=\nDisallow: /kodyrabatowe/*?letter=\nDisallow: /trendy/*\nDisallow: /?s=*\nDisallow: /auth/v1/sso/*\nDisallow: /mini.html?*\nDisallow: /*?*proxied=*\nDisallow: /frontendparts/*\nDisallow: /getfrontendparts/*\nDisallow: /newsletter/*\nDisallow: /comments/*\nDisallow: /dodaj-oferte/*\nDisallow: /mediateka/dodaj/*\nDisallow: /v1/moth\nDisallow: /*?pvclid=*\nDisallow: /*&pvclid=*\n\nNoindex: /trendy/*\nNoindex: /?s=*\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.wp.pl/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.63,
+  "words": 2305,
+  "title": "Wirtualna Polska - Wszystko co wa\u017cne - www.wp.pl",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "STabid",
+   "STabnoid",
+   "WPabs",
+   "c",
+   "sgVisitId",
+   "sgv",
+   "ttlStatid",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.wp.pl/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.33,
+  "words": 2296,
+  "title": "Wirtualna Polska - Wszystko co wa\u017cne - www.wp.pl",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "STabid",
+   "STabnoid",
+   "WPabs",
+   "c",
+   "sgVisitId",
+   "sgv",
+   "ttlStatid",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2378,
+  "title": "Wirtualna Polska - Wszystko co wa\u017cne - www.wp.pl",
+  "final_url": "https://www.wp.pl/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

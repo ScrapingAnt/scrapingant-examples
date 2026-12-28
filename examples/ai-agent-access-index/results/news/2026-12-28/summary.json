@@ -1,0 +1,80 @@
+{
+ "sites": 100,
+ "robots_readable": 98,
+ "blocked_pct_by_bot": {
+  "GPTBot": 53.1,
+  "ClaudeBot": 62.2,
+  "Google-Extended": 39.8,
+  "Applebot-Extended": 56.1,
+  "CCBot": 68.4,
+  "meta-externalagent": 52.0,
+  "Bytespider": 59.2,
+  "Amazonbot": 45.9,
+  "OAI-SearchBot": 32.7,
+  "Claude-SearchBot": 36.7,
+  "PerplexityBot": 56.1,
+  "DuckAssistBot": 34.7,
+  "ChatGPT-User": 31.6,
+  "Claude-User": 36.7,
+  "Perplexity-User": 35.7,
+  "MistralAI-User": 27.6
+ },
+ "sites_blocking_any_ai_bot_pct": 77.6,
+ "sites_blocking_all_ai_bots_pct": 10.2,
+ "median_ai_bots_blocked": 8,
+ "outcomes": {
+  "home_chrome_outcome": {
+   "ok": 66,
+   "empty": 3,
+   "challenge": 20,
+   "blocked": 6,
+   "error": 5
+  },
+  "home_research_outcome": {
+   "ok": 71,
+   "empty": 4,
+   "challenge": 15,
+   "blocked": 7,
+   "error": 3
+  },
+  "home_browser_outcome": {
+   "ok": 62,
+   "challenge": 17,
+   "error": 16,
+   "blocked": 3,
+   "empty": 2
+  }
+ },
+ "bot_vendor_sites": {
+  "DataDome": 10,
+  "Cloudflare": 43,
+  "HUMAN": 3,
+  "Akamai": 4,
+  "AWS": 4
+ },
+ "js_dependence": {
+  "js-required": 3,
+  "static": 48,
+  "unknown": 44,
+  "partial": 5
+ },
+ "llms_txt_pct": 12.0,
+ "sitemap_pct": 89.0,
+ "sitemap_unknown": 1,
+ "robots_basis": {
+  "parsed": 98,
+  "unavailable": 2
+ },
+ "robots_via": {
+  "declared bot UA": 91,
+  "ScrapingAnt API": 5,
+  "": 2,
+  "Chrome UA": 2
+ },
+ "quadrants": {
+  "open|access": 43,
+  "closed-policy|no-access": 18,
+  "closed-policy|access": 22,
+  "open|no-access": 15
+ }
+}

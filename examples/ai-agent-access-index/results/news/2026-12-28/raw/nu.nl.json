@@ -1,0 +1,202 @@
+{
+ "domain": "nu.nl",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3170,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.nu.nl/sitemap_index.xml",
+   "https://www.nu.nl/sitemap_news.xml",
+   "https://www.nu.nl/sitemap_sections.xml",
+   "https://www.nu.nl/sitemap_general.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /api/\nDisallow: /blocks/\nDisallow: /component/\nDisallow: /components/\nDisallow: /zoeken\nDisallow: /*redirect=1*\n\nUser-agent: Googlebot-News\nDisallow: /advertorial/\nDisallow: /api/\nDisallow: /blocks/\nDisallow: /component/\nDisallow: /components/\nDisallow: /zoeken\nDisallow: /*redirect=1*\n\nUser-agent: AhrefsBot\nUser-agent: AI2Bot\nUser-agent: Amazonbot\nUser-agent: Amzn-SearchBot\nUser-agent: Amzn-User\nUser-agent: anthropic-ai\nUser-agent: Applebot\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Baiduspider\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGPT-User\nUser-agent: Claude\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: coccocbot-image\nUser-agent: coccocbot-web\nUser-agent: cohere-ai\nUser-agent: cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: Exabot\nUser-agent: Gemini-Deep-Research\nUser-agent: Google-Agent\nUser-agent: Google-Extended\nUser-agent: Google-NotebookLM\nUser-agent: GPTBot\nUser-agent: iAskBot\nUser-agent: icc-crawler\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: MistralAI-User/1.0\nUser-agent: MJ12bot\nUser-agent: OAI-SearchBot\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: proratainc\nUser-agent: proximic\nUser-agent: Scrunchbot\nUser-agent: SemrushBot\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SWA\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: Yandex\nUser-agent: YandexAccessibilityBot\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: YandexBot\nUser-agent: YandexFavicons\nUser-agent: YandexImages\nUser-agent: YandexMobileBot\nUser-agent: YandexRenderBot\nUser-agent: YandexRenderResourcesBot\nUser-agent: YouBot\nDisallow: /\n\nSitemap: https://www.nu.nl/sitemap_index.xml\nSitemap: https://www.nu.nl/sitemap_news.xml\nSitemap: https://www.nu.nl/sitemap_sections.xml\nSitemap: https://www.nu.nl/sitemap_general.xml\n\n# Alle auteurs-, naburige en databankrechten die op de inhoud en opmaak van de DPG Media websites\n# en DPG Media apps rusten, worden door DPG Media BV uitdrukkelijk voorbehouden. De inhoud van de\n# DPG Media websites en apps is uitsluitend voor persoonlijk, niet-commercieel gebruik en het is\n# niet toegestaan om gegevens van de website of uit de apps door middel van screen scraping\n# (of een andere geautomatiseerde werkwijze) te vergaren.\n# Zie ook de Gebruikersvoorwaarden van DPG Media B.V. op www.dpgmedia.nl Gebruiksvoorwaarden - DPG Media\n\n# All copyrights, neighbouring rights and database rights in the content and layout of the\n# DPG Media websites and DPG Media apps are explicitly reserved by DPG Media BV. The content of the DPG Media\n# websites and DPG Media apps is for personal, non-commercial use only and it is not allowed to\n# collect data from the website or from the apps by means of screen scraping (or any other\n# automated method).\n# See also the terms of use of DPG Media B.V. at www.dpgmedia.nl Gebruiksvoorwaarden - DPG Media\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://nu.nl/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://myprivacy.dpgmedia.nl/consent?siteKey=ucf98legs1caotgh&callbackUrl=https%3A%2F%2Fnu.nl%2Fprivacy-gate%2Faccept%3FredirectUri%3D%252F&isLoggedIn=false",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.23,
+  "words": 0,
+  "title": "DPG Media Privacy Gate",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": [
+   "authId",
+   "bm_s",
+   "bm_so",
+   "xAuthId",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "empty",
+  "words": 0,
+  "title": "DPG Media Privacy Gate",
+  "final_url": "https://myprivacy.dpgmedia.nl/consent?siteKey=ucf98legs1caotgh&callbackUrl=https%3A%2F%2Fnu.nl%2Fprivacy-gate%2Faccept%3FredirectUri%3D%252F&isLoggedIn=false",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

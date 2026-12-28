@@ -1,0 +1,236 @@
+{
+ "domain": "today.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 13822,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.today.com/sitemap/today/sitemap-index",
+   "https://www.today.com/sitemap/today/sitemap-news",
+   "https://www.today.com/sitemap/today/sitemap-curations",
+   "https://www.today.com/sitemap/today/sitemap-shop.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /search*\nDisallow: /xml/today/SitemapToday*.xml\nDisallow: /ajax*\nDisallow: /akam/\nDisallow: /mynewsapi/\n\n# Disallow Bots (Allow /shop only)\nUser-agent: AhrefsBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Amazonbot\nUser-agent: AmazonBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: anthropic-ai\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Applebot-Extended\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Archive.org_bot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Brightbot 1.0\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Bytespider\nUser-agent: ByteSpider Desktop\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: CCBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Claude-Web\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: cohere-ai\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: DataForSeoBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Diffbot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: FacebookBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: ImageBot/1.0\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: magpie-crawler\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-externalfetcher\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Meta-WebIndexer\nUser-agent: meta-webindexer/1.1\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: MistralAI-User\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: NagetBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: NewsNow\nDisallow: /\nAllow: /shop\nAllow: /shop/\n\nUser-agent: news-please\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: omgili\nUser-agent: omgilibot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Petalbot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: QuillBot\nUser-agent: quillbot.com\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: Scrapy\nDisallow: /\nAllow: /shop\nAllow: /shop/\n\nUser-agent: ShapBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: TurnitinBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\n\nUser-agent: ViennaTinyBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\nUser-agent: YouBot\nDisallow: /\nAllow: /shop\nAllow: /shop/\nAllow: /about/today/today-digital-masthead-rcna155416\nAllow: /about/today-rcna226078\nAllow: /information/join-today-live-plaza-t250868\nAllow: /start-today/app/supplemental-terms\nAllow: /information/closed-captioning-t215383\nAllow: /information/-us-send-today-your-questions-comments-t215381\n\n# Sitemaps\nSitemap: https://www.today.com/sitemap/today/sitemap-index\nSitemap: https://www.today.com/sitemap/today/sitemap-news\nSitemap: https://www.today.com/sitemap/today/sitemap-curations\nSitemap: https://www.today.com/sitemap/today/sitemap-shop.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.today.com",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.58,
+  "words": 3076,
+  "title": "Latest News, Videos & Guest Interviews from the Today Show on NBC | TODAYToday LogoSearchSearchNBC News LogoNBC News LogoToday Logo",
+  "jsonld_types": [
+   "@id",
+   "CollectionPage",
+   "Dataset",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PropertyValue",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx"
+  },
+  "cookie_names": [
+   "ng_geolocation",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.today.com",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.59,
+  "words": 3076,
+  "title": "Latest News, Videos & Guest Interviews from the Today Show on NBC | TODAYToday LogoSearchSearchNBC News LogoNBC News LogoToday Logo",
+  "jsonld_types": [
+   "@id",
+   "CollectionPage",
+   "Dataset",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PropertyValue",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx"
+  },
+  "cookie_names": [
+   "ng_geolocation",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3186,
+  "title": "Latest News, Videos & Guest Interviews from the Today Show on NBC | TODAY",
+  "final_url": "https://www.today.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai",
+   "DataDome"
+  ]
+ }
+}

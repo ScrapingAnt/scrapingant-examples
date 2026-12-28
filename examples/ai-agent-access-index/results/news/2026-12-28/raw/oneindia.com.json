@@ -1,0 +1,254 @@
+{
+ "domain": "oneindia.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2401,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 42
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.oneindia.com/sitemap-latest.xml",
+   "https://www.oneindia.com/sitemap_news.xml",
+   "https://www.oneindia.com/sitemap-index.xml",
+   "https://www.oneindia.com/sitemap-categories.xml",
+   "https://www.oneindia.com/sitemap-videos-index.xml",
+   "https://www.oneindia.com/sitemap-images-index.xml",
+   "https://www.oneindia.com/sitemap_cities.xml",
+   "https://www.oneindia.com/games/trivia-play/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Social media link-preview crawlers\n\nUser-agent: facebookexternalhit\nUser-agent: Facebot\nUser-agent: Twitterbot\nUser-agent: LinkedInBot\nUser-agent: WhatsApp\nUser-agent: TelegramBot\nUser-agent: Pinterestbot\nUser-agent: Slackbot\nUser-agent: Discordbot\nAllow: /\n\n\n# Default rules for all other crawlers\n\nUser-agent: *\nAllow: /\nDisallow: /peep/\nDisallow: /comment/\nDisallow: /temp/\nDisallow: /shorts/\nDisallow: /test/\nDisallow: /newsletter/\nDisallow: /*news-business-index*.html\nDisallow: /*news-sports-index*.html\nDisallow: /*news-international-index*.html\nDisallow: /*news-technology-index*.html\nDisallow: /*news-health-index*.html\nDisallow: /*news-india-index*.html\nDisallow: /scripts/\nDisallow: /*?content_id=*\nDisallow: /fb_oneindia_news/\nDisallow: /viral-share/\nDisallow: /press-release/*\nDisallow: /search/results.html*\nDisallow: /*?page*\nDisallow: /*?story*\nDisallow: /amphtml/topic/*\nDisallow: /amphtml/*/articlecontent-pf*\nDisallow: /common/mykhel_block/*\nDisallow: /videos/amphtml/\nDisallow: /videos/amphtml/*\nDisallow: /videos/search-videos/\nDisallow: /videos/homepagewidget/*\nDisallow: /videos/tagfeeds/*\nDisallow: /videos/locationfeeds_es/*\nDisallow: /db-common/*\nDisallow: /promos/\nDisallow: /cdn-cgi/\nDisallow: /advertise\nDisallow: /world-news/\nDisallow: /izooto/\nDisallow: /gaming-insights/\nDisallow: /webstories/\nDisallow: /common/browse-topic.html\nDisallow: /jokes/\nDisallow: /trivia/\nAllow: /trivia/_next/\n\n# Google advertising crawler\n\nUser-agent: Mediapartners-Google\nAllow: /\n\n# Google News crawler\n\nUser-agent: Googlebot-News\nAllow: /\n\n# Advertising crawler\n\nUser-agent: AmazonAdBot\nAllow: /\n\n# AI crawlers\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\n# Other crawlers\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: grapeshot\nAllow: /\n\nUser-agent: carbon-umbrella-bot\nAllow: /\n\nSitemap: https://www.oneindia.com/sitemap-latest.xml\nSitemap: https://www.oneindia.com/sitemap_news.xml\nSitemap: https://www.oneindia.com/sitemap-index.xml\nSitemap: https://www.oneindia.com/sitemap-categories.xml\nSitemap: https://www.oneindia.com/sitemap-videos-index.xml\nSitemap: https://www.oneindia.com/sitemap-images-index.xml\nSitemap: https://www.oneindia.com/sitemap_cities.xml\nSitemap: https://www.oneindia.com/games/trivia-play/sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.oneindia.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 2966,
+  "title": "News, Latest News, Today's News Headlines, Breaking News, LIVE News - Oneindia",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "Google Cloud"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm",
+    "cookie:__cflb"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "via": "1.1 google",
+   "cf-ray": "a710902b7bec0fcb-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "__cflb",
+   "_cfuvid",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.oneindia.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 2966,
+  "title": "News, Latest News, Today's News Headlines, Breaking News, LIVE News - Oneindia",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare",
+   "Google Cloud"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "via": "1.1 google",
+   "cf-ray": "a7109033db93efab-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "_cfuvid",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3140,
+  "title": "News, Latest News, Today's News Headlines, Breaking News, LIVE News - Oneindia",
+  "final_url": "https://www.oneindia.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Google Cloud"
+  ]
+ }
+}

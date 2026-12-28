@@ -1,0 +1,254 @@
+{
+ "domain": "wsj.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4318,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 50
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 50
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 50
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 50
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 50
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.wsj.com/sitemap.xml",
+   "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml",
+   "https://www.wsj.com/wsj_video_recent.xml",
+   "https://www.wsj.com/sitemap_topics.xml",
+   "https://www.wsj.com/sitemaps/web/wsj/en/sitemap_wsj_en_index.xml",
+   "https://www.wsj.com/live_news_sitemap.xml",
+   "https://www.wsj.com/authors_sitemap.xml",
+   "https://www.wsj.com/sitemaps/web/video/en/sitemap_video_en_index.xml",
+   "https://www.wsj.com/buyside/sitemap.xml",
+   "https://www.wsj.com/wsj_quote_index_sitemap.xml",
+   "https://www.wsj.com/wsjsitemaps/wsj_recipes.xml",
+   "https://www.wsj.com/sitemap_topic_collections.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# NOTICE: Collection of content and other data on https://www.wsj.com/ through\n# automated means is prohibited unless you have express written\n# permission from Dow Jones & Company, Inc. and may only be conducted for the\n# limited purpose contained in said permission.\n#\n# Dow Jones & Company, Inc. Terms of Use may be found at\n# https://www.dowjones.com/terms-of-use/\n#\n# If you would like to apply for permission to license the\n# intellectual property and/or other materials of Dow Jones & Company, Inc.\u2019s\n# brands, please contact us via email at copyright@dowjones.com.\n\nUser-agent: *\nDisallow: /\n\nUser-agent: googlebot\nUser-agent: googlebot-image\nUser-agent: GoogleOther\nUser-agent: Googlebot-Video\nUser-agent: Google-InspectionTool\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google-Mobile-Apps\nUser-agent: Storebot-Google\nUser-agent: google-read-aloud\nUser-agent: bingbot\nUser-agent: msnbot\nUser-agent: bingpreview\nUser-agent: slurp\nUser-agent: yahoo\nUser-agent: baiduspider\nUser-agent: Pinterestbot\nUser-agent: Yeti\nUser-agent: MojeekBot\nUser-agent: 360Spider\nUser-agent: google-cloudvertexbot\nUser-agent: duckduckbot\nUser-agent: Applebot\nUser-agent: flipboard\nUser-agent: qwantbot\nUser-agent: SeznamBot\n\n\n\nUser-agent: proximic\nUser-agent: admantx\nUser-agent: thetradedesk\nUser-agent: outbrain\nUser-agent: ias_crawler\nUser-agent: AmazonAdBot\nUser-agent: pubmatic\nUser-agent: smartologybot\nUser-agent: parselybot\nUser-agent: BomboraBot\nUser-agent: IllumaBot/1.0\nUser-agent: Publication-Access-for-Facebook\nUser-agent: Wallie\nUser-agent: mediapartners-google\nUser-agent: NewsRoom.BI\n\nUser-agent: Screaming Frog SEO Spider\nUser-agent: AhrefsBot\nUser-agent: SemrushBot\nUser-agent: SimilarWebBot\nUser-agent: SISTRIX\nUser-agent: botify\nUser-agent: Chrome-Lighthouse\n\n\n\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\n\n\nUser-agent: facebookexternalhit\nUser-agent: facebot\nUser-agent: twitterbot\nUser-agent: linkedinbot\nUser-agent: snapchat\nUser-agent: sentry\nUser-agent: Iframely\nUser-agent: Vocabtracker\nUser-agent: EpvzCrawl6194680250\nUser-agent: Citoid\nUser-agent: ZoteroTranslationServer\n\n\nAllow: /\nDisallow: /article_email/*\nDisallow: /user/*\nDisallow: /pdf/documents/*\nDisallow: /login/*\nDisallow: /acct/*\nDisallow: /msgcenter/*\nDisallow: /setup/*\nDisallow: /marketing/*\nDisallow: /public/article/*\nDisallow: /public/resources/documents/*\nDisallow: /public/search/\nDisallow: /public/search*\nDisallow: /search*\nDisallow: /public/page/wsj-x-marketing.html\nDisallow: /public/page/news-media-marketing.html\nDisallow: /public/page/0_0_WP_RT_MARKETING.html\nDisallow: /news/articles/SB2*\nDisallow: /news/articles/SB3*\nDisallow: /news/articles/SB4*\nDisallow: /articles/SB2*\nDisallow: /articles/SB3*\nDisallow: /articles/SB4*\nDisallow: /article/AP*\nDisallow: /article/BT-CO*\nDisallow: /article/DN-CO*\nDisallow: /article/PR-CO*\nDisallow: /article/HUG*\nDisallow: /video/search/*\nDisallow: /articles/BT-CO*\nDisallow: /articles/DN-CO*\nDisallow: /articles/PR-CO*\nDisallow: /news/articles/BT-CO*\nDisallow: /news/articles/DN-CO*\nDisallow: /news/articles/PR-CO*\nDisallow: /catchup/*\nDisallow: /articles/the-meaning-behind-juneteenth-11592413234\nDisallow: /emailservice/*\nDisallow: /emailsignup/*\nDisallow: /insetsrv/v1/*\nDisallow: /user/fpd/api/*\nDisallow: /Date(*\nDisallow: /auth/sso/proxy-login*\nDisallow: /client/\n\n# For Buyside Search Results\nDisallow: /buyside/search-results?*term=*\n# Don't crawl non-indexable sites\nDisallow: /*?type=mdc_*&id=*\nDisallow: /*?id=*&type=mdc_*\nDisallow: /market-data/quotes/*/options/*\nDisallow: /subscribe/?inttrackingCode=*\nDisallow: /subscribe/?template=*\n\n\nSitemap: https://www.wsj.com/sitemap.xml\nSitemap: https://www.wsj.com/wsjsitemaps/wsj_google_news.xml\nSitemap: https://www.wsj.com/wsj_video_recent.xml\nSitemap: https://www.wsj.com/sitemap_topics.xml\nSitemap: https://www.wsj.com/sitemaps/web/wsj/en/sitemap_wsj_en_index.xml\nSitemap: https://www.wsj.com/live_news_sitemap.xml\nSitemap: https://www.wsj.com/authors_sitemap.xml\nSitemap: https://www.wsj.com/sitemaps/web/video/en/sitemap_video_en_index.xml\nSitemap: https://www.wsj.com/buyside/sitemap.xml\nSitemap: https://www.wsj.com/wsj_quote_index_sitemap.xml\nSitemap: https://www.wsj.com/wsjsitemaps/wsj_recipes.xml\nSitemap: https://www.wsj.com/sitemap_topic_collections.xml\n\n\n",
+ "home_chrome": {
+  "status": 401,
+  "final_url": "https://www.wsj.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 8,
+  "title": "wsj.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "x-cache": "LambdaGeneratedResponse from cloudfront",
+   "via": "1.1 d0b542d4d983f78a581bde3d10c52382.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "V-hww2ghSK9S-yc3Lk6FuYK64g6oQpOnsoCi7wkl3touDV3pBXh3KA=="
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 401,
+  "final_url": "https://www.wsj.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 8,
+  "title": "wsj.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "x-cache": "LambdaGeneratedResponse from cloudfront",
+   "via": "1.1 4ccb8583c260b74ffec5a11826ef97c2.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "aSuMx2VKB0pANz2ahdvEP2pkGyzIyC_DCfrwxvZQpneggeS4GFR-Sw=="
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 12
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 401,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "wsj.com",
+  "final_url": "https://www.wsj.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ]
+ }
+}

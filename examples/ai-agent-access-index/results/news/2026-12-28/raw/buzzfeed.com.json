@@ -1,0 +1,232 @@
+{
+ "domain": "buzzfeed.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4414,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 25
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.buzzfeed.com/sitemap/buzzfeed.xml",
+   "https://www.buzzfeed.com/sitemap/tasty.xml",
+   "https://www.buzzfeed.com/sitemap/video.xml",
+   "https://www.buzzfeed.com/sitemap/shopping.xml",
+   "https://www.buzzfeed.com/sitemap/news.xml",
+   "https://www.buzzfeed.com/sitemap/buzzfeed-community.xml",
+   "https://www.buzzfeed.com/sitemap/editions.xml",
+   "https://www.buzzfeed.com/sitemap/news-archive.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: msnbot\nCrawl-delay: 120\nDisallow: /*.xml$\nDisallow: /buzz/*.xml$\nDisallow: /category/*.xml$\nDisallow: /mobile/\nDisallow: *?s=mobile\nDisallow: *?s=bpage-next\nDisallow: *?s=lightbox\nDisallow: /fabordrab/\nDisallow: /bfmp/\nDisallow: /buzzfeed/\nDisallow: /contest\nDisallow: /contests\nDisallow: /plugin/\nDisallow: /embed/\nDisallow: /_comments/\nDisallow: /bookmarks/\nDisallow: /drafts/\n\nUser-agent: *\nDisallow: /buzz/*.xml$\nDisallow: /category/*.xml$\nDisallow: /mobile/\nDisallow: *?s=bpage-next\nDisallow: *?s=lightbox\nDisallow: *?s=feedpager\nDisallow: /fabordrab/\nDisallow: /bfmp/\nDisallow: /buzzfeed/\nDisallow: /contest\nDisallow: /contests\nDisallow: /_ga/\nDisallow: /static/\nDisallow: /dashboard/\nDisallow: /plugin/\nDisallow: /api/\nDisallow: /buzzfeed/api/\nDisallow: /embed/\nDisallow: /_comments/\nDisallow: /bookmarks/\nDisallow: /drafts/\nDisallow: /bpage-preview/\nDisallow: /cms_preview_ui/\nDisallow: /cms_preview_ui_static/\nDisallow: /search/\n\nUser-agent: Amazonbot\nAllow: /rss-feeds/feeds/bf-amazon-ai-grounding.extended.xml\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: discobot\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Googlebot\nDisallow: /comments-api/\nDisallow: /content-reactions-api/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: TtoYouBot\nDisallow: /\n\nUser-agent: WebGPTBot\nDisallow: /\n\nUser-agent: Slurp\nCrawl-delay: 4\n\nUser-agent: Verity/1.1\nCrawl-delay: 20\nAllow: /$\nAllow: /*\nDisallow: /*.xml$\nDisallow: /buzz/*.xml$\nDisallow: /category/*.xml$\nDisallow: /mobile/\nDisallow: *?s=mobile\nDisallow: *?s=bpage-next\nDisallow: *?s=lightbox\nDisallow: *?s=feedpager\nDisallow: /fabordrab/\nDisallow: /bfmp/\nDisallow: /buzzfeed/\nDisallow: /contest\nDisallow: /contests\nDisallow: /_ga/\nDisallow: /static/\nDisallow: /dashboard/\nDisallow: /plugin/\nDisallow: /api/\nDisallow: /buzzfeed/api/\nDisallow: /embed/\nDisallow: /_comments/\nDisallow: /bookmarks/\nDisallow: /drafts/\nDisallow: /bpage-preview/\nDisallow: /cms_preview_ui/\nDisallow: /cms_preview_ui_static/\nDisallow: /search/\n\nUser-agent: Scope3/2.0 (scope3.com)\nAllow: /$\nAllow: /*\nDisallow: /*.xml$\nDisallow: /buzz/*.xml$\nDisallow: /category/*.xml$\nDisallow: /mobile/\nDisallow: *?s=mobile\nDisallow: *?s=bpage-next\nDisallow: *?s=lightbox\nDisallow: *?s=feedpager\nDisallow: /fabordrab/\nDisallow: /bfmp/\nDisallow: /buzzfeed/\nDisallow: /contest\nDisallow: /contests\nDisallow: /_ga/\nDisallow: /static/\nDisallow: /dashboard/\nDisallow: /plugin/\nDisallow: /api/\nDisallow: /buzzfeed/api/\nDisallow: /embed/\nDisallow: /_comments/\nDisallow: /bookmarks/\nDisallow: /drafts/\nDisallow: /bpage-preview/\nDisallow: /cms_preview_ui/\nDisallow: /cms_preview_ui_static/\nDisallow: /search/\n\nUser-agent: AmazonAdBot\nAllow: /$\nAllow: /*\nDisallow: /*.xml$\nDisallow: /buzz/*.xml$\nDisallow: /category/*.xml$\nDisallow: /mobile/\nDisallow: *?s=bpage-next\nDisallow: *?s=lightbox\nDisallow: *?s=feedpager\nDisallow: /fabordrab/\nDisallow: /bfmp/\nDisallow: /buzzfeed/\nDisallow: /contest\nDisallow: /contests\nDisallow: /_ga/\nDisallow: /static/\nDisallow: /dashboard/\nDisallow: /plugin/\nDisallow: /api/\nDisallow: /buzzfeed/api/\nDisallow: /embed/\nDisallow: /_comments/\nDisallow: /bookmarks/\nDisallow: /drafts/\nDisallow: /bpage-preview/\nDisallow: /cms_preview_ui/\nDisallow: /cms_preview_ui_static/\nDisallow: /search/\n\nSitemap: https://www.buzzfeed.com/sitemap/buzzfeed.xml\nSitemap: https://www.buzzfeed.com/sitemap/tasty.xml\nSitemap: https://www.buzzfeed.com/sitemap/video.xml\nSitemap: https://www.buzzfeed.com/sitemap/shopping.xml\nSitemap: https://www.buzzfeed.com/sitemap/news.xml\nSitemap: https://www.buzzfeed.com/sitemap/buzzfeed-community.xml\nSitemap: https://www.buzzfeed.com/sitemap/editions.xml\nSitemap: https://www.buzzfeed.com/sitemap/news-archive.xml\n\nUser-agent: yacybot\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.buzzfeed.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.25,
+  "words": 741,
+  "title": "BuzzFeedBuzzFeed HomepageBuzzFeedBuzzFeed TastyHuffPostBuzzFeedTrending",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-kcgs7200150-IAD, cache-iad-kcgs7200150-IAD, cache-bur-kbur8200152-BUR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "bf-browser-language",
+   "bf-geo-country",
+   "ccpa",
+   "dsl25_frhf",
+   "next-i18next",
+   "domain",
+   "expires",
+   "path",
+   "q"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.buzzfeed.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 741,
+  "title": "BuzzFeedBuzzFeed HomepageBuzzFeedBuzzFeed TastyHuffPostBuzzFeedTrending",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-kcgs7200150-IAD, cache-iad-kcgs7200150-IAD, cache-bur-kbur8200110-BUR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "bf-geo-country",
+   "ccpa",
+   "dsl25_frhf",
+   "next-i18next",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 406,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1840,
+  "title": "BuzzFeed",
+  "final_url": "https://www.buzzfeed.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

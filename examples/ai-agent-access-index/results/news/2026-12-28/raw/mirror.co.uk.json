@@ -1,0 +1,228 @@
+{
+ "domain": "mirror.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1900,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.mirror.co.uk/map_news.xml",
+   "https://www.mirror.co.uk/sitemaps/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.mirror.co.uk/map_news.xml\nSitemap: https://www.mirror.co.uk/sitemaps/sitemap_index.xml\nUser-agent: *\nDisallow: /topics/*\nDisallow: /topics\nDisallow: /*token=*\nCrawl-delay: 10.0\n\nDisallow: /search/\nDisallow: /comm-part-test/\nDisallow: /*service=ajax\nDisallow: /centenary-fund/\nDisallow: /3am/weird-celeb-news/xxx-1341448\nDisallow: /3am/weird-celeb-news/tamara-ecclestone-watched-boyfriends-sex-1341448\nDisallow: /comm-part-test/oh-like-beside-seaside-uk-1722203\nDisallow: /resources/js/s_code.js\nDisallow: /template/\nDisallow: /tv/tv-news/jean-alexander-dies-coronation-streets-3764827\nDisallow: /3am/celebrity-news/anne-kirkbride-dead-bill-roache-5013775\nDisallow: /lifestyle/cartoons/andy-capp/andy-capp\nDisallow: /lifestyle/cartoons/the-gag-vault/gag-vault\nDisallow: /lifestyle/cartoons/perishers/perishers\nDisallow: /lifestyle/cartoons/horace/horace\nDisallow: /lifestyle/cartoons/garth/garth\nDisallow: /lifestyle/cartoons/mandy/mandy\nDisallow: /lifestyle/cartoons/kerber-black/\nDisallow: /regression-test-home/\nDisallow: /5293/\nDisallow: /exclusive-offers/\n\n#Agent Specific Disallowed Sections\n\nUser-agent: daumoa\nDisallow: /\n\nUser-agent: Sosospider\nDisallow: /\n\nUser-agent: rogerbot\nDisallow: /\n\nUser-agent: semetrical\nDisallow: /\n\nUser-agent: Googlebot-News\nDisallow: /thedavedesk/\n\nUser-agent: AhrefsBot \nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-ai\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: grapeshot\nCrawl-delay: 0\n\nUser-agent: bingbot\nCrawl-delay: 1\n\nUser-agent: AmazonAdBot\nCrawl-delay: 0\n\nUser-agent: ozone\nCrawl-delay: 0\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n",
+ "home_chrome": {
+  "status": 202,
+  "final_url": "https://www.mirror.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.52,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [
+   "AWS"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server",
+    "header:x-amzn-waf-action",
+    "body:token\\.awswaf\\.com"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "x-amzn-waf-action": "challenge",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 d062c69343db4f085a1d46cfb4e8882e.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "-v92z7n2rkryd25jrHix_W5eo2B3QPh_DonsWHGV5e2KD7db9hELHw=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.mirror.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.39,
+  "words": 1157,
+  "title": "The Mirror: The Heart of Britain",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-served-by": "nat-cache-plus502.tm-aws.com",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 d49f89c3cff9df968ed15651608869d4.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "0kGec2DCLczne41ifOxfSgob7L9-otywyBV129SvQyx31ZYaSDtubg=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 202,
+  "outcome": "ok",
+  "words": 1005,
+  "title": "The Mirror: The Heart of Britain",
+  "final_url": "https://www.mirror.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "AWS"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

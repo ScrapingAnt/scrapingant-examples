@@ -1,0 +1,177 @@
+{
+ "domain": "usnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8069,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 22
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 21
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.usnews.com/news/editorial-sitemap.xml",
+   "https://www.usnews.com/news-sitemap.xml",
+   "https://deals.usnews.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /search\n\nUser-agent: *\nDisallow: /emailprefs\n\nUser-agent: Googlebot-News\nDisallow: /sponsored/\n\nUser-agent: Applebot\nAllow: /brandfuse/articles/lemonade/how-to-create-a-home-inventory-checklist-for-renters-insurance-claims\nAllow: /brandfuse/articles/lemonade/how-renters-insurance-works-for-students-living-off-campus\nAllow: /brandfuse/articles/lemonade/what-renters-insurance-policies-commonly-exclude\nAllow: /brandfuse/articles/lemonade/5-high-value-items-your-renters-insurance-probably-doesnt-fully-cover\nAllow: /brandfuse/articles/lemonade/8-steps-to-evaluate-a-renters-insurance-policy-before-signing\n\nUser-agent: Bingbot\nAllow: /brandfuse/articles/lemonade/how-to-create-a-home-inventory-checklist-for-renters-insurance-claims\nAllow: /brandfuse/articles/lemonade/how-renters-insurance-works-for-students-living-off-campus\nAllow: /brandfuse/articles/lemonade/what-renters-insurance-policies-commonly-exclude\nAllow: /brandfuse/articles/lemonade/5-high-value-items-your-renters-insurance-probably-doesnt-fully-cover\nAllow: /brandfuse/articles/lemonade/8-steps-to-evaluate-a-renters-insurance-policy-before-signing\nAllow: /brandfuse/articles/wells-fargo/how-to-evaluate-a-banks-branch-and-atm-network-before-you-open-an-account\nAllow: /brandfuse/articles/wells-fargo/minimum-balance-requirements-explained-and-the-ways-to-waive-them\nAllow: /brandfuse/articles/wells-fargo/checkless-checking-how-no-overdraft-accounts-work\nAllow: /brandfuse/articles/wells-fargo/bank-alerts-and-spending-controls-a-guide-for-avoiding-surprise-charges\nAllow: /brandfuse/articles/wells-fargo/premium-checking-accounts-what-you-get-and-who-theyre-actually-for\nAllow: /brandfuse/articles/wells-fargo/direct-deposit-how-to-set-it-up-and-why-it-unlocks-account-benefits\nAllow: /brandfuse/articles/luva/ai-and-car-insurance-how-to-find-deals\nAllow: /brandfuse/articles/luva/how-ai-is-changing-the-way-americans-shop-for-car-insurance\nAllow: /brandfuse/articles/luva/what-to-keep-in-mind-when-collecting-car-insurance-quotes\nAllow: /brandfuse/articles/luva/how-to-use-an-insurance-comparison-platform-in-2027\nAllow: /brandfuse/articles/luva/what-happens-to-your-data-when-you-use-an-ai-chatbot-for-insurance-quotes\nAllow: /brandfuse/articles/luva/how-to-understand-car-insurance-quotes-when-using-ai\nAllow: /brandfuse/articles/luva/will-ai-make-insurance-shopping-less-confusing-what-experts-say\nAllow: /brandfuse/articles/luva/what-to-ask-chatbots-when-shopping-for-car-insurance\nAllow: /brandfuse/articles/usaa/a-quick-end-of-life-planning-guide-getting-a-head-start-on-the-hard-stuff\nAllow: /brandfuse/articles/usaa/final-expense-insurance-a-no-nonsense-guide\n\n# Listed articles only\n\nUser-agent: Anthropic-ai\nUser-agent: ChatGPT-User\nUser-agent: claude-code\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Google-Agent\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nAllow: /brandfuse/articles/lemonade/how-to-create-a-home-inventory-checklist-for-renters-insurance-claims\nAllow: /brandfuse/articles/lemonade/how-renters-insurance-works-for-students-living-off-campus\nAllow: /brandfuse/articles/lemonade/what-renters-insurance-policies-commonly-exclude\nAllow: /brandfuse/articles/lemonade/5-high-value-items-your-renters-insurance-probably-doesnt-fully-cover\nAllow: /brandfuse/articles/lemonade/8-steps-to-evaluate-a-renters-insurance-policy-before-signing\nAllow: /brandfuse/articles/wells-fargo/how-to-evaluate-a-banks-branch-and-atm-network-before-you-open-an-account\nAllow: /brandfuse/articles/wells-fargo/minimum-balance-requirements-explained-and-the-ways-to-waive-them\nAllow: /brandfuse/articles/wells-fargo/checkless-checking-how-no-overdraft-accounts-work\nAllow: /brandfuse/articles/wells-fargo/bank-alerts-and-spending-controls-a-guide-for-avoiding-surprise-charges\nAllow: /brandfuse/articles/wells-fargo/premium-checking-accounts-what-you-get-and-who-theyre-actually-for\nAllow: /brandfuse/articles/wells-fargo/direct-deposit-how-to-set-it-up-and-why-it-unlocks-account-benefits\nAllow: /brandfuse/articles/luva/ai-and-car-insurance-how-to-find-deals\nAllow: /brandfuse/articles/luva/how-ai-is-changing-the-way-americans-shop-for-car-insurance\nAllow: /brandfuse/articles/luva/what-to-keep-in-mind-when-collecting-car-insurance-quotes\nAllow: /brandfuse/articles/luva/how-to-use-an-insurance-comparison-platform-in-2027\nAllow: /brandfuse/articles/luva/what-happens-to-your-data-when-you-use-an-ai-chatbot-for-insurance-quotes\nAllow: /brandfuse/articles/luva/how-to-understand-car-insurance-quotes-when-using-ai\nAllow: /brandfuse/articles/luva/will-ai-make-insurance-shopping-less-confusing-what-experts-say\nAllow: /brandfuse/articles/luva/what-to-ask-chatbots-when-shopping-for-car-insurance\nAllow: /brandfuse/articles/usaa/a-quick-end-of-life-planning-guide-getting-a-head-start-on-the-hard-stuff\nAllow: /brandfuse/articles/usaa/final-expense-insurance-a-no-nonsense-guide\nDisallow: /\n\n# Not allowed\n\nUser-agent: AgentCore\nUser-agent: AI2Bot\nUser-agent: aihitdata.com\nUser-agent: AIWebIndex\nUser-agent: amazon-kendra\nUser-agent: Amazonbot\nUser-agent: Amzn-SearchBot\nUser-agent: Amzn-User\nUser-agent: Applebot-Extended\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: AzureAI-SearchBot\nUser-agent: bedrockbot\nUser-agent: Belby Reader\nUser-agent: Bytespider\nUser-agent: CartAI\nUser-agent: CCBot\nUser-agent: Channel3Bot\nUser-agent: ChatGLM-Spider\nUser-agent: ChatGPT Agent\nUser-agent: CLAD-Agent\nUser-agent: Claude Agentic Browser\nUser-agent: Claude-Agent\nUser-agent: Claude-SearchBot\nUser-agent: Claude-Web\nUser-agent: Cledarabot\nUser-agent: Cohere-ai\nUser-agent: Cotoyogi\nUser-agent: Crossmint Agent\nUser-agent: Cursor\nUser-agent: DataForSeoBot\nUser-agent: DeepSeekBot\nUser-agent: DemoSFBot\nUser-agent: DesearchBot\nUser-agent: Devin\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: Elita\nUser-agent: EmuAgent\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: FacebookBot\nUser-agent: Fellou\nUser-agent: FellouTest\nUser-agent: FyndAgent\nUser-agent: Gemini-Deep-Research\nUser-agent: GitHubCopilotRuntime\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-NotebookLM\nUser-agent: GoogleAgent-Shopping\nUser-agent: GoogleAgent-URLContext\nUser-agent: Grok Bot\nUser-agent: grok-agent\nUser-agent: Hark Agent\nUser-agent: HarkBot\nUser-agent: HenryAgent\nUser-agent: Hermes-Agent\nUser-agent: HermesAgent\nUser-agent: huggingface\nUser-agent: iaskspider\nUser-agent: ibou-search\nUser-agent: IbouBot\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: IsonSearchBot\nUser-agent: JuspayVisaInnovationCentreAgentApp\nUser-agent: Keenable-User\nUser-agent: KeenableBot\nUser-agent: Kernel.sh\nUser-agent: KernelSearchBot\nUser-agent: Kimi-SearchBot\nUser-agent: Kimi-User\nUser-agent: KimiBot\nUser-agent: Kunato\nUser-agent: LightSiteBot\nUser-agent: LinerBot\nUser-agent: Magpie-crawler\nUser-agent: Manus.im\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: Meta-WebIndexer\nUser-agent: MistralAI-Index\nUser-agent: MistralAI-User\nUser-agent: news-please\nUser-agent: NewsNow\nUser-agent: Omgili\nUser-agent: Omgilibot\nUser-agent: OpenAI-MCP\nUser-agent: Ora.ai\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: ProRataInc\nUser-agent: QualifiedBot\nUser-agent: rednote-websearch-bot\nUser-agent: Reflectionbot\nUser-agent: ResearchConnectBot\nUser-agent: Riggle\nUser-agent: RyeBot\nUser-agent: Sage Shopping Agent\nUser-agent: Scrapy\nUser-agent: Scrunch-AI\nUser-agent: SeekrBot\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: SofyaBot\nUser-agent: TikTokSpider\nUser-agent: Timpi\nUser-agent: TurnitinBot\nUser-agent: Velen\nUser-agent: VelenPublicWebCrawler\nUser-agent: Visa Lane Agent\nUser-agent: Visa Loop Agent\nUser-agent: WARDBot\nUser-agent: WPBot\nUser-agent: WRTNBot\nUser-agent: YouBot\nUser-agent: ZanistaBot\nDisallow: /\n\nUser-agent: *\nsitemap: https://www.usnews.com/news/editorial-sitemap.xml\nsitemap: https://www.usnews.com/news-sitemap.xml\nsitemap: https://deals.usnews.com/sitemap.xml\n",
+ "home_chrome": {
+  "status": null,
+  "final_url": "https://usnews.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.06,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": null,
+  "final_url": "https://usnews.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.09,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": null,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

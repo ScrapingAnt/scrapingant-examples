@@ -1,0 +1,191 @@
+{
+ "domain": "cbc.ca",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2195,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots, scram\nUser-agent: *\nDisallow:   /*index.html$\nDisallow:   /sports/includes/\nDisallow:   /sports/hockey/includes/\nDisallow:   /sports/baseball/includes/\nDisallow:   /sports/basketball/includes/\nDisallow:   /sports/cfl/includes/\nDisallow:   /sports/nfl/includes/\nDisallow:   /sports/whatson/\nDisallow:   /sports/cfl/whatson/\nDisallow:   /sports/cfl/cfl-on-cbc/includes/\nDisallow:   /sports/hockey/whatson/\nDisallow:   /sports/hockey/fantasypool/\nDisallow:   /sports/hockey/hnic/includes/\nDisallow:   /sports/hockey/hnic/bios/\nDisallow:   /cp/\nDisallow:   /m/rich/\nDisallow:   /search/\nDisallow:   /photogallery/*.xml$\nDisallow:   /cgi-bin/\nDisallow:   /money/stockChart.jsp\nDisallow:   /money/stockQuoteChart.jsp\nDisallow:   /money/stockQuote.jsp\nDisallow:   /index.new.html\nDisallow:   /podcasting/includes/tsoas.xml\nDisallow:   /podcasting/includes/theheart.xml\nDisallow:   /podcasting/includes/bloodlines.xml\nDisallow:   /podcasting/includes/resistance.xml\nDisallow:   /podcasting/includes/levillage.xml\nDisallow:   /podcasting/includes/histoirecrochie.xml\nDisallow:   /podcasting/includes/brainwash.xml\nDisallow:   /podcasting/includes/hollywoodexiles.xml\nDisallow:   /podcasting/includes/avril.xml\nDisallow:   /podcasting/includes/goldscam.xml\nDisallow:   /podcasting/includes/benevaasktheexperts.xml\nDisallow:   /podcasting/includes/wbtc.xml\nDisallow:   /dc/\n\nUser-agent: Bingbot\nAllow: /doncherry/\n\nUser-agent: Googlebot-News\nDisallow: /radio/thisisthat/\nDisallow: /comedy/\nDisallow: /radio/becausenews/\nDisallow: /radio/podcasts/comedy/\nDisallow: /radio/thedebaters/\nDisallow: /radio/irrelevantshow/\nDisallow: /radio/laughoutloud/\nDisallow: /kimsconvenience/\nDisallow: /22minutes/\nDisallow: /workinmoms/\nDisallow: /schittscreek/\nDisallow: /mrd/\nDisallow: /baroness/\nDisallow: /fourinthemorning/\nDisallow: /mercerreport/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Anthropic-ai\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-Agent: DeepSeek\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.cbc.ca/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.44,
+  "words": 1052,
+  "title": "CBC.ca - watch, listen, and discover with Canada's Public BroadcasterMenuTelevisionheadphoneCustomizearrow_rightarrow_rightPrevious itemNext itemPrevious itemNext itemplayclosed captionplayclosed capt",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.b2c1c917.1798460857.31986b58"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.cbc.ca/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.19,
+  "words": 1052,
+  "title": "CBC.ca - watch, listen, and discover with Canada's Public BroadcasterMenuTelevisionheadphoneCustomizearrow_rightarrow_rightPrevious itemNext itemPrevious itemNext itemplayclosed captionplayclosed capt",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.b2c1c917.1798460858.31986d44"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "Error"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "domain": "manchestereveningnews.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 996,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.manchestereveningnews.co.uk/map_news.xml",
+   "https://www.manchestereveningnews.co.uk/sitemaps/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.manchestereveningnews.co.uk/map_news.xml\nSitemap: https://www.manchestereveningnews.co.uk/sitemaps/sitemap_index.xml\nUser-agent: *\nDisallow: /topics/*\nDisallow: /topics\nDisallow: /*token=*\nDisallow: /search/\nDisallow: /comm-part-test/\nDisallow: /*service=ajax\nDisallow: /*.ece\nDisallow: /5293/\nDisallow: /special-features/premium-offers\nDisallow: /exclusive-offers/\nCrawl-delay: 10.0\n\nUser-agent: semetrical\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-ai\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: grapeshot\nCrawl-delay: 0\n\nUser-agent: bingbot\nCrawl-delay: 1\n\nUser-agent: AmazonAdBot\nCrawl-delay: 0\n\nUser-agent: ozone\nCrawl-delay: 0\n\nUser-agent: Meta-ExternalAgent\nDisallow: /",
+ "home_chrome": {
+  "status": 202,
+  "final_url": "https://www.manchestereveningnews.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.56,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [
+   "AWS"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server",
+    "header:x-amzn-waf-action",
+    "body:token\\.awswaf\\.com"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "x-amzn-waf-action": "challenge",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 ea616b46cffefe382adc8a3aaad64c5c.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "dhdAVCQN3qStwHsWZZcpYof96IqotUTv9ko12qiHb_StWuoYhmbgQA=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.manchestereveningnews.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.37,
+  "words": 2093,
+  "title": "Manchester Evening News: Number one for news, opinion, sport & celebrity news",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-served-by": "reg-cache-plus502.tm-aws.com",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 ee40b6fb86110741a6ccff39169674a0.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "KFK-S8c9aIh-yTpbTqHJAUvCV2VRGoPdU2ynP5kgB1wInhyS0pZHxA=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 202,
+  "outcome": "ok",
+  "words": 1931,
+  "title": "Manchester Evening News: Number one for news, opinion, sport & celebrity news",
+  "final_url": "https://www.manchestereveningnews.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "AWS"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

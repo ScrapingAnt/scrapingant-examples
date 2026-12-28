@@ -1,0 +1,232 @@
+{
+ "domain": "eenadu.net",
+ "robots": {
+  "basis": "parsed",
+  "via": "Chrome UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 3553,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 6
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 6
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.eenadu.net/sitemap-news.xml",
+   "https://www.eenadu.net/sitemap.xml",
+   "https://www.eenadu.net/sitemap-text.xml",
+   "https://www.eenadu.net/sitemap-image.xml",
+   "https://www.eenadu.net/sitemap-video.xml",
+   "https://www.eenadu.net/sitemap-categories.xml",
+   "https://www.eenadu.net/sitemap-topics.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /sitemap-news.xml\r\nDisallow: /adsdemo/*\r\nDisallow: /home_html/*.html\r\nDisallow: /home_html/*.php\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nDisallow: /twsreact/*\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nAllow: /\r\n\r\n#Googlebot Desktop & Smart Phone\r\nUser-agent: Googlebot\r\nAllow: /sitemap-news.xml\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\nUser-agent: Googlebot-news\r\nAllow: /sitemap-news.xml\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\nUser-agent: Googlebot-Image\r\nAllow: /sitemap_image.xml\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\nUser-agent: Googlebot-Video\r\nAllow: /sitemap_video.xml\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\n#Facebook\r\nUser-agent: facebookexternalhit\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\n#Desktop & Mobile AdSense\r\nUser-agent: Mediapartners-Google\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\nUser-agent: bingbot\r\nAllow: /sitemap-news.xml\r\nDisallow: /telugu-news/*/0610/*\r\nDisallow: /telugu-news/*/6402/*\r\nDisallow: /mobileapp/*\r\nDisallow: /telugu-news/elections/*/3610/*\r\nAllow: /\r\n\r\nsitemap: https://www.eenadu.net/sitemap-news.xml\r\nsitemap: https://www.eenadu.net/sitemap.xml\r\nsitemap: https://www.eenadu.net/sitemap-text.xml\r\nsitemap: https://www.eenadu.net/sitemap-image.xml\r\nsitemap: https://www.eenadu.net/sitemap-video.xml\r\nsitemap: https://www.eenadu.net/sitemap-categories.xml\r\nsitemap: https://www.eenadu.net/sitemap-topics.xml\r\n\r\n# AI Bots Start \r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\nUser-agent: Google-CloudVertexBot\r\nDisallow: /\r\n\r\nUser-agent: Gemini-Deep-Research\r\nDisallow: /\r\n\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: Claude-Web\r\nDisallow: /\r\n\r\nUser-agent: Claude-User\r\nDisallow: /\r\n\r\nUser-agent: Claude-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: Omgilibot\r\nDisallow: /\r\n\r\nUser-agent: Omgili\r\nDisallow: /\r\n\r\nUser-agent: Diffbot\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\nUser-agent: ImagesiftBot \r\nDisallow: /\r\n\r\nUser-agent: cohere-ai\r\nDisallow: /\r\n\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\nUser-agent: Perplexity-User\r\nDisallow: /\r\n\r\nUser-agent: FacebookBot\r\nDisallow: /\r\n\r\nUser-agent: Meta-ExternalAgent\r\nDisallow: /\r\n\r\nUser-agent: Meta-WebIndexer\r\nDisallow: /\r\n\r\nUser-agent: Meta-ExternalFetcher\r\nDisallow: /\r\n\r\nUser-agent: Applebot\r\nDisallow: /\r\n\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\n\r\nUser-agent: Amazonbot\r\nDisallow: /\r\n\r\nUser-agent: DataForSeoBot\r\nDisallow: /\r\n\r\nUser-agent: DuckAssistBot\r\nDisallow: /\r\n\r\nUser-agent: MistralAI-User\r\nDisallow: /\r\n\r\nUser-agent: Webz.io\r\nDisallow: /\r\n\r\nUser-agent: ICC-Crawler\r\nDisallow: /\r\n\r\nUser-agent: archive.org_bot\r\nDisallow: /\r\n\r\nUser-agent: ia_archiver-web.archive.org\r\nDisallow: /\r\n\r\nUser-agent: ia_archiver\r\nDisallow: /\r\n\r\n# AI Bots End\r\n ",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.eenadu.net/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.06,
+  "words": 1352,
+  "title": "Latest Telugu News | Breaking News Telugu | Telugu News Today | News in Telugu - Eenadu",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 a58010dcda9232fe5c2a002d88847c0a.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "lcvQ5sdYhqqLO9p9AWXovmtZTM24sBROd2GGb3jvDc11_WNW27zF3Q=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.eenadu.net/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 1.02,
+  "words": 713,
+  "title": "Page not found - Eenadu.net",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ItemList",
+   "ListItem",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 8d2552c29f99236ee52fe0ed4751fbf4.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "dB67PlzqwpQ9j5orMotjHqHiyY4MPS8ls71eJBWJ0IgRYV7TiggECQ=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 948,
+  "title": "Latest Telugu News | Breaking News Telugu | Telugu News Today | News in Telugu - Eenadu",
+  "final_url": "https://www.eenadu.net/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

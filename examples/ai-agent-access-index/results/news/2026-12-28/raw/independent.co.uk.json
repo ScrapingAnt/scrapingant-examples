@@ -1,0 +1,230 @@
+{
+ "domain": "independent.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1305,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 43
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.independent.co.uk/sitemaps/googlenews",
+   "https://www.independent.co.uk/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\n\n\nUser-agent: *\n\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /_fs-ch-\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\nDisallow: /img/placeholder.gif\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\nDisallow: /internal-api/\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/password/\nDisallow: /?q=user/register/\nDisallow: /?q=user/login/\nDisallow: /?q=user/logout/\nDisallow: /pugpig/\nDisallow: /videorequest\nDisallow: /api/\nDisallow: /api/html/\nDisallow: /api/user/\nDisallow: /71347885/\nDisallow: /cb\n\n# Ignore liveblog pagination and swipe tracking\nDisallow: *itm_channel=native\nDisallow: *?page=\n\n# Ignore refresh URLs\nDisallow: /*ILC-refresh\n\nUser-agent: Nutch\nDisallow: /\nSitemap: https://www.independent.co.uk/sitemaps/googlenews\nSitemap: https://www.independent.co.uk/sitemap.xml\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.independent.co.uk/us",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.26,
+  "words": 1355,
+  "title": "The Independent | Latest news and features from US, UK and worldwide",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-cache": "HIT, MISS, MISS",
+   "x-served-by": "cache-lga-kjfk8660023-LGA, cache-phx1710066-PHX, cache-phx1710066-PHX"
+  },
+  "cookie_names": [
+   "Locale",
+   "_pc_subscriber_origin",
+   "anon-session-id",
+   "esi-permutive-id",
+   "esi-uuid",
+   "feat__article_complete_tracking_commercial",
+   "feat__piano_use_vanity_domain",
+   "gdpr",
+   "is_mobile_or_tablet",
+   "subscriber_origin",
+   "Expires",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.independent.co.uk/us",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.31,
+  "words": 1355,
+  "title": "The Independent | Latest news and features from US, UK and worldwide",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-cache": "HIT, MISS, MISS",
+   "x-served-by": "cache-lga-kjfk8660034-LGA, cache-phx1710092-PHX, cache-phx1710092-PHX"
+  },
+  "cookie_names": [
+   "Locale",
+   "_pc_subscriber_origin",
+   "anon-session-id",
+   "esi-permutive-id",
+   "esi-uuid",
+   "feat__article_complete_tracking_commercial",
+   "feat__piano_use_vanity_domain",
+   "gdpr",
+   "is_mobile_or_tablet",
+   "subscriber_origin",
+   "Expires",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 410,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

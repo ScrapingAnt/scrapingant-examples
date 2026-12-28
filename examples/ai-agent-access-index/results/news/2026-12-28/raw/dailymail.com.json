@@ -1,0 +1,236 @@
+{
+ "domain": "dailymail.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7228,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.dailymail.com/google-news-sitemap.xml",
+   "https://www.dailymail.com/video-new-sitemap.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2021.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2022.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2023.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2024.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2025.xml",
+   "https://www.dailymail.com/sitemap-articles-year~2026.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2021.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2022.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2023.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2024.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2025.xml",
+   "https://www.dailymail.com/sitemap-videos-year~2026.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Robots.txt for https://www.dailymail.com/ updated 10/12/2026\n#\n#\n# Daily Mail content is made available for your personal and non-commercial\n# use subject to our Terms and Conditions of use:\n# https://www.dailymail.com/terms\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# DMG MEDIA LIMITED.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# For any licensing queries please contact partnerships@dmgmedia.co.uk.\n#\n#\n# All Robots\nUser-agent: *\n#\n# Begin Standard Rules\nDisallow: /*readcommentshtml*\nDisallow: /*login?redirectPath=\nDisallow: /*logout?redirectPath=\nDisallow: /*nextThread.html\nDisallow: /*previousThread.html\nDisallow: /*questionId*\nDisallow: /*selectedImage*\nDisallow: /*threadIndex=*\nDisallow: /*topGallery*\nDisallow: /ce/item.cms*\nDisallow: /guide/*\nDisallow: /registration/*\nDisallow: /best-buys/clickout/*\nDisallow: /best-buys/m/clickout/*\nDisallow: /weather.html?latitude=*\nDisallow: /weather.html?old=*\nDisallow: /home/search.html*\nDisallow: /best-buys/mercury/out*\nDisallow: /api/infinite-list.html\nDisallow: /mobileapps/*\n\n#\n# Disallow Money for Google News\nUser-agent: Googlebot-News\nDisallow: /tmoney/*\n#\n# Allow Adsense\nUser-agent: Mediapartners-Google\nDisallow:\n#\n#\nUser-agent: CrystalSemanticsBot\nDisallow: /\n#\nUser-agent: archive-it.org\nUser-agent: archive.org_bot\nUser-agent: ArchiveBot\nUser-agent: Arquivo-web-crawler\nUser-agent: Authory\nUser-agent: babel\nUser-agent: bl.uk_ldfc_bot\nUser-agent: bl.uk_ldfc_renderbot\nUser-agent: bne.es_bot\nUser-agent: bnf.fr_bot\nUser-agent: ecoresearch\nUser-agent: ecoresearchCrawler\nUser-agent: Europarchive.org\nUser-agent: kb.dk_bot\nUser-agent: Kulturarw3\nUser-agent: LivelapBot\nUser-agent: mediacloud\nUser-agent: mirrorweb\nUser-agent: MSIECrawler\nUser-agent: nationalarchives.gov.uk\nUser-agent: netarkivet.dk\nUser-agent: netEstate NE Crawler\nUser-agent: Nicecrawler\nUser-agent: nl-israel_iaharvester2026\nUser-agent: nlnbot\nUser-agent: nlncrawler\nUser-agent: PageFreezer\nUser-agent: SafeDNS\nUser-agent: SmarshBot\nUser-agent: special_archiver\nUser-agent: tkl.iis.u-tokyo.ac.jp\nUser-agent: TurnitinBot\nUser-agent: webarchiv.cz\nUser-agent: WordPress.com mShots\nUser-agent: XY-Archive-Compliance-Archiver\nUser-agent: XY-Archive-Compliance-Crawler\nDisallow: /\n#\nUser-agent: AhrefsBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: amazon-bedrock-knowledgebase\nUser-agent: amazon-kendra-\nUser-agent: amazon-Quick\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Apify\nUser-agent: ApifyBot\nUser-agent: ApifyWebsiteContentCrawler\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bravebot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: CloudflareBrowserRenderingCrawler\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: CohereBot\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: Doubaobot\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: ElevenlabsBot\nUser-agent: ElevenlabsCrawler\nUser-agent: ERNIEBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: FacebookBot\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: Gemini-Deep-Research\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: GPTBot-Search\nUser-agent: Grok\nUser-agent: Hunyuan\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KeenableBot\nUser-agent: KimiBot\nUser-agent: KimiCrawler\nUser-agent: KunatoCrawler\nUser-agent: LinerBot\nUser-agent: Linkup-User\nUser-agent: LinkupBot\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: Meta-WebIndexer\nUser-agent: MistralAI-Training\nUser-agent: MistralAI-User\nUser-agent: MistralBot\nUser-agent: Newscatcher\nUser-agent: NewscatcherBot\nUser-agent: OAI-Operator\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: QwenBot\nUser-agent: rednote-websearch-bot\nUser-agent: Reflectionbot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: ShapBot\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligent Bot\nUser-agent: TavilyBot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: wpbot\nUser-agent: WRTNBot\nUser-agent: xAI-SearchBot\nUser-agent: YiBot\nUser-agent: YouBot\nUser-agent: AgentDataBot\nUser-agent: artsdata-crawler\nUser-agent: BeansLLM-CorpusBot\nUser-agent: BixelBot\nUser-agent: Brightbot\nUser-agent: CloudVertexBot\nUser-agent: CragCrawler\nUser-agent: Crawlspace\nUser-agent: Datenbank Crawler\nUser-agent: DesearchBot\nUser-agent: HenkBot\nUser-agent: ImageBot\nUser-agent: imageSpider\nUser-agent: Keenable-User\nUser-agent: laion-huggingface-processor\nUser-agent: LCC\nUser-agent: micro-crawl\nUser-agent: MoonshotBot\nUser-agent: MoonSpider\nUser-agent: Mozilla-Tabstack\nUser-agent: netEstate Imprint Crawler\nUser-agent: Quartr Crawler\nUser-agent: Querit-SearchBot\nUser-agent: QueritBot\nUser-agent: recraft-image-dataset\nUser-agent: RiverBot\nUser-agent: SalamandraVLM\nUser-agent: SBIntuitionsBot\nUser-agent: ScryBot\nUser-agent: SerpApiDensityBench\nUser-agent: SofyaBot\nUser-agent: SperidLabsResearchCrawler\nUser-agent: Spider\nUser-agent: TalarionFrontierCrawler\nUser-agent: Terra Cotta\nUser-agent: TerraCotta\nAllow: /*_.html\nAllow: /llms.txt\nDisallow: /\n#\n#Allow Google sandbox privacy testing\nUser-agent: GoogleOther\nAllow: /.well-known/privacy-sandbox-attestations.json\nDisallow: /\n#\n# Sitemap Files\nSitemap: https://www.dailymail.com/google-news-sitemap.xml\nSitemap: https://www.dailymail.com/video-new-sitemap.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2026.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2026.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.dailymail.com/ushome/index.html",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.6,
+  "words": 10633,
+  "title": "US Home | Daily Mail Online",
+  "jsonld_types": [
+   "CollectionPage",
+   "ListItem",
+   "NewsArticle",
+   "WebSite",
+   "itemList"
+  ],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "x-robots-tag": "noarchive"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.dailymail.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "x-robots-tag": "noarchive"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 39628
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 14
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 28,
+  "title": "Access Denied",
+  "final_url": "https://www.dailymail.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

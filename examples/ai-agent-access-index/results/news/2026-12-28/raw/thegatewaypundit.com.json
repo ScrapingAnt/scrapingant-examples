@@ -1,0 +1,229 @@
+{
+ "domain": "thegatewaypundit.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2482,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 29
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.thegatewaypundit.com/sitemap.xml",
+   "https://www.thegatewaypundit.com/news-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# TheGatewayPundit.com\r\n# Robots Exclusion Protocol\r\n\r\n# XML Sitemaps\r\nSitemap: https://www.thegatewaypundit.com/sitemap.xml\r\nSitemap: https://www.thegatewaypundit.com/news-sitemap.xml\r\n\r\n# ==================================================\r\n# General crawling rules\r\n# ==================================================\r\n\r\nUser-agent: *\r\n\r\n# WordPress administration\r\nDisallow: /wp-admin/\r\nDisallow: /wp-login.php\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\n# Internal search\r\nDisallow: /search/\r\nDisallow: /*?s=\r\nDisallow: /*&s=\r\n\r\n# WordPress query parameters\r\nDisallow: /*?p=\r\nDisallow: /*&p=\r\nDisallow: /*?author=\r\nDisallow: /*&author=\r\nDisallow: /*?preview=\r\nDisallow: /*&preview=\r\nDisallow: /*?replytocom=\r\nDisallow: /*&replytocom=\r\n\r\n# Legacy WordPress endpoints\r\nDisallow: /*wp-comments*\r\nDisallow: /*wp-trackback*\r\nDisallow: /*wp-feed*\r\n\r\n# Calendar and event parameters\r\nDisallow: /*?ical=\r\nDisallow: /*&ical=\r\nDisallow: /*?tribe-bar-date=\r\nDisallow: /*&tribe-bar-date=\r\nDisallow: /*?ajaxCalendar=\r\nDisallow: /*&ajaxCalendar=\r\n\r\n# Non-editorial sections\r\nDisallow: /wp-content/uploads/*\r\nDisallow: /members/\r\nDisallow: /admin_page/\r\nDisallow: /campaign/\r\nDisallow: /twitter/\r\nDisallow: /youtube/\r\n\r\n# ==================================================\r\n# Social media link previews\r\n# ==================================================\r\n\r\nUser-agent: Twitterbot\r\nUser-agent: facebookexternalhit\r\nUser-agent: facebot\r\nAllow: /\r\n\r\n# ==================================================\r\n# AI training and data collection\r\n# ==================================================\r\n\r\nUser-agent: GPTBot\r\nUser-agent: ClaudeBot\r\nUser-agent: GoogleOther\r\nUser-agent: Google-Extended\r\nUser-agent: Amazonbot\r\nUser-agent: Applebot-Extended\r\nUser-agent: CCBot\r\nUser-agent: Bytespider\r\nUser-agent: TikTokSpider\r\nUser-agent: FacebookBot\r\nUser-agent: Meta-ExternalAgent\r\nDisallow: /\r\n\r\n# ==================================================\r\n# Third-party SEO and commercial data collection\r\n# ==================================================\r\n\r\nUser-agent: AhrefsBot\r\nUser-agent: AhrefsSiteAudit\r\nUser-agent: SemrushBot\r\nUser-agent: SemrushBot-SA\r\nUser-agent: SemrushBot-BA\r\nUser-agent: SemrushBot-SI\r\nUser-agent: SemrushBot-SWA\r\nUser-agent: SemrushBot-CT\r\nUser-agent: SemrushBot-BM\r\nUser-agent: SplitSignalBot\r\nUser-agent: rogerbot\r\nUser-agent: dotbot\r\nUser-agent: MJ12bot\r\nUser-agent: DataForSeoBot\r\nUser-agent: RavenCrawler\r\nUser-agent: Screaming Frog SEO Spider\r\nDisallow: /\r\n\r\n# End robots.txt",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.thegatewaypundit.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 1747,
+  "title": "The Gateway Pundit \u2022 Where Hope Finally Made A Comeback \u2022 Conservative news and commentary covering breaking politics, elections, free speech, culture, investigative journalism, and current eventsRumb",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a710905d7b3b26d2-LAX"
+  },
+  "cookie_names": [
+   "_cfuvid",
+   "Domain",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.thegatewaypundit.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 1747,
+  "title": "The Gateway Pundit \u2022 Where Hope Finally Made A Comeback \u2022 Conservative news and commentary covering breaking politics, elections, free speech, culture, investigative journalism, and current eventsRumb",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a71090659debb09b-LAX"
+  },
+  "cookie_names": [
+   "_cfuvid",
+   "Domain",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3300,
+  "title": "The Gateway Pundit \u2022 Where Hope Finally Made A Comeback \u2022 Conservative news and commentary covering breaking politics, elections, free speech, culture, investigative journalism, and current events",
+  "final_url": "https://www.thegatewaypundit.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

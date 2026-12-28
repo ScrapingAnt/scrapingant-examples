@@ -1,0 +1,246 @@
+{
+ "domain": "corriere.it",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 14809,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 107
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 107
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.corriere.it/feed-hp/homepage-restyle-2025.xml",
+   "https://www.corriere.it/salute/sitemap-dizionario-corriere-salute.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/video/Corriere.xml",
+   "https://www.corriere.it/rss/sitemap_v2.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Economia.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Scienze.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Interni.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Esteri.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Sport.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Politica.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute__Figli__e__Genitori.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute__Sportello__Cancro.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Elezioni.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Tecnologia.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Offerte__recensioni.xml",
+   "https://www.corriere.it/dynamic-feed/rss/section/Dataroom.xml",
+   "https://www.corriere.it/rss/sitemap/Motori.xml",
+   "https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Spettacoli.xml",
+   "https://vivimilano.corriere.it/sitemap_index.xml"
+  ],
+  "content_signals": [
+   "search=yes, ai-train=no, ai-input=no"
+  ],
+  "cloudflare_managed": true
+ },
+ "robots_txt": "# Inizio Bot Exclusion Protocol\nUser-agent: GPTBot\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: AmazonAdBot\nAllow: /\nUser-agent: Google-CloudVertexBot\nDisallow: /\nUser-agent: AppleBot\nDisallow: /\nAllow: /nativeadv/\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Amazonbot\nAllow: /\nUser-agent: Amzn-SearchBot\nDisallow: /\nUser-agent: Meta-ExternalAgent\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: Claude-Web\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: PerplexityBot\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: PetalBot\nDisallow: /\nUser-agent: Yandex\nDisallow: / # prohibits crawling for the entire site\nUser-agent: Bytespider\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: Diffbot-User\nDisallow: /\nUser-agent: YouBot\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: NovriumRanker\nDisallow: /\nUser-agent: Stucco5000\nDisallow: /\nUser-agent: Baiduspider\nDisallow: /\nUser-agent: Baiduspider-render\nDisallow: /\nUser-agent: Claude-User\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: Claude-SearchBot\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /nativeadv/\nAllow: /offerte-recensioni/\nUser-agent: ExaSearchBot\nDisallow: /\nUser-agent: EditorialBot\nDisallow: /\nUser-agent: Yeti\nDisallow: /\nUser-agent: Feedjack\nDisallow: /\nUser-agent: um-IC\nDisallow: /\nUser-agent: MetaDataScraper\nDisallow: /\nUser-agent: QlyzeBot\nDisallow: /\nUser-agent: Claude-Code\nDisallow: /\nUser-agent: ChatGPT Operator\nDisallow: /\nUser-agent: cohere-ai\nDisallow: /\nUser-agent: cohere-training-data-crawler\nDisallow: /\nUser-agent: AI2Bot\nDisallow: /\nUser-agent: Ai2Bot-Dolma\nDisallow: /\nUser-agent: DuckAssistBot\nDisallow: /\nUser-agent: quillbot.com\nDisallow: /\nUser-agent: Big Sur AI\nDisallow: /\nUser-agent: DigitalOceanGenAICrawler\nDisallow: /\nUser-agent: SBIntuitionsBot\nDisallow: /\nUser-agent: LINER Bot\nDisallow: /\nUser-agent: PanguBot\nDisallow: /\nUser-agent: img2dataset\nDisallow: /\nUser-agent: MyCentralAIScraperBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: omgilibot\nDisallow: /\nUser-agent: Webzio-Extended\nDisallow: /\nUser-agent: SeekrBot\nDisallow: /\nUser-agent: Seekr\nDisallow: /\nUser-agent: iaskspider\nDisallow: /\nUser-agent: iaskspider/2.0\nDisallow: /\nUser-agent: yacy\nDisallow: /\nUser-agent: yacybot\nDisallow: /\nUser-agent: NovaAct\nDisallow: /\nUser-agent: Firecrawl\nDisallow: /\nUser-agent: Crawl4AI\nDisallow: /\nUser-agent: crawler4j\nDisallow: /\nUser-agent: imgproxy\nDisallow: /\nUser-agent: news-please\nDisallow: /\nUser-agent: EchoboxBot\nDisallow: /\nUser-agent: Echobot Bot\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: LivelapBot\nDisallow: /\nUser-agent: hada.news\nDisallow: /\nUser-agent: imediaethics.org\nDisallow: /\nUser-agent: Barkrowler\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: coccocbot-web\nDisallow: /\nUser-agent: SeekportBot\nDisallow: /\nUser-agent: Arquivo-web-crawler\nDisallow: /\nUser-agent: Crawlspace\nDisallow: /\nUser-agent: Factset_spyderbot\nDisallow: /\nUser-agent: ISSCyberRiskCrawler\nDisallow: /\nUser-agent: ICC-Crawler\nDisallow: /\nUser-agent: Cotoyogi\nDisallow: /\nUser-agent: Kangaroo Bot\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: Turnitin\nDisallow: /\nUser-agent: MoodleBot\nDisallow: /\nUser-agent: netEstate Imprint Crawler\nDisallow: /\nUser-agent: QualifiedBot\nDisallow: /\nUser-agent: VelenPublicWebCrawler\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\nUser-agent: Poseidon Research Crawler\nDisallow: /\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\nUser-agent: JenkersBot\nDisallow: /\nUser-agent: MauiBot\nDisallow: /\nUser-agent: Bravest\nDisallow: /\nUser-agent: DeepSeekBot\nDisallow: /\nUser-agent: DeepSeek-Crawler\nDisallow: /\nUser-agent: MistralBot\nDisallow: /\nUser-agent: MistralAI-User\nDisallow: /\nUser-agent: xAI-Grok\nDisallow: /\nUser-agent: GrokBot\nDisallow: /\nUser-agent: amazon-kendra\nDisallow: /\nUser-Agent: __usage_ai-training\nDisallow: /\nUser-agent: ShapBot\nDisallow: /\nUser-agent: TalarionSearchBot\nDisallow: /\nUser-agent: serpstatbot\nDisallow: /\nUser-agent: KeenableBot\nDisallow: /\nUser-agent: AionBot\nDisallow: /\nUser-agent: peer39_crawler\nDisallow: /\nUser-agent: SentiBot\nDisallow: /\nUser-agent: Freshbot\nDisallow: /\nUser-agent: NewsRoom.BI\nAllow: /\nUser-agent: HBLinkResearch\nDisallow: /\nUser-agent: Assaybot\nDisallow: /\nUser-agent: GnowitNewsbot\nDisallow: /\nUser-agent: CheckSiti-Monitor\nDisallow: /\nUser-agent: SEOkicks\nDisallow: /\nUser-agent: stormcrawler-warc\nDisallow: /\nUser-agent: LogicMonitor\nDisallow: /\nUser-agent: aidealioBot\nDisallow: /\nUser-agent: ias-sync\nDisallow: /\nUser-agent: NewsMage\nDisallow: /\nUser-agent: LinkupBot\nDisallow: /\nUser-agent: Newslitbot\nDisallow: /\nUser-agent: GandulMonitor\nDisallow: /\nUser-agent: ExteContextCrawl\nDisallow: /\nUser-agent: NeuwoBot\nDisallow: /\nUser-agent: ExaUser\nDisallow: /\nUser-agent: Moreover\nDisallow: /\nUser-agent: MuckRackFeedParser\nDisallow: /\nUser-agent: HomininBot\nDisallow: /\nUser-agent: Daum\nDisallow: /\nUser-agent: Bravebot\nDisallow: /\nUser-agent: Sogou web spider\nDisallow: /\nUser-agent: AionityBot\nDisallow: /\nUser-agent: KimiBot\nDisallow: /\nUser-agent: Kimi-SearchBot\nDisallow: /\nUser-agent: MoonshotBot\nDisallow: /\nUser-agent: Qwenbot\nDisallow: /\nUser-agent: ChatGLM-Spider\nDisallow: /\nUser-agent: Hunyuan\nDisallow: /\nUser-agent: OAI-AdsBot\nDisallow: /\nUser-agent: AutoBot Corresponsal\nDisallow: /\nUser-agent: keys-so-bot\nDisallow: /\nUser-agent: MaxPointCrawler\nDisallow: /\n# Fine Bot Exclusion Protocol\n\nUser-agent: *\nAllow: /\nContent-Signal: search=yes, ai-train=no, ai-input=no\nDisallow: /*?*app_name=\nDisallow: /*?*matchcenter=\nDisallow: *{{data.c.link_offerId}}\n\n\nDisallow: *(none)\nDisallow: *?RedirectUrl\nDisallow: /privacy.shtml \nDisallow: /abbonati.Suspended/\nDisallow: /corcommunitynew/accesso/LogOut.do\nDisallow: /indexMethodeProve.shtml\nDisallow: /apw.js\nDisallow: /salute/cardiologia/sintomi-infartosintomi-infarto\nDisallow: /salute/cardiologia/sintomi-infartoheart-attack-symptoms\nDisallow: /salute/cardiologia/sintomi-infartos\u00c3\u00adntomas-ataque-card\u00c3\u00adaco\nDisallow: /salute/cardiologia/sintomi-infartosymptomes-infarctus\nDisallow: /salute/cardiologia/sintomi-infarto\u00d1\u0081\u00d0\u00b8\u00d0\u00bc\u00d0\u00bf\u00d1\u201a\u00d0\u00be\u00d0\u00bc\u00d1\u2039-\u00d0\u00b8\u00d0\u00bd\u00d1\u201e\u00d0\u00b0\u00d1\u20ac\u00d0\u00ba\u00d1\u201a\u00d0\u00b0\nDisallow: /salute/cardiologia/sintomi-infarto\u00e5\u00bf\u0192\u00e8\u201a\u0152\u00e6\u00a2\u2014\u00e5\u00a1\u017e\u00e7\u2014\u2021\u00e7\u0160\u00b6\nDisallow: /salute/cardiologia/sintomi-infarto\u00d8\u00b7\u00d8\u00a8 \u00d8\u00a7\u00d9\u201e\u00d9\u201a\u00d9\u201e\u00d8\u00a8\nDisallow: /salute/cardiologia/sintomi-infartosimptome-de-atac-de-cord\nDisallow: /salute/sportello_cancro/jsp/*\nDisallow: /corrierecalcio/app/formazione/\nDisallow: /preview/\nDisallow: /dwc-xalok/\nDisallow: /ssi/\nDisallow: /tools/\nDisallow: /linked_webroots/\nDisallow: /english/includes_methode/\nDisallow: /includes_methode/\nDisallow: /community-corriere/\nDisallow: /widget/\nDisallow: /dwc/\nDisallow: /digital-edition/\nDisallow: /correlati/\nDisallow: /cinema/icortissimi-ended/\nDisallow: /ZCestino/\nDisallow: /prova/\nDisallow: /test/\nDisallow: /landing/wrapped-2023/\nDisallow: /test_mf/\nDisallow: /piano-511/\nDisallow: /b2b/\nDisallow: /_template/\nDisallow: /_docs/\nDisallow: /_temp/\nDisallow: /cf/\nDisallow: /servizi/\nDisallow: /salute/dizionario/dizionarioSearch.jsp\nDisallow: /sportello-cancro/dizionario/\nDisallow: /dilatua/proRecensione.do\nDisallow: /newsletter/nl_economia.html\n# vecchia ultima ora\nDisallow: /ultima_ora/\n#Dizionario della Salute \nDisallow: /salute/dizionario/dizionarioSearch.jsp \nDisallow: /salute/dizionario/pages/results.jsp\nDisallow: /cronache/speciali/2010/maturita/test-universita.shtml\nDisallow: /smallApp/tellafriend/\nDisallow: /*_print.html$\nDisallow: /*.xml\nDisallow: /account/ \nAllow: /account/login$ \nDisallow: /account/login? \nDisallow: /gallery/*/vuoto.shtml\nDisallow: *pwcmp=\nDisallow: *reader_id=\nDisallow: /cruciverba_old/\nAllow:    /salute/il-medico-risponde/sitemap.xml\nAllow:    /salute/il-medico-risponde/news/sitemap.xml\nAllow: \t  /salute/sitemap-dizionario-corriere-salute.xml\nAllow:    /dynamic-sitemap/sitemap-last-100/*.xml\nAllow:    /dynamic-feed/*.xml\nAllow: \t  /cook*sitemap*.xml\nAllow:    /guida-autovelox-e-codice-della-strada/sitemap.xml\nAllow:    /radio/$\nAllow:    /radio/index.shtml\nAllow:    /servizi/$\nAllow:    /ultima_ora/agrnews.jsp\nAllow:    /showcase/*.xml\nAllow:    /economia/chiedi-esperto/sitemap.xml\nAllow:    /economia/chiedi-esperto/news/sitemap.xml\nAllow:    /sette/speciale-presidenziali-usa-2024-harris-contro-trump/rss/*.xml\nAllow:    /dynamic-sitemap/corriere/video/lezioni*sitemap*.xml\n\n\n# item\nDisallow: /corrierepedia\nDisallow: /firme/pierluigi-battista_80\nDisallow: /cook/ricette/ricerca\nDisallow: /CorriereAppNews/\nDisallow: /corrierepoint/\nDisallow: /index_mobile_tst_hp_mob_b.shtml\nDisallow: /*app_v2\nDisallow: /*app_v1\nAllow: /sitemap*.xml\n# Allow: /notizie-ultima-ora/rss_col.xml\nAllow: /rss/*.xml\nAllow: /salute/sitemap-dizionario.xml\nAllow: /rss/ultimora.xml\n# Allow: /rss/homepage.xml\nAllow: /feed-hp/homepage-restyle-2025.xml\n# Allow: /notizie-ultima-ora/sitemap-news.xml\n#richiesta da Ruggiero BG27112011\nAllow: /editorspicks/\nAllow: /oroscopo/sitemap.xml\nAllow: /sport/risultati-live/sitemap.xml\nAllow: /elezioni/*.xml\nDisallow: /*?q=\nDisallow: /*?f=\nDisallow: /*?s=\nDisallow: /*?searchType=\nDisallow: /*articleurl=\nDisallow: /economia/quiz/\nDisallow: /offerta-speciale-limitata/\nDisallow: /*?*rid=*&*destination=*\nDisallow: /*?*destination=*&*rid=*\nDisallow: /nazionale-2025/\n\nSitemap: https://www.corriere.it/feed-hp/homepage-restyle-2025.xml\nSitemap: https://www.corriere.it/salute/sitemap-dizionario-corriere-salute.xml \nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/video/Corriere.xml\nSitemap: https://www.corriere.it/rss/sitemap_v2.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Economia.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Scienze.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Interni.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Esteri.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Sport.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Politica.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute__Figli__e__Genitori.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Salute__Sportello__Cancro.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Elezioni.xml\n\n#CORRIERE-452 2018-10-08\n\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Tecnologia.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Offerte__recensioni.xml\nSitemap: https://www.corriere.it/dynamic-feed/rss/section/Dataroom.xml\nSitemap: https://www.corriere.it/rss/sitemap/Motori.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Spettacoli.xml\nSitemap: https://vivimilano.corriere.it/sitemap_index.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Cook.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Tecnologia.xml\nSitemap: https://www.corriere.it/oroscopo/sitemap.xml\nSitemap: https://www.corriere.it/elezioni/sitemap/sitemap.xml\nSitemap: https://www.corriere.it/sport/risultati-live/sitemap.xml\nSitemap: https://www.corriere.it/salute/il-medico-risponde/sitemap.xml\nSitemap: https://www.corriere.it/salute/il-medico-risponde/news/sitemap.xml\nSitemap: https://www.corriere.it/rss/sitemap/lettere-al-direttore.xml\nSitemap: https://www.corriere.it/rss/sitemap/lo-dico-al-corriere.xml\nSitemap: https://www.corriere.it/rss/sitemap/Cook-Last.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Scuola.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Animali.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Opinioni.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Caffe-gramellini.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Ultimo-banco.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Letti-da-rifarei.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Piccole-dosi.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/L-angolo.xml \nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Padiglione-italia.xml \nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Facce-nuove.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Ritorno-in-solferino.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Oriente-occidente.xml \nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Sette.xml\nSitemap: https://www.corriere.it/economia/chiedi-esperto/sitemap.xml\nSitemap: https://www.corriere.it/economia/chiedi-esperto/news/sitemap.xml\nSitemap: https://www.corriere.it/studio/sitemap-studio.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Moda.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/BuoneNotizie.xml\nSitemap: https://www.corriere.it/dynamic-feed/rss/section/lettere-al-direttore.xml\nSitemap: https://www.corriere.it/dynamic-feed/rss/section/lo-dico-al-corriere.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/lettere__al__direttore.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/lo__dico__al__corriere.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Frammenti-ferruccio-de-bortoli.xml\nSitemap: https://www.corriere.it/dynamic-feed/rss/section/frammenti-di-ferruccio-de-bortoli.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/corriere/video/lezioni/sitemap-aggregation-index.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/corriere/le-lezioni-del-corriere/sitemap.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Giochi.xml\nSitemap: https://www.corriere.it/guida-autovelox-e-codice-della-strada/sitemap.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Autovelox.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Motori.xml\nSitemap: https://borsa.corriere.it/sitemap.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/nativeadv.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/dalle_aziende.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/150anni.xml\nSitemap: https://www.corriere.it/dynamic-sitemap/sitemap-last-100/Cultura.xml\n\n\n\n\n\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.corriere.it/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.78,
+  "words": 6034,
+  "title": "Corriere della Sera: News e Ultime notizie in tempo reale da Italia e MondoCorriere della SeraCorriere della Sera",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "Thing"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-ams-eham8680085-AMS, cache-ams-eham8680085-AMS, cache-hhr-khhr2060054-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.corriere.it/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.72,
+  "words": 6042,
+  "title": "Corriere della Sera: News e Ultime notizie in tempo reale da Italia e MondoCorriere della SeraCorriere della Sera",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "Thing"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-ams-eham8680085-AMS, cache-ams-eham8680085-AMS, cache-hhr-khhr2060035-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 65
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 5785,
+  "title": "Corriere della Sera: News e Ultime notizie in tempo reale da Italia e Mondo",
+  "final_url": "https://www.corriere.it/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

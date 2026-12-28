@@ -1,0 +1,233 @@
+{
+ "domain": "apnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1419,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://apnews.com/ap-sitemap.xml",
+   "https://apnews.com/news-sitemap-content.xml",
+   "https://apnews.com/hubs-sitemap-content.xml",
+   "https://apnews.com/video-sitemap.xml",
+   "https://apnews.com/author-sitemap-content.xml",
+   "https://apnews.com/projects/elections-2026/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-Agent: *\nDisallow: *_ptid=*\nDisallow: *?prx_t=*\nDisallow: /zephr*\nDisallow: /blaize*\nDisallow: /search?q=*\nDisallow: /*.rss\nDisallow: /buyline-shopping/*\nDisallow: /buyline-personal-finance/*\nDisallow: *?jw_start\nDisallow: *&jw_start\nDisallow: /gallery/\nDisallow: /config/newrelic/prod\nDisallow: /parsely-api-endpoint\nDisallow: /apdata/\nDisallow: /article/border-immigration-election-2182fec11fa008ec96c4202e5656d19e\nDisallow: /api/v2/feed/\nDisallow: /press-release/*\nDisallow: /*/widgets/\nDisallow: /*/widget/\nDisallow: /scripts/CustomNews.js\n\n# Monitoring Test\n\nSitemap: https://apnews.com/ap-sitemap.xml\nSitemap: https://apnews.com/news-sitemap-content.xml\nSitemap: https://apnews.com/hubs-sitemap-content.xml\nSitemap: https://apnews.com/video-sitemap.xml\nSitemap: https://apnews.com/author-sitemap-content.xml\nSitemap: https://apnews.com/projects/elections-2026/sitemap-index.xml\n\n# Disallow Rules\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytedance\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://apnews.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108ee15aed885c-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://apnews.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108ee85a19d0c6-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 6
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 36,
+  "title": "Just a moment...",
+  "final_url": "https://apnews.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

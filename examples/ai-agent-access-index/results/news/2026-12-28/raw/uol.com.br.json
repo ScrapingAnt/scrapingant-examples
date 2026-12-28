@@ -1,0 +1,227 @@
+{
+ "domain": "uol.com.br",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2515,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.uol.com.br/carros/sitemap/v2/news-01.xml",
+   "https://www.uol.com.br/ecoa/sitemap/news-01.xml",
+   "https://www.uol.com.br/esporte/sitemap/v2/news-01.xml",
+   "https://www.uol.com.br/nossa/sitemap/news-01.xml",
+   "https://www.uol.com.br/splash/sitemap/news-01.xml",
+   "https://www.uol.com.br/tilt/sitemap/news-01.xml",
+   "https://www.uol.com.br/universa/sitemap/v2/news-01.xml",
+   "https://www.uol.com.br/vivabem/sitemap/v2/news-01.xml",
+   "https://c.jsuol.com.br/assets/jupiter-news/?resource-id=sitemap&source=toca/index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt\n#\nUser-agent: *\nSitemap: https://www.uol.com.br/carros/sitemap/v2/news-01.xml\nSitemap: https://www.uol.com.br/ecoa/sitemap/news-01.xml\nSitemap: https://www.uol.com.br/esporte/sitemap/v2/news-01.xml\nSitemap: https://www.uol.com.br/nossa/sitemap/news-01.xml\nSitemap: https://www.uol.com.br/splash/sitemap/news-01.xml\nSitemap: https://www.uol.com.br/tilt/sitemap/news-01.xml\nSitemap: https://www.uol.com.br/universa/sitemap/v2/news-01.xml\nSitemap: https://www.uol.com.br/vivabem/sitemap/v2/news-01.xml\nSitemap: https://c.jsuol.com.br/assets/jupiter-news/?resource-id=sitemap&source=toca/index.xml\nAllow: /\nDisallow: /carros/dev/\nDisallow: /*?uol_app\nDisallow: /*?*&uol_app\nUser-agent: Google-Extended\nDisallow: /\nAllow: /*.ghtm$\nUser-agent: AI2Bot\nDisallow: /\nUser-agent: Amazonbot\nDisallow: /\nUser-agent: Anthropic-ai\nDisallow: /\nUser-agent: Applebot\nDisallow: /\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: AwarioRssBot\nDisallow: /\nUser-agent: AwarioSmartBot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: Claude-SearchBot\nDisallow: /\nUser-agent: Claude-User\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Cohere-ai\nDisallow: /\nUser-agent: cohere-training-data-crawler\nDisallow: /\nUser-agent: Cotoyogi\nDisallow: /\nUser-agent: DataForSeoBot\nDisallow: /\nUser-agent: Datenbank Crawler\nDisallow: /\nUser-agent: DeepSeek\nDisallow: /\nUser-agent: Devin\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: DuckAssistBot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: Factset_spyderbot\nDisallow: /\nUser-agent: Gemini-Deep-Research\nDisallow: /\nUser-agent: GoogleAgent-Mariner\nDisallow: /\nUser-agent: ICC-Crawler\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: Kangaroo Bot\nDisallow: /\nUser-agent: Meta-ExternalAgent\nDisallow: /\nUser-agent: Meta-ExternalFetcher\nDisallow: /\nUser-agent: MistralAI-User\nDisallow: /\nUser-agent: netEstate Imprint Crawler\nDisallow: /\nUser-agent: NovaAct\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: Omgilibot\nDisallow: /\nUser-agent: Operator\nDisallow: /\nUser-agent: PanguBot\nDisallow: /\nUser-agent: Peer39_crawler/1.0\nDisallow: /\nUser-agent: Perplexity-User\nDisallow: /\nUser-agent: PerplexityBot\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\nUser-agent: Qwen\nDisallow: /\nUser-agent: SemrushBot-OCOB\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: Twitterbot\nDisallow: /\nUser-agent: Webzio-Extended\nDisallow: /\nUser-agent: YouBot\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.uol.com.br/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.13,
+  "words": 2289,
+  "title": "UOL - Seu universo online",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "server": "marrakesh 1.25.0",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 57f41aad94f098341f96b1f114a3411a.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "QFodobf9KomjHw_xhxZ7P2QjHJ4IcsoENvxmaLJXnY2vhk_nMPu6qg=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.uol.com.br/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.68,
+  "words": 2289,
+  "title": "UOL - Seu universo online",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "server": "marrakesh 1.25.0",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 51c8d32ba0e9c6917c7d94b7c7d126bc.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "ywOxRDmy95c-RDarTAKuHa0viUyvgDHTMT7QyZ9r4YcA3jLrWkKclA=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1847,
+  "title": "UOL - Seu universo online",
+  "final_url": "https://www.uol.com.br/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

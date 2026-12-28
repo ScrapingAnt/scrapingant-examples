@@ -1,0 +1,222 @@
+{
+ "domain": "elpais.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7777,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 16
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: PetalBot\nDisallow: /\n\n# Bloque bots global confirmado 20260505\nUser-agent: bedrock-agentcore-browser\nDisallow: /\n\nUser-agent: Amazon-Bot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: AmazonProductDiscoveryBot\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: Arquivo-web-crawler\nDisallow: /\n\nUser-agent: bnf.fr_bot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Claude-Extension\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Comet\nDisallow: /\n\nUser-agent: CloudFlare-AlwaysOnline\nDisallow: /\n\nUser-agent: Cloudflare-Healthchecks\nDisallow: /\n\nUser-agent: CloudflareBrowserRendering\nDisallow: /\n\nUser-agent: Cloudflare-Radar\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\nUser-agent: Moreover\nDisallow: /\n\nUser-agent: Adbeat\nDisallow: /\n\nUser-agent: Argus\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: Baiduspider-image\nDisallow: /\n\nUser-agent: Bitdefender\nDisallow: /\n\nUser-agent: Blogtrottr\nDisallow: /\n\nUser-agent: BloombergBot\nDisallow: /\n\nUser-agent: BoardReader\nDisallow: /\n\nUser-agent: checkmy.ws\nDisallow: /\n\nUser-agent: Clickagy\nDisallow: /\n\nUser-agent: CookieBot\nDisallow: /\n\nUser-agent: cXensebot\nDisallow: /\n\nUser-agent: DataObserver\nDisallow: /\n\nUser-agent: DomainStatsBot\nDisallow: /\n\nUser-agent: Embedly\nDisallow: /\n\nUser-agent: Feedspotbot\nDisallow: /\n\nUser-agent: FlipboardProxy\nDisallow: /\n\nUser-agent: Getintent\nDisallow: /\n\nUser-agent: Google-Apps-Script\nDisallow: /\n\nUser-agent: GoogleDrive\nDisallow: /\n\nUser-agent: Grapevine6\nDisallow: /\n\nUser-agent: Gumgum\nDisallow: /\n\nUser-agent: HaloBot\nDisallow: /\n\nUser-agent: HubSpot Crawler\nDisallow: /\n\nUser-agent: IbouBot\nDisallow: /\n\nUser-agent: Inout\nDisallow: /\n\nUser-agent: LinerBot\nDisallow: /\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: Manus\nDisallow: /\n\nUser-agent: Meltwater\nDisallow: /\n\nUser-agent: Metajob\nDisallow: /\n\nUser-agent: Muckrack\nDisallow: /\n\nUser-agent: NetSeer\nDisallow: /\n\nUser-agent: Netvibes\nDisallow: /\n\nUser-agent: Onyphe\nDisallow: /\n\nUser-agent: OpenClaw\nDisallow: /\n\nUser-agent: Opoint\nDisallow: /\n\nUser-agent: OutbrainBot\nDisallow: /\n\nUser-agent: PlumAnalytics\nDisallow: /\n\nUser-agent: ProSitemaps\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: proximic\nDisallow: /\n\nUser-agent: PubMatic\nDisallow: /\n\nUser-agent: Quantcastbot\nDisallow: /\n\nUser-agent: SearchConcepts\nDisallow: /\n\nUser-agent: Semantic-Visions\nDisallow: /\n\nUser-agent: SentiBot\nDisallow: /\n\nUser-agent: Sindup\nDisallow: /\n\nUser-agent: Sirdata\nDisallow: /\n\nUser-agent: SmartologyBot\nDisallow: /\n\nUser-agent: Superfeedr\nDisallow: /\n\nUser-agent: surlybot\nDisallow: /\n\nUser-agent: Synaptive\nDisallow: /\n\nUser-agent: TinEye\nDisallow: /\n\nUser-agent: Trendiction\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Ubermetrics\nDisallow: /\n\nUser-agent: Vebidoo\nDisallow: /\n\nUser-agent: Webcorp\nDisallow: /\n\nUser-agent: Weborama\nDisallow: /\n\nUser-agent: WebPageTest\nDisallow: /\n\nUser-agent: YandexAccessibilityBot\nDisallow: /\n\nUser-agent: YandexDirect\nDisallow: /\n\nUser-agent: YandexDirectDyn\nDisallow: /\n\nUser-agent: YaDirectFetcher\nDisallow: /\n\nUser-agent: YandexFavicons\nDisallow: /\n\nUser-agent: YandexMetrika\nDisallow: /\n\nUser-agent: YandexMobileBot\nDisallow: /\n\nUser-agent: YandexNews\nDisallow: /\n\nUser-agent: YandexRCA\nDisallow: /\n\nUser-agent: YandexRenderResourcesBot\nDisallow: /\n\nUser-agent: YandexUserproxy\nDisallow: /\n\n# OAI-AdsBot se mantiene permitido y no se bloquea.\n\n# Parametros transversales\nUser-agent: *\nDisallow: /*core_dmena\n\nUser-agent: *\nDisallow: /pruebas/\nDisallow: /publicidad/\nDisallow: /notificarelacionadas\nDisallow: /*.swf$\nDisallow: /eskupTSUpdate\nDisallow: /ThreadeskupSimple\nDisallow: /OuteskupSimple\n# Anadidos 20250325 por oscarf\nDisallow: /Ineskup\nDisallow: /Outeskup\nDisallow: /OuteskupSimpleMustache\nDisallow: /Msgeskup\nDisallow: /Profileeskup\nDisallow: /Threadeskup\n\n# Disallow: /.well-known/amphtml/\nDisallow: /t/\nDisallow: *?preview=true$\n\n# Bots bloqueados\nUser-agent: 008\nDisallow: /\nUser-agent: AddThis.com\nDisallow: /\nUser-agent: admantx\nDisallow: /\nUser-agent: AhrefsBot\nDisallow: /\nUser-agent: BDCbot\nDisallow: /\nUser-agent: Bender\nDisallow: /\nUser-agent: BIXOCRAWLER\nDisallow: /\nUser-agent: bl.uk_lddc_bot\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: BUbiNG\nDisallow: /\nUser-agent: Cliqzbot\nDisallow: /\nUser-agent: CNCDialer\nDisallow: /\nUser-agent: crawler4j\nDisallow: /\nUser-agent: CrystalSemanticsBot\nDisallow: /\nUser-agent: CyberAlert\nDisallow: /\nUser-agent: DigExt\nDisallow: /\nUser-agent: discobot\nDisallow: /\nUser-agent: discoverybot\nDisallow: /\nUser-agent: dloader\nDisallow: /\nUser-agent: dloader(NaverRobot)\nDisallow: /\nUser-agent: DOC\nDisallow: /\nUser-agent: Download Ninja\nDisallow: /\nUser-agent: DTS Agent\nDisallow: /\nUser-agent: Exabot\nDisallow: /\nUser-agent: Ezooms\nDisallow: /\nUser-agent: FairShare\nDisallow: /\nUser-agent: Fetch\nDisallow: /\nUser-agent: Flamingo_SearchEngine\nDisallow: /\nUser-agent: Genieo\nDisallow: /\nUser-agent: Gigabot\nDisallow: /\nUser-agent: grub-client\nDisallow: /\nUser-agent: Heritrix\nDisallow: /\nUser-agent: heritrix/3.3.0\nDisallow: /\nUser-agent: HTTrack\nDisallow: /\nUser-agent: integromedb\nDisallow: /\nUser-agent: IstellaBot\nDisallow: /\nUser-agent: JikeSpider\nDisallow: /\nUser-agent: Jyxobot\nDisallow: /\nUser-agent: k2spider\nDisallow: /\nUser-agent: Kimengi\nDisallow: /\nUser-agent: Kimengi/nineconnections.com\nDisallow: /\nUser-agent: larbin\nDisallow: /\nUser-agent: LexxeBot/1.0\nDisallow: /\nUser-agent: libwww\nDisallow: /\nUser-agent: linko\nDisallow: /\nUser-agent: Livelapbot\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: Maxthon\nDisallow: /\nUser-agent: MetaURI\nDisallow: /\nUser-agent: Microsoft.URL.Control\nDisallow: /\nUser-agent: Moreoverbot\nDisallow: /\nUser-agent: MSIECrawler\nDisallow: /\nUser-agent: nabot\nDisallow: /\nUser-agent: NaverBot\nDisallow: /\nUser-agent: NerdByNature.Bot\nDisallow: /\nUser-agent: netEstate NE Crawler\nDisallow: /\nUser-agent: NetSeer crawler\nDisallow: /\nUser-agent: Newscan\nDisallow: /\nUser-agent: NextGenSearchBot\nDisallow: /\nUser-agent: NPBot\nDisallow: /\nUser-agent: nutch\nDisallow: /\nUser-agent: Offline Explorer\nDisallow: /\nUser-agent: omgilibot\nDisallow: /\nUser-agent: Orthogaffe\nDisallow: /\nUser-agent: PiplBot\nDisallow: /\nUser-agent: Pixray-Seeker\nDisallow: /\nUser-agent: psbot\nDisallow: /\nUser-agent: QuerySeekerSpider\nDisallow: /\nUser-agent: seokicks\nDisallow: /\nUser-agent: SEOkicks-Robot\nDisallow: /\nUser-agent: SiteBot\nDisallow: /\nUser-agent: SiteBot/0.1\nDisallow: /\nUser-agent: sitecheck.internetseer.com\nDisallow: /\nUser-agent: SiteSnagger\nDisallow: /\nUser-agent: Slurp\nDisallow: /\nUser-agent: sogou\nDisallow: /\nUser-agent: Sosospider\nDisallow: /\nUser-agent: Spinn3r\nDisallow: /\nUser-agent: Teleport\nDisallow: /\nUser-agent: TeleportPro\nDisallow: /\nUser-agent: trendictionbot\nDisallow: /\nUser-agent: trovitBot\nDisallow: /\nUser-agent: UbiCrawler\nDisallow: /\nUser-agent: uMBot-LN\nDisallow: /\nUser-agent: UnisterBot\nDisallow: /\nUser-agent: UniversalFeedParser\nDisallow: /\nUser-agent: WBSearchBot\nDisallow: /\nUser-agent: WebCopier\nDisallow: /\nUser-agent: WebReaper\nDisallow: /\nUser-agent: WebStripper\nDisallow: /\nUser-agent: WebZIP\nDisallow: /\nUser-agent: WeSEE:Search\nDisallow: /\nUser-agent: wget\nDisallow: /\nUser-agent: Wotbot\nDisallow: /\nUser-agent: wotbox\nDisallow: /\nUser-agent: Xenu\nDisallow: /\nUser-agent: Yasni\nDisallow: /\nUser-agent: Zao\nDisallow: /\nUser-agent: Zealbot\nDisallow: /\nUser-agent: ZyBORG\nDisallow: /\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://elpais.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 8,
+  "title": "elpais.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://elpais.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 8,
+  "title": "elpais.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "elpais.com",
+  "final_url": "https://elpais.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome"
+  ]
+ }
+}

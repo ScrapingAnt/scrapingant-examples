@@ -1,0 +1,208 @@
+{
+ "domain": "aljazeera.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1842,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.aljazeera.com/news-sitemap.xml",
+   "https://www.aljazeera.com/sitemaps/article-archive.xml",
+   "https://www.aljazeera.com/sitemaps/article-new.xml",
+   "https://www.aljazeera.com/sitemaps/video-archive.xml",
+   "https://www.aljazeera.com/sitemaps/video-new.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Al Jazeera Media Network content is made available for your personal, non-commercial \n# use subject to our Terms and Conditions: \n# https://www.aljazeera.com/terms-and-conditions/\n# Any other uses are not permitted, including but not limited to:\n# (1) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs); \n# (2) text and data mining activities;\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from \n# Al Jazeera Media Network. Contact https://network.aljazeera.net/en/contact for assistance.\n\nUser-agent: *\nDisallow: /api\nDisallow: /asset-manifest.json\nAllow: /search/$\nDisallow: /search/\nDisallow: /home/search?q=\nDisallow: /*?update=\nDisallow: /*&update=\nDisallow: /*?gb=\nDisallow: /*&gb=\nDisallow: /*?traffic_source=\nDisallow: /*&traffic_source=\nDisallow: /*?fbclid=\nDisallow: /*&fbclid=\nDisallow: /*?q=\nDisallow: /*&q=\nDisallow: /*?playlist=\nDisallow: /*&playlist=\n\n# Allow Rules\n\nUser-agent: AmazonAdBot\nAllow: /\n\n# Disallow Rules\n\nUser-agent: anthropic-ai\nDisallow: / \n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: / \n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: / \n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\n\n# Sitemaps\n\nSitemap: https://www.aljazeera.com/news-sitemap.xml \nSitemap: https://www.aljazeera.com/sitemaps/article-archive.xml\nSitemap: https://www.aljazeera.com/sitemaps/article-new.xml\nSitemap: https://www.aljazeera.com/sitemaps/video-archive.xml\nSitemap: https://www.aljazeera.com/sitemaps/video-new.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.aljazeera.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.68,
+  "words": 660,
+  "title": "Breaking News, World News and Video from Al JazeeraplayShow navigation menuplaysearchcaret-leftcaret-rightblinking-dotlive-orangelive-orangelive-orangelive-orangeblinking-dotlive-orangelive-orangelive",
+  "jsonld_types": [
+   "CollectionPage",
+   "EntryPoint",
+   "NewsMediaOrganization",
+   "Organization",
+   "SearchAction",
+   "SpeakableSpecification",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.aljazeera.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.67,
+  "words": 660,
+  "title": "Breaking News, World News and Video from Al JazeeraplayShow navigation menuplaysearchcaret-leftcaret-rightblinking-dotlive-orangelive-orangelive-orangelive-orangeblinking-dotlive-orangelive-orangelive",
+  "jsonld_types": [
+   "CollectionPage",
+   "EntryPoint",
+   "NewsMediaOrganization",
+   "Organization",
+   "SearchAction",
+   "SpeakableSpecification",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 763,
+  "title": "Breaking News, World News and Video from Al Jazeera",
+  "final_url": "https://www.aljazeera.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "domain": "elmundo.es",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5543,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.elmundo.es/sitemaps/directoeditorial_news_a3f3222a2fa5a98b79804fa04675a139.xml",
+   "https://www.elmundo.es/sitemaps/videoct_news_ba306c30e4f41fc8f7a5e2d166e42a3b.xml",
+   "https://www.elmundo.es/sitemaps/all_news_ba73c5f391df9f719f50ce13ec4f4c83.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /1998/\nDisallow: /2002/\nDisallow: /s/\nDisallow: /cgi-bin/\nDisallow: /perl/\nDisallow: /foros/\nDisallow: /yodona/hemeroteca/\nDisallow: /metropoli/hemeroteca/\nDisallow: /eventos/en-directo/*.json\nDisallow: /eventos/en-directo/resources.html*\nDisallow: /noticias/envia_noticia.html\nDisallow: /enviaropinion.html?*\nDisallow: /micuenta/\nDisallow: /apw.js\n\nDisallow: */pruebas-abierto/*\nDisallow: */elmundo/hemeroteca/*/*/*/*/*\nAllow: */elmundo/hemeroteca/*/*/*/*/index*\n\n# Bots poco fiables o que gastan recursos\nUser-agent: 008\nDisallow: /\n\nUser-agent: AddThis.com\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: BDCbot\nDisallow: /\n\nUser-agent: Bender\nDisallow: /\n\nUser-agent: BIXOCRAWLER\nDisallow: /\n\nUser-agent: bl.uk_lddc_bot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: BUbiNG\nDisallow: /\n\nUser-agent: Cliqzbot\nDisallow: /\n\nUser-agent: CNCDialer\nDisallow: /\n\nUser-agent: crawler4j\nDisallow: /\n\nUser-agent: CrystalSemanticsBot\nDisallow: /\n\nUser-agent: CyberAlert\nDisallow: /\n\nUser-agent: DigExt\nDisallow: /\n\nUser-agent: discobot\nDisallow: /\n\nUser-agent: discoverybot\nDisallow: /\n\nUser-agent: dloader\nDisallow: /\n\nUser-agent: dloader(NaverRobot)\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: DTS Agent\nDisallow: /\n\nUser-agent: Exabot\nDisallow: /\n\nUser-agent: Ezooms\nDisallow: /\n\nUser-agent: FairShare\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Flamingo_SearchEngine\nDisallow: /\n\nUser-agent: Genieo\nDisallow: /\n\nUser-agent: Gigabot\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: Heritrix\nDisallow: /\n\nUser-agent: heritrix/3.3.0\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: integromedb\nDisallow: /\n\nUser-agent: IstellaBot\nDisallow: /\n\nUser-agent: JikeSpider\nDisallow: /\n\nUser-agent: Jyxobot\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: Kimengi\nDisallow: /\n\nUser-agent: Kimengi/nineconnections.com\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: LexxeBot/1.0\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: Livelapbot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Maxthon\nDisallow: /\n\nUser-agent: MetaURI\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: Moreover\nDisallow: /\n\nUser-agent: Moreoverbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: nabot\nDisallow: /\n\nUser-agent: NaverBot\nDisallow: /\n\nUser-agent: NerdByNature.Bot\nDisallow: /\n\nUser-agent: netEstate NE Crawler\nDisallow: /\n\nUser-agent: NetSeer crawler\nDisallow: /\n\nUser-agent: Newscan\nDisallow: /\n\nUser-agent: NextGenSearchBot\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: nutch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Orthogaffe\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: Pixray-Seeker\nDisallow: /\n\nUser-agent: proximic\nDisallow: /\n\nUser-agent: psbot\nDisallow: /\n\nUser-agent: QuerySeekerSpider\nDisallow: /\n\nUser-agent: rogerbot\nDisallow: /\n\nUser-agent: seokicks\nDisallow: /\n\nUser-agent: SEOkicks-Robot\nDisallow: /\n\nUser-agent: SiteBot\nDisallow: /\n\nUser-agent: SiteBot/0.1\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: Slurp\nDisallow: /\n\nUser-agent: sogou\nDisallow: /\n\nUser-agent: Sosospider\nDisallow: /\n\nUser-agent: spbot\nDisallow: /\n\nUser-agent: Spinn3r\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: trendictionbot\nDisallow: /\n\nUser-agent: trovitBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: uMBot-LN\nDisallow: /\n\nUser-agent: UnisterBot\nDisallow: /\n\nUser-agent: UniversalFeedParser\nDisallow: /\n\nUser-agent: WBSearchBot\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: WeSEE:Search\nDisallow: /\n\nUser-agent: wget\nDisallow: /\n\nUser-agent: Wotbot\nDisallow: /\n\nUser-agent: wotbox\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: Yasni\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\n# Bots IA: bloqueo total\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: anthropic-ai\nUser-agent: claude-web\nUser-agent: Google-Extended\nUser-agent: Google-CloudVertexBot\nUser-agent: Applebot-Extended\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Amazonbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: MistralAI-User\nUser-agent: DuckAssistBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: Diffbot\nUser-agent: YouBot\nUser-agent: Timpibot\nUser-agent: ImagesiftBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nDisallow: /\nAllow: /uestudio/\nAllow: /ofertas-regalos/\n\n# Bots publicitarios permitidos\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: admantx\nAllow: /\n\n# Sitemaps\nSitemap: https://www.elmundo.es/sitemaps/directoeditorial_news_a3f3222a2fa5a98b79804fa04675a139.xml\nSitemap: https://www.elmundo.es/sitemaps/videoct_news_ba306c30e4f41fc8f7a5e2d166e42a3b.xml\nSitemap: https://www.elmundo.es/sitemaps/all_news_ba73c5f391df9f719f50ce13ec4f4c83.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.elmundo.es/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.58,
+  "words": 2928,
+  "title": "EL MUNDO - Diario online l\u00edder de informaci\u00f3n en espa\u00f1ol",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=iso-8859-15",
+   "x-served-by": "cache-ams-eham8680062-AMS, cache-ams-eham8680062-AMS, cache-phx1710111-PHX",
+   "x-cache": "MISS, HIT, MISS"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.elmundo.es/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 2928,
+  "title": "EL MUNDO - Diario online l\u00edder de informaci\u00f3n en espa\u00f1ol",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "PostalAddress"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=iso-8859-15",
+   "x-served-by": "cache-ams-eham8680062-AMS, cache-ams-eham8680062-AMS, cache-phx1710069-PHX",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2845,
+  "title": "EL MUNDO - Diario online l\u00edder de informaci\u00f3n en espa\u00f1ol",
+  "final_url": "https://www.elmundo.es/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

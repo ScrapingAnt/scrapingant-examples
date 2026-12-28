@@ -1,0 +1,210 @@
+{
+ "domain": "news.com.au",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4071,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 5
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 5
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 5
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 5
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 5
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 36
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 36
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.news.com.au/sitemap.xml",
+   "https://www.news.com.au/news-sitemap.xml",
+   "https://www.news.com.au/coupons/sitemap.xml",
+   "https://www.news.com.au/video-sitemap.xml",
+   "https://www.news.com.au/video-vertical-sitemap.xml",
+   "https://www.news.com.au/video-horizontal-sitemap.xml",
+   "https://www.news.com.au/best-of-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# NOTICE: Collection of content and other data on www.news.com.au through automated means is prohibited unless you have express written permission from the publisher of the website and may only be conducted for the limited purpose contained in said permission.\n\n# Website Terms of Use may be found at https://www.news.com.au/terms-and-conditions\n\n#Agent Specific Allowed Section\n# ==========================\nUser-agent: ScreamingFrogSEOSpider\nUser-agent: Outbrain\nUser-agent: Yahoo Ad monitoring\nUser-agent: SemrushBot\nUser-agent: facebookexternalhit\nUser-agent: ias_crawler\nUser-agent: identrics\nUser-agent: MeltwaterNews\nUser-agent: links.streem.com.au\nUser-agent: LinkedInBot\nUser-agent: redditbot\nUser-agent: Mediapartners-Google\nUser-agent: Google-InspectionTool\nUser-agent: Adsbot-Google\nUser-agent: Storebot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google-Mobile-Apps\nUser-agent: APIs-Google\nUser-agent: Google-Ads-Creatives-Assistant\nUser-agent: Google-adwords\nUser-agent: Google-amphtml\nUser-agent: Google-cloudvertexbot\nUser-agent: Google-play-newsstand\nUser-agent: Google-read-aloud\nUser-agent: Google-Safety\nUser-agent: Google-site-verification\nUser-agent: Google-Structured-Data-Testing-Tool\nUser-agent: Googleimageproxy\nUser-agent: Applebot\nUser-agent: AppleNewsBot\nUser-agent: adidxbot\nUser-agent: admantx\nUser-agent: admantx-usbatch/3.1\nUser-agent: AmazonAdBot\nUser-agent: Chrome-Lighthouse\nUser-agent: Verity\nUser-agent: Leikibot\nUser-agent: parselybot\nUser-agent: peer39_crawler/1.0\nUser-agent: pingdom\nUser-agent: Pinterestbot\nUser-agent: PubMatic Crawler Bot\nUser-agent: Mobian\nUser-agent: Slack-ImgProxy\nUser-agent: Slackbot\nUser-agent: Slackbot-LinkExpanding\nUser-agent: thetradedesk\nUser-agent: Uptimebot\nUser-agent: yahoo-linkpreview\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: AdmiralBot\nDisallow:\n\n# Web Search Engines\n# ==========================\nUser-agent: Googlebot\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-News\nUser-agent: Googlebot-Video\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: Bingbot\nUser-agent: bingpreview\nUser-agent: MicrosoftPreview\nUser-agent: DuckDuckBot\nUser-agent: Slurp\nUser-agent: yahoo\nDisallow:\nDisallow: /*?expand_comments=true\nDisallow: /*&expand_comments=true\nDisallow: /*/comments-*\nDisallow: /*/print/\nDisallow: /*SIT*\nDisallow: /*.swf\nDisallow: /printpage/\nDisallow: /double-rainbow\nDisallow: /double-rainbow/\nDisallow: /*-simplify/*\nDisallow: /it-test-only/\nDisallow: /enewsletters/\nDisallow: /search?q=*\nDisallow: */rss$\nDisallow: */rss2/$\nDisallow: */feed$\nDisallow: /*/coupons/visit/*\nDisallow: /app-route/\nDisallow: /app/\nDisallow: /finance/business/stockhead/news/*/news-story/*\nDisallow: /akam/\nDisallow: /*?utm_medium=\nDisallow: /*?utm_campaign=\nDisallow: /*?arena_mid=\nDisallow: /*/akam/\nDisallow: /*?from=\nDisallow: /*?campaignType=\nDisallow: /*?campaignSource=\nDisallow: /*?s=\nDisallow: /*?pg=\nDisallow: /*?dRegion=\nDisallow: /*?sv=\nDisallow: /*?gclid=\nDisallow: /search-results?q=\nDisallow: /checkout/search-results?q=\n\nUser-agent: Google-Extended\nDisallow: /\n\n# AI Crawlers - Restricted to branded and partner content\n# ==========================\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nAllow: /branded-content/\nAllow: /branded-content$\nAllow: /partner-content/\nAllow: /partner-content$\nDisallow: /\n\n# All remaining visitors\n# ==========================\nUser-agent: *\nAllow: /ads.txt\nAllow: /app-ads.txt\nAllow: /.well-known/adagents.json\nDisallow: /\n\n\n# ==========================\nSitemap: https://www.news.com.au/sitemap.xml\nSitemap: https://www.news.com.au/news-sitemap.xml\nSitemap: https://www.news.com.au/coupons/sitemap.xml\nSitemap: https://www.news.com.au/video-sitemap.xml\nSitemap: https://www.news.com.au/video-vertical-sitemap.xml\nSitemap: https://www.news.com.au/video-horizontal-sitemap.xml\nSitemap: https://www.news.com.au/best-of-sitemap.xml",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.news.com.au/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 29,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.1071ca17.1798460873.c483e2d2"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.news.com.au/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 29,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server",
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html",
+   "akamai-grn": "0.1071ca17.1798460874.c483e98f"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 29,
+  "title": "Access Denied",
+  "final_url": "https://www.news.com.au/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

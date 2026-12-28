@@ -1,0 +1,181 @@
+{
+ "domain": "washingtonpost.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5804,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 116
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.washingtonpost.com/sitemaps/sitemap.xml.gz",
+   "https://www.washingtonpost.com/sitemaps/news-sitemap.xml.gz",
+   "https://www.washingtonpost.com/sitemaps/author-sitemap.xml.gz",
+   "https://www.washingtonpost.com/sitemaps/section-sitemap.xml.gz",
+   "https://www.washingtonpost.com/elections/results/sitemap.xml",
+   "https://www.washingtonpost.com/arcio/sitemap/video/index/",
+   "https://www.washingtonpost.com/creativegroup/sitemaps/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /*_print.html\nDisallow: /*_email.html\nDisallow: /*_singlePage.html\nDisallow: /*_allComments.html\nDisallow: /*_jsn.json\nDisallow: /*_jsonpStatic.js\nDisallow: /*_nitf.xml\nDisallow: /*_newsml.html\nDisallow: /*_qa.html\nDisallow: /*_meta.xml\nDisallow: /*_jsnp.js\nDisallow: /*_json.json\nDisallow: /*_search.html\nDisallow: /*_jsonp.js\nDisallow: /*_jsnpStatic.js\nDisallow: /*_rss.xml\nDisallow: /*_mobile.mobile\nDisallow: /*_mobile.xml\nDisallow: /*_allCommentsClassicBlog.html\nDisallow: /*_seo.html\nDisallow: /*_nimbusJson.json\nDisallow: /*_nimbusJsonp.js\nDisallow: /*_nimbusJsonpStatic.js\nDisallow: /*_modal.html\nDisallow: /todays_paper/\nDisallow: /rw/WashingtonPost/Content/Epaper/\nDisallow: /ac2/\nDisallow: /blogs/slow-ride/\nDisallow: /local/blogsandcolumns/slow-ride-story-tanked\nDisallow: /local/blogsandcolumns/slow-ride-story-achenblog\nDisallow: /local/blogsandcolumns/slow-ride-stream-tanked\nDisallow: /local/blogsandcolumns/slow-ride-front\nDisallow: /utils/\nDisallow: /jobs/JS_JobSearchResult\nDisallow: /jobs/UpdateJobEmployerCounterServlet\nDisallow: /jobs/JS_Login\nDisallow: /jobs/EU_UpdateJobEmployerCounter\nDisallow: /blogs/nationals-journal-beta/\nDisallow: /blogs/test/\nDisallow: /posttv-beta/\nDisallow: /posttv/sponsored-video/\nDisallow: /posttv/c/trendex/\nDisallow: /posttv/c/video_search/\nDisallow: /posttv/posttv/trendex\nDisallow: /posttv/c/embed/\nDisallow: /rweb/\nDisallow: /wp-stat/vrroom/\nDisallow: /classic-apps/\nDisallow: /news/test/\nDisallow: /tablet/\nDisallow: /news/tablet/\nDisallow: /sf/test/\nDisallow: /news/test-liveblog/\nDisallow: /pb/\nAllow: /pb/resources/\nAllow: /pb/gr/\nAllow: /pb/resource/\nDisallow: /homepage-video-test\nDisallow: /testpage-forhomepage\nDisallow: /knowmore\nDisallow: /test/\nDisallow: /sslsingle\nDisallow: /amphtml/news/test/\nDisallow: /amphtml/blogs/test/\nDisallow: /amphtml/classic-apps/\nDisallow: /amphtml/utils/\nDisallow: /newsletter/\nDisallow: /wp-dyn/\nDisallow: /wp-srv/\nDisallow: /bandito/\nDisallow: /Fragment/SysConfig/\nDisallow: /recipes/search/\nDisallow: /talk/\nDisallow: /wp-stat/ad/\nDisallow: /*?*outputType=comment\nDisallow: /pwapi-proxy/pwproxy/*\nDisallow: /pwapiv2/\nDisallow: /*?*outputType=accessibility\nDisallow: /wp-adv/\nDisallow: /newssearch/\nDisallow: /wp-admin/\nDisallow: /gdpr-consent/\nDisallow: /*?*outputType=tracking\nDisallow: /tetro/\nDisallow: /comments/\nDisallow: /comments\nDisallow: /search\nDisallow: /s/*\nDisallow: /embed/\nDisallow: /native/\nDisallow: /subscribe/braintree/\nDisallow: /subscribe/enterpriseportal/\nDisallow: /subscribe/foryouapi/\nDisallow: /subscribe/lagoon/\nDisallow: /subscribe/offers/service/\nDisallow: /subscribe/onsiteapi/\nDisallow: /subscribe/paywall/\nDisallow: /subscribe/person/\nDisallow: /subscribe/preferenceapi/\nDisallow: /subscribe/subscriptionapi/\nDisallow: /subscribe/user/\nDisallow: /subscribe/signin/\nDisallow: /subscribe/signup/\nDisallow: /wpost/proxy\nDisallow: /ehf/\nDisallow: /ehf/*\nDisallow: /subscribe/logging/*\nDisallow: /blogs/*\nDisallow: /gog/*\nDisallow: /arcio/fact-checker/\nDisallow: /recipes/*?q=\nDisallow: /cookie-policy/\nDisallow: /discussions/2021/09/13/cookie-policy/\nDisallow: /discussions/2021/09/13/cookie-policy-eea/\nDisallow: /privacy-policy/\nDisallow: /partials/\n\nUser-agent: Twitterbot\nAllow: /posttv-beta/\nDisallow: /amphtml/*\n\nUser-agent: SemrushBot\nDisallow: /licensing-syndication\nDisallow: /licensing-syndication/*\n\nUser-agent: Amazonbot\nDisallow: /\nAllow: /wp-apps/imrs.php\n\n\n# Disallow Rules\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: Applebot-Extended\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: ArchiveBot\nDisallow: /\n\nUser-agent: Arquivo-web-crawler\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: CCBot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: Claude-Web\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: europarchive.org\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: heritrix\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: ia_archiver-web.archive.org\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: LinkArchiver\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: meta-externalfetcher\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: Nicecrawler\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: omgilibot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: PerplexityBot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nUser-agent: Primalbot\nDisallow: /\n\nUser-agent: web-archive-net.com.bot\nDisallow: /\n\nUser-agent: YandexBot\nDisallow: /\nAllow: /creativegroup/\nAllow: /advertising/\n\nSitemap: https://www.washingtonpost.com/sitemaps/sitemap.xml.gz\nSitemap: https://www.washingtonpost.com/sitemaps/news-sitemap.xml.gz\nSitemap: https://www.washingtonpost.com/sitemaps/author-sitemap.xml.gz\nSitemap: https://www.washingtonpost.com/sitemaps/section-sitemap.xml.gz\nSitemap: https://www.washingtonpost.com/elections/results/sitemap.xml\nSitemap: https://www.washingtonpost.com/arcio/sitemap/video/index/\nSitemap: https://www.washingtonpost.com/creativegroup/sitemaps/sitemap.xml\n",
+ "home_chrome": {
+  "status": null,
+  "final_url": "https://washingtonpost.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.15,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": null,
+  "final_url": "https://washingtonpost.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.14,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": null,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "Error"
+ }
+}

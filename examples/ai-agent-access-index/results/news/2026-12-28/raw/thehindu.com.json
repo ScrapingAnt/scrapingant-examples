@@ -1,0 +1,224 @@
+{
+ "domain": "thehindu.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4174,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 109
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.thehindu.com/sitemap/googlenews/all/all.xml",
+   "https://www.thehindu.com/sitemap/update/all.xml",
+   "https://www.thehindu.com/sitemap/update/section.xml",
+   "https://www.thehindu.com/feeder/default.rss",
+   "https://www.thehindu.com/?service=videositemap",
+   "https://www.thehindu.com/entertainment/feeder/default.rss",
+   "https://www.thehindu.com/shorts/feeder/default.rss",
+   "https://www.thehindu.com/sport/feeder/default.rss",
+   "https://www.thehindu.com/business/feeder/default.rss"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /cgi-bin/\nDisallow: /cdn-cgi/*\nDisallow: /config/\nDisallow: */analysis-logger/*\nDisallow: /todays-paper/*article*.ece*\nDisallow: /migration_catalog/\nDisallow: */getapplink*\nDisallow: /summercamp/\nDisallow: */wf.fragment/*\nDisallow: /poll/vote.do\nDisallow: /photo/10000/\nDisallow: */photo/10000/\n#Disallow: /newsletter/*\nDisallow: /news-service/*\n#Disallow: /ebooks/\nDisallow: /search/\nDisallow: /SEARCH/\nDisallow: /Search/\nDisallow: /22390678/\nDisallow: /walkathon\nDisallow: /heelsonwheels\nDisallow: /archive/print/\n#Disallow: /todays-paper/\n#Disallow: /static/content/\n#Disallow: /static/\nDisallow: /todayspaper/\nDisallow: /today-paper/\nDisallow: /thseweekend\nDisallow: /ywsummercamp\nDisallow: /frnf2014\nDisallow: /summermusic\nDisallow: /summercamp\nDisallow: /yw25\nDisallow: /thischess\nDisallow: /ywquiz\nDisallow: /mumbaiedition\nDisallow: /marathon\nDisallow: /flndrmk-spl\nDisallow: /system/\nDisallow: /sachin\nDisallow: /supermom2016\nDisallow: /ywq2015\nDisallow: /fooddirectory\nDisallow: /chennaicoastalcleanup\nDisallow: /onam-1\nDisallow: /onam-2\nDisallow: /hohkidscarnival\nDisallow: /HOW2014\nDisallow: /how2014\nDisallow: /cookingcontest\nDisallow: /youngworld\nDisallow: /impulse2014\nDisallow: /mssaward2015\nDisallow: /mssaward2016\nDisallow: /wow2015\nDisallow: /wow2017/chennai/\nDisallow: /wow2017/bangalore/\nDisallow: /tickets2016/\nDisallow: /tickets2017/\nDisallow: /tickets2018/\nDisallow: /ticket2018/\nDisallow: /ywsummercamp/\nDisallow: /tags/TH category/\nDisallow: /tags/TopicRoot_TH/\nDisallow: /thehindu/\nDisallow: /200*\nDisallow: /201*\nDisallow: */http:*\nDisallow: */https:*\nDisallow: */mailto:*\nDisallow: *.ecehttp*\nDisallow: *.ece1http*\nDisallow: *.ece2http*\nDisallow: /brandhub/sponsored-content/\nDisallow: /coupons/\nDisallow: *?homepage*\nDisallow: *?service*\nDisallow: *?type*\nDisallow: */1000*\nDisallow: */edge/widgets/*\n\n# Blocking ptid and gl parameter URLs that are causing crawl budget wastage\n#Disallow: /*?*_ptid=*\nDisallow: /*?*_gl=*\n# Block picture sitemap because urls are noindex therein\nDisallow: /sitemap/archive/picture/\n# Block all space or %20 suffixed with http or https protocols\nDisallow: * http:*\nDisallow: * https:*\nDisallow: *;http:*\nDisallow: *;https:*\nDisallow: *%20http:*\nDisallow: *%20https:*\nDisallow: */couponRedirect\nDisallow: *?redirect=\nDisallow: *?store=\nDisallow: /tag/*/*/\n# Blocked until duplicate profile bylines fixed\n#Disallow: /profile/\n# profile articles allowed\nAllow: /profile/*article*.ece\n# profile exceptions allowed for pages with page=1 for redirects\nAllow: /profile/contributor/?\nAllow: /profile/photographers/?\nAllow: /profile/author/?\nAllow: /profile/contributor/$\nAllow: /profile/photographers/$\nAllow: /profile/author/$\nAllow: /profile/$\nDisallow: /sitemap/archive*\nDisallow: */fragment/*\nDisallow: /sitemap/\nAllow: /sitemap/$\nAllow: /sitemap/update/all.xml$\nAllow: /sitemap/update/section.xml$\nAllow: /sitemap/liveblog.xml$\nAllow: /sitemap/googlenews/all/all.xml$\nDisallow: /*click_url*\nDisallow: /*theme/images/th-online/th-circle-white.svg\n#Blocking pagination\n#Disallow: /*?page=*\n#Disallow URLs ending with hyphen\nDisallow: /*-$\nDisallow: *//*\nDisallow: */fontawesome-*\nDisallow: */edge/widgets/*\n\n\n#Disallow Wayback machine which is a problem crawler\nUser-Agent: ia_archiver\nDisallow: /\n\n\n\n\n# Blocking AI crawlers\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Amazonbot\nUser-agent: Bytespider\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: Meta-ExternalAgent\nUser-agent: FacebookBot\nUser-agent: CCBot\nUser-agent: Anthropic-ai\nUser-agent: YouBot\nDisallow: /\n\n\n\n\n# Sitemaps\nSitemap: https://www.thehindu.com/sitemap/googlenews/all/all.xml\nSitemap: https://www.thehindu.com/sitemap/update/all.xml\nSitemap: https://www.thehindu.com/sitemap/update/section.xml\nSitemap: https://www.thehindu.com/feeder/default.rss\nSitemap: https://www.thehindu.com/?service=videositemap\nSitemap: https://www.thehindu.com/entertainment/feeder/default.rss\nSitemap: https://www.thehindu.com/shorts/feeder/default.rss\nSitemap: https://www.thehindu.com/sport/feeder/default.rss\nSitemap: https://www.thehindu.com/business/feeder/default.rss\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.thehindu.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 2521,
+  "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos. | The Hindu",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "SiteNavigationElement"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108fdc7b64b329-LAX"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.thehindu.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 2521,
+  "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos. | The Hindu",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "SiteNavigationElement"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108fe4d8262283-LAX"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2025,
+  "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos. | The Hindu",
+  "final_url": "https://www.thehindu.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

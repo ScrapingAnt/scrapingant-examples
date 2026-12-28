@@ -1,0 +1,212 @@
+{
+ "domain": "express.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1780,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.express.co.uk/sitemap.xml",
+   "https://www.express.co.uk/googlenews.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#170820-DXD-6728\r\n\r\nUser-agent: *\r\nDisallow: /myexpress/\r\nDisallow: /printer/\t\t# We'll keep the print version for our newspaper\r\nDisallow: /users/\t\t#\r\nDisallow: /sponsored/\t\t# Advertorials\r\nDisallow: /trackings/\t\t# Adserving\r\nDisallow: /34722903/\t\t# Adserving\r\nDisallow: /search?*\t\r\nDisallow: /videos/get_video_by_uid/\r\nDisallow: /videos/viewmeta/\r\nSitemap: https://www.express.co.uk/sitemap.xml\r\n\t\t\t\r\nUser-agent: grapeshot\r\nDisallow: \r\n\r\nUser-agent: Googlebot-News\r\nDisallow: /myexpress/\r\nDisallow: /printer/\t\t# We'll keep the print version for our newspaper\r\nDisallow: /users/\t\t#\r\nDisallow: /fun/\t\t\t#\r\nDisallow: /sponsored/\t\t# Advertorials\r\nDisallow: /trackings/\t\t# Adserving\r\nDisallow: /34722903/\t\t# Adserving\r\nDisallow: /sponsoredfeatures\r\nDisallow: /search?*\t\r\nDisallow: /videos/get_video_by_uid/\r\nDisallow: /videos/viewmeta/\r\nSitemap: https://www.express.co.uk/googlenews.xml\r\n\r\nUser-agent: ia_archiver\r\nDisallow: /\r\n\r\nUser-agent: Nutch\r\nDisallow: /\r\n\r\nUser-agent: ias_crawler\r\nCrawl-delay: 10.0\r\n\r\nUser-agent: ias_wombles\r\nCrawl-delay: 10.0\r\n\r\nUser-agent: ias-ie\r\nCrawl-delay: 10.0\r\n\r\nUser-agent: daumoa\r\nDisallow: /\r\n\r\nUser-agent: Sosospider\r\nDisallow: /\r\n\r\nUser-agent: rogerbot\r\nDisallow: /\r\n\r\nUser-agent: semetrical\r\nDisallow: /\r\n\r\nUser-agent: AhrefsBot \r\nDisallow: /\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\n\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\nUser-agent: Perplexity-ai\r\nDisallow: /\r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: YouBot\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\nUser-agent: Claude-Web\r\nDisallow: /\r\n\r\nUser-agent: AmazonAdBot\r\nAllow: /\r\n\r\nUser-agent: ozone\r\nAllow: /\r\n\r\nUser-agent: Google-Extended\r\nAllow: /",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.express.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 2154,
+  "title": "Latest UK and World News, Sport and Comment | Express.co.uk",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 da01a27621bb31572cbd8602c72c9fea.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "ppwkLnC0FwIvddy5deFq2YUNoPHStFANYdYDBUzawQilB4L1HgzcLg=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.express.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 2154,
+  "title": "Latest UK and World News, Sport and Comment | Express.co.uk",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 c827b2eb1aae2cf4f6e9776aa6c5358a.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "k_M1DEE5TG6DZSKAoz7VvwlIX9IO_6nyFN7U8R2D-e948oUFodTBQw=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

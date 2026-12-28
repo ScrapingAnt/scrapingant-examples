@@ -1,0 +1,224 @@
+{
+ "domain": "indiatimes.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1288,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 45
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.indiatimes.com/staticsitemap/id-454/sitemap-index.xml",
+   "https://www.indiatimes.com/staticsitemap/id-454/sitemap-48hours.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#robots.txt PS\n\n\nUser-agent: AmazonAdBot\nAllow: /\nAllow: /*\nAllow: /trivia/\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: AdsBot-Google\nAllow: /trivia/\n\nUser-agent: Mediapartners-Google\nAllow: /trivia/\n\nUser-agent: *\nAllow: /\nDisallow: /trivia/\nDisallow: /quiz/*\nDisallow: *.php*\nDisallow: */7176/*\nDisallow: */whatshot/*\nDisallow: */wattpad/*\nDisallow: */uc_feed/*\nDisallow: */brief/*\nDisallow: */search/*\nDisallow: */user/*\nDisallow: */idtoin/*\nDisallow: */video_player/*\nDisallow: */blog/*\nDisallow: */content/*\nDisallow: */seoarchive/*\nDisallow: */trends/audios/*\nDisallow: */trends/videos/*\nDisallow: *{*\nDisallow: *?ref=*\nDisallow: *?v=*\nDisallow: *?no_fullscreen_*\nDisallow: *?symbol=*\nDisallow: */?date=*\nDisallow: *?fb_comment_id=*\nDisallow: *?_twitter*\nDisallow: */2011/*\nDisallow: */2012/*\nDisallow: */2013/*\nDisallow: */2014/*\nDisallow: */2015/*\nDisallow: */2016/*\nDisallow: */2017/*\nDisallow: */2018/*\nDisallow: */2019/*\nDisallow: */2020/*\nDisallow: */2021/*\nDisallow: */2022/*\nDisallow: */2023/*\nDisallow: */2024/*\nDisallow: *.ttf*\nDisallow: *.woff*\nDisallow: *.png*\nDisallow: *.jpg*\nDisallow: /partner\n\n#Sitemaps\nSitemap:https://www.indiatimes.com/staticsitemap/id-454/sitemap-index.xml\nSitemap:https://www.indiatimes.com/staticsitemap/id-454/sitemap-48hours.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.indiatimes.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 1395,
+  "title": "Indiatimes: Latest in Lifestyle, Health, Fashion, and Wellness",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "server": "Bhoot",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.indiatimes.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.04,
+  "words": 1395,
+  "title": "Indiatimes: Latest in Lifestyle, Health, Fashion, and Wellness",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "server": "Bhoot",
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

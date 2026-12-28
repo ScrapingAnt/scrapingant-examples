@@ -1,0 +1,196 @@
+{
+ "domain": "qq.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 73,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\\nDisallow: \\nSitemap: https://news.qq.com/sitemap/index.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.qq.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.55,
+  "words": 204,
+  "title": "\u817e\u8baf\u7f51",
+  "jsonld_types": [
+   "CollectionPage",
+   "CreativeWork",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "tRPC-Gateway"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.qq.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.96,
+  "words": 204,
+  "title": "\u817e\u8baf\u7f51",
+  "jsonld_types": [
+   "CollectionPage",
+   "CreativeWork",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "tRPC-Gateway"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 200
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1134,
+  "title": "\u817e\u8baf\u7f51",
+  "final_url": "https://www.qq.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

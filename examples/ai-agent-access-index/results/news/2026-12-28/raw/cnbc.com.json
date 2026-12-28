@@ -1,0 +1,235 @@
+{
+ "domain": "cnbc.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2573,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 8
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.cnbc.com/sitemapAll.xml",
+   "https://www.cnbc.com/sitemap_news.xml",
+   "https://www.cnbc.com/sitemapvideoAll.xml",
+   "https://www.cnbc.com/SitemapQuotes.xml",
+   "https://www.cnbc.com/sitemapSelectAll.xml",
+   "https://www.cnbc.com/sitemapproAll.xml",
+   "https://www.cnbc.com/sitemapprovideoAll.xml",
+   "https://www.cnbc.com/sitemapinvestingclubAll.xml",
+   "https://www.cnbc.com/sitemapicvideoprodAll.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n\nSitemap: https://www.cnbc.com/sitemapAll.xml\nSitemap: https://www.cnbc.com/sitemap_news.xml\nSitemap: https://www.cnbc.com/sitemapvideoAll.xml\nSitemap: https://www.cnbc.com/SitemapQuotes.xml\nSitemap: https://www.cnbc.com/sitemapSelectAll.xml\nSitemap: https://www.cnbc.com/sitemapproAll.xml\nSitemap: https://www.cnbc.com/sitemapprovideoAll.xml\nSitemap: https://www.cnbc.com/sitemapinvestingclubAll.xml\nSitemap: https://www.cnbc.com/sitemapicvideoprodAll.xml\n\nUser-agent: googlebot\nDisallow: /*native-android-mobile\nDisallow: /*native-android-tablet\nDisallow: /*mobile-native\nDisallow: /preview/\nDisallow: /undefined/\nDisallow: /proplayer\nDisallow: /appchart/*\nDisallow: /search/*\nDisallow: /zephr/*\nDisallow: /blaize/*\n\nUser-agent: GPTBot\nUser-Agent: PerplexityBot\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: HuggingFaceBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: DataForSeoBot\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: Google-Extended\nUser-agent: Google-NotebookLM\nUser-agent: Google-Agent\nUser-agent: magpie-crawler\nUser-agent: NewsNow\nUser-agent: news-please\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nUser-agent: Scrapy\nUser-agent: TurnitinBot\nUser-agent: cohere-ai\nUser-agent: Applebot-Extended\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nUser-agent: OAI-SearchBot\nUser-agent: Claude-User\nUser-agent: polymarket-news-bot\nUser-agent: polymarket-news-bot\nUser-agent: KalshiBot\nUser-agent: polymarket-bot\nUser-agent: OpenClaw\nUser-agent: gold-ai-event-bridge\nUser-agent: TradingBot\nUser-agent: trading-pipeline\nUser-agent: kalshi-bot\nUser-agent: BivariateKalshiPipeline\nUser-agent: Falcon Trading Platform\nUser-agent: StockMarketAnalyser\nUser-agent: FinanceApp\nUser-agent: polyclaw-ingester\nUser-agent: IsoxyTrader\nUser-agent: Neo Trading Bot\nUser-agent: MerlinChartWizard\nUser-agent: investment-dashboard\nUser-agent: Claude-SearchBot\nUser-agent: Perplexity-User\nAllow: /select/\nDisallow: /\n\nUser-agent: *\nDisallow: /preview/\nDisallow: /undefined/\nDisallow: /proplayer\nDisallow: /appchart/*\nDisallow: /search/*\nDisallow: /search\nDisallow: /zephr/*\nDisallow: /blaize/*",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.cnbc.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.37,
+  "words": 1487,
+  "title": "Stock Markets, Business News, Financials, Earnings - CNBC",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.0571ca17.1798460830.1b5fae16"
+  },
+  "cookie_names": [
+   "akaas_CNBC_AudienceSegmentation",
+   "region",
+   "Domain",
+   "Expires",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.cnbc.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.31,
+  "words": 1487,
+  "title": "Stock Markets, Business News, Financials, Earnings - CNBC",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.0571ca17.1798460832.1b5fb87c"
+  },
+  "cookie_names": [
+   "akaas_CNBC_AudienceSegmentation",
+   "region",
+   "Domain",
+   "Expires",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1678,
+  "title": "Stock Markets, Business News, Financials, Earnings - CNBC",
+  "final_url": "https://www.cnbc.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "domain": "theguardian.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 2873,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 48
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "http://www.theguardian.com/sitemaps/news.xml",
+   "http://www.theguardian.com/sitemaps/video.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# This is the robots.txt file for theguardian.com\n\n# Guardian content is made available under our terms and conditions of use.\n# Any other uses are not permitted, incl. but not limited to: for large language\n# models (LLMs), machine learning and/or artificial intelligence-related\n# purposes; with any of the aforementioned technologies; and/or for any\n# commercial purposes. Contact licensing@theguardian.com for assistance\n\nUser-agent: *\nDisallow: /sendarticle/\nDisallow: /Users/\nDisallow: /users/\nDisallow: /*/print$\nDisallow: /email/\nDisallow: /contactus/\nDisallow: /share/\nDisallow: /websearch\nDisallow: /*?commentpage=\nDisallow: /whsmiths/\nDisallow: /external/overture/\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/report-abuse-ajax/*\nDisallow: /discussion/comment-permalink/*\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/user-report-abuse/*\nDisallow: /discussion/handlers/*\nDisallow: /discussion/your-profile\nDisallow: /discussion/your-comments\nDisallow: /discussion/edit-profile\nDisallow: /discussion/search/comments\nDisallow: /discussion/*\nDisallow: /search\nDisallow: /music/artist/*\nDisallow: /music/album/*\nDisallow: /books/data/*\nDisallow: /settings/\nDisallow: /embed/\nDisallow: /*styles/js-on.css$\nDisallow: /sport/olympics/2008/events/*\nDisallow: /sport/olympics/2008/medals/*\nDisallow: /f/healthcheck\nDisallow: /sections\nDisallow: /top-stories\nDisallow: /most-read/sport\nDisallow: /articles\nDisallow: /global$\nDisallow: /*/feedarticle/*\nDisallow: /travel/2013/aug/22/been-there-readers-competition?*\nDisallow: /preference/*\nDisallow: /59666047/\nDisallow: /print/\nDisallow: /info/tech-feedback\nDisallow: /production-monitoring/\nDisallow: *.emailjson\nDisallow: *.emailtxt\nDisallow: /headline.txt\nDisallow: *?*dcr=apps*\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nSitemap: http://www.theguardian.com/sitemaps/news.xml\nSitemap: http://www.theguardian.com/sitemaps/video.xml\n\nUser-agent: NewsNow\nUser-agent: CCBot\nUser-agent: TurnitinBot\nUser-agent: PetalBot\nUser-agent: MoodleBot\nUser-agent: FacebookBot\nUser-agent: Bytespider\nUser-agent: Mojeek\nUser-agent: JenkersBot\nUser-agent: Seekr\nUser-agent: YouBot\nUser-agent: Arquivo-web-crawler\nUser-agent: coccocbot-web\nUser-agent: SeznamBot\nUser-Agent: PerplexityBot\nUser-Agent: yacy\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: SentiOne\nUser-agent: ImageSift\nUser-agent: Applebot-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: scalepostAI\nUser-agent: Buck\nUser-agent: meta-externalagent\nUser-agent: Amazonbot\nUser-agent: amazon-QBusiness\nUser-agent: DuckAssistBot\nUser-agent: Google-CloudVertexBot\nUser-agent: Amzn-SearchBot\nUser-agent: AhrefsBot\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nLicense: https://theguardian.com/license.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.theguardian.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.19,
+  "words": 1,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/plain; charset=utf-8",
+   "x-served-by": "cache-hhr-khhr2060054"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.theguardian.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 1,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/plain; charset=utf-8",
+   "x-served-by": "cache-hhr-khhr2060051"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2793,
+  "title": "Latest news, sport and opinion from the Guardian",
+  "final_url": "https://www.theguardian.com/us",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

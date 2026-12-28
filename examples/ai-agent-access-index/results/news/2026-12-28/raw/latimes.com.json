@@ -1,0 +1,211 @@
+{
+ "domain": "latimes.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1768,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 20
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.latimes.com/sitemaps/sitemap.xml",
+   "https://www.latimes.com/news-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /search\nDisallow: /recipes/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /includes/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /gs-*\n\nUser-agent: Googlebot-News\nDisallow: /*-ugc-*.html\nDisallow: /about/\nDisallow: /cbp-*.html\nDisallow: /*/cbp-*.html\nDisallow: /bp/*\nDisallow: /*-adstory.html\nDisallow: /*sns-ap\nDisallow: /*photogallery\nDisallow: /brandpublishing/\nDisallow: /*/brandpublishing/\nDisallow: /shopping/\nDisallow: /*/shopping/\nDisallow: /paid-posts/\nDisallow: /*/paid-posts/\nDisallow: /search\nDisallow: /*/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /sponsored/\nDisallow: /*/sponsored/\n\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: discobot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nSitemap: https://www.latimes.com/sitemaps/sitemap.xml\nSitemap: https://www.latimes.com/news-sitemap.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.latimes.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.24,
+  "words": 3312,
+  "title": "News from California, across the nation and world - Los Angeles Times",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 2f6c934d1fb288c449c938700e848b20.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "CwC47nm8cHlggKjONk2tXkpUK_O3woxsV_DQuBhXT37Qq9dIDVSUuA=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.latimes.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 3312,
+  "title": "News from California, across the nation and world - Los Angeles Times",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 46789dfde32d7c075ef0f5e54c389ac2.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "c9DRHmZIzOUy21-1RITvjxuv5Ad5U6PWQQs9btmPY6L5OSD6WrPtkw=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2395,
+  "title": "News from California, across the nation and world - Los Angeles Times",
+  "final_url": "https://www.latimes.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

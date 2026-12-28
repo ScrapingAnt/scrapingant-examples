@@ -1,0 +1,224 @@
+{
+ "domain": "indianexpress.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 5314,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 123
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://indianexpress.com/news-sitemap.xml",
+   "https://indianexpress.com/weather-sitemap.xml",
+   "https://indianexpress.com/video-sitemap.xml",
+   "https://indianexpress.com/category-sitemap.xml",
+   "https://indianexpress.com/aboutsitemapindex.xml",
+   "https://indianexpress.com/sitemap/today.xml",
+   "https://indianexpress.com/sitemap/yesterday.xml",
+   "https://indianexpress.com/liveblog-sitemap.xml",
+   "https://indianexpress.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: /\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nDisallow: /1050432/\n\nDisallow: /dummy/\n\nDisallow: /homepage/\n\nDisallow: /prime-suspect/\n\nDisallow: /ie/daily/\n\nDisallow: /static-home-ad-template/\n\nDisallow: /static-article-ad-template/\n\nDisallow: /entertainment/wallpapers/\n\nDisallow: /entertainment/section/Television/617/\n\nDisallow: /entertainment/old/screenawards08/best-editing.html\n\nDisallow: /entertainment/fullstory.php\n\nDisallow: /citiesfullstory.php\n\nDisallow: /citiesarticle/\n\nDisallow: /interstitial/\n\nDisallow: /Blog-IE/\n\nDisallow: /ajax/\n\nDisallow: /ramnath-goenka-foundation/dump\n\nDisallow: /entertainment/old/\n\nDisallow: /citiesfullstory.php?newsid=*\n\nDisallow: /inner_video.php?videoId=*\n\nDisallow: /storyOld.php?storyId=*\n\nDisallow: /entertainment/old/fullstory.php?content_id=*\n\nDisallow: /entertainment/old/*\n\nDisallow: /comments_print.php?content_id=*\n\nDisallow: /search/*\n\nDisallow: /comments/*\n\nDisallow: /*?s\n\nDisallow: /*?newsid\n\nDisallow: /quote/*\n\nDisallow: /openinappbtn/*\n\nDisallow: /apple-app-site-association\n\nDisallow: /ie_byline_authors\n\nDisallow: /ie_byline_authors/*\n\nDisallow: /just-now-breaking-scroll/*\n\nDisallow: /?ref=*\n\nDisallow: /login/*\n\nDisallow: /registration/*\n\nDisallow: /my-account/\n\nDisallow: /reset-password/\n\nDisallow: /forgot-password/\n\nDisallow: /change-password/\n\nDisallow: /subscriptions/\n\nDisallow: /my-subscriptions/\n\nDisallow: /purchase/\n\nDisallow: /thank-you/\n\nDisallow: /my-premium/\n\nDisallow: /campaign/\n\nDisallow: /campaign-premium/\n\nDisallow: /allaccess_6/\n\nDisallow: /international-offer/\n\nDisallow: /allaccess_4/\n\nDisallow: /special-offer/\n\nDisallow: /brandlover/\n\nDisallow: /limited-offer/\n\nDisallow: /all-access-offer/\n\nDisallow: /campaign-2/\n\nDisallow: /campaign-3/\n\nDisallow: /campaign-4/\n\nDisallow: /campaign-premium-2/\n\nDisallow: /campaign-premium-3/\n\nDisallow: /campaign-premium-4/\n\nDisallow: /campaign-epaper/\n\nDisallow: /campaign-epaper-2/\n\nDisallow: /campaign-epaper-3/\n\nDisallow: /campaign-epaper-4/\n\nDisallow: /campaign-all-access/\n\nDisallow: /campaign-all-access-2/\n\nDisallow: /campaign-all-access-3/\n\nDisallow: /campaign-all-access-4/\n\nDisallow: /allaccess_5/\n\nDisallow: /product-page-testing/\n\nDisallow: /offers/\n\nDisallow: /exclusive-benefits-subscription/\n\nDisallow: /digital_1/\n\nDisallow: /digital_2/\n\nDisallow: /digital_3/\n\nDisallow: /allaccess_1/\n\nDisallow: /allaccess_2/\n\nDisallow: /allaccess_3/\n\nDisallow: /paytm/\n\nDisallow: /partner/\n\nDisallow: /student-offer/\n\nDisallow: /student-offer-epaper/\n\nDisallow: /offer-984296/\n\nDisallow: /offer-136031/\n\nDisallow: /offer-219690/\n\nDisallow: /offer-775336/\n\nDisallow: /offer-896318/\n\nDisallow: /offer-77891/\n\nDisallow: /offer-475573/\n\nDisallow: /offer-21439/\n\nDisallow: /offer-128025/\n\nDisallow: /offer-896395/\n\nDisallow: /offer-127491/\n\nDisallow: /offer-148232/\n\nDisallow: /offer-168695/\n\nDisallow: /offer-185347/\n\nDisallow: /offer-106369/\n\nDisallow: /offer-177891/\n\nDisallow: /offer-172173/\n\nDisallow: /offer-121785/\n\nDisallow: /offer-123027/\n\nDisallow: /offer-196899/\n\nDisallow: /offer-900619/\n\nDisallow: /offer-932493/\n\nDisallow: /offer-21229/\n\nDisallow: /offer-212301/\n\nDisallow: /offer-40405/\n\nDisallow: /ias_setu/\n\nDisallow: /upsc-campaign/\n\nDisallow: /creditmantriie/\n\nDisallow: /screenie/\n\nDisallow: /sattvaie/\n\nDisallow: /offer-160208/\n\nDisallow: /offer-160028/\n\nDisallow: /offer-162928/\n\nDisallow: /offer-649228/\n\nDisallow: /offer-169928/\n\nDisallow: /upsc-subscription/\n\nDisallow: /subscribe-upsc-plan/\n\nUser-agent: YandexBot\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: SeznamBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: meta-externalads\nDisallow: /\n\nUser-agent: img2dataset\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nSitemap: https://indianexpress.com/news-sitemap.xml\n\nSitemap: https://indianexpress.com/weather-sitemap.xml\n\nSitemap: https://indianexpress.com/video-sitemap.xml\n\nSitemap: https://indianexpress.com/category-sitemap.xml\n\nSitemap: https://indianexpress.com/aboutsitemapindex.xml\n\nSitemap: https://indianexpress.com/sitemap/today.xml\n\nSitemap: https://indianexpress.com/sitemap/yesterday.xml\n\nSitemap: https://indianexpress.com/liveblog-sitemap.xml\n\n# Sitemap archive\nSitemap: https://indianexpress.com/sitemap.xml\n\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://indianexpress.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.03,
+  "words": 75,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 a245e05daf06a9af916baf1f5311d8d6.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "qa1Qu6YEDhVYhCBpa75AQIxkWWRa45yDOYnXwjmAdpS33eZ-qJAeiA=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://indianexpress.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.03,
+  "words": 74,
+  "title": "ERROR: The request could not be satisfied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 9aff67f8015e9a961e70d5abfc18a7ca.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "PcmdFrD6giRNMoQL12EpLcAu7yb9jRhkhTCJdz2n03xRL7Rv8Tx_jg=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 75,
+  "title": "ERROR: The request could not be satisfied",
+  "final_url": "https://indianexpress.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

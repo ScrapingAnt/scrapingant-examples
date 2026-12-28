@@ -1,0 +1,271 @@
+{
+ "domain": "newsweek.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3959,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.newsweek.com/sitemap.xml",
+   "https://www.newsweek.com/googlenews.xml",
+   "https://www.newsweek.com/sitemap-2026.xml",
+   "https://www.newsweek.com/sitemap-2025.xml",
+   "https://www.newsweek.com/sitemap-2024.xml",
+   "https://www.newsweek.com/sitemap-2023.xml",
+   "https://www.newsweek.com/sitemap-2022.xml",
+   "https://www.newsweek.com/sitemap-2021.xml",
+   "https://www.newsweek.com/sitemap-2020.xml",
+   "https://www.newsweek.com/sitemap-2019.xml",
+   "https://www.newsweek.com/sitemap-2018.xml",
+   "https://www.newsweek.com/sitemap-2017.xml",
+   "https://www.newsweek.com/sitemap-2016.xml",
+   "https://www.newsweek.com/sitemap-2015.xml",
+   "https://www.newsweek.com/sitemap-2014.xml",
+   "https://www.newsweek.com/sitemap-2013.xml",
+   "https://www.newsweek.com/sitemap-2012.xml",
+   "https://www.newsweek.com/sitemap-2011.xml",
+   "https://www.newsweek.com/sitemap-2010.xml",
+   "https://www.newsweek.com/sitemap-2009.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /feeds/*\nDisallow: /system/\nDisallow: /addineyeV2l\nDisallow: /eyeblaster\nDisallow: /doubleclick/\nDisallow: /ads/sponsored\nDisallow: /_fs-ch-1T1wmsGaOgGaSxcX/\n\n# Disallow Bots\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: AwarioRssBot\nDisallow: /\nUser-agent: AwarioSmartBot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ChatGPT-User\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: cohere-ai\nDisallow: /\nUser-agent: DataForSeoBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: news-please\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: omgilibot\nDisallow: /\nUser-agent: peer39_crawler\nDisallow: /\nUser-agent: peer39_crawler/1.0\nDisallow: /\nUser-agent: PerplexityBot\nDisallow: /\nUser-agent: Perplexity-User\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: ShapBot\nDisallow: /\nUser-agent: Shap-User\nDisallow: /\nUser-agent: TurnitinBot\nDisallow: /\n\nSitemap: https://www.newsweek.com/sitemap.xml\nSitemap: https://www.newsweek.com/googlenews.xml\nSitemap: https://www.newsweek.com/sitemap-2026.xml\nSitemap: https://www.newsweek.com/sitemap-2025.xml\nSitemap: https://www.newsweek.com/sitemap-2024.xml\nSitemap: https://www.newsweek.com/sitemap-2023.xml\nSitemap: https://www.newsweek.com/sitemap-2022.xml\nSitemap: https://www.newsweek.com/sitemap-2021.xml\nSitemap: https://www.newsweek.com/sitemap-2020.xml\nSitemap: https://www.newsweek.com/sitemap-2019.xml\nSitemap: https://www.newsweek.com/sitemap-2018.xml\nSitemap: https://www.newsweek.com/sitemap-2017.xml\nSitemap: https://www.newsweek.com/sitemap-2016.xml\nSitemap: https://www.newsweek.com/sitemap-2015.xml\nSitemap: https://www.newsweek.com/sitemap-2014.xml\nSitemap: https://www.newsweek.com/sitemap-2013.xml\nSitemap: https://www.newsweek.com/sitemap-2012.xml\nSitemap: https://www.newsweek.com/sitemap-2011.xml\nSitemap: https://www.newsweek.com/sitemap-2010.xml\nSitemap: https://www.newsweek.com/sitemap-2009.xml\nSitemap: https://www.newsweek.com/sitemap-2008.xml\nSitemap: https://www.newsweek.com/sitemap-2007.xml\nSitemap: https://www.newsweek.com/sitemap-2006.xml\nSitemap: https://www.newsweek.com/sitemap-2005.xml\nSitemap: https://www.newsweek.com/sitemap-2004.xml\nSitemap: https://www.newsweek.com/sitemap-2003.xml\nSitemap: https://www.newsweek.com/sitemap-2002.xml\nSitemap: https://www.newsweek.com/sitemap-2001.xml\nSitemap: https://www.newsweek.com/sitemap-2000.xml\nSitemap: https://www.newsweek.com/sitemap-1999.xml\nSitemap: https://www.newsweek.com/sitemap-1998.xml\nSitemap: https://www.newsweek.com/sitemap-1997.xml\nSitemap: https://www.newsweek.com/sitemap-1996.xml\nSitemap: https://www.newsweek.com/sitemap-1995.xml\nSitemap: https://www.newsweek.com/sitemap-1994.xml\nSitemap: https://www.newsweek.com/sitemap-1993.xml\nSitemap: https://www.newsweek.com/sitemap-1992.xml\nSitemap: https://www.newsweek.com/sitemap-1991.xml\nSitemap: https://www.newsweek.com/sitemap-1990.xml\nSitemap: https://www.newsweek.com/sitemap-1988.xml\nSitemap: https://www.newsweek.com/sitemap-1987.xml\nSitemap: https://www.newsweek.com/sitemap-1986.xml\nSitemap: https://www.newsweek.com/sitemap-1985.xml\nSitemap: https://www.newsweek.com/sitemap-1984.xml\nSitemap: https://www.newsweek.com/sitemap-1983.xml\nSitemap: https://www.newsweek.com/sitemap-1982.xml\nSitemap: https://www.newsweek.com/sitemap-1981.xml\nSitemap: https://www.newsweek.com/sitemap-1980.xml\nSitemap: https://www.newsweek.com/sitemap-1979.xml\nSitemap: https://www.newsweek.com/sitemap-1975.xml\nSitemap: https://www.newsweek.com/sitemap-1970.xml\nSitemap: https://www.newsweek.com/sitemap-1969.xml\nSitemap: https://www.newsweek.com/sitemap-1968.xml\nSitemap: https://www.newsweek.com/sitemap-1964.xml\nSitemap: https://www.newsweek.com/sitemap-1961.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.newsweek.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 3421,
+  "title": "Newsweek - Latest Breaking News, US, World, Politics, Business, Tech and Videos.",
+  "jsonld_types": [
+   "Brand",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Person",
+   "PostalAddress",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ],
+   "Google Cloud": [
+    "header:via",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "via": "1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "content-type": "text/html; charset=utf-8",
+   "server": "Google Frontend",
+   "x-served-by": "cache-iad-kcgs7200120-IAD, cache-iad-kcgs7200120-IAD, cache-iad-kcgs7200167-IAD, cache-hhr-khhr2060053-HHR",
+   "x-cache": "MISS, HIT, MISS"
+  },
+  "cookie_names": [
+   "X-UA-Info",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.newsweek.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 3421,
+  "title": "Newsweek - Latest Breaking News, US, World, Politics, Business, Tech and Videos.",
+  "jsonld_types": [
+   "Brand",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Person",
+   "PostalAddress",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ],
+   "Google Cloud": [
+    "header:via",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "via": "1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "content-type": "text/html; charset=utf-8",
+   "server": "Google Frontend",
+   "x-served-by": "cache-iad-kcgs7200120-IAD, cache-iad-kcgs7200120-IAD, cache-iad-kcgs7200149-IAD, cache-hhr-khhr2060053-HHR",
+   "x-cache": "MISS, HIT, MISS"
+  },
+  "cookie_names": [
+   "X-UA-Info",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 406,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 55
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1890,
+  "title": "Newsweek - Latest Breaking News, US, World, Politics, Business, Tech and Videos.",
+  "final_url": "https://www.newsweek.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly",
+   "Google Cloud"
+  ]
+ }
+}

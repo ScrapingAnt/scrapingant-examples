@@ -1,0 +1,211 @@
+{
+ "domain": "rediff.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 696,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.rediff.com/sitemap.xml",
+   "https://www.rediff.com/gnewssitemap.xml",
+   "https://www.rediff.com/daily-sitemap.xml",
+   "https://www.rediff.com/newssitemap.xml",
+   "https://www.rediff.com/moviessitemap.xml",
+   "https://www.rediff.com/sportssitemap.xml",
+   "https://www.rediff.com/businesssitemap.xml",
+   "https://www.rediff.com/getaheadsitemap.xml",
+   "https://www.rediff.com/cricketsitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# http://www.rediff.com: robots.txt\n#\nSitemap: https://www.rediff.com/sitemap.xml\nSitemap: https://www.rediff.com/gnewssitemap.xml\nSitemap: https://www.rediff.com/daily-sitemap.xml\nSitemap: https://www.rediff.com/newssitemap.xml\nSitemap: https://www.rediff.com/moviessitemap.xml\nSitemap: https://www.rediff.com/sportssitemap.xml\nSitemap: https://www.rediff.com/businesssitemap.xml\nSitemap: https://www.rediff.com/getaheadsitemap.xml \nSitemap: https://www.rediff.com/cricketsitemap.xml\n\nUser-agent: Google-Extended\nAllow: /\n\n\nUser-agent: *\nDisallow: /uim/\nDisallow: /images/\nDisallow: /messageboard/\nDisallow: /newsletters/\nDisallow: /cms/print.jsp\nDisallow: /*?print=true\nDisallow: /*&print=true\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.rediff.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.25,
+  "words": 2043,
+  "title": "Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.rediff.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.23,
+  "words": 2042,
+  "title": "Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 6838
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 9
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

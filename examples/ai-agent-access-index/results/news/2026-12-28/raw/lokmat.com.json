@@ -1,0 +1,233 @@
+{
+ "domain": "lokmat.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 330,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: Mediapartners-Google\r\nDisallow: /liveblog/\r\nDisallow: /[0-9]*\r\n\r\nUser-agent: AdsBot-Google\r\nDisallow: /liveblog/\r\nDisallow: /[0-9]*\r\nDisallow: /search/\r\n\r\nUser-agent: AdsBot-Google-Mobile\r\nDisallow: /liveblog/\r\nDisallow: /[0-9]*\r\nDisallow: /search/\r\n\r\nUser-agent: facebookexternalhit\r\nAllow: /\r\n\r\nUser-agent: *\r\nAllow:",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.lokmat.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 1330,
+  "title": "Marathi News | Live Marathi News | Latest News in Marathi | \u0932\u094b\u0915\u092e\u0924 \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e | Marathi News Paper | Breaking News in Marathi | Live Maharashtra, Mumbai & Pune Marathi News | \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e \u0932\u093e\u0907\u0935 | \u0906\u091c",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "MobileApplication",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "ViewAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html; charset=UTF-8",
+   "via": "1.1 1a8a4035c43730d51cd59bb3551e25c0.cloudfront.net (CloudFront)",
+   "x-cache": "Hit from cloudfront",
+   "x-amz-cf-id": "AW2fQphhRZGSyp8G7LC8pS7P3jSRPaZFHEvXBds0xogsRTPIhOAAyg=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.lokmat.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 1330,
+  "title": "Marathi News | Live Marathi News | Latest News in Marathi | \u0932\u094b\u0915\u092e\u0924 \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e | Marathi News Paper | Breaking News in Marathi | Live Maharashtra, Mumbai & Pune Marathi News | \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e \u0932\u093e\u0907\u0935 | \u0906\u091c",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "MobileApplication",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "ViewAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html; charset=UTF-8",
+   "via": "1.1 5b08d9a177789aafebc4cbacd6becc36.cloudfront.net (CloudFront)",
+   "x-cache": "Hit from cloudfront",
+   "x-amz-cf-id": "dAR8AY3D2810Pq1vlutNNkP2mYrBDlcn0r_0DN4RP-sp-HlCMOHxLA=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": true,
+  "status": 200
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3940,
+  "title": "Marathi News | Live Marathi News | Latest News in Marathi | \u0932\u094b\u0915\u092e\u0924 \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e | Marathi News Paper | Breaking News in Marathi | Live Maharashtra, Mumbai & Pune Marathi News | \u092e\u0930\u093e\u0920\u0940 \u092c\u093e\u0924\u092e\u094d\u092f\u093e \u0932\u093e\u0907\u0935 | \u0906\u091c",
+  "final_url": "https://www.lokmat.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "DataDome",
+   "AWS"
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "domain": "hindustantimes.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4299,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 43
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 43
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "none",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.hindustantimes.com/sitemap/today.xml",
+   "https://www.hindustantimes.com/sitemap/yesterday.xml",
+   "https://www.hindustantimes.com/sitemap/liveblog.xml",
+   "https://www.hindustantimes.com/sitemap/index.xml",
+   "https://www.hindustantimes.com/sitemap/section.xml",
+   "https://www.hindustantimes.com/sitemap/education-static.xml",
+   "https://www.hindustantimes.com/telugu/sitemap/news.xml",
+   "https://www.hindustantimes.com/bangla/sitemap/news.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\u00ef\u00bb\u00bfUser-agent: *\r\nUser-agent: Googlebot\r\nUser-agent: Google-Extended\r\nAllow: /\r\nDisallow: /what-now/card-details/\r\nDisallow: /*/url*\r\nDisallow: /*/imageURL\r\nDisallow: /fragment/\r\nDisallow: /Fragment/\r\nDisallow: /Error/\r\nDisallow: /error/\r\nDisallow: /login/\r\nDisallow: /intfeeds/\r\nDisallow: /Images/HTEditImages\r\nDisallow: /images/HTPopups/\r\nDisallow: /Images/Popup/\r\nDisallow: /homenew\r\nDisallow: /dummytestpage/\r\nDisallow: /brand-stories/international/*\r\nDisallow: /origin-pre-prod/\r\nDisallow: /sponsored-stories/\r\nDisallow: /brand-stories/\r\nDisallow: /brand-post/\r\nDisallow: /cdp/api*\r\nDisallow: /cdp/user*\r\nDisallow: /sponsored-post/\r\nDisallow: /hot-amazon-deals*\r\nDisallow: /s/*\r\nDisallow: /static-content/1y*\r\nDisallow: /static_content/1y*\r\nDisallow: /static-content/10s*\r\nDisallow: /my-ht/*\r\nDisallow: /games/trivia*\r\nDisallow: /trivia/*\r\nDisallow: /author/*/page-*\r\nDisallow: /topic/*/page-*\r\nDisallow: /feed-elections/*\r\nDisallow: /games/quiz/*\r\nDisallow: /ht-img/video/*.ts$\r\nDisallow: /ht-img/video/*.m3u8$\r\nDisallow: /*/echo-sdk.js\r\nDisallow: /ht-img/img/*/90x90/\r\nDisallow: /ht-img/img/*/72x54/\r\nDisallow: /ht-img/img/*/282x282/\r\nDisallow: /ht-img/img/*/1200x1600/\r\nDisallow: /static-content/1m/2022/ht-images/50n.svg\r\n\r\n\r\nUser-agent: Googlebot-News\r\nAllow: /\r\nDisallow: /what-now/card-details/\r\nDisallow: /*/url*\r\nDisallow: /*/imageURL\r\nDisallow: /fragment/\r\nDisallow: /Fragment/\r\nDisallow: /Error/\r\nDisallow: /error/\r\nDisallow: /login/\r\nDisallow: /intfeeds/\r\nDisallow: /Images/HTEditImages\r\nDisallow: /images/HTPopups/\r\nDisallow: /Images/Popup/\r\nDisallow: /homenew\r\nDisallow: /dummytestpage/\r\nDisallow: /brand-stories/international/*\r\nDisallow: /origin-pre-prod/\r\nDisallow: /sponsored-stories/\r\nDisallow: /brand-stories/\r\nDisallow: /brand-post/\r\nDisallow: /cdp/api*\r\nDisallow: /cdp/user*\r\nDisallow: /sponsored-post/\r\nDisallow: /hot-amazon-deals*\r\nDisallow: /s/*\r\nDisallow: /static-content/1y*\r\nDisallow: /static_content/1y*\r\nDisallow: /static-content/10s*\r\nDisallow: /my-ht/*\r\nDisallow: /games/trivia*\r\nDisallow: /trivia/*\r\nDisallow: /author/*/page-*\r\nDisallow: /topic/*/page-*\r\nDisallow: /feed-elections/*\r\nDisallow: /games/quiz/*\r\nDisallow: /ht-img/video/*.ts$\r\nDisallow: /ht-img/video/*.m3u8$\r\nDisallow: /*/echo-sdk.js\r\nDisallow: /ht-img/img/*/90x90/\r\nDisallow: /ht-img/img/*/72x54/\r\nDisallow: /ht-img/img/*/282x282/\r\nDisallow: /ht-img/img/*/1200x1600/\r\nDisallow: /static-content/1m/2022/ht-images/50n.svg\r\n\r\n\r\nUser-agent: AmazonAdBot\r\nUser-agent: AdsBot-Google\r\nUser-agent: Mediapartners-Google\r\nAllow: /\r\nAllow: /trivia/\r\nDisallow: /what-now/card-details/\r\nDisallow: /*/url*\r\nDisallow: /*/imageURL\r\nDisallow: /fragment/\r\nDisallow: /Fragment/\r\nDisallow: /Error/\r\nDisallow: /error/\r\nDisallow: /login/\r\nDisallow: /intfeeds/\r\nDisallow: /Images/HTEditImages\r\nDisallow: /images/HTPopups/\r\nDisallow: /Images/Popup/\r\nDisallow: /homenew\r\nDisallow: /dummytestpage/\r\nDisallow: /brand-stories/international/*\r\nDisallow: /origin-pre-prod/\r\nDisallow: /sponsored-stories/\r\nDisallow: /brand-stories/\r\nDisallow: /brand-post/\r\nDisallow: /cdp/api*\r\nDisallow: /cdp/user*\r\nDisallow: /sponsored-post/\r\nDisallow: /hot-amazon-deals*\r\nDisallow: /s/*\r\nDisallow: /static-content/1y*\r\nDisallow: /static_content/1y*\r\nDisallow: /static-content/10s*\r\nDisallow: /my-ht/*\r\nDisallow: /author/*/page-*\r\nDisallow: /topic/*/page-*\r\nDisallow: /feed-elections/*\r\nDisallow: /games/quiz/*\r\nDisallow: /ht-img/video/*.ts$\r\nDisallow: /ht-img/video/*.m3u8$\r\nDisallow: /*/echo-sdk.js\r\nDisallow: /ht-img/img/*/90x90/\r\nDisallow: /ht-img/img/*/72x54/\r\nDisallow: /ht-img/img/*/282x282/\r\nDisallow: /ht-img/img/*/1200x1600/\r\nDisallow: /static-content/1m/2022/ht-images/50n.svg\r\n\r\n\r\nUser-agent: facebookexternalhit\r\nUser-agent: Facebot\r\nAllow: /s/\r\n\r\n\r\nUser-agent: meta-webindexer\r\nUser-agent: meta-externalagent\r\nDisallow: /\r\n\r\n\r\nSitemap: https://www.hindustantimes.com/sitemap/today.xml\r\nSitemap: https://www.hindustantimes.com/sitemap/yesterday.xml\r\nSitemap: https://www.hindustantimes.com/sitemap/liveblog.xml\r\nSitemap: https://www.hindustantimes.com/sitemap/index.xml\r\nSitemap: https://www.hindustantimes.com/sitemap/section.xml\r\nSitemap: https://www.hindustantimes.com/sitemap/education-static.xml\r\nSitemap: https://www.hindustantimes.com/telugu/sitemap/news.xml\r\nSitemap: https://www.hindustantimes.com/bangla/sitemap/news.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.hindustantimes.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 2617,
+  "title": "Hindustan Times: Breaking News, Latest News, India News, World News & Cricket Today's Headlines | Hindustan Times",
+  "jsonld_types": [
+   "AggregateRating",
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Offer",
+   "Organization",
+   "PostalAddress",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.63b7db17.1798460874.307a5dcc"
+  },
+  "cookie_names": [
+   "Meta-Geo",
+   "ht-location",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.hindustantimes.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 2617,
+  "title": "Hindustan Times: Breaking News, Latest News, India News, World News & Cricket Today's Headlines | Hindustan Times",
+  "jsonld_types": [
+   "AggregateRating",
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Offer",
+   "Organization",
+   "PostalAddress",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "akamai-grn": "0.69b7db17.1798460875.309a2789"
+  },
+  "cookie_names": [
+   "Meta-Geo",
+   "ht-location",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 8445
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

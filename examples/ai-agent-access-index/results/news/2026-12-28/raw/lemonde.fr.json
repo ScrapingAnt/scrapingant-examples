@@ -1,0 +1,220 @@
+{
+ "domain": "lemonde.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 16152,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 8
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 32
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.lemonde.fr/sitemap_news.xml",
+   "https://www.lemonde.fr/sitemap_index.xml",
+   "https://www.lemonde.fr/en/sitemap_news.xml",
+   "https://www.lemonde.fr/en/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# 16/08/2019\n# Il est interdit d'utiliser des robots d'indexation Web ou d'autres m\u00e9thodes automatiques de feuilletage ou de navigation sur ce site Web.\n# Nous interdisons de crawler notre site Web en utilisant un agent d'utilisateur vol\u00e9 qui ne correspond pas \u00e0 votre identit\u00e9.\n# \u00ab Violation du droit du producteur de base de donn\u00e9es - article L 342-1 et suivant le Code de la propri\u00e9t\u00e9 intellectuelle \u00bb.\n# Nous vous invitons \u00e0 nous contacter pour contracter une licence d'utilisation. Seuls les partenaires sont habilit\u00e9s \u00e0 utiliser nos contenus pour un usage autre que strictement individuel.\nUser-agent: *\nAllow: /ws/1/live/*\nAllow: /ws/1/related_content/*\nDisallow: /ajax/\nDisallow: /ajah/\nDisallow: /api/\nDisallow: /beta\nDisallow: /element/commun/afficher/\nDisallow: /petites-annonces/\nDisallow: /qui-sommes-nous/\nDisallow: /txt/\nDisallow: /verification/source/*\nDisallow: /noscript/\nDisallow: /ws/*\nDisallow: /lemonde-beta/*\nDisallow: /_rprt/*\nDisallow: /layout/*\nDisallow: /cgi-bin/*\nDisallow: /envoyer-par-email/*\nDisallow: /lmdgft/*\nDisallow: /article-offert/*\nDisallow: /*?s=43260*\nDisallow: /*?contributions\nDisallow: */reactions/\nDisallow: */mmpub/\n# WordPress\nDisallow: /blog/*/wp-admin/\nDisallow: /blog/*/wp-includes/\nDisallow: /blog/*/wp-content/plugins/\nDisallow: /blog/*/wp-content/themes/\nDisallow: /blog/*/wp-login.php\nDisallow: /blog/*/wp-register.php\nDisallow: /blog/*/author/admin/\n# Recherche\nDisallow: /recherche/?*search_keywords=*\n# Sitemaps\nSitemap: https://www.lemonde.fr/sitemap_news.xml\nSitemap: https://www.lemonde.fr/sitemap_index.xml\n# Sitemaps EN\nSitemap: https://www.lemonde.fr/en/sitemap_news.xml\nSitemap: https://www.lemonde.fr/en/sitemap_index.xml\n\nUser-agent: Googlebot-Image\nAllow: /image/\n\nUser-agent: Google-Extended\nAllow: /innovation-et-mobilite/\nAllow: /les-conseils-pour-entreprendre/\nAllow: /mutuelle-sante-bien-choisir-sa-couverture/\nAllow: /prevoir-demain/\nAllow: /de-l-impact-aux-responsabilites/\nAllow: /assurance-vie-faire-les-bons-choix-par-abeille-assurances/\nAllow: /tout-savoir-sur-carrefour-bio/\nDisallow: /\n\nUser-agent: Googlebot-News\nDisallow: /archives/\n\n# Robots exclus de toute indexation.\nUser-agent: Cision\nDisallow: /\n\nUser-agent: Talkwater\nDisallow: /\n\nUser-agent: Jetbot\nDisallow: /\n\nUser-agent: kbcrawl\nDisallow: /\n\nUser-agent: Newzbin\nDisallow: /\n\nUser-agent: Qwam content intelligence\nDisallow: /\n\nUser-agent: Youmag\nDisallow: /\n\nUser-agent: Synthesio\nDisallow: /\n\nUser-agent: trendybuzz\nDisallow: /\n\nUser-agent: scoop.it\nDisallow: /\n\nUser-agent: linkfluence\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: ia_archiver-web.archive.org\nAllow: /$\nDisallow: /*\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: wget\nDisallow: /\n\nUser-agent: 5erue\nDisallow: /\n\nUser-agent: adequat\nDisallow: /\n\nUser-agent: adequat-systems\nDisallow: /\n\nUser-agent: coexel\nDisallow: /\n\nUser-agent: leadbox\nDisallow: /\n\nUser-agent: mention\nDisallow: /\n\nUser-agent: mytwip\nDisallow: /\n\nUser-agent: opinion-tracker\nDisallow: /\n\nUser-agent: proxem\nDisallow: /\n\nUser-agent: score3\nDisallow: /\n\nUser-agent: vecteurplus\nDisallow: /\n\nUser-agent: verticalsearch\nDisallow: /\n\nUser-agent: vsw\nDisallow: /\n\nUser-agent: winello\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: infoseek\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: asknread.com\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\n# Cas particulier pour les bots de Facebook\nUser-agent: facebookbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\n# LISTEROBOTS1802\nUser-agent: 5emeRue\nDisallow: /\n\nUser-agent: ACQUIRE MEDIA\nDisallow: /\n\nUser-agent: ACTIV Financial (CME Group)\nDisallow: /\n\nUser-agent: AlphaSense\nDisallow: /\n\nUser-agent: AmiSoftware\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: Archive-It\nDisallow: /\n\nUser-agent: ArgClrInt\nDisallow: /\n\nUser-agent: Ask n read\nDisallow: /\n\nUser-agent: Augure\nDisallow: /\n\nUser-agent: auramundi\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: Barchart.com\nDisallow: /\n\nUser-agent: BattleFin\nDisallow: /\n\nUser-agent: Bernin IT\nDisallow: /\n\nUser-agent: Blackboard Safeassign\nDisallow: /\n\nUser-agent: BLP_bbot\nDisallow: /\n\nUser-agent: bluematrix\nDisallow: /\n\nUser-agent: Brandwatch\nDisallow: /\n\nUser-agent: Briefcase.news\nDisallow: /\n\nUser-agent: Buck\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBo\nDisallow: /\n\nUser-agent: CikisiBot\nDisallow: /\n\nUser-agent: Coexel\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Comtex News Network\nDisallow: /\n\nUser-agent: ConveraCrawler\nDisallow: /\n\nUser-agent: Copyright Licensing Agency\nDisallow: /\n\nUser-agent: Corporama\nDisallow: /\n\nUser-agent: D&B Hoovers\nDisallow: /\n\nUser-agent: Data Expression\nDisallow: /\n\nUser-agent: Data Observer\nDisallow: /\n\nUser-agent: Dataminr\nDisallow: /\n\nUser-agent: Dealogic\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Digimind\nDisallow: /\n\nUser-agent: DirectFN\nDisallow: /\n\nUser-agent: Dun & Bradstreet\nDisallow: /\n\nUser-agent: Dun & Bradstreet - D&B ESG Intelligence\nDisallow: /\n\nUser-agent: Dun & Bradstreet Data Marketplace\nDisallow: /\n\nUser-agent: Eagle Alpha\nDisallow: /\n\nUser-agent: ecoresearch\nDisallow: /\n\nUser-agent: ellisphere\nDisallow: /\n\nUser-agent: FactSet\nDisallow: /\n\nUser-agent: FeedCheck\nDisallow: /\n\nUser-agent: FeedReader\nDisallow: /\n\nUser-agent: Feedspot\nDisallow: /\n\nUser-agent: Fitch Solutions\nDisallow: /\n\nUser-agent: Founder Apabi\nDisallow: /\n\nUser-agent: Freshbot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Gnowit\nDisallow: /\n\nUser-agent: GnowitNewsbot\nDisallow: /\n\nUser-agent: Ground News\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: ICE Connect Desktop Solution\nDisallow: /\n\nUser-agent: ICE Data Services\nDisallow: /\n\nUser-agent: IHS Markit\nDisallow: /\n\nUser-agent: ImageSift\nDisallow: /\n\nUser-agent: InM\u00e9dia Technologies\nDisallow: /\n\nUser-agent: Innguma\nDisallow: /\n\nUser-agent: Inoreader\nDisallow: /\n\nUser-agent: ISI Emerging Markets\nDisallow: /\n\nUser-agent: KB Crawl SAS\nDisallow: /\n\nUser-agent: Knowings\nDisallow: /\n\nUser-agent: Koyfin\nDisallow: /\n\nUser-agent: Launchmetrics\nDisallow: /\n\nUser-agent: LexisNexis\nDisallow: /\n\nUser-agent: Liana\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Make/production\nDisallow: /\n\nUser-agent: MarketResearch.com\nDisallow: /\n\nUser-agent: MarketWatch\nDisallow: /\n\nUser-agent: MarketWise\nDisallow: /\n\nUser-agent: Markit Digital\nDisallow: /\n\nUser-agent: Mediatoolkitbot\nDisallow: /\n\nUser-agent: moduleQ\nDisallow: /\n\nUser-agent: MONITIO\nDisallow: /\n\nUser-agent: MoodleBot\nDisallow: /\n\nUser-agent: Moody's\nDisallow: /\n\nUser-agent: Moreover\nDisallow: /\n\nUser-agent: MORNINGSTAR\nDisallow: /\n\nUser-agent: MuckRack\nDisallow: /\n\nUser-agent: Netvibes\nDisallow: /\n\nUser-agent: news-api.org\nDisallow: /\n\nUser-agent: Newslitbot\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: Northern Light\nDisallow: /\n\nUser-agent: Opinion-tracker\nDisallow: /\n\nUser-agent: Orbis\nDisallow: /\n\nUser-agent: Opoint\nDisallow: /\n\nUser-agent: Paqlebot\nDisallow: /\n\nUser-agent: Press Monitor Europe\nDisallow: /\n\nUser-agent: PressEngineBot D\nDisallow: /\n\nUser-agent: PriberamBot\nDisallow: /\n\nUser-agent: QuoteMedia\nDisallow: /\n\nUser-agent: QWAM CONTENT INTELLIGENCE\nDisallow: /\n\nUser-agent: RankurBot\nDisallow: /\n\nUser-agent: RavenPack\nDisallow: /\n\nUser-agent: ReportLinker\nDisallow: /\n\nUser-agent: Research & Markets\nDisallow: /\n\nUser-agent: S&P Capital IQ\nDisallow: /\n\nUser-agent: S&P Global Market Intelligence\nDisallow: /\n\nUser-agent: S&P Global Marketplace\nDisallow: /\n\nUser-agent: scoopit\nDisallow: /\n\nUser-agent: scoopit-crawler\nDisallow: /\n\nUser-agent: scpitspi-rs\nDisallow: /\n\nUser-agent: semantic-visions.com\nDisallow: /\n\nUser-agent: semantic-visions.com crawler\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SentiBot\nDisallow: /\n\nUser-agent: SentiOne\nDisallow: /\n\nUser-agent: Signal Insights\nDisallow: /\n\nUser-agent: Sindup\nDisallow: /\n\nUser-agent: smartkarma\nDisallow: /\n\nUser-agent: Sociallymap\nDisallow: /\n\nUser-agent: spotter\nDisallow: /\n\nUser-agent: squirrobot\nDisallow: /\n\nUser-agent: Statista\nDisallow: /\n\nUser-agent: STOCKBOARD\nDisallow: /\n\nUser-agent: telpress.it\nDisallow: /\n\nUser-agent: Thomson Reuters\nDisallow: /\n\nUser-agent: Thomson Reuters WestLaw\nDisallow: /\n\nUser-agent: TraderPlanet\nDisallow: /\n\nUser-agent: Tradingcharts.com\nDisallow: /\n\nUser-agent: TradingView\nDisallow: /\n\nUser-agent: Transform Your API\nDisallow: /\n\nUser-agent: trendeo\nDisallow: /\n\nUser-agent: trendictionbot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: um-FC\nDisallow: /\n\nUser-agent: um-IC\nDisallow: /\n\nUser-agent: um-LN\nDisallow: /\n\nUser-agent: UptimeRobot\nDisallow: /\n\nUser-agent: Vable Ltd\nDisallow: /\n\nUser-agent: VISIBRAIN\nDisallow: /\n\nUser-agent: webzio\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: YCHARTS\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Zite\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: Datenbank Crawler\nDisallow: /\n\nUser-agent: Devin\nDisallow: /\n\nUser-agent: Factset_spyderbot\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: SemrushBot-OCOB\nDisallow: /\n\nUser-agent: AddSearchBot\nDisallow: /\n\nUser-agent: bigsur.ai\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: CloudVertexBot\nDisallow: /\n\nUser-agent: Gemini-Deep-Research\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: LinerBot\nDisallow: /\n\nUser-agent: netEstate Imprint Crawler\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: AI2Bot-DeepResearchEval\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: Anomura\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: Aranet-SearchBot\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: AzureAI-SearchBot\nDisallow: /\n\nUser-agent: Bravebot\nDisallow: /\n\nUser-agent: Channel3Bot\nDisallow: /\n\nUser-agent: ChatGLM-Spider\nDisallow: /\n\nUser-agent: Cloudflare-AutoRAG\nDisallow: /\n\nUser-agent: Crawl4AI\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: Google-NotebookLM\nDisallow: /\n\nUser-agent: iAskBot\nDisallow: /\n\nUser-agent: iaskspider\nDisallow: /\n\nUser-agent: imageSpider\nDisallow: /\n\nUser-agent: kagi-fetcher\nDisallow: /\n\nUser-agent: KlaviyoAIBot\nDisallow: /\n\nUser-agent: KunatoCrawler\nDisallow: /\n\nUser-agent: laion-huggingface-processor\nDisallow: /\n\nUser-agent: LCC\nDisallow: /\n\nUser-agent: LinkupBot\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\n\nUser-agent: PhindBot\nDisallow: /\n\nUser-agent: Poggio-Citations\nDisallow: /\n\nUser-agent: SBIntuitionsBot\nDisallow: /\n\nUser-agent: Spider\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: TerraCotta\nDisallow: /\n\nUser-agent: VelenPublicWebCrawler\nDisallow: /\n\nUser-agent: webzio-extended\nDisallow: /\n\nUser-agent: WRTNBot\nDisallow: /\n\nUser-agent: ZanistaBot\nDisallow: /\n\nUser-agent: AmazonBuyForMe\nDisallow: /\n\nUser-agent: Google-Agent\nDisallow: /\n\nUser-agent: GoogleAgent-Mariner\nDisallow: /\n\nUser-agent: Manus-User\nDisallow: /\n\nUser-agent: NovaAct\nDisallow: /\n\nUser-agent: Shap-User\nDisallow: /\n\nUser-agent: TwinAgent\nDisallow: /\n\nUser-agent: ZenphonyBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: HenkBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: Terra Cotta\nDisallow: /\n\nUser-agent: CohereBot\nDisallow: /\n\nUser-agent: CragCrawler\nDisallow: /\n\nUser-agent: GeistHaus-PageFetcher\nDisallow: /\n\nUser-agent: GoogleAgent-URLContext\nDisallow: /\n\nUser-agent: Kimi-SearchBot\nDisallow: /\n\nUser-agent: Kimi-User\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: MistralAI-Index\nDisallow: /\n\nUser-agent: MistralBot\nDisallow: /\n\nUser-agent: Querit-SearchBot\nDisallow: /\n\nUser-agent: QueritBot\nDisallow: /\n\nUser-agent: UseAI\nDisallow: /\n\nUser-agent: xAI-SearchBot\nDisallow: /\n\nUser-agent: AIWebIndex\nDisallow: /\n\nUser-agent: amazon-kendra\nDisallow: /\n\nUser-agent: amazon-QBusiness\nDisallow: /\n\nUser-agent: bedrockbot\nDisallow: /\n\nUser-agent: Crawlspace\nDisallow: /\n\nUser-agent: Doubaobot\nDisallow: /\n\nUser-agent: ERNIEBot\nDisallow: /\n\nUser-agent: KimiCrawler\nDisallow: /\n\nUser-agent: micro-crawl\nDisallow: /\n\nUser-agent: MoonshotBot\nDisallow: /\n\nUser-agent: MoonSpider\nDisallow: /\n\nUser-agent: Mozilla-Tabstack\nDisallow: /\n\nUser-agent: QwenBot\nDisallow: /\n\nUser-agent: SalamandraVLM\nDisallow: /\n\nUser-agent: TongyiBot\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: YiyanBot\nDisallow: /\n\nUser-agent: AgentDataBot\nDisallow: /\n\nUser-agent: AGI Agent\nDisallow: /\n\nUser-agent: AIWebIndex-Agent\nDisallow: /\n\nUser-agent: AndiAgent\nDisallow: /\n\nUser-agent: artsdata-crawler\nDisallow: /\n\nUser-agent: BeansLLM-CorpusBot\nDisallow: /\n\nUser-agent: BixelBot\nDisallow: /\n\nUser-agent: CartAI Agentic Commerce\nDisallow: /\n\nUser-agent: CledaraBot\nDisallow: /\n\nUser-agent: Cloudflare-AI-Search\nDisallow: /\n\nUser-agent: Cloudflare-AI-Search-External\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: DesearchBot\nDisallow: /\n\nUser-agent: Dola-SearchBot\nDisallow: /\n\nUser-agent: Dot\nDisallow: /\n\nUser-agent: ElevenlabsBot\nDisallow: /\n\nUser-agent: ElevenlabsCrawler\nDisallow: /\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: ExaUser\nDisallow: /\n\nUser-agent: Grok Bot\nDisallow: /\n\nUser-agent: grok-agent\nDisallow: /\n\nUser-agent: GrokBot\nDisallow: /\n\nUser-agent: HarkBot\nDisallow: /\n\nUser-agent: Hunyuan\nDisallow: /\n\nUser-agent: ImageBot\nDisallow: /\n\nUser-agent: Instinct\nDisallow: /\n\nUser-agent: Keenable-User\nDisallow: /\n\nUser-agent: KeenableBot\nDisallow: /\n\nUser-agent: Kimi-Agent\nDisallow: /\n\nUser-agent: Muse\nDisallow: /\n\nUser-agent: Payhawk Invoice Fetching Agent\nDisallow: /\n\nUser-agent: Quartr Crawler\nDisallow: /\n\nUser-agent: recraft-image-dataset\nDisallow: /\n\nUser-agent: ReflectionBot\nDisallow: /\n\nUser-agent: ScryBot\nDisallow: /\n\nUser-agent: SofyaBot\nDisallow: /\n\nUser-agent: SomethinggBot\nDisallow: /\n\nUser-agent: TalarionFrontierCrawler\nDisallow: /\n\nUser-agent: TalarionSearchBot\nDisallow: /\n\nUser-agent: xAI-Grok\nDisallow: /\n\nUser-agent: YepBot\nDisallow: /\n\nUser-agent: YiBot\nDisallow: /\n\nUser-agent: Claude-Agent\nDisallow: /\n\nUser-agent: amazon-bedrock-knowledgebase\nDisallow: /\n\nUser-agent: amazon-Quick\nDisallow: /\n\nUser-agent: AndiBot\nDisallow: /\n\nUser-agent: Context7-Crawler\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: DigitalOceanGradientAICrawler\nDisallow: /\n\nUser-agent: Element451Bot\nDisallow: /\n\nUser-agent: Google-GeminiNotebook\nDisallow: /\n\nUser-agent: GoogleOther-Image\nDisallow: /\n\nUser-agent: GoogleOther-Video\nDisallow: /\n\nUser-agent: Haiku-SearchBot\nDisallow: /\n\nUser-agent: HaikuBot\nDisallow: /\n\nUser-agent: KarlaCrawler\nDisallow: /\n\nUser-agent: KernelSearchBot\nDisallow: /\n\nUser-agent: Liner-User\nDisallow: /\n\nUser-agent: MiniMaxAgent\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: OnirocoCrawler\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: Reflectionbot\nDisallow: /\n\nUser-agent: OctenSearchBot\nDisallow: /\n\nUser-agent: RiverBot\nDisallow: /\n\nUser-agent: SperidLabsResearchCrawler\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.lemonde.fr/en/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.6,
+  "words": 2002,
+  "title": "Le Monde in English \u2013 World news, culture and opinion",
+  "jsonld_types": [
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "via": "1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-kiad7000097-IAD, cache-iad-kiad7000097-IAD, cache-iad-kiad7000097-IAD, cache-hhr-khhr2060041-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "lmd_rand_id",
+   "Domain",
+   "Expires",
+   "Path",
+   "max-age",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.lemonde.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.14,
+  "words": 11382,
+  "title": "Le Monde.fr - Actualit\u00e9s et Infos en France et dans le monde",
+  "jsonld_types": [
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=UTF-8",
+   "via": "1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-lcy-eglc8600036-LCY, cache-lcy-eglc8600036-LCY, cache-lcy-eglc8600032-LCY, cache-hhr-khhr2060035-HHR",
+   "x-cache": "MISS, HIT, MISS"
+  },
+  "cookie_names": [
+   "Domain",
+   "Expires",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 402,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1394,
+  "title": "Le Monde in English \u2013 World news, culture and opinion",
+  "final_url": "https://www.lemonde.fr/en/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly"
+  ]
+ }
+}

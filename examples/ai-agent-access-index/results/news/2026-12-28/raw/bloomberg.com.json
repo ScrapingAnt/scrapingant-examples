@@ -1,0 +1,259 @@
+{
+ "domain": "bloomberg.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8033,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 6
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 6
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 6
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 84
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 84
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 6
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 6
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 84
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 84
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 26
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 26
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 26
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 26
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.bloomberg.com/sitemaps/news/index.xml",
+   "https://www.bloomberg.com/sitemaps/news/latest.xml",
+   "https://www.bloomberg.com/sitemaps/collections/index.xml",
+   "https://www.bloomberg.com/sitemaps/media/video/index.xml",
+   "https://www.bloomberg.com/sitemaps/media/audio/index.xml",
+   "https://www.bloomberg.com/sitemaps/people/profiles/index.xml",
+   "https://www.bloomberg.com/sitemaps/companies/public-company/index.xml",
+   "https://www.bloomberg.com/sitemaps/companies/private-company/index.xml",
+   "https://www.bloomberg.com/sitemaps/securites/index.xml",
+   "https://www.bloomberg.com/billionaires/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Bot rules:\n# 1. A bot may not injure a human being or, through inaction, allow a human being to come to harm.\n# 2. A bot must obey orders given it by human beings except where such orders would conflict with the First Law.\n# 3. A bot must protect its own existence as long as such protection does not conflict with the First or Second Law.\n# If you can read this then you should apply here https://www.bloomberg.com/careers/\nUser-agent: *\nDisallow: /polska\nAllow: /account/newsletters\nDisallow: /account/*\nDisallow: /tosv*.html\nDisallow: /search\nDisallow: /company/search/\nDisallow: /professional/search/\nDisallow: /impact/search/\nDisallow: /ux/search/\nDisallow: /wnwi/search/\nDisallow: /gei/search/\nDisallow: /impact/search/\nDisallow: /netzeropathfinders/search/\nDisallow: /notices/search/\nDisallow: /distribution/search/\nDisallow: /ukinnovators/search/\nDisallow: /latam/search/\nDisallow: /faq/search/\nDisallow: /tc/search/\nDisallow: /subscriptions/group/manage/\nDisallow: /preview/lineup\nDisallow: /preview/articles\nDisallow: /explore/\nDisallow: /press-releases/\nDisallow: /artemis/\nDisallow: /sessions-publisher/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\n\nUser-agent: Mediapartners-Google\nDisallow: /about/careers\nDisallow: /about/careers/\nDisallow: /offlinemessage/\nDisallow: /apps/fbk\nDisallow: /bb/newsarchive/\nDisallow: /apps/news\n\nUser-agent: Spinn3r\nDisallow: /podcasts/\nDisallow: /feed/podcast/\nDisallow: /bb/avfile/\n\nUser-agent: Googlebot-News\nDisallow: /sponsor/\nDisallow: /news/sponsors/*\nDisallow: /news/terminal/*\n\nUser-agent: Twitterbot\nAllow: /en/news/thp\n\nUser-agent: CCBot\nDisallow: /\n\n# Development Tools\nUser-agent: Python-urllib\nUser-agent: python-requests\nUser-agent: Python-http-client\nDisallow: /\n\n# AI/LLM Bots\nUser-agent: Claude-Web\nUser-agent: anthropic-ai\nUser-agent: PerplexityBot\nUser-agent: YouBot\nUser-agent: DuckAssistBot\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\nUser-agent: cohere-ai\nDisallow: /\n\n# AI/LLM Bots - Homepage Access\n# Homepage and regional homepages only. The $ makes each Allow an exact match\n# so it beats \"Disallow: /\"; without it the rule is a prefix match and opens\n# everything under that route. /region/ is a 302 to /region and needs its own\n# rule, since robots.txt is checked before the redirect can be followed.\n\n# Training\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\n\n# Search indexing and user-triggered fetches\n# Each exact Allow has a ?bloomberg_debug= twin so we can tag our own test\n# fetches and find them in the Fastly logs, i.e.\n# /llms.txt?bloomberg_debug=digest-20261102\nUser-agent: OAI-SearchBot\nUser-agent: Claude-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\nAllow: /$\nAllow: /?bloomberg_debug=\nAllow: /europe$\nAllow: /europe?bloomberg_debug=\nAllow: /europe/$\nAllow: /europe/?bloomberg_debug=\nAllow: /asia$\nAllow: /asia?bloomberg_debug=\nAllow: /asia/$\nAllow: /asia/?bloomberg_debug=\nAllow: /jp$\nAllow: /jp?bloomberg_debug=\nAllow: /jp/$\nAllow: /jp/?bloomberg_debug=\nAllow: /india$\nAllow: /india?bloomberg_debug=\nAllow: /india/$\nAllow: /india/?bloomberg_debug=\nAllow: /middleeast$\nAllow: /middleeast?bloomberg_debug=\nAllow: /middleeast/$\nAllow: /middleeast/?bloomberg_debug=\nAllow: /africa$\nAllow: /africa?bloomberg_debug=\nAllow: /africa/$\nAllow: /africa/?bloomberg_debug=\nAllow: /canada$\nAllow: /canada?bloomberg_debug=\nAllow: /canada/$\nAllow: /canada/?bloomberg_debug=\nAllow: /uk$\nAllow: /uk?bloomberg_debug=\nAllow: /uk/$\nAllow: /uk/?bloomberg_debug=\nAllow: /latinamerica$\nAllow: /latinamerica?bloomberg_debug=\nAllow: /latinamerica/$\nAllow: /latinamerica/?bloomberg_debug=\nAllow: /llms.txt$\nAllow: /llms.txt?bloomberg_debug=\nAllow: /llms.txt/$\nAllow: /llms.txt/?bloomberg_debug=\nAllow: /europe/llms.txt$\nAllow: /europe/llms.txt?bloomberg_debug=\nAllow: /europe/llms.txt/$\nAllow: /europe/llms.txt/?bloomberg_debug=\nAllow: /asia/llms.txt$\nAllow: /asia/llms.txt?bloomberg_debug=\nAllow: /asia/llms.txt/$\nAllow: /asia/llms.txt/?bloomberg_debug=\nAllow: /jp/llms.txt$\nAllow: /jp/llms.txt?bloomberg_debug=\nAllow: /jp/llms.txt/$\nAllow: /jp/llms.txt/?bloomberg_debug=\nAllow: /india/llms.txt$\nAllow: /india/llms.txt?bloomberg_debug=\nAllow: /india/llms.txt/$\nAllow: /india/llms.txt/?bloomberg_debug=\nAllow: /middleeast/llms.txt$\nAllow: /middleeast/llms.txt?bloomberg_debug=\nAllow: /middleeast/llms.txt/$\nAllow: /middleeast/llms.txt/?bloomberg_debug=\nAllow: /africa/llms.txt$\nAllow: /africa/llms.txt?bloomberg_debug=\nAllow: /africa/llms.txt/$\nAllow: /africa/llms.txt/?bloomberg_debug=\nAllow: /canada/llms.txt$\nAllow: /canada/llms.txt?bloomberg_debug=\nAllow: /canada/llms.txt/$\nAllow: /canada/llms.txt/?bloomberg_debug=\nAllow: /uk/llms.txt$\nAllow: /uk/llms.txt?bloomberg_debug=\nAllow: /uk/llms.txt/$\nAllow: /uk/llms.txt/?bloomberg_debug=\nAllow: /latinamerica/llms.txt$\nAllow: /latinamerica/llms.txt?bloomberg_debug=\nAllow: /latinamerica/llms.txt/$\nAllow: /latinamerica/llms.txt/?bloomberg_debug=\n\n# Google Services\nUser-agent: Google-Apps\nUser-agent: Google-Apps-Script\nUser-agent: AppEngine-Google\nUser-agent: Google-Cloud\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\n# Major Company Bots\nUser-agent: AmazonBot\nUser-agent: AmazonAdBot\nUser-agent: ByteSpider\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: Meta-ExternalAgent-Image\nUser-agent: Applebot-Extended\nUser-agent: Bytespider-Image\nDisallow: /\n\n# Feed & Content Aggregators\nUser-agent: Feedly\nUser-agent: FeedlyBot\nUser-agent: FeedlyApp\nUser-agent: MWFeedParser\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\n\n# Analytics & Marketing\nUser-agent: comscore\nUser-agent: HubSpot\nUser-agent: Criteo\nUser-agent: criteo-bot\nUser-agent: Peer39_Crawler\nUser-agent: rogerbot\nUser-agent: linkdexbot\nUser-agent: NTENT\nUser-agent: AndersPinkBot\nUser-agent: IndeedBot\nDisallow: /\n\n# Search Engine Bots\nUser-agent: MJ12bot\nUser-agent: PetalBot\nUser-agent: YisouSpider\nUser-agent: 360Spider\nUser-agent: Qwantify\nUser-agent: ToutiaoSpider\nDisallow: /\n\n# Monitoring & Security\nUser-agent: Screaming Frog SEO Spider\nDisallow: /\nAllow: /professional\nAllow: /company\nAllow: /latam\nAllow: /faq\nAllow: /tc\nUser-agent: PRTG\nUser-agent: FreshpingBot\nUser-agent: Panopta\nUser-agent: DatadogSynthetics\nUser-agent: Rackspace\nUser-agent: censys\nUser-agent: burp\nUser-agent: check_http\nUser-agent: DotcomMonitor\nUser-agent: WatchSumo\nUser-agent: WormlyBot\nUser-agent: CalibreBot\nUser-agent: AudistoBot\nDisallow: /\n\n# Social & Content\nUser-agent: Hatena\nUser-agent: Hatena-Bookmark\nUser-agent: EveryoneSocialBot\nUser-agent: Diffbot\nUser-agent: Netvibes\nUser-agent: WebCEO\nUser-agent: Postano\nUser-agent: RebelMouse\nUser-agent: Muck-Rack\nUser-agent: InstapaperViewer\nUser-agent: Twurly\nUser-agent: LivelapBot\nUser-agent: DatagnionBot\nUser-agent: Linespider\nUser-agent: Discourse\nDisallow: /\n\n# Potentially Malicious\nUser-agent: Medusa\nUser-agent: pingback\nUser-agent: WordPress\nUser-agent: wp_ping\nUser-agent: MauiBot\nUser-agent: ltx71\nUser-agent: WeSEE\nUser-agent: halebot\nUser-agent: BrightBot\nDisallow: /\n\n# Gaming/3D\nUser-agent: UnityPlayer\nDisallow: /\n\n# Sitemaps app\nSitemap: https://www.bloomberg.com/sitemaps/news/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/news/latest.xml\nSitemap: https://www.bloomberg.com/sitemaps/collections/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/media/video/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/media/audio/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/people/profiles/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/companies/public-company/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/companies/private-company/index.xml\nSitemap: https://www.bloomberg.com/sitemaps/securites/index.xml\n\n# Billionaires, owned by graphics\nSitemap: https://www.bloomberg.com/billionaires/sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.bloomberg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.28,
+  "words": 107,
+  "title": "Bloomberg - Are you a robot?",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "Varnish",
+   "content-type": "text/html",
+   "x-served-by": "cache-bur-kbur8200134-BUR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "_session_id_backup",
+   "agent_id",
+   "session_id",
+   "session_key",
+   "visitor_id",
+   "Max-Age",
+   "SameSite",
+   "domain",
+   "max-age",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.bloomberg.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.38,
+  "words": 107,
+  "title": "Bloomberg - Are you a robot?",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "Varnish",
+   "content-type": "text/html",
+   "x-served-by": "cache-bur-kbur8200156-BUR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "_session_id_backup",
+   "agent_id",
+   "session_id",
+   "session_key",
+   "visitor_id",
+   "Max-Age",
+   "SameSite",
+   "domain",
+   "max-age",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 10
+ },
+ "developer_portal_hint": [
+  {
+   "url": "https://developer.bloomberg.com/",
+   "title": "Bloomberg Developer"
+  }
+ ],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 107,
+  "title": "Bloomberg - Are you a robot?",
+  "final_url": "https://www.bloomberg.com/",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ]
+ }
+}

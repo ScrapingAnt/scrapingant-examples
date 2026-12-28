@@ -1,0 +1,230 @@
+{
+ "domain": "infobae.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1379,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.infobae.com/arc/outboundfeeds/sitemap2/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap2/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap2/category/america/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap2/category/america/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap2/category/teleshow/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap2/category/teleshow/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap-index-static/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/estados-unidos/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap/category/estados-unidos/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/mexico/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap/category/mexico/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/espana/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap/category/espana/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/colombia/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap/category/colombia/",
+   "https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/peru/",
+   "https://www.infobae.com/arc/outboundfeeds/sitemap/category/peru/"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\n\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap2/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap2/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap2/category/america/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap2/category/america/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap2/category/teleshow/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap2/category/teleshow/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap-index-static/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/estados-unidos/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap/category/estados-unidos/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/mexico/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap/category/mexico/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/espana/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap/category/espana/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/colombia/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap/category/colombia/\nSitemap: https://www.infobae.com/arc/outboundfeeds/news-sitemap/category/peru/\nSitemap: https://www.infobae.com/arc/outboundfeeds/sitemap/category/peru/\n\nDisallow: /buscador\nDisallow: /metrics",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.infobae.com/estados-unidos/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 2104,
+  "title": "Infobae EE.UU. | \u00daltimas Noticias de Estados Unidos en Espa\u00f1ol - Infobae",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "openresty"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.infobae.com/estados-unidos/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.23,
+  "words": 2104,
+  "title": "Infobae EE.UU. | \u00daltimas Noticias de Estados Unidos en Espa\u00f1ol - Infobae",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "openresty"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 17
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2099,
+  "title": "Infobae EE.UU. | \u00daltimas Noticias de Estados Unidos en Espa\u00f1ol - Infobae",
+  "final_url": "https://www.infobae.com/estados-unidos/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

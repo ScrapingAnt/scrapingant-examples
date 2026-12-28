@@ -1,0 +1,228 @@
+{
+ "domain": "walesonline.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 897,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.walesonline.co.uk/map_news.xml",
+   "https://www.walesonline.co.uk/sitemaps/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.walesonline.co.uk/map_news.xml\nSitemap: https://www.walesonline.co.uk/sitemaps/sitemap_index.xml\nUser-agent: *\nDisallow: /topics/*\nDisallow: /topics\nDisallow: /*token=*\nDisallow: /search/\nDisallow: /comm-part-test/\nDisallow: /*service=ajax\nDisallow: /*.ece\nDisallow: /5293/\nDisallow: /exclusive-offers/\nCrawl-delay: 10.0\n\nUser-agent: semetrical\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-ai\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: grapeshot\nCrawl-delay: 0\n\nUser-agent: AmazonAdBot\nCrawl-delay: 0\n\nUser-agent: ozone\nCrawl-delay: 0\n\nUser-agent: Meta-ExternalAgent\nDisallow: /",
+ "home_chrome": {
+  "status": 202,
+  "final_url": "https://www.walesonline.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.55,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [
+   "AWS"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server",
+    "header:x-amzn-waf-action",
+    "body:token\\.awswaf\\.com"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "x-amzn-waf-action": "challenge",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 19d5712808395a8562c5d719fafeba44.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "cZDKrP1Lt72GLwa9OdcmkfPGJ6Racn3Va2GWnyubxh3JS-Trv_uGSg=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.walesonline.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.86,
+  "words": 1331,
+  "title": "WalesOnline: News, sport, weather and events from across Wales",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-served-by": "reg-cache-plus501.tm-aws.com",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 5ab57c15647f8e2c6dc938f16e26fbf8.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "EGqLcIyCQJnpOOZjodz0KVTwjFQzbo6ogMAKybU7T-ux7w08mYHmFg=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 202,
+  "outcome": "ok",
+  "words": 1172,
+  "title": "WalesOnline: News, sport, weather and events from across Wales",
+  "final_url": "https://www.walesonline.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "AWS"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

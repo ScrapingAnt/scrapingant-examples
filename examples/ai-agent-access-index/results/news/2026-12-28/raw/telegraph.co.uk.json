@@ -1,0 +1,219 @@
+{
+ "domain": "telegraph.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7148,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 38
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 99
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 38
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 38
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.telegraph.co.uk/sitemap.xml",
+   "https://www.telegraph.co.uk/custom/authors/sitemap.xml",
+   "https://www.telegraph.co.uk/custom/main-pages/sitemap.xml",
+   "https://www.telegraph.co.uk/custom/daily-news/sitemap.xml",
+   "https://www.telegraph.co.uk/custom/author-pages/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Production Robots.txt file\n\nUser-agent: *\nUser-agent: Google-Extended\n# Special parameters\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/save-article.*.js\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/page-refresh.*.js\nDisallow: /*?mobile=true\nDisallow: /*?mobile=basic\nDisallow: /*?ModPagespeed=noscript\nDisallow: /*_jcr_content*\nDisallow: /*?source=rss\nDisallow: /puzzles/puzzle/*?source=\n\n# Internal Search\nDisallow: /search/\nAllow: /search/$\n\n# Special areas\nDisallow: /news/main.jhtml\nDisallow: /p/*/embed/\nDisallow: /secure/login/*\nDisallow: /content/telegraph/\nDisallow: /customer/secure/checkout/tesco/\nDisallow: /customer/secure/reset-password/\nDisallow: /telegraph/*\nDisallow: /news-app/*\nDisallow: /amp$\nDisallow: /application/*\nDisallow: /ixale/\nDisallow: /core/Content/\nDisallow: /promotions/emails/\nDisallow: /r/\nDisallow: /sponsored/travel/msc-cruises/\nDisallow: /travel/hotel/e/*\nDisallow: /travel/hotels/hotel-finder/\nDisallow: /podcasts-more/\nDisallow: /secure/register/\nAllow: /travel/hotels/hotel-finder/$\nDisallow: /martech/js/\nDisallow: /martech/css/\nDisallow: /martech-content/\nDisallow: /bin/telegraph/recombee-config\nDisallow: /*&p=\nDisallow: /customer/subscription/*?\nDisallow: /edge-redirection/\nAllow: /\n\n\n# Bots which make unnecessary bot traffic\nUser-agent: endeca\nDisallow: /archive/\nDisallow: /search/*\n\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: FriendlyCrawler\nUser-agent: Google-CloudVertexBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: Grok\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KunatoCrawler\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: Sidetrade indexer bot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: WRTNBot\nUser-agent: Claude-SearchBot\nUser-agent: DuckAssistBot\nUser-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Meta-ExternalFetcher\nUser-agent: MistralAI-User\nUser-agent: OAI-Operator\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /travel/explore-dubai/\nAllow: /travel/luxury-stays/\nAllow: /business/uk-business-growth/\nAllow: /ads.txt\nAllow: /bah-avis/usa-sports-road-trip-map\nAllow: /betting/\nAllow: /british-airways-holidays/cyprus-hotel-map\nAllow: /business/ai-era-job-skills/\nAllow: /business/ai-workflow-transformation/\nAllow: /business/future-hr-technology/\nAllow: /business/golf-dp-world-tour/\nAllow: /business/search-marketing/\nAllow: /business/waste-management/\nAllow: /deals/\nAllow: /environment/woodland-action/\nAllow: /fashion/joseph-ribkoff-autumn-collection/\nAllow: /financial-services/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/organic-range/\nAllow: /food-and-drink/maldon-salt-perfect-pyramid-challenge/\nAllow: /food-and-drink/spanish-dining-uk/\nAllow: /football/global-football-industry-awards/\nAllow: /health-fitness/how-to-choose-private-hospital-hca-healthcare/\nAllow: /interiors/next-home-autumn-interiors-trends/\nAllow: /junior-golf/\nAllow: /lifestyle-solutions/\nAllow: /lifestyle/apl-media/\nAllow: /branded-content/\nAllow: /money/investing/fc-investment-trust/long-term-investing/\nAllow: /branded-content/\nAllow: /rugby-union/grassroots-rugby-heroes/\nAllow: /rugby-union/levelling-the-playing-field/\nAllow: /sailgp/inside-f50-catamaran\nAllow: /seabourn/explore-the-mediterranean\nAllow: /sport/sailgp-championship/\nAllow: /travel/active-family-holidays/\nAllow: /travel/away-holidays/\nAllow: /travel/barbados-holiday-guide/\nAllow: /travel/british-airways-american-express/\nAllow: /travel/canadian-affair-holidays/rocky-mountaineer-train-route/\nAllow: /travel/croatia-holidays/\nAllow: /travel/cruises/holland-america-line-luxury-holidays/\nAllow: /travel/cruises/seabourn-luxury-cruises/\nAllow: /travel/discover-america/\nAllow: /travel/exclusiveoffers/\nAllow: /branded-content/\nAllow: /travel/florida-guide/\nAllow: /travel/fly-drive-holidays/\nAllow: /travel/grenada-guide/\nAllow: /travel/icons-of-the-sky/\nAllow: /travel/indian-ocean-escapes/\nAllow: /travel/indulge-in-ireland/\nAllow: /travel/jamaica-holiday-guide/\nAllow: /travel/japan-ninja-heritage/\nAllow: /travel/luxury-all-inclusive-resorts/affordable-caribbean-hotels/\nAllow: /travel/luxury-holidays/\nAllow: /travel/luxury-hotel-getaways/\nAllow: /travel/luxury-island-escapes/\nAllow: /travel/maldives-holiday-guide/\nAllow: /travel/ski-resorts-for-everyone/\nAllow: /travel/spark/best-of-switzerland/\nAllow: /travel/tailor-made-tours/\nAllow: /travel/tenerife-holidays/\nAllow: /travel/tips-for-visiting-spain/\nAllow: /travel/travel-counsellors/book-a-cruise-with-travel-counsellors/\nAllow: /travel/travel-solutions/\nAllow: /travel/visit-cayman-islands/\nAllow: /travel/why-choose-malta/\nAllow: /trusted-partners/\nAllow: /brand-usa\nAllow: /travel/visit-aarhus/\nAllow: /bespoke-content/\nAllow: /visual-stories/british-airways-hyatt/\nAllow: /visit-ireland/chefs-food-tour-map\nAllow: /travel/win-scenic-french-river-cruise/\nAllow: /travel/explore-canada/visiting-quebec-and-montreal/\nAllow: /travel/explore-canada/alberta-tourism-guide/\nAllow: /tips-for-visiting-spain/slow-travel-adventure-interactive-map\nAllow: /money/investing/navigating-future-trends/\nAllow: /money/investing/natwest/\nAllow: /money/investing/buying-physical-gold/\nAllow: /money/investing-in-your-future/\nAllow: /luxury/tudor-sports-watch-collection/\nAllow: /luxury/bvlgari-serpenti-collection/\nAllow: /food-and-drink/tesco-summer-wine-recommendations/\nAllow: /business/alberta-canada-tourism-investment/\nAllow: /beauty/philips-lumea-hair-removal/\nAllow: /travel/explore-canada/\nAllow: /food-and-drink/independent-winemakers-christmas/\nAllow: /travel/visit-victoria-australia/\nAllow: /travel/azores-holidays/\nAllow: /travel/explore-canada/nova-scotia-holidays/\nAllow: /luxury/jewellery/david-morris-diamonds-future-heirlooms/\nAllow: /travel/visit-aarhus-denmark/\nAllow: /travel/explore-canada/british-columbia-holidays/\nAllow: /food-and-drink/wine-matches/\nAllow: /family/child-protection-christmas/\nAllow: /rugby-union/non-contact-rugby-for-children/\n\n\n# Sitemap URLs\nSitemap: https://www.telegraph.co.uk/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/authors/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/main-pages/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/daily-news/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/author-pages/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.telegraph.co.uk/us/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.68,
+  "words": 1706,
+  "title": "The Telegraph US - Breaking news, opinion & analysisSearch IconSearch IconLogin iconFacebook iconInstagram iconX iconSnapchat iconLinkedIn iconYouTube iconIPSO regulatedThe TelegraphFacebook iconInsta",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-lhr-egll1980036-LHR"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.telegraph.co.uk/us/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.34,
+  "words": 1706,
+  "title": "The Telegraph US - Breaking news, opinion & analysisSearch IconSearch IconLogin iconFacebook iconInstagram iconX iconSnapchat iconLinkedIn iconYouTube iconIPSO regulatedThe TelegraphFacebook iconInsta",
+  "jsonld_types": [
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-lhr-egll1980036-LHR"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1424,
+  "title": "The Telegraph US - Breaking news, opinion & analysis",
+  "final_url": "https://www.telegraph.co.uk/us/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "domain": "nytimes.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 8923,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 117
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 110
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.nytimes.com/sitemaps/new/news.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/sitemap.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/collections.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/video.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/cooking.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/recipe-collects.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/regions.xml",
+   "https://www.nytimes.com/sitemaps/new/best-sellers.xml",
+   "https://www.nytimes.com/sitemaps/new/subscription-landing-pages.xml",
+   "https://www.nytimes.com/sitemaps/new/weather.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/espanol.xml.gz",
+   "https://www.nytimes.com/sitemaps/new/espanol-collects.xml.gz",
+   "https://www.nytimes.com/wirecutter/sitemapindex.xml",
+   "https://www.nytimes.com/athletic/sitemap-videos-index.xml",
+   "https://www.nytimes.com/athletic/sitemap-authors.xml",
+   "https://www.nytimes.com/athletic/sitemap-verticals.xml",
+   "https://www.nytimes.com/athletic/sitemap-teams.xml",
+   "https://www.nytimes.com/athletic/sitemap-cities.xml",
+   "https://www.nytimes.com/athletic/sitemap-players.xml",
+   "https://www.nytimes.com/athletic/sitemap-tags.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# New York Times content is made available for your personal, non-commercial\n# use subject to our Terms of Service here:\n# https://help.nytimes.com/hc/en-us/articles/115014893428-Terms-of-Service.\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# The New York Times Company.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# Contact https://nytlicensing.com/contact/ for assistance.\n\nUser-agent: *\nUser-agent: Googlebot\nDisallow: /ads/\nDisallow: /adx/bin/\nDisallow: /athletic/wp/wp-admin/\nAllow: /athletic/wp/wp-admin/admin-ajax.php\nDisallow: /athletic/async-*\nDisallow: /athletic/search/*\nAllow: /athletic/search/$\nDisallow: /athletic/checkout/\nDisallow: /athletic/checkout?plan_id*\nAllow: /athletic/checkout/$\nDisallow: /athletic/checkout2*\nDisallow: /athletic/login/\nDisallow: /athletic/login?login_source*\nDisallow: /athletic/login?ref_page*\nAllow: /athletic/login/$\nDisallow: /athletic/login2/\nDisallow: /athletic/login2?login_source*\nDisallow: /athletic/login2?ref_page*\nAllow: /athletic/login2/$\nDisallow: /athletic/report/\nDisallow: /athletic/*/discuss/*\nAllow: /athletic/live-blogs/discuss/\nAllow: /athletic/nfl/game/discuss/\nDisallow: /athletic/register/\nDisallow: /athletic/register?welcome_redirect*\nDisallow: /athletic/register2/\nDisallow: /athletic/register2?welcome_redirect*\nDisallow: /athletic/betmgm-redirect*\nDisallow: /athletic/cdn-cgi/\nDisallow: /athletic/verizon/*\nDisallow: /athletic/forgot-password/*\nDisallow: /athletic/forgot-password2/*\nDisallow: /athletic/amp-social-login*\nDisallow: /athletic/track-analytics/\nDisallow: /athletic/amp-auth/\nDisallow: /athletic/rss-feed/\nDisallow: /athletic/*?*rss=1\nDisallow: /athletic/global-color-test.php\nDisallow: /athletic/global-font-test.php\nDisallow: /athletic/graphql*\nDisallow: /athletic/api*\nDisallow: /athletic/ip*\nDisallow: /athletic/call-set-cookie-with-context/*\nDisallow: /athletic/get-current-user/\nDisallow: /athletic/pv.json\nDisallow: /athletic/following-feed-test/*\nDisallow: /athletic*/boxscore/*\nDisallow: /athletic/feed-test/\nDisallow: /athletic*/signed-mp3-redirect-url/*\nDisallow: /athletic/embedded-interactive/*\nDisallow: /card/panel/\nDisallow: /panel/\nDisallow: /puzzles/leaderboards/invite/*\nDisallow: /svc\nAllow: /svc/crosswords\nAllow: /svc/games\nAllow: /svc/letter-boxed\nAllow: /svc/spelling-bee\nAllow: /svc/wordle\nAllow: /svc/connections\nAllow: /svc/sudoku\nAllow: /svc/strands\nAllow: /svc/pips\nDisallow: /video/embedded/*\nDisallow: /search\nDisallow: /multiproduct/\nDisallow: /hd/\nDisallow: /inyt/\nDisallow: /*?*query=\nDisallow: /*.pdf$\nDisallow: /*?*login=\nDisallow: /*?*campaignId=\nDisallow: /*?*mcubz=\nDisallow: /*?*smprod=\nDisallow: /*?*ProfileID=\nDisallow: /*?*ListingID=\nDisallow: /*?*campaign_id=\nDisallow: /*?*hybrid=\nDisallow: /*?*entry=\nDisallow: /*?*embed=\nDisallow: /*?ls=\nDisallow: /*?*&ls=\nDisallow: /v1/initialize*\nDisallow: /v1/rgstr*\nDisallow: /wirecutter/wp-admin/\nDisallow: /wirecutter/*.zip$\nDisallow: /wirecutter/*.csv$\nDisallow: /wirecutter/deals/beta\nDisallow: /wirecutter/data-requests\nDisallow: /wirecutter/*?s=\nDisallow: /wirecutter/*&xid=\nDisallow: /wirecutter/*?q=\nDisallow: /wirecutter/*?l=\nDisallow: /wirecutter/*?merchant=\nDisallow: /wirecutter/out/\nDisallow: /search\nDisallow: /subscription/*?*source=\nDisallow: /subscription/*?*onboarded=\nDisallow: /*?*smid=\nDisallow: /*?*partner=\nDisallow: /*?*utm_source=\nAllow: /wirecutter/search\nAllow: /wirecutter/gifts/search\nAllow: /wirecutter/*?*utm_source=\nAllow: /ads/public/\nAllow: /svc/news/v3/all/pshb.rss\nAllow: /wirecutter/reviews/*?*utm_source=\nAllow: /wirecutter/blog/*?*utm_source=\nAllow: /wirecutter/lists/*?*utm_source=\nAllow: /wirecutter/gifts/*?*utm_source=\n\n\n# Googlebot Specific Rules\n\nUser-agent: Googlebot\nDisallow: /athletic*adgroupid*\nDisallow: /athletic*campaignid*\nDisallow: /athletic*ad_id*\nDisallow: /athletic*access_token*\nDisallow: /athletic*amp_reader_id*\nDisallow: /athletic*/?source=*\nDisallow: /athletic/*?*embed=1\n\n\n# Disallow Rules\n\nUser-agent: AliyunSecBot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /wirecutter/\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: AudigentAdBot\nDisallow: /\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\nAllow: /wirecutter/\nAllow: /athletic/\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Jetslide\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nUser-agent: meta-webindexer/1.1\nDisallow: /\n\nUser-agent: MyCentralAIScraperBot\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Poseidon Research Crawler\nDisallow: /\n\nUser-agent: quillbot.com\nDisallow: /\n\nUser-agent: Quora-Bot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: SeekrBot\nDisallow: /\n\nUser-agent: SeznamHomepageCrawler\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: ViennaTinyBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\n\n# Ad Bot Rules\n\nUser-agent: AmazonAdBot\nAllow: /\n\n\n# Social Bot Rules\n\nUser-agent: facebookexternalhit\nAllow: /*?*smid=\n\nUser-agent: Facebot\nAllow: /*?*smid=\n\nUser-agent: Twitterbot\nAllow: /*?*smid=\n\nUser-agent: RedditBot\nAllow: /*?*smid=\n\nUser-agent: LinkedInBot\nAllow: /*?*smid=\n\nUser-agent: Bluesky\nAllow: /*?*smid=\n\nUser-agent: TelegramBot\nAllow: /*?*smid=\n\nUser-agent: WhatsApp\nAllow: /*?*smid=\n\nUser-agent: Discordbot\nAllow: /*?*smid=\n\nUser-agent: Mastodon\nAllow: /*?*smid=\n\n# Sitemaps\n\nSitemap: https://www.nytimes.com/sitemaps/new/news.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/sitemap.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/collections.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/video.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/cooking.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/recipe-collects.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/regions.xml\nSitemap: https://www.nytimes.com/sitemaps/new/best-sellers.xml\nSitemap: https://www.nytimes.com/sitemaps/new/subscription-landing-pages.xml\nSitemap: https://www.nytimes.com/sitemaps/new/weather.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol-collects.xml.gz\nSitemap: https://www.nytimes.com/wirecutter/sitemapindex.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-videos-index.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-authors.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-verticals.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-teams.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-cities.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-players.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-tags.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-stats.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-schedule.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-roster.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-athletic-news.xml\nSitemap: https://www.nytimes.com/athletic/sitemap.xml\nSitemap: https://www.nytimes.com/games-assets/v2/assets/sitemap/games.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.nytimes.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 8,
+  "title": "nytimes.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "DataDome",
+   "x-datadome": "protected",
+   "x-served-by": "cache-hhr-khhr2060054-HHR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "datadome",
+   "nyt-a",
+   "nyt-gdpr",
+   "nyt-geo",
+   "nyt-purr",
+   "nyt-s-present",
+   "nyt-traceid",
+   "nyt.et.dd",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.nytimes.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.21,
+  "words": 8,
+  "title": "nytimes.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "DataDome",
+   "x-datadome": "protected",
+   "x-served-by": "cache-hhr-khhr2060025-HHR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "datadome",
+   "nyt-a",
+   "nyt-gdpr",
+   "nyt-geo",
+   "nyt-purr",
+   "nyt-s-present",
+   "nyt-traceid",
+   "nyt.et.dd",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 26
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "nytimes.com",
+  "final_url": "https://www.nytimes.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ]
+ }
+}

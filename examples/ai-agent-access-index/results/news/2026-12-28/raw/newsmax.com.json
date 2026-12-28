@@ -1,0 +1,202 @@
+{
+ "domain": "newsmax.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3345,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 128
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.newsmax.com/sitemaps/sitemap-index.xml",
+   "https://www.newsmax.com/sitemaps/all/sitemap-index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /CMSPages/\r\nAllow: /CmsPages/newsmax/Handlers/\r\nAllow: /CMSScripts/\r\nAllow: /CMSscripts/\r\nAllow: /cmsscripts/\r\nDisallow: /CMSScripts/Newsmax/\r\nDisallow: /*.axd\r\nDisallow: /*.axd$\r\nDisallow: /archives/\r\nDisallow: /%0Aarchives/\r\nDisallow: /archives%20/\r\nDisallow: /ScriptResource.axd$\r\nDisallow: /ScriptResource.axd*\r\nDisallow: /WebResource.axd$\r\nDisallow: /WebResource.axd*\r\nDisallow: /bin/\r\nDisallow: /PrintTemplate.aspx\r\nDisallow: /App_Themes/\r\nDisallow: /App_Themes/NewsmaxNew/images/Jokes/\r\nDisallow: /Draft/\r\nDisallow: /Draft-Stories/\r\nDisallow: /draft-stories/\r\nDisallow: /matt_towery/\r\nDisallow: /condivshillarybook/\r\nDisallow: /poll/\r\nDisallow: /ernest_istook/\r\nDisallow: /errorPage.html?aspxerrorpath=/\r\nDisallow: /PatriciaPierce%20/\r\nDisallow: /PrintTemplate.aspx/\r\nDisallow: /ss/\r\nDisallow: /frank_gaffney/\r\nDisallow: /international.../\r\nDisallow: /David%20Limbaugh/\r\nDisallow: /borchgrave/\r\nDisallow: /inside_cover/\r\nDisallow: /gaffes/\r\nDisallow: /George/\r\nDisallow: /!.hillary!./\r\nDisallow: /savage/\r\nDisallow: /Peter/\r\nDisallow: /herbert_london/\r\nDisallow: /bill_oreilly/\r\nDisallow: /science/\r\nDisallow: /headline%20s/\r\nDisallow: /Ira/\r\nDisallow: /adv/\r\nDisallow: /Politic/\r\nDisallow: /jump/\r\nDisallow: /404?aspxerrorpath=/\r\nDisallow: /insider_report/\r\nDisallow: /putnam/\r\nDisallow: /Bernard_Kerik/\r\nDisallow: /xml/\r\nDisallow: /uk/\r\nDisallow: /ne/\r\nDisallow: /rightwingturds/\r\nDisallow: /fontova/\r\nDisallow: /horowitz/\r\nDisallow: /pamela_geller/\r\nDisallow: /classifieds/\r\nDisallow: /john_perry/\r\nDisallow: /404?nfurl=http:/\r\nDisallow: /forward_page/\r\nDisallow: /www/\r\nDisallow: /weyrich/\r\nDisallow: /headliness/\r\nDisallow: /404?aspxerrorpath/\r\nDisallow: /100days/\r\nDisallow: /%20/\r\nDisallow: /s.e._cupp/\r\nDisallow: /indexk/\r\nDisallow: /PrintTemplate/\r\nDisallow: /hutchison/\r\nDisallow: /williams/\r\nDisallow: /Zipweather/\r\nDisallow: /wap/\r\nDisallow: /smith/\r\nDisallow: /barry_farber/\r\nDisallow: /LeBoutillier/\r\n# Disallow: /election/\r\nDisallow: /n/\r\nDisallow: /p/\r\nDisallow: /christopher_ruddy/\r\nDisallow: /6305169/\r\nDisallow: /CMSMessages/\r\nDisallow: /cities/\r\nDisallow: /Personal/\r\nDisallow: /scripts/\r\nDisallow: /mediakit/\r\nDisallow: /gtc/\r\nDisallow: /medicine_men/\r\nDisallow: /lanny_davis/\r\nDisallow: /playvideo/\r\nDisallow: /alden/\r\nDisallow: /pages/optinpoll/\r\nDisallow: /pages/optin/\r\nDisallow: /t/error\r\nDisallow: /t/error/\r\nDisallow: /dialogs/\r\nDisallow: /Dialogs/\r\nDisallow: /Search/\r\nDisallow: /search/\r\nDisallow: /mktnews/\r\nDisallow: /health/mktnews/\r\nDisallow: /health/mktnewsintl/\r\nDisallow: /finance/mktnews/\r\nDisallow: /finance/mktnewsintl/\r\nDisallow: /world/mktnews/ \r\nDisallow: /testpages/\r\nDisallow: /rss/tvfinanceticker/\r\nDisallow: /rss/tvticker/\r\nDisallow: /*..\r\nDisallow: /*&lt;\r\nDisallow: /cmspages/newsmax/login\r\nDisallow: /t/logout\r\nDisallow: /*?vtype=main\r\nDisallow: /opscotest/\r\nDisallow: /netizen/\r\nDisallow: /dfp/\r\nDisallow: /sto/\r\nDisallow: /privacystatement/\r\nDisallow: /termsconditions/\r\nDisallow: /smsterms/\r\nDisallow: /cookiepolicy/\r\nDisallow: /t/\r\nDisallow: /donotsell/\r\nDisallow: /IPOReception\r\nDisallow: /newsmax/media/\r\nDisallow: /newsmax/media/*\r\n\r\nsitemap: https://www.newsmax.com/sitemaps/sitemap-index.xml\r\nsitemap: https://www.newsmax.com/sitemaps/all/sitemap-index.xml\r\nUser-agent: 008\r\nDisallow: /\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\nUser-agent: GPTBot\r\nDisallow: /\r\n",
+ "home_chrome": {
+  "status": null,
+  "final_url": "https://newsmax.com/",
+  "outcome": "error",
+  "error": "ReadTimeout",
+  "elapsed": 20.35,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {},
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.newsmax.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.47,
+  "words": 2149,
+  "title": "Newsmax \u2013 Breaking News | News Videos | Politics, Health, Finance",
+  "jsonld_types": [
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "Microsoft-IIS/10.0",
+   "akamai-grn": "0.6f6d3e17.1798460922.1afb7e7e"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "LB_Nmx",
+   "akm_cpm_enable",
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}
