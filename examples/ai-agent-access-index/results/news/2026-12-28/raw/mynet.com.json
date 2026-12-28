@@ -1,0 +1,206 @@
+{
+ "domain": "mynet.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1035,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 33
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.mynet.com/sitemaps/all-index.xml",
+   "https://www.mynet.com/sitemaps/news/GoogleNews.xml",
+   "https://www.mynet.com/static-pages-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent:*\nSitemap: https://www.mynet.com/sitemaps/all-index.xml\nSitemap: https://www.mynet.com/sitemaps/news/GoogleNews.xml\nSitemap: https://www.mynet.com/static-pages-sitemap.xml\n\nDisallow: /iphone/\nDisallow: /haber/arama/\nDisallow: /haber/reklamdemo/\nDisallow: /haber/pv/\nDisallow: /haber/api/\nDisallow: /haber/profil/\nDisallow: /haber/yorum/\nDisallow: /haber/arama?q=*\nDisallow: /cevaplar/popupComplainQuestions*\nDisallow: *?term=\n\nDisallow: /video/player/\nDisallow: /video/ajax/\nDisallow: /video/redirect.php\nDisallow: /video/video.embed/\nDisallow: /video/*.swf$\nDisallow: /tv/*.swf$\nDisallow: /sebastiyan/*.swf$\n\nDisallow: /cevaplar/\nDisallow: /cevaplar/anket-sorulari/*\nDisallow: /cevaplar//anket-sorulari/*\nDisallow: /cevaplar/store-answer-form\nDisallow: /cevaplar/search*\n\nDisallow: /app-link*?\nDisallow: /app-link\n\nDisallow: *-ara?s=*\nDisallow: */ara/?s=*\n\nDisallow: *?placement\nDisallow: *?publisher\nDisallow: *?platform\nDisallow: *?volume\nDisallow: *?autoplay\n\nDisallow: /28687765/\nAllow: /.well-known/amphtml/apikey.pub\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.mynet.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.88,
+  "words": 1882,
+  "title": "Mynet | Haber, Oyun, Video, Spor, Bur\u00e7lar ve fazlas\u0131 sizin i\u00e7in burada",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT 71",
+   "server": "MNCDN-176140"
+  },
+  "cookie_names": [
+   "NSC_xxx.nzofu.dpn_dt_2018",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.mynet.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.79,
+  "words": 1882,
+  "title": "Mynet | Haber, Oyun, Video, Spor, Bur\u00e7lar ve fazlas\u0131 sizin i\u00e7in burada",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT 71",
+   "server": "MNCDN-176140"
+  },
+  "cookie_names": [
+   "NSC_xxx.nzofu.dpn_dt_2018",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 2012
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2113,
+  "title": "Mynet | Haber, Oyun, Video, Spor, Bur\u00e7lar ve fazlas\u0131 sizin i\u00e7in burada",
+  "final_url": "https://www.mynet.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

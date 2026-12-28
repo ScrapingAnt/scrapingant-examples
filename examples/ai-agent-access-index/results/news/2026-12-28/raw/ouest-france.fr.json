@@ -1,0 +1,199 @@
+{
+ "domain": "ouest-france.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 10049,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "DuckAssistBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "Claude-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "Perplexity-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 14
+   },
+   "MistralAI-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 13
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 58
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 58
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.ouest-france.fr/sitemap.xml",
+   "https://www.ouest-france.fr/googlenews.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Allowed search engines directives\nUser-agent: Mediapartners-Google\nUser-agent: Googlebot\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-News\nUser-agent: Googlebot-Video\nUser-agent: GoogleOther\nUser-agent: Adsbot-Google\nUser-Agent: Storebot-Google \nUser-Agent: AdsBot-Google-Mobile \nUser-Agent: APIs-Google \nUser-agent: Twitterbot\nUser-agent: Applebot\nUser-agent: Ouestfrancebot\nUser-agent: Taboolabot\nUser-agent: Proximic\nUser-agent: upday\nUser-agent: Bingbot\nUser-agent: exabot\nUser-agent: Slurp\nUser-agent: ia_archiver\nUser-agent: grapeshot\nUser-agent: facebookexternalhit\nUser-agent: Qwantbot\nUser-agent: cXensebot\nUser-agent: AmazonAdBot\nUser-agent: ibouBot\nUser-agent: IbouBotWeb\nUser-agent: ibou-search\nUser-agent: ibou-discovery\nUser-agent: ibou-images\nUser-agent: ibou-news\nUser-agent: bnf.fr_bot\nUser-agent: LinkedInBot\n\n# Sitemaps\nSitemap: https://www.ouest-france.fr/sitemap.xml\nSitemap: https://www.ouest-france.fr/googlenews.xml\n\n# Paths\nDisallow: */mail?id=* \nDisallow: */newsletters/bundles/*\nDisallow: */test-de-publication-*\nDisallow: /*%2525\nDisallow: /*&edition=*\nDisallow: /*&fbclid=*\nDisallow: /*&mediego*\nDisallow: /*&parution=*\nDisallow: /*?datasport*\nDisallow: /*?date=*\nDisallow: /*?dateCompetition=*\nDisallow: /*?dialog=*\nDisallow: /*?edition=*\nDisallow: /*?fbclid=*\nDisallow: /*?login\nDisallow: /login?redirect=*\nDisallow: /logout?redirect=*\nDisallow: /*?logout\nDisallow: /*?mediego*\nDisallow: /*?parution=*\nDisallow: /admin/\nDisallow: /ajax_comment/\nDisallow: /balades/\nDisallow: /balades?\nDisallow: /cinema/film/\nDisallow: /comment/reply/\nDisallow: /communaute/galerie-photo/*/ajout\nDisallow: /economie/entreprises/centrale-des-marches\nDisallow: /economie/entreprises/evenements-des-entreprises\nDisallow: /economie/entreprises/offres-emploi\nDisallow: /espace-contributions/\nDisallow: /espace-debat/utilisateur/\nDisallow: /espace-debat/commentaires/\nDisallow: /etudiant/job-formation/\nDisallow: /examens/\nDisallow: /filter/tips/\nDisallow: /install.php\nDisallow: /jeux-olympiques/resultats/*/?*\nDisallow: /mail?type*\nDisallow: /meteo/*/?date=* \nDisallow: /obseques/search/\nDisallow: /publication-statics/\nDisallow: /recherche/\nDisallow: /rpc/\nDisallow: /scribblelive\nDisallow: /search/\nDisallow: /share/\nDisallow: /shopping/code-promo/redirection\nDisallow: /sport/running/*/calendrier-des-courses/?*\nDisallow: /stories/\nDisallow: /update.php\nDisallow: /user\nDisallow: /user/\nDisallow: /user/login/\nDisallow: /user/logout/\nDisallow: /user/password/\nDisallow: /user/register?*\nDisallow: /xmlrpc.php\n\nUser-agent: Googlebot-News\nDisallow: /cinema/salle/\nDisallow: /espace-debat/\nDisallow: /communaute/\nDisallow: /shopping/code-promo/\n\n# Crawling limitation fixed for low priority bots\nUser-agent: exabot\nUser-agent: Slurp\nUser-agent: ia_archiver\nCrawl-Delay: 20\n\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: DuckAssistBot\nUser-agent: FacebookBot\nUser-agent: Gemini-DeepResearch\nUser-agent: Google-NotebookLM\nUser-agent: MistralAI-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Meta-ExternalFetcher\nUser-agent: Meta-WebIndexer\nUser-agent: MistralAI-Index\nUser-agent: OAI-SearchBot\nDisallow: /shopping/code-promo/\nDisallow: /rpc/\nAllow: /bretagne/$\nAllow: /bretagne/*/$\nDisallow: /bretagne/\nAllow: /normandie/$\nAllow: /normandie/*/$\nDisallow: /normandie/\nAllow: /pays-de-la-loire/$\nAllow: /pays-de-la-loire/*/$\nDisallow: /pays-de-la-loire/\nDisallow: /*?\nAllow: /\n\nUser-agent: 5emeRue\nDisallow: /\nUser-agent: 5erue\nDisallow: /\nUser-agent: adequat\nDisallow: /\nUser-agent: adequat-systems\nDisallow: /\nUser-agent: AgentCore-Browser\nDisallow: /\nUser-agent: Ai2Bot-Dolma\nDisallow: /\nUser-agent: AI2Bot/v2.0\nDisallow: /\nUser-agent: Aihitdata.com\nDisallow: /\nUser-agent: Amazonbot\nDisallow: /\nUser-agent: Amzn-SearchBot\nDisallow: /\nUser-agent: Amzn-User\nDisallow: /\nUser-agent: AmiSoftware\nDisallow: /\nUser-agent: amazon-kendra\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: Argus\nDisallow: /\nUser-agent: Asknread\nDisallow: /\nUser-agent: asknread.com\nDisallow: /\nUser-agent: Augure\nDisallow: /\nUser-agent: auramundi\nDisallow: /\nUser-agent: bedrockbot/3.0\nDisallow: /\nUser-agent: Belby Reader\nDisallow: /\nUser-agent: Bloodhound\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ChatGPT-User\nDisallow: /\nUser-agent: ChatGPT-Agent\nDisallow: /\nUser-agent: ChatGLM-Spider\nDisallow: /\nUser-agent: Channel3Bot\nDisallow: /\nUser-agent: CLAD-Agent\nDisallow: /\nUser-agent: Cision\nDisallow: /\nUser-agent: Claude Agentic Browser\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Claude-SearchBot\nDisallow: /\nUser-agent: Claude-User\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: Cledarabot\nDisallow: /\nUser-agent: coexel\nDisallow: /\nUser-agent: Cohere-ai\nDisallow: /\nUser-agent: ConveraCrawler\nDisallow: /\nUser-agent: Corporama\nDisallow: /\nUser-agent: CotoyogiBot\nDisallow: /\nUser-agent: Crossmint Agent\nDisallow: /\nUser-agent: cydralspider\nDisallow: /\nUser-agent: DeepSeekBot\nDisallow: /\nUser-agent: DemoSFBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: Digimind\nDisallow: /\nUser-agent: DownloadNinja\nDisallow: /\nUser-agent: downloadexpress\nDisallow: /\nUser-agent: DuckAssistBot\nDisallow: /\nUser-agent: EDD\nDisallow: /\nUser-agent: Elita\nDisallow: /\nUser-agent: ellisphere\nDisallow: /\nUser-agent: eureka\nDisallow: /\nUser-agent: Europresse\nDisallow: /\nUser-agent: ExaSearchBot\nDisallow: /\nUser-agent: ExaSearchBot-Images\nDisallow: /\nUser-agent: Explore\nDisallow: /\nUser-agent: Factiva\nDisallow: /\nUser-agent: Fasterfox\nDisallow: /\nUser-agent: Fetch\nDisallow: /\nUser-agent: FyndAgent\nDisallow: /\nUser-agent: gammaSpider\nDisallow: /\nUser-agent: Gemini-DeepResearch\nDisallow: /\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: Google-NotebookLM\nDisallow: /\nUser-agent: GoogleAgent-Shopping\nDisallow: /\nUser-agent: GoogleAgent-URLContext\nDisallow: /\nUser-agent: Google-CloudVertextBot\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: grub-client\nDisallow: /\nUser-agent: Grok Bot\nDisallow: /\nUser-agent: HTTrack\nDisallow: /\nUser-agent: Hark Agent\nDisallow: /\nUser-agent: ia_archiver\nDisallow: /\nUser-agent: IAskBot\nDisallow: /\nUser-agent: ia_archiver-web.archive.org\nDisallow: /\nUser-agent: ICC-Crawler\nDisallow: /\nUser-agent: ImageSiftBot\nDisallow: /\nUser-agent: img2dataset\nDisallow: /\nUser-agent: indexer\nDisallow: /\nUser-agent: infoseek\nDisallow: /\nUser-agent: Jetbot\nDisallow: /\nUser-agent: JuspayVisaInnovationCentreAgentApp\nDisallow: /\nUser-agent: k2spider\nDisallow: /\nUser-agent: Kantar\nDisallow: /\nUser-agent: kbcrawl\nDisallow: /\nUser-agent: KernelSearchBot\nDisallow: /\nUser-agent: KeenableBot\nDisallow: /\nUser-agent: Keenable-User\nDisallow: /\nUser-agent: Knowings\nDisallow: /\nUser-agent: KunatoBot\nDisallow: /\nUser-agent: larbin\nDisallow: /\nUser-agent: leadbox\nDisallow: /\nUser-agent: libwww\nDisallow: /\nUser-agent: LightSiteBot\nDisallow: /\nUser-agent: LinerBot\nDisallow: /\nUser-agent: linkfluence\nDisallow: /\nUser-agent: linko\nDisallow: /\nUser-agent: manageo\nDisallow: /\nUser-agent: Manus.im\nDisallow: /\nUser-agent: mediacompil\nDisallow: /\nUser-agent: Meltwater\nDisallow: /\nUser-agent: mention\nDisallow: /\nUser-agent: Meta-ExternalAgent\nDisallow: /\nUser-agent: Meta-ExternalFetcher\nDisallow: /\nUser-agent: Meta-WebIndexer\nDisallow: /\nUser-agent: Microsoft Playwright Cloud Browsers\nDisallow: /\nUser-agent: Mistral.ai/crawler\nDisallow: /\nUser-agent: MistralAI-training\nDisallow: /\nUser-agent: Moreover\nDisallow: /\nUser-agent: Muse Agent\nDisallow: /\nUser-agent: MSIECrawler\nDisallow: /\nUser-agent: mytwip\nDisallow: /\nUser-agent: newscan-online\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: Newzbin\nDisallow: /\nUser-agent: NPBot\nDisallow: /\nUser-agent: OAI-SearchBot\nDisallow: /\nUser-agent: ObjectsSearch\nDisallow: /\nUser-agent: Offline Explorer\nDisallow: /\nUser-agent: Ora.ai\nDisallow: /\nUser-agent: Omgili\nDisallow: /\nUser-agent: opinion-tracker\nDisallow: /\nUser-agent: PanguBot\nDisallow: /\nUser-agent: Perplexity-User\nDisallow: /\nUser-agent: PerplexityBot\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\nUser-agent: Pimptrain\nDisallow: /\nUser-agent: proxem\nDisallow: /\nUser-agent: ProRataIncBot\nDisallow: /\nUser-agent: QualifiedBot\nDisallow: /\nUser-agent: QuepasaCreep\nDisallow: /\nUser-agent: Qwam-content-intelligence\nDisallow: /\nUser-agent: Raven\nDisallow: /\nUser-agent: readability.com\nDisallow: /\nUser-agent: Reflectionbot\nDisallow: /\nUser-agent: ResearchConnectBot\nDisallow: /\nUser-agent: RyeBot\nDisallow: /\nUser-agent: Riggle\nDisallow: /\nUser-agent: Sage Shopping Agent\nDisallow: /\nUser-agent: scoop.it\nDisallow: /\nUser-agent: score3\nDisallow: /\nUser-agent: SeekrBot\nDisallow: /\nUser-agent: Shopify\nDisallow: /\nUser-agent: Sindup\nDisallow: /\nUser-agent: sitecheck.internetseer.com\nDisallow: /\nUser-agent: SiteSnagger\nDisallow: /\nUser-agent: spotter\nDisallow: /\nUser-agent: Synthesio\nDisallow: /\nUser-agent: Talkwater\nDisallow: /\nUser-agent: Teleport\nDisallow: /\nUser-agent: TikTokSpider\nDisallow: /\nUser-agent: TeleportPro\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: trendeo\nDisallow: /\nUser-agent: trendybuzz\nDisallow: /\nUser-agent: TunitinBot\nDisallow: /\nUser-agent: up2news\nDisallow: /\nUser-agent: vecteurplus\nDisallow: /\nUser-agent: VelenCrawler\nDisallow: /\nUser-agent: Verif\nDisallow: /\nUser-agent: verticalsearch\nDisallow: /\nUser-agent: VisaLaneAgent\nDisallow: /\nUser-agent: VisaLoopAgent\nDisallow: /\nUser-agent: vsw\nDisallow: /\nUser-agent: wapspider\nDisallow: /\nUser-agent: WARDBot\nDisallow: /\nUser-agent: WebCopier\nDisallow: /\nUser-agent: WebReaper\nDisallow: /\nUser-agent: WebStripper\nDisallow: /\nUser-agent: WebZinger\nDisallow: /\nUser-agent: WebZIP\nDisallow: /\nUser-agent: Wget\nDisallow: /\nUser-agent: winello\nDisallow: /\nUser-agent: WPBot\nDisallow: /\nUser-agent: WrtnBot\nDisallow: /\nUser-agent: YouBot\nDisallow: /\nUser-agent: Youmag\nDisallow: /\nUser-agent: ZanistaBot\nDisallow: /\nUser-agent: Zealbot\nDisallow: /\nUser-agent: Zite\nDisallow: /\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: *\nDisallow: /",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.ouest-france.fr/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.72,
+  "words": 29,
+  "title": "Ouest-France : toute l'actualit\u00c3\u00a9 en direct, l'info en continu en France, dans les r\u00c3\u00a9gions et dans le monde",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.ouest-france.fr/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.72,
+  "words": 29,
+  "title": "Ouest-France : toute l'actualit\u00c3\u00a9 en direct, l'info en continu en France, dans les r\u00c3\u00a9gions et dans le monde",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "blocked",
+  "words": 26,
+  "title": "Ouest-France : toute l'actualit\u00e9 en direct, l'info en continu en France, dans les r\u00e9gions et dans le monde",
+  "final_url": "https://www.ouest-france.fr/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

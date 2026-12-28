@@ -1,0 +1,234 @@
+{
+ "domain": "abcnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1702,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 50
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://abcnews.com/xmap",
+   "https://abcnews.com/xmlLatestStories",
+   "https://abcnews.com/xmlLatestVideos"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\n# robots.txt for https://abcnews.com/\n# \n\nSitemap: https://abcnews.com/xmap\nSitemap: https://abcnews.com/xmlLatestStories\nSitemap: https://abcnews.com/xmlLatestVideos\n\nUser-agent: claritybot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Omgilibot\nDisallow: /\n\nUser-agent: Omgili\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: *\nDisallow: /search?searchtext=*\nDisallow: /disneyid/*\nDisallow: /assets/static/ads/*\n\nDisallow: /cgi\nDisallow: /xls\nDisallow: /imp\nDisallow: /kmail\nDisallow: /map\nDisallow: /log\nDisallow: /gif\nDisallow: /panel\n\nDisallow: /0/\n\nDisallow: /promo/\n\nDisallow: /abclinks/\n\nDisallow: /houseads/\n\n# Disallow: /xmldata/\nAllow: /xmldata/mrss\nAllow: /xmldata/rss\nAllow: /xmldata/xmlPodcast\nAllow: /xmldata/config\nAllow: /xmldata/feed\n\nDisallow: /sendtofriend/\nAllow: /meta/sitemap\nDisallow: /meta/\n\nDisallow: /staging/\nDisallow: /test/\nDisallow: /swen/\nDisallow: /intro/\n\nDisallow: /go/\nDisallow: /news/go/\n\nDisallow: /widgets/\nDisallow: /vp2/\nDisallow: /Video/*playerIndex\n\nDisallow: /*carousel/ \nDisallow: /*videoLogin? \nDisallow: /video/browse/\nDisallow: /*popup? \n\nDisallow: /alerts-v1/\n\nDisallow: /not-allowed/\n\nDisallow: /beta-story-container/*\nDisallow: /video/embed/*\nDisallow: /video/amp/embed/*\nDisallow: /responder\nDisallow: /video/itemfeed*\nDisallow: /video/caption*\nDisallow: /content/news/liveBlog/*\nDisallow: /configuration/*\nDisallow: /rsidxfeed/*\nDisallow: /xmldata/*\nDisallow: /gma/api/*\nDisallow: /proxy/*\n\nUser-agent: Applebot\nAllow: /\nDisallow: /private/",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://abcnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.36,
+  "words": 1806,
+  "title": "ABC News - Breaking News, Latest News and Videos",
+  "jsonld_types": [
+   "ImageObject",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx/1.30.9",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 aa9b9c12b94db5189f50b3f65f41c702.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "YE6sTUh2zM1kMdOY4WUclhUApJtFs0Y1XLWNznyDGzCTbhexR7hQfQ=="
+  },
+  "cookie_names": [
+   "SWID",
+   "_dcf",
+   "region",
+   "userab_1",
+   "Domain",
+   "Expires",
+   "Path",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://abcnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.32,
+  "words": 1806,
+  "title": "ABC News - Breaking News, Latest News and Videos",
+  "jsonld_types": [
+   "ImageObject",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx/1.30.9",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 523337ea6437f30d60b126f4a782be5c.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "ImHIeWyenjtkFp6z9XhgHE_VHoXsKOzDgT9WngHi3tCLnx8j2T38fA=="
+  },
+  "cookie_names": [
+   "SWID",
+   "_dcf",
+   "region",
+   "userab_1",
+   "Domain",
+   "Expires",
+   "Path",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2045,
+  "title": "ABC News - Breaking News, Latest News and Videos",
+  "final_url": "https://abcnews.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

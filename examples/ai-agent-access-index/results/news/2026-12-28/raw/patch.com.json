@@ -1,0 +1,219 @@
+{
+ "domain": "patch.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4276,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 105
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://patch.com/nsm/news-sitemap.xml",
+   "https://patch.com/sm/sm.xml",
+   "https://patch.com/sm/sm-cal.xml",
+   "https://patch.com/sitemap.xml",
+   "https://patch.com/sm/sm-promoted-biz.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://patch.com/nsm/news-sitemap.xml\nSitemap: https://patch.com/sm/sm.xml\nSitemap: https://patch.com/sm/sm-cal.xml\nSitemap: https://patch.com/sitemap.xml\nSitemap: https://patch.com/sm/sm-promoted-biz.xml\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: CCBot/2.0\nDisallow: /\n\nUser-agent: CCBot/2.0 (http://commoncrawl.org/faq/)\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: WikiDo\nDisallow: /\n\nUser-agent: fr_crawler\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: Baiduspider-image\nDisallow: /\n\nUser-agent: Baiduspider-video\nDisallow: /\n\nUser-agent: Baiduspider-favo\nDisallow: /\n\nUser-agent: Baiduspider-news\nDisallow: /\n\nUser-agent: Baiduspider-cpro\nDisallow: /\n\nUser-agent: Baiduspider-ads\nDisallow: /\n\n# New crawlers to block 2016\nUser-Agent: trendictionbot\nDisallow: /\n\nUser-Agent: Bitvorebot\nDisallow: /\n\nUser-Agent: BLP_bbot\nDisallow: /\n\nUser-Agent: heritrix\nDisallow: /\n\nUser-Agent: magpie-crawler\nDisallow: /\n\nUser-Agent: Kraken\nDisallow: /\n\nUser-Agent: moatbot\nDisallow: /\n\nUser-Agent: bhcBot\nDisallow: /\n\nUser-Agent: SemrushBot\nDisallow: /\n\nUser-Agent: Synthesio\nDisallow: /\n\nUser-Agent: AhrefsBot\nDisallow: /\n\nUser-Agent: BrandONbot\nDisallow: /\n\nUser-Agent: GermCrawler\nDisallow: /\n\nUser-Agent: Sogou\nDisallow: /\n\nUser-Agent: Exabot\nDisallow: /\n\nUser-Agent: MaxPointCrawler\nDisallow: /\n\nUser-Agent: ADmantX\nDisallow: /\n\nUser-Agent: Slurp\nCrawl-delay: 1\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /misc/*.css$\nAllow: /misc/*.css?\nAllow: /misc/*.js$\nAllow: /misc/*.js?\nAllow: /misc/*.gif\nAllow: /misc/*.jpg\nAllow: /misc/*.jpeg\nAllow: /misc/*.png\nAllow: /modules/*.css$\nAllow: /modules/*.css?\nAllow: /modules/*.js$\nAllow: /modules/*.js?\nAllow: /modules/*.gif\nAllow: /modules/*.jpg\nAllow: /modules/*.jpeg\nAllow: /modules/*.png\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /themes/*.css$\nAllow: /themes/*.css?\nAllow: /themes/*.js$\nAllow: /themes/*.js?\nAllow: /themes/*.gif\nAllow: /themes/*.jpg\nAllow: /themes/*.jpeg\nAllow: /themes/*.png\n# Directories\nDisallow: /includes/\nDisallow: /misc/\nDisallow: /modules/\nDisallow: /profiles/\nDisallow: /scripts/\nDisallow: /themes/\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/password/\nDisallow: /?q=user/register/\nDisallow: /?q=user/login/\nDisallow: /?q=user/logout/\n\n#INTERNAL\nDisallow: */compose$\nDisallow: */compose/\nDisallow: */classified/*/edit\nDisallow: */event/*/edit\nDisallow: */post/*/edit\nDisallow: */login$\nDisallow: */login/\nDisallow: */classified/*/promote\nDisallow: */event/*/promote\nDisallow: */register$\nDisallow: */register/\nDisallow: */generate_ical_event/*\nDisallow: *?vce=*\nDisallow: */ep/*\nDisallow: */reply/*\nDisallow: /am/*\nDisallow: */funnel$\nDisallow: */funnel?page*\n\n#User Profile Pages\nDisallow: /users/*?page*\nDisallow: /users/*/*\n\n#Business search pages\nDisallow: */businesses/search*\n\n#Disallow newrelic stuff\nDisallow: */page_view_timing/*\nDisallow: */page_view_event/*\nDisallow: */metrics/*\nDisallow: */page_action/*\nDisallow: */session_trace/*\nDisallow: */spa/*\nDisallow: */jserrors/*\nDisallow: */aggregate\nDisallow: /Detected\nDisallow: /called\n\n# redirect url to native app stores\nDisallow: /download-app\n\n#API Endpoints\nDisallow: /api_v1/*\n\nDisallow: */info/*\n\nDisallow: */nodx*\nDisallow: *-nodx-*\nDisallow: *-nodx$\n\nUser-Agent: Twitterbot\nAllow: */s/*\nAllow: */nodx*\nAllow: *-nodx-*\nAllow: *-nodx$\n\nUser-Agent: AmazonAdBot\nAllow: /\nAllow: */s/*\nAllow: */nodx*\nAllow: *-nodx-*\nAllow: *-nodx$\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://patch.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 1924,
+  "title": "Patch - Everything Local: Breaking News, Events, Discussions",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-chi-kigq8000060-CHI, cache-phx1710106-PHX",
+   "x-cache": "HIT, HIT"
+  },
+  "cookie_names": [
+   "STYXKEY_PATCH_CONFIG",
+   "region_consent_type",
+   "Expires",
+   "Path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://patch.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 1924,
+  "title": "Patch - Everything Local: Breaking News, Events, Discussions",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-chi-kigq8000060-CHI, cache-hhr-khhr2060043-HHR",
+   "x-cache": "HIT, MISS"
+  },
+  "cookie_names": [
+   "STYXKEY_PATCH_CONFIG",
+   "region_consent_type",
+   "Expires",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 3834
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1844,
+  "title": "Patch - Everything Local: Breaking News, Events, Discussions",
+  "final_url": "https://patch.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "domain": "news18.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "ScrapingAnt API",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 403,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 403,
+  "bytes": 7009,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 157
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news.xml",
+   "https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news/today.xml",
+   "https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news/yesterday.xml",
+   "https://www.news18.com/commonfeeds/v1/eng/sitemap/webstories-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /\r\nSitemap: https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news.xml\r\nSitemap: https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news/today.xml\r\nSitemap: https://www.news18.com/commonfeeds/v1/eng/sitemap/google-news/yesterday.xml\r\nSitemap: https://www.news18.com/commonfeeds/v1/eng/sitemap/webstories-sitemap.xml\r\nDisallow: /interstitial/\r\nDisallow: /compareindia/\r\nDisallow: /0*\r\nDisallow: /1*\r\nDisallow: /2*\r\nDisallow: /3*\r\nDisallow: /4*\r\nDisallow: /5*\r\nDisallow: /6*\r\nDisallow: /7*\r\nDisallow: /8*\r\nDisallow: /9*\r\nDisallow: /web-stories/studio18/*\r\nDisallow: /viewpoints/*\r\nDisallow: /brics-summit-timeline-5/\r\nDisallow: /cricketnext/series/asia-cup-2023.html\r\nDisallow: /cricketnext/amp/series/asia-cup-2023.html\r\nDisallow: /photogallery/6*.html\r\nDisallow: /assembly-elections-2018/*/*/\r\nDisallow: /delhi-assembly-elections-2020/*\r\nDisallow: /bihar-assembly-elections-2020/*/\r\nDisallow: /jw_player/video/*/\r\nDisallow: /assembly-elections/uttar-pradesh/*/\r\nDisallow: /assembly-elections-2021/*/*/\r\nDisallow: /amp/assembly-elections-2021/*/\r\nDisallow: /election-result-live/*/\r\nDisallow: /photogallery/page-*\r\nDisallow: /cricketnext/series/*\r\nDisallow: /cricketnext/amp/series/*\r\nDisallow: /cricketnext/photogallery/series/*\r\nDisallow: /cricketnext/news/series/*\r\nDisallow: /cricketnext/profile/*\r\nDisallow: /cricketnext/amp/profile/*\r\nDisallow: /amp/cricketnext/*\r\nDisallow: /cricketnext/newstopics/*\r\nDisallow: /blogs/*\r\nDisallow: /indiwo/*\r\nDisallow: /preview/*\r\nDisallow: /series/*\r\nDisallow: /newstopics/*\r\nDisallow: /amp/newstopics/*\r\nDisallow: /astrology/horoscope/todays-*-horoscope-in-english*\r\nDisallow: /astrology/todays-panchang-in-english-*\r\nDisallow: /ipl-predict-win-contest/\r\nDisallow: /win-ipl-tickets-contest-2017/\r\nDisallow: /index-test.php\r\nDisallow: /nodeapi/\r\nDisallow: /article_without_ad.php*\r\nDisallow: /cat_without_ad.php*\r\nDisallow: /topic_listing_without_ads.php*\r\nDisallow: /cricketnext/wc2019/*\r\nDisallow: /minis_ajax.html\r\nDisallow: /minis_ajax_mobile.html\r\nDisallow: /load_homepage_astrology_horoscope_ajax.html\r\nDisallow: /astrology/widget/article-pages-mobile-ajax.php\r\nDisallow: /mission-paani/home-page-mission-paani-pledge/\r\nDisallow: /microsite/p-and-g/ajax/video-listing.php\r\nDisallow: /bihar-assembly-elections-2020/home-page-ajax/*\r\nDisallow: /ipl-2021-chronicles-ajax.html\r\nDisallow: /footer_ajax.html\r\nDisallow: /cricketnext/revamp/resources/ajax/*\r\nDisallow: /section_and_ivideo_widget_ajax.html\r\nDisallow: /us-presidential-elections-2016/*\r\nDisallow: /gossip/getAjaxgossip/*\r\nDisallow: /load_homepage_podcast_ajax.html\r\nDisallow: /photogallery_widget_ajax.html\r\nDisallow: /microsite/itsnotokay/ajax/video-consumption.php\r\nDisallow: /byline/*/videos/*\r\nDisallow: /byline/*/news/*\r\nDisallow: /byline/*/photos/*\r\nDisallow: /amp/amp/*\r\nDisallow: /search.php*\r\nDisallow: /cricketnext/search/*\r\nDisallow: /news18_revamp/*\r\nDisallow: /topics/*.html$\r\nDisallow: /topics/*/news/$\r\nDisallow: /topics/*/videos/$\r\nDisallow: /topics/*/photos/$\r\nDisallow: /cricketnext/videos/series/*/page-*/news18.com/*/page-*/\r\nDisallow: /cricketnext/videos/series/*/page-*/news18.com/*.html$\r\nDisallow: /cricketnext/cricket-live-scorecard/*\r\nDisallow: /amp/topics/*/page-*\r\nDisallow: /topics/*/page-*\r\nDisallow: */page-*/news18.com/*\r\nDisallow: */photogallery/*/news18.com/*\r\nDisallow: /amp/lok-sabha-elections-2019/*\r\nDisallow: /news/cricketnext/*\r\nDisallow: /amp/topics/*/news/$\r\nDisallow: /amp/topics/*/videos/$\r\nDisallow: /amp/topics/*/photos/$\r\nDisallow: /topics/*%25*/$\r\nDisallow: /topics/*%25*/news/$\r\nDisallow: /topics/*%25*/videos/$\r\nDisallow: /topics/*%25*/photos/$\r\nDisallow: /amp/topics/*%25*/$\r\nDisallow: /amp/topics/*%25*/news/$\r\nDisallow: /amp/topics/*%25*/videos/$\r\nDisallow: /amp/topics/*%25*/photos/$\r\nDisallow: /lok-sabha-elections-2019/page-*/$\r\nDisallow: /amp/assembly-elections-2022*/$\r\nDisallow: /assembly-elections-2022*/$\r\nDisallow: /amp/assembly-elections-march-2022*/$\r\nDisallow: /assembly-elections-march-2022*/$\r\nDisallow: /election_framework_next/*\r\nDisallow: /cricketnext/amp/cricket-live-scorecard/*\r\nDisallow: /cricketnext/series/icc-cricket-world-cup-2023.html\r\nDisallow: /cricketnext/amp/series/icc-cricket-world-cup-2023.html\r\nDisallow: /cricketnext/series/icc-cricket-world-cup-2023-warm-up.html\r\nDisallow: /cricketnext/amp/series/icc-cricket-world-cup-2023-warm-up.html\r\nDisallow: /studio18/*\r\nDisallow: /amp/studio18/*\r\nDisallow: /tech-reviews/*\r\nDisallow: /auto-reviews/*\r\nDisallow: /amp/tech-reviews/*\r\nDisallow: /amp/auto-reviews/*\r\nDisallow: /astrology/horoscope/todays*\r\nDisallow: /amp/astrology/horoscope/todays*\r\nDisallow: /business/cryptocurrency/trade-bitcoin/*\r\nDisallow: /sustainable-is-attainable-news18-and-tata-power-initiative/*\r\nDisallow: /givewingstoyoursavings/*\r\nDisallow: /netrasuraksha/*\r\nDisallow: /missionswachhtapaani/*\r\nDisallow: /itsnotok/*\r\nDisallow: /swabhimanbharat/*\r\nDisallow: /periodofpride/*\r\nDisallow: /electralhydrationforhealth/*\r\nDisallow: /younggenius/*\r\nDisallow: /fit-india-hit-india/*\r\nDisallow: /town-hall/*\r\nDisallow: /solvefortomorrow/*\r\nDisallow: /rising-india-summit/*\r\nDisallow: /sustainable-is-attainable-fest/*\r\nDisallow: /sustainable-is-attainable-news18-and-tata-power-initiative-2021/*\r\nDisallow: /reel-awards-2023/*\r\nDisallow: /makeadent/*\r\nDisallow: /rising-india-she-shakti/*\r\nDisallow: /lok-sabha-elections-2019/*\r\nDisallow: /monitoring/?o=4506733701693440&p=4506733712244736\r\nDisallow: /amp/astrology/horoscope/*/\r\nDisallow: /astrology/horoscope/*/\r\nDisallow: /cricket/profile/*/batting-*.html\r\nDisallow: /cricket/profile/*/bowling-*.html\r\nDisallow: /cricket/IPL%202024/\r\nDisallow: /amp/delhi-assembly-elections-2020/\r\nDisallow: /delhi-assembly-elections-2020/\r\nDisallow: /pro-kabaddi-2019/\r\nDisallow: /amp/topics/*/latest-photogallery/\r\nDisallow: /topics/*/latest-photogallery/\r\nDisallow: /amp/assembly-elections/\r\nDisallow: /assembly-elections/\r\nDisallow: /short-news/*a\r\nDisallow: /podcast/*.html\r\nDisallow: /agency-feeds/\r\nDisallow: /amp/agency-feeds/\r\nDisallow: /zip/*\r\nDisallow: /*/zip/*\r\n\r\nUser-agent: AmazonAdBot\r\nAllow: /\r\nUser-agent: CCBot\r\nDisallow: /\r\nUser-agent: GPTBot\r\nDisallow: /\r\nUser-Agent: omgili\r\nDisallow: /\r\nUser-Agent: omgilibot\r\nDisallow: /\r\nUser-agent: MAZBot\r\nDisallow: /\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\nUser-agent: Baiduspider\r\nDisallow: /\r\nUser-agent: DataForSeoBot\r\nDisallow: /\r\nUser-agent: Google-Extended\r\nDisallow: /\r\nUser-agent: Bytespider\r\nDisallow: /\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\nUser-agent: ImagesiftBot\r\nDisallow: /\r\nUser-agent: Diffbot\r\nDisallow: /\r\nUser-agent: Claude-Web\r\nDisallow: /\r\nUser-agent: cohere-ai\r\nDisallow: /\r\nUser-agent: FriendlyCrawler\r\nDisallow: /\r\nUser-agent: img2dataset\r\nDisallow: /\r\nUser-agent: Scrapy\r\nDisallow: /\r\nUser-agent: Timpibot\r\nDisallow: /\r\nUser-agent: VelenPublicWebCrawler\r\nDisallow: /\r\nUser-agent: OAI-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: AdsBot-Google\r\nAllow: /trivia/\r\n\r\nUser-agent: Mediapartners-Google\r\nAllow: /trivia/\r\n\r\nUser-agent: AmazonAdBot\r\nAllow: /trivia/\r\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.news18.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://news18.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.02,
+  "words": 27,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 27,
+  "title": "Access Denied",
+  "final_url": "https://news18.com/",
+  "error": null,
+  "vendors_bot": [
+   "Akamai"
+  ],
+  "vendors_edge": [
+   "Akamai"
+  ]
+ }
+}

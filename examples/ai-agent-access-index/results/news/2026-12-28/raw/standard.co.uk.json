@@ -1,0 +1,231 @@
+{
+ "domain": "standard.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 422,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 4
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.standard.co.uk/sitemaps/googlenews",
+   "https://www.standard.co.uk/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\n# Robots.txt for https://www.standard.co.uk\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: *\nDisallow: /api/\nDisallow: /internal-api/\nDisallow: /*ILC-refresh\nDisallow: /cdn-cgi/\n\n# Allow AmazonAdBot\nUser-agent: AmazonAdBot\nAllow: /\n\n# Disallow list\nUser-agent: Nutch\nDisallow: /\n\n# Sitemaps\nSitemap: https://www.standard.co.uk/sitemaps/googlenews\nSitemap: https://www.standard.co.uk/sitemap.xml\n\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.standard.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.34,
+  "words": 1308,
+  "title": "London news, sport and culture | The Standard | London Evening Standard | The London StandardThe StandardThe Standard",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a7108ffa89243ad6-LAX",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "geo_location",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.standard.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.35,
+  "words": 1308,
+  "title": "London news, sport and culture | The Standard | London Evening Standard | The London StandardThe StandardThe Standard",
+  "jsonld_types": [
+   "ImageObject",
+   "Organization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "cookie:__cf_bm"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "cf-ray": "a71090043fbca86a-LAX",
+   "server": "cloudflare"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "geo_location",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1269,
+  "title": "London news, sport and culture | The Standard | London Evening Standard | The London Standard",
+  "final_url": "https://www.standard.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "domain": "huffpost.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2521,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 4
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 9
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-v1.xml",
+   "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-news.xml",
+   "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-video.xml",
+   "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sections.xml",
+   "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-top-sections.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Cambria robots\n\nUser-agent: grapeshot\nDisallow: /member\nDisallow: /*?*err_code=404\nDisallow: /search\nDisallow: /search/?*\n\nUser-agent: *\nDisallow: /*?*page=\nDisallow: /member\nDisallow: /*?*err_code=404\nDisallow: /search\nDisallow: /search/?*\nDisallow: /mapi/v4/*/user/*\nDisallow: /embed\nDisallow: /*/webview\nDisallow: /api\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /*?*err_code=404\nDisallow: /search\nDisallow: /search/?*\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: TtoYouBot\nDisallow: /\n\nUser-agent: WebGPTBot\nDisallow: /\n\nUser-agent: Scope3/2.0 (scope3.com)\nAllow: /$\nAllow: /*\nDisallow: /*?*page=\nDisallow: /member\nDisallow: /*?*err_code=404\nDisallow: /search\nDisallow: /search/?*\nDisallow: /mapi/v4/*/user/*\nDisallow: /embed\nDisallow: /api\n\nUser-agent: AmazonAdBot\nAllow: /$\nAllow: /*\nDisallow: /*?*page=\nDisallow: /member\nDisallow: /*?*err_code=404\nDisallow: /search\nDisallow: /search/?*\nDisallow: /mapi/v4/*/user/*\nDisallow: /embed\nDisallow: /api\n\n# archives\nSitemap: https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-v1.xml\nSitemap: https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-news.xml\nSitemap: https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-video.xml\nSitemap: https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sections.xml\nSitemap: https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-top-sections.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.huffpost.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.39,
+  "words": 1575,
+  "title": "HuffPost - Breaking News, Politics, Entertainment & Opinion",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "Person",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-kiad7000176-IAD, cache-iad-kiad7000176-IAD, cache-bur-kbur8200152-BUR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "bf-geo-country",
+   "bf-geo-region",
+   "ccpa",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.huffpost.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 1575,
+  "title": "HuffPost - Breaking News, Politics, Entertainment & Opinion",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "Person",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-kiad7000176-IAD, cache-iad-kiad7000176-IAD, cache-bur-kbur8200110-BUR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "bf-geo-country",
+   "bf-geo-region",
+   "ccpa",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 406,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

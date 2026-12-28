@@ -1,0 +1,239 @@
+{
+ "domain": "eluniversal.com.mx",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 6169,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 7
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 7
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/tendencias/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/techbit/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/opinion/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/nacion/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/mundo/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/menu/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/estados/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/espectaculos/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/destinos/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/cultura/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/cartera/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/autopistas/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/general/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/news/?outputType=xml",
+   "https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/deportes/?outputType=xml",
+   "https://www.eluniversal.com.mx/consultas/sitemapindex.xml",
+   "https://www.eluniversal.com.mx/horoscopo/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt \u2014 El Universal\n# Edicion 24sep2026\n# Revision 28oct2026\n# Denegar por defecto. Solo bots autorizados rastrean.\n# Los bots que ignoran este archivo se deberian bloquear en WAF/CDN.\n# /pf/resources/ queda abierto: ah\u00ed viven CSS, JS e im\u00e1genes.\n\nUser-agent: *\nDisallow: /\n\n# --- Buscadores ---\nUser-agent: Googlebot\nUser-agent: Googlebot-News\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-Video\nUser-agent: Googlebot-Mobile\nUser-agent: Storebot-Google\nUser-agent: Google-Extended\nUser-agent: Mediapartners-Google\nUser-agent: Google-InspectionTool\nUser-agent: bingbot\nUser-agent: DuckDuckBot\nUser-agent: Applebot\nAllow: /\nDisallow: /files/\nDisallow: /descuentos/\nDisallow: /buscador\nDisallow: /mi-cuenta/\nDisallow: /sala-plus/mi-cuenta/\nDisallow: /content/\n\n# Anuncios: ven landings p\u00fablicas, no la cuenta ni la API\nUser-agent: AdsBot-Google\nUser-agent: Mediapartners-Google\nAllow: /\nDisallow: /files/\nDisallow: /mi-cuenta/\nDisallow: /sala-plus/mi-cuenta/\nDisallow: /content/\n\n# --- Vistas previas (redes y mensajer\u00eda) ---\nUser-agent: Twitterbot\nUser-agent: facebookexternalhit\nUser-agent: Facebot\nUser-agent: LinkedInBot\nUser-agent: WhatsApp\nUser-agent: Slackbot\nUser-agent: TelegramBot\nUser-agent: Pinterestbot\nUser-agent: Discordbot\nAllow: /\nDisallow: /mi-cuenta/\nDisallow: /sala-plus/mi-cuenta/\nDisallow: /content/\nDisallow: /buscador\n\n# --- Entrenamiento y scrapers de IA: no autorizados ---\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\n\nUser-agent: meta-externalads\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\n# --- Scrapers hist\u00f3ricos ---\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: wget\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\n# Se agregan el: 27/11/26\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: ExaSearchBot-Images\nDisallow: /\n\nUser-agent: ExaUser\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: DotBot\nDisallow: /\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: /\n\nUser-agent: serpstatbot\nDisallow: /\n\nUser-agent: ElevenlabsCrawler\nDisallow: /\n\nUser-agent: KeenableBot\nDisallow: /\n\nUser-agent: Keenable-User\nDisallow: /\n\nUser-agent: AwarioBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: LinkupBot\nDisallow: /\n\nUser-agent: AzureAI-SearchBot\nDisallow: /\n\nUser-agent: Leikibot\nDisallow: /\n\nUser-agent: KakaoBot\nDisallow: /\n\nUser-agent: Qwantbot\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: coccocbot\nDisallow: /\n\nUser-agent: LHRSearchBot\nDisallow: /\n\nUser-agent: Lanai-SearchBot\nDisallow: /\n\nUser-agent: TalarionSearchBot\nDisallow: /\n\nUser-agent: IsonSearchBot\nDisallow: /\n\nUser-agent: carbon-umbrella-bot\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\n# Quitar el sitemap si el feed ya responde 404.\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/tendencias/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/techbit/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/opinion/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/nacion/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/mundo/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/menu/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/estados/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/espectaculos/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/destinos/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/cultura/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/cartera/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/autopistas/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/general/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/news/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/arc/outboundfeeds/sitemap/category/deportes/?outputType=xml\nSitemap: https://www.eluniversal.com.mx/consultas/sitemapindex.xml\nSitemap: https://www.eluniversal.com.mx/horoscopo/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.eluniversal.com.mx:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.41,
+  "words": 3204,
+  "title": "El Universal | El peri\u00f3dico de M\u00e9xico l\u00edder en noticias y clasificados",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "openresty"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.eluniversal.com.mx:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.38,
+  "words": 3204,
+  "title": "El Universal | El peri\u00f3dico de M\u00e9xico l\u00edder en noticias y clasificados",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "openresty"
+  },
+  "cookie_names": [
+   "AKA_A2",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 17
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3287,
+  "title": "El Universal | El peri\u00f3dico de M\u00e9xico l\u00edder en noticias y clasificados",
+  "final_url": "https://www.eluniversal.com.mx/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

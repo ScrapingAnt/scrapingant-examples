@@ -1,0 +1,303 @@
+{
+ "domain": "cnn.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3704,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 39
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.cnn.com/sitemap/news.xml",
+   "https://www.cnn.com/sitemap/article/cnn-underscored.xml",
+   "https://www.cnn.com/sitemap/section/cnn-underscored.xml",
+   "https://www.cnn.com/sitemap/section/politics.xml",
+   "https://www.cnn.com/sitemap/article/opinions.xml",
+   "https://www.cnn.com/sitemap/article.xml",
+   "https://www.cnn.com/sitemap/section.xml",
+   "https://www.cnn.com/sitemap/video.xml",
+   "https://www.cnn.com/sitemap/gallery.xml",
+   "https://www.cnn.com/sitemap/markets/stocks.xml",
+   "https://www.cnn.com/sitemap/live-story.xml",
+   "https://www.cnn.com/sitemap/election-center/politics.xml",
+   "https://www.cnn.com/sitemap/tve.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.cnn.com/sitemap/news.xml\nSitemap: https://www.cnn.com/sitemap/article/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/politics.xml\nSitemap: https://www.cnn.com/sitemap/article/opinions.xml\nSitemap: https://www.cnn.com/sitemap/article.xml\nSitemap: https://www.cnn.com/sitemap/section.xml\nSitemap: https://www.cnn.com/sitemap/video.xml\nSitemap: https://www.cnn.com/sitemap/gallery.xml\nSitemap: https://www.cnn.com/sitemap/markets/stocks.xml\nSitemap: https://www.cnn.com/sitemap/live-story.xml\nSitemap: https://www.cnn.com/sitemap/election-center/politics.xml\nSitemap: https://www.cnn.com/sitemap/tve.xml\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: AliyunSecBot\nUser-agent: Amazonbot\nUser-agent: amzn-searchbot\nUser-agent: amzn-user\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Archive.org_bot\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Crawlspace\nUser-agent: DataForSeoBot\nUser-agent: Diffbot\nUser-agent: Diffbot-User\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: Exabot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: FacebookBot\nUser-agent: Firecrawl\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: GPTBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-Agent: IAB-Tech-Lab\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: ImagesiftBot\nUser-agent: Kangaroo Bot\nUser-agent: magpie-crawler\nUser-agent: MistralAI-user\nUser-agent: MyCentralAIScraperBot\nUser-agent: NewsNow\nUser-agent: news-please\nUser-agent: NimbleCrawler\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Panscient\nUser-agent: PiplBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: PetalBot\nUser-agent: Poseidon Research Crawler\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: Quora-Bot\nUser-agent: SBIntuitionsBot\nUser-agent: Scrapy\nUser-agent: SeekrBot\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SWA\nUser-agent: SeznamHomepageCrawler\nUser-agent: ShapBot\nUser-agent: Shap-User\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligence Bot\nUser-agent: TavilyBot\nUser-agent: Timpibot\nUser-agent: TurnitinBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: ViennaTinyBot\nUser-agent: Webzio-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: YouBot\nDisallow: /\nUser-agent: *\nAllow: /partners/ipad/live-video.json\nDisallow: /*.jsx$\nDisallow: *.jsx$\nDisallow: /*.jsx/\nDisallow: *.jsx?\nDisallow: /ads/\nDisallow: /aol/\nDisallow: /api/\nDisallow: /beta/\nDisallow: /browsers/\nDisallow: /cl/\nDisallow: /cnews/\nDisallow: /cnn_adspaces\nDisallow: /cnnbeta/\nDisallow: /cnnintl_adspaces\nDisallow: /development\nDisallow: /editionssi\nDisallow: /help/cnnx.html\nDisallow: /media/sites/cnn/icons\nDisallow: /media/sites/js/bundles\nDisallow: /NewsPass\nDisallow: /NOKIA\nDisallow: /partners/\nDisallow: /pipeline/\nDisallow: /pointroll/\nDisallow: /POLLSERVER/\nDisallow: /pr/\nDisallow: /PV/\nDisallow: /Quickcast/\nDisallow: /quickcast/\nDisallow: /QUICKNEWS/\nDisallow: /search\nDisallow: /subscriptions/video-docs\nDisallow: /terms\nDisallow: /test/\nDisallow: /virtual/\nDisallow: /WEB-INF/\nDisallow: /web.projects/\nDisallow: /webview/\nUser-agent: Googlebot-News\nDisallow: /sponsor\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.cnn.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.05,
+  "words": 0,
+  "title": "Breaking News, Latest News and Videos | CNN",
+  "jsonld_types": [
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-chi-kigq8000048-CHI, cache-phx1710076-PHX",
+   "x-cache": "HIT, HIT"
+  },
+  "cookie_names": [
+   "FastAB",
+   "SecGpc",
+   "countryCode",
+   "geoData",
+   "stateCode",
+   "wbdFch",
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "c",
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "h",
+   "u"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.cnn.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 0,
+  "title": "Breaking News, Latest News and Videos | CNN",
+  "jsonld_types": [
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-chi-kigq8000048-CHI, cache-phx1710046-PHX",
+   "x-cache": "HIT, HIT"
+  },
+  "cookie_names": [
+   "FastAB",
+   "SecGpc",
+   "cnnB",
+   "countryCode",
+   "geoData",
+   "stateCode",
+   "wbdFch",
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "c",
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "h",
+   "u"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 13
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1460,
+  "title": "Breaking News, Latest News and Videos | CNN",
+  "final_url": "https://www.cnn.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly"
+  ]
+ }
+}

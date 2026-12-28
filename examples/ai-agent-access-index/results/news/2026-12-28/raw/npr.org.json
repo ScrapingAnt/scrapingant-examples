@@ -1,0 +1,212 @@
+{
+ "domain": "npr.org",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4780,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://googlecrawl.npr.org/standard/sitemap_index.xml",
+   "https://googlecrawl.npr.org/news/sitemap_news.xml",
+   "https://googlecrawl.npr.org/video/sitemap_index.xml",
+   "https://www.npr.org/live-updates/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt for www.npr.org\n# Changes are tracked in www-render\n\nUser-agent: *\nDisallow: /mpx/\nDisallow: /cgi-bin\nDisallow: /ramfiles/\nDisallow: /oauth2/\nDisallow: /account/\nDisallow: /proxy/\nDisallow: /*.smil\nDisallow: /*.asx\nDisallow: /*.ram\nDisallow: /*.wav\nDisallow: /*.rmm\nDisallow: /*.js\nDisallow: /*.au\nDisallow: /stations/force/force_localization.php?\nDisallow: /rundowns/segment.php?\nDisallow: /templates/search/*\nDisallow: /2013/03/21/174840895/\nDisallow: /sections/ombudsman/2008/01/frequently_asked_questions_1.html\nDisallow: /sections/health-shots/2013/03/11/173816690/new-voices-for-the-voiceless-synthetic-speech-gets-an-upgrade\nDisallow: /transcripts/470280334*\nDisallow: /2015/07/04/419570939/chasing-memories-in-their-refugee-camp-40-years-after-they-fled-vietnam\nDisallow: /transcripts/419570939*\nDisallow: /sections/parallels/2016/08/15/480128005/for-french-teens-smoking-still-has-more-allure-than-stigma\nDisallow: /transcripts/480128005*\nDisallow: /2020/04/08/830237502/episode-989-what-if-no-one-pays-rent\nDisallow: /transcripts/830237502*\nDisallow: /sections/goatsandsoda/2015/06/09/406744975/a-gender-revolution-hits-the-streets-two-wheels-at-a-time\nDisallow: /transcripts/406744975*\nDisallow: /sureroute\nDisallow: /*/partials*\nDisallow: /*?*\nDisallow: /proxy/*\nDisallow: /player/*\nDisallow: /get/*\nDisallow: /geolocation\n\n# Disallowing the OpenAI web crawler\nUser-agent: GPTBot\nDisallow: /\n\n# Disallowing OpenAI plugins\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Disallowing Common Crawl\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\n# Disallowing Google Bard and Vertex AI web crawlers\nUser-agent: Google-Extended\nDisallow: /\n\n# Disallowing various bots\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PerplexityUser\nDisallow: /\n\n# Allow Google Search Console for sitemap crawling\nUser-agent: Google-InspectionTool\nAllow: /\nUser-agent: Google-Image\nAllow: /\nUser-agent: Google-Video\nAllow: /\nUser-agent: Googlebot\nAllow: /\n\n# Allowing the TTD contextual crawler for Sponsorship\nUser-agent: TTD-Content\nAllow: /\n\n# Allowing the TTD ads fraud/IVT prevention crawler for Sponsorship\nUser-agent: Trade Desk ads.txt & sellers.json crawler\nAllow: /\n\n# Allowing the AdsBot-Google crawler for Sponsorship\nUser-agent: AdsBot-Google\nAllow: /\n\n# Allowing the AdsBot-Google-Mobile crawler for Sponsorship\nUser-agent: AdsBot-Google-Mobile\nAllow: /\n\n# Allowing the Google-Mediapartners crawler for Sponsorship\nUser-agent: Mediapartners-Google\nAllow: /\n\n# Allowing the Google-Display-Ads-Bot crawler for Sponsorship\nUser-agent: Google-Display-Ads-Bot\nAllow: /\n\n# Allowing the IAB tech lab crawler for Sponsorship\nUser-agent: IAB-Tech-Lab\nAllow: /\n\n# Allowing the IAS crawler for Sponsorship\nUser-agent: ias_crawler\nAllow: /\n\n# Allowing the IAS Wombles crawler for Sponsorship\nUser-agent: ias_wombles\nAllow: /\n\n# Allowing the Amazon Standards crawler for Sponsorship\nUser-agent: Amazon-Advertising-ad-standards-bot/1.0\nAllow: /\n# (fetches ads.txt, app-ads.txt, sellers.json)\nUser-agent: APS-ad-standards-bot/1.0\nAllow: /\n\n# New requirement as of 3/2/26 to be eligible for demand from Amazon ads.\nUser-agent: AmazonAdBot\nAllow: /\n\n# Allowing the Audigent crawler for Sponsorship\nUser-agent: AudigentAdBot\nAllow: /\n\n# Allowing the Concert crawler for Sponsorship\nUser-agent: Concert/1.0\nAllow: /\n\n# Allowing Centro/Basis\nUser-agent: Centro\nAllow: /\n\n# Allowing BidSwitch (AdX DSP)\nUser-agent: bidswitchbot/1.0\nAllow: /\n\n# Allowing Roku (AdX DSP)\nUser-agent: DataXu/1.0\nAllow: /\n\n# Allowing PubMatic\nUser-agent: PubMatic\nAllow: /\n\n# Allowing AdForm\nUser-agent: IAB ATQ team adform robot site.adform.com/general/url-fetcher\nAllow: /\n\n# Allowing StackAdapt\nUser-agent: StackAdapt\nAllow: /\n\n# Allowing Quantcast\nUser-agent: Quantcastbot/1.0\nAllow: /\nUser-agent: Quantcastbot/2.0\nAllow: /\n\n# Facebook sharing\nUser-agent: facebookexternalhit\nAllow: /\n\n# Ensures that we're using the correct sitemap. The fact that this is googlecrawl*.npr.org is OK because the crawler will only accept\n# URLs in this sitemap to match www*.npr.org\nSitemap: https://googlecrawl.npr.org/standard/sitemap_index.xml\nSitemap: https://googlecrawl.npr.org/news/sitemap_news.xml\nSitemap: https://googlecrawl.npr.org/video/sitemap_index.xml\nSitemap: https://www.npr.org/live-updates/sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.npr.org/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.16,
+  "words": 28,
+  "title": "Access Denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "AkamaiGHost",
+   "content-type": "text/html"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.npr.org/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.23,
+  "words": 7002,
+  "title": "NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx",
+   "x-served-by": "pod-www-render-nginx-6bf999cc8-skrjj"
+  },
+  "cookie_names": [
+   "bm_s",
+   "bm_so",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1887,
+  "title": "NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR",
+  "final_url": "https://www.npr.org/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

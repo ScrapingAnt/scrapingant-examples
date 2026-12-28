@@ -1,0 +1,217 @@
+{
+ "domain": "n-tv.de",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2984,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 13
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 6
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.n-tv.de/sitemap.xml",
+   "https://www.n-tv.de/sitemap-video.xml",
+   "https://www.n-tv.de/sitemap/sitemap-sections.xml.gz",
+   "https://www.n-tv.de/news.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt for n-tv.de\r\n\r\nUser-agent: *\r\nDisallow: /archiv/\r\nDisallow: /auth/\r\nDisallow: /boersenkurse/suche/\r\nDisallow: /mediathek/videos/etf-masterclass/\r\nDisallow: /stat/\r\nDisallow: /suche/\r\n\r\n# AI training bots\r\n\r\nUser-agent: Amazonbot\r\nUser-agent: Applebot-Extended\r\nUser-agent: ClaudeBot\r\nUser-agent: Google-Extended\r\nUser-agent: GPTBot\r\nUser-agent: meta-externalagent\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\n\r\nUser-agent: anthropic-ai\r\nUser-agent: Bytespider\r\nUser-agent: CCBot\r\nUser-agent: CogBot\r\nUser-agent: cohere-ai\r\nUser-agent: cohere-training-data-collector\r\nUser-agent: cohere-training-data-crawler\r\nUser-agent: DeepSeekBot\r\nUser-agent: LinkupBot\r\nUser-agent: MistralAI-Training\r\nDisallow: /\r\n\r\n# AI training preference (IETF draft)\r\n\r\nUser-agent: __usage_ai-training\r\nDisallow: /\r\n\r\n# SEO tools and scrapers\r\n\r\nUser-agent: 360Spider\r\nUser-agent: Adagiobot\r\nUser-agent: audisto\r\nUser-agent: audisto-essential\r\nUser-agent: Awario\r\nUser-agent: coccocbot\r\nUser-agent: Cotoyogi\r\nUser-agent: crawler4j\r\nUser-agent: DataForSeoBot\r\nUser-agent: deepcrawl\r\nUser-agent: Diffbot\r\nUser-agent: DotBot\r\nUser-agent: Exabot-Thumbnails\r\nUser-agent: FullStoryBot\r\nUser-agent: Funnelback\r\nUser-agent: Hatena\r\nUser-agent: heritrix\r\nUser-agent: lumar\r\nUser-agent: MarketGoo\r\nUser-agent: MegaIndex.ru\r\nUser-agent: mirrorweb\r\nUser-agent: MJ12bot\r\nUser-agent: Monsidobot\r\nUser-agent: mrfCompass\r\nUser-agent: NewsNow\r\nUser-agent: OneTrust\r\nUser-agent: PaperLiBot\r\nUser-agent: PHPCrawl\r\nUser-agent: rogerbot\r\nUser-agent: Scrapy\r\nUser-agent: SearchAtlasBot\r\nUser-agent: SEBot-WA\r\nUser-agent: SeekportBot\r\nUser-agent: SemrushBot\r\nUser-agent: SemrushBot-BA\r\nUser-agent: SemrushBot-SA\r\nUser-agent: SemrushBot-SI\r\nUser-agent: SemrushBot-SWA\r\nUser-agent: SeobilityBot\r\nUser-agent: SEOkicks\r\nUser-agent: SEOkicks-Robot\r\nUser-agent: SERankingBacklinksBot\r\nUser-agent: SerpstatBot\r\nUser-agent: ShapBot\r\nUser-agent: SiteAuditBot\r\nUser-agent: SiteimproveBot-Crawler\r\nUser-agent: SogouSpider\r\nUser-agent: StatusCake\r\nUser-agent: TermlyBot\r\nUser-agent: theHarvester\r\nUser-agent: trendictionbot\r\nUser-agent: Watchbot\r\nUser-agent: xovi\r\nUser-agent: XoviBot\r\nUser-agent: ZumBot\r\nDisallow: /\r\n\r\nSitemap: https://www.n-tv.de/sitemap.xml\r\nSitemap: https://www.n-tv.de/sitemap-video.xml\r\nSitemap: https://www.n-tv.de/sitemap/sitemap-sections.xml.gz\r\nSitemap: https://www.n-tv.de/news.xml",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.n-tv.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 6859,
+  "title": "Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.dentvAnmeldenSucheMen\u00fc",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 c6c3c6447e7024b0ed2242e7aa9cff6a.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "9KbLz8a4YH0Ei2FQniFcoAar3Vnwclu7icYtI3BkB2unvxaWSz6uvg=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.n-tv.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 6859,
+  "title": "Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.dentvAnmeldenSucheMen\u00fc",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "Hit from cloudfront",
+   "via": "1.1 17bb6e07471ff75cf9b6580236b364a2.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "2GPWoprzf-ApR2Ng67QBIHPth_bU_ypRQfHk43y8i-XnkVpf8PYM_g=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 6402,
+  "title": "Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.de",
+  "final_url": "https://www.n-tv.de/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

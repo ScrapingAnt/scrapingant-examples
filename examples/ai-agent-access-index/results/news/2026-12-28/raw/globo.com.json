@@ -1,0 +1,184 @@
+{
+ "domain": "globo.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 408,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "http://www.globo.com/sitemap-image.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#\n# robots.txt\n#\n\nUser-Agent: *\nDisallow: /busca/\nDisallow: /beta/\nDisallow: /historico-home/\nDisallow: *globo-cdn-src/*\nDisallow: /alt-a/\nDisallow: /alt-b/\nDisallow: /alt-c/\nDisallow: /alt-d/\nDisallow: /recomendado/\nDisallow: /explore/\nSitemap: http://www.globo.com/sitemap-image.xml\n\n\n###### \n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\n######\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.globo.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.35,
+  "words": 1225,
+  "title": "globo.com - Absolutamente tudo sobre not\u00edcias, esportes e entretenimentoGlobo.com, aqui voc\u00ea encontra not\u00edcias da sua regi\u00e3o, esportes, entretenimento e muito maisTV Globo",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "via": "2.2 KubeCache"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.globo.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.37,
+  "words": 1225,
+  "title": "globo.com - Absolutamente tudo sobre not\u00edcias, esportes e entretenimentoGlobo.com, aqui voc\u00ea encontra not\u00edcias da sua regi\u00e3o, esportes, entretenimento e muito maisTV Globo",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "via": "2.2 KubeCache"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2122,
+  "title": "globo.com - Absolutamente tudo sobre not\u00edcias, esportes e entretenimento",
+  "final_url": "https://www.globo.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "domain": "nbcnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 14603,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 10
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 11
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.nbcnews.com/sitemap/nbcnews/sitemap-index",
+   "https://www.nbcnews.com/sitemap/nbcnews/sitemap-news",
+   "https://www.nbcnews.com/sitemap/nbcnews/sitemap-curations",
+   "https://www.nbcnews.com/sitemap/nbcnews/sitemap-select.xml",
+   "https://www.nbcnews.com/politics/election-results/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /search\nDisallow: /pages/search/\nDisallow: /pages/news-connect\nDisallow: /error404.aspx\nDisallow: /widget/\nDisallow: /*ns/local_news*\nDisallow: /akam/\nDisallow: /sigma.html\nDisallow: /sports/world-cup/fifa-world-cup-2026-bracket-challenge/group\nDisallow: /mynewsapi/\n\nDisallow: /*?*canonicalCard=\nUser-agent: Twitterbot\nAllow: /*?*canonicalCard=\n\n# Disallow Bots (Allow /select only)\nUser-agent: AhrefsBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Amazonbot\nUser-agent: AmazonBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: anthropic-ai\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Applebot-Extended\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Archive.org_bot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Brightbot 1.0\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Bytespider\nUser-agent: ByteSpider Desktop\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: CCBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Claude-Web\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: cohere-ai\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: DataForSeoBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Diffbot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: FacebookBot\nDisallow: /\nAllow: /select\nAllow: /select/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: ImageBot/1.0\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: magpie-crawler\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-externalfetcher\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Meta-WebIndexer\nUser-agent: meta-webindexer/1.1\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: MistralAI-User\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: NagetBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: NewsNow\nDisallow: /\nAllow: /select\nAllow: /select/\n\nUser-agent: news-please\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: omgili\nUser-agent: omgilibot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Petalbot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: QuillBot\nUser-agent: quillbot.com\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: Scrapy\nDisallow: /\nAllow: /select\nAllow: /select/\n\nUser-agent: ShapBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: TurnitinBot\nDisallow: /\nAllow: /select\nAllow: /select/\n\nUser-agent: ViennaTinyBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\nUser-agent: YouBot\nDisallow: /\nAllow: /select\nAllow: /select/\nAllow: /information/nbc-news-info/about-nbc-news-digital-n1232178\nAllow: /subscribe/supplemental-terms\nAllow: /information/nbc-news-info/contact-us-n1232521\nAllow: /news/us-news/nbc-news-digital-editors-n893846\nAllow: /tips\nAllow: /tips/\nAllow: /information/nbc-news-info/closed-captioning-n1307063\n\n# Sitemaps\nSitemap: https://www.nbcnews.com/sitemap/nbcnews/sitemap-index\nSitemap: https://www.nbcnews.com/sitemap/nbcnews/sitemap-news\nSitemap: https://www.nbcnews.com/sitemap/nbcnews/sitemap-curations\nSitemap: https://www.nbcnews.com/sitemap/nbcnews/sitemap-select.xml\nSitemap: https://www.nbcnews.com/politics/election-results/sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.nbcnews.com",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.7,
+  "words": 2546,
+  "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC NewsNBC News LogoSearchSearchNBC News LogoToday Logo",
+  "jsonld_types": [
+   "@id",
+   "CollectionPage",
+   "Dataset",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PropertyValue",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx",
+   "akamai-grn": "0.b1f7d517.1798460839.61454e2a"
+  },
+  "cookie_names": [
+   "akaas_NBCNews",
+   "ng_geolocation",
+   "Expires",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.nbcnews.com",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.66,
+  "words": 2546,
+  "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC NewsNBC News LogoSearchSearchNBC News LogoToday Logo",
+  "jsonld_types": [
+   "@id",
+   "CollectionPage",
+   "Dataset",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PropertyValue",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "nginx",
+   "akamai-grn": "0.b1f7d517.1798460840.61455717"
+  },
+  "cookie_names": [
+   "akaas_NBCNews",
+   "ng_geolocation",
+   "Expires",
+   "SameSite",
+   "domain",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2796,
+  "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",
+  "final_url": "https://www.nbcnews.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai",
+   "DataDome"
+  ]
+ }
+}

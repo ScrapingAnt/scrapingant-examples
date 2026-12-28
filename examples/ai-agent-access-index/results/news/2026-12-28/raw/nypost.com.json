@@ -1,0 +1,227 @@
+{
+ "domain": "nypost.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7173,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 108
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://nypost.com/sitemap-1865.xml",
+   "https://nypost.com/sitemap-1999.xml",
+   "https://nypost.com/sitemap-2000.xml",
+   "https://nypost.com/sitemap-2001.xml",
+   "https://nypost.com/sitemap-2002.xml",
+   "https://nypost.com/sitemap-2003.xml",
+   "https://nypost.com/sitemap-2004.xml",
+   "https://nypost.com/sitemap-2005.xml",
+   "https://nypost.com/sitemap-2006.xml",
+   "https://nypost.com/sitemap-2007.xml",
+   "https://nypost.com/sitemap-2008.xml",
+   "https://nypost.com/sitemap-2009.xml",
+   "https://nypost.com/sitemap-2010.xml",
+   "https://nypost.com/sitemap-2011.xml",
+   "https://nypost.com/sitemap-2012.xml",
+   "https://nypost.com/sitemap-2013.xml",
+   "https://nypost.com/sitemap-2014.xml",
+   "https://nypost.com/sitemap-2015.xml",
+   "https://nypost.com/sitemap-2016.xml",
+   "https://nypost.com/sitemap-2017.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# NOTICE: Collection of content and other data on nypost.com through\n# automated means is prohibited unless you have express written\n# permission from NYP Holdings, Inc. and may only be conducted for the\n# limited purpose contained in said permission.\n#\n# NYP Holdings, Inc. Terms of Use may be found at\n# https://nypost.com/terms/\n#\n# If you would like to apply for permission to license the\n# intellectual property and/or other materials of NYP Holdings, Inc.'s\n# brands, please contact us at ip-permissions@nypost.com.\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-json/\nDisallow: /wp-login.php\nUser-agent: *\nDisallow: /tag/credible/\nDisallow: /personal-finance/\nDisallow: /banking/\nDisallow: /credit-cards/\nDisallow: /loans/\nDisallow: /personal-loans/\nDisallow: /refinance-student-loans/\nDisallow: /student-loans/\nDisallow: /mortgages/\nDisallow: /home-equity/\nDisallow: /mortgage-rates/\nDisallow: /mortgage-refinance/\nDisallow: /account/\nAllow: /account/subscribe\n\nUser-agent: *\nDisallow: /search/\nDisallow: /horoscope/\nDisallow: /*?x=\nDisallow: /*?action=\nDisallow: /*&action=\nDisallow: /*?adid=\nDisallow: /*&adid=\nDisallow: /*?bitrate=\nDisallow: /*&bitrate=\nDisallow: /*?channel=\nDisallow: /*&channel=\nDisallow: /*?clipid=\nDisallow: /*&clipid=\nDisallow: /*?contentCollection=\nDisallow: /*&contentCollection=\nDisallow: /*?contentId=\nDisallow: /*&contentId=\nDisallow: /*?ei=\nDisallow: /*&ei=\nDisallow: /*?format=\nDisallow: /*&format=\nDisallow: /*?height=\nDisallow: /*&height=\nDisallow: /*?iframe=\nDisallow: /*&iframe=\nDisallow: /*?mediaId=\nDisallow: /*&mediaId=\nDisallow: /*?module=\nDisallow: /*&module=\nDisallow: /*?monthnum=\nDisallow: /*&monthnum=\nDisallow: /*?pgtype=\nDisallow: /*&pgtype=\nDisallow: /*?preview=\nDisallow: /*&preview=\nDisallow: /*?priority=\nDisallow: /*&priority=\nDisallow: /*?ref=\nDisallow: /*&ref=\nDisallow: /*?referrer=\nDisallow: /*&referrer=\nDisallow: /*?sa=\nDisallow: /*&sa=\nDisallow: /*?section=\nDisallow: /*&section=\nDisallow: /*?share=\nDisallow: /*&share=\nDisallow: /*?TB_iframe=\nDisallow: /*&TB_iframe=\nDisallow: /*?TBL_Prod100Page=\nDisallow: /*&TBL_Prod100Page=\nDisallow: /*?theme_preview=\nDisallow: /*&theme_preview=\nDisallow: /*?usg=\nDisallow: /*&usg=\nDisallow: /*?ved=\nDisallow: /*&ved=\nDisallow: /*?version=\nDisallow: /*&version=\nDisallow: /*?VID=\nDisallow: /*&VID=\nDisallow: /*?vxBitrate=\nDisallow: /*&vxBitrate=\nDisallow: /*?vxChannel=\nDisallow: /*&vxChannel=\nDisallow: /*?vxClipId=\nDisallow: /*&vxClipId=\nDisallow: /*?vxSiteId=\nDisallow: /*&vxSiteId=\nDisallow: /*?width=\nDisallow: /*&width=\nDisallow: /*?year=\nDisallow: /*&year=\nDisallow: /*.xml?uuid=\nDisallow: /*?post_type=feedback&p=\nDisallow: /*?wptouch_preview_theme=\nDisallow: /*&gt;\nDisallow: /?attachment_id=\nDisallow: /affiliate/\nDisallow: /ai_log/\nDisallow: /*?*pg99.asia*\nDisallow: /*&*pg99.asia*\nDisallow: /*?*gg155.cn*\nDisallow: /*&*gg155.cn*\nDisallow: /*?*To66.Asia*\nDisallow: /*&*To66.Asia*\n\nUser-agent: *\nDisallow: /new-york-post-instagram-feed/\nDisallow: /new-york-post-tiktok-feed/\nDisallow: /alexa-new-york-post-instagram-feed/\nDisallow: /alexa-new-york-post-tiktok-feed/\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: claude-searchbot\nDisallow: /\n\nUser-agent: claude-user\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: Perplexity-ai\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: Shap-User\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nUser-agent: A6-Indexer\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Amazon-kendra\nDisallow: /\n\nUser-agent: Amazon-qbusiness\nDisallow: /\n\nUser-agent: amazonbot\nDisallow: /\n\nUser-agent: amzn-searchbot\nDisallow: /\n\nUser-agent: amzn-user\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: BLP_bbot\nDisallow: /\n\nUser-agent: claritybot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: EasouSpider\nDisallow: /\n\nUser-agent: ecoResearch\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Genieo\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Meltwater\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: peer39_crawler\nDisallow: /\n\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: psbot\nDisallow: /\n\nUser-agent: R6_CommentReader\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Seekr\nDisallow: /\n\nUser-agent: Spinn3r\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: WebVac\nDisallow: /\n\nUser-agent: WebZip\nDisallow: /\n\nDisallow: /5850/\n# Sitemap archive\nSitemap: https://nypost.com/sitemap-1865.xml\nSitemap: https://nypost.com/sitemap-1999.xml\nSitemap: https://nypost.com/sitemap-2000.xml\nSitemap: https://nypost.com/sitemap-2001.xml\nSitemap: https://nypost.com/sitemap-2002.xml\nSitemap: https://nypost.com/sitemap-2003.xml\nSitemap: https://nypost.com/sitemap-2004.xml\nSitemap: https://nypost.com/sitemap-2005.xml\nSitemap: https://nypost.com/sitemap-2006.xml\nSitemap: https://nypost.com/sitemap-2007.xml\nSitemap: https://nypost.com/sitemap-2008.xml\nSitemap: https://nypost.com/sitemap-2009.xml\nSitemap: https://nypost.com/sitemap-2010.xml\nSitemap: https://nypost.com/sitemap-2011.xml\nSitemap: https://nypost.com/sitemap-2012.xml\nSitemap: https://nypost.com/sitemap-2013.xml\nSitemap: https://nypost.com/sitemap-2014.xml\nSitemap: https://nypost.com/sitemap-2015.xml\nSitemap: https://nypost.com/sitemap-2016.xml\nSitemap: https://nypost.com/sitemap-2017.xml\nSitemap: https://nypost.com/sitemap-2018.xml\nSitemap: https://nypost.com/sitemap-2019.xml\nSitemap: https://nypost.com/sitemap-2020.xml\nSitemap: https://nypost.com/sitemap-2021.xml\nSitemap: https://nypost.com/sitemap-2022.xml\nSitemap: https://nypost.com/sitemap-2023.xml\nSitemap: https://nypost.com/sitemap-2024.xml\nSitemap: https://nypost.com/sitemap-2025.xml\nSitemap: https://nypost.com/sitemap-2026.xml\n\n\nUser-agent: FontReport\nAllow: /\n\n# Sitemaps\nSitemap: https://nypost.com/news-sitemap.xml\n\n# Additional sitemaps\nSitemap: https://nypost.com/sitemap-nypost-edition.xml\nSitemap: https://nypost.com/sitemap-nypost-section.xml\nSitemap: https://nypost.com/sitemap-nypost-post_tag.xml\nSitemap: https://nypost.com/sitemap-nypost-authors.xml\nSitemap: https://nypost.com/sitemap-nypost-pages.xml\nSitemap: https://nypost.com/sitemap-nypost-sportstat.xml\n\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://nypost.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.1,
+  "words": 4009,
+  "title": "New York Post \u2013 Breaking News, Top Headlines, Photos & Videos",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://nypost.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 4009,
+  "title": "New York Post \u2013 Breaking News, Top Headlines, Photos & Videos",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 36
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 492,
+  "title": "New York Post \u2013 Breaking News, Top Headlines, Photos & Videos",
+  "final_url": "https://nypost.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

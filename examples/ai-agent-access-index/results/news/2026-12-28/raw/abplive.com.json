@@ -1,0 +1,225 @@
+{
+ "domain": "abplive.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1315,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 30
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.abplive.com/news-sitemap.xml",
+   "https://www.abplive.com/video-sitemap.xml",
+   "https://www.abplive.com/gallery-sitemap.xml",
+   "https://www.abplive.com/google-news-sitemap.xml",
+   "https://www.abplive.com/web-sitemap.xml",
+   "https://www.abplive.com/amp-stories-sitemap.xml",
+   "https://www.abplive.com/shortvideo-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: /\nDisallow: /wp-admin/\nDisallow: /search?s*\nDisallow: /search/page-*\nDisallow: /abp-widget/\nDisallow: /adsunits/\nDisallow: /adsunits-a/\nDisallow: /adsunits-b/\nDisallow: /adsunits-c/\nDisallow: /*?s-news-\nDisallow: /*?sport-news-\n# Block font files\nDisallow: /abp-web/assets/css/amp/fonts/\nDisallow: /abp-web/assets/css/mobile/fonts/\n# Block image sprite assets\nDisallow: /abp-web/assets/images/amp/\nDisallow: /abp-web/assets/images/mobile/\n# Block dynamic or unnecessary AJAX URLs\nDisallow: /dajax/\nDisallow: /embed-video-player/\nDisallow: /akamai/\nDisallow: /embed/\nDisallow: /style.css\nDisallow: /diesel-prices/*\nDisallow: /petrol-prices/*\nDisallow: /aqi/*\nDisallow: /personal-loan-emi-calculator/*\nDisallow: /car-loan-emi-calculator/*\nDisallow: /bmi-calculator/*\nDisallow: /home-loan-emi-calculator/*\nDisallow: /education-loan-emi-calculator/*\nDisallow: /dajax/premium/*\nDisallow: /abplive-premium/offerings\n\n#Sitemaps\nSitemap: https://www.abplive.com/news-sitemap.xml\nSitemap: https://www.abplive.com/video-sitemap.xml\nSitemap: https://www.abplive.com/gallery-sitemap.xml\nSitemap: https://www.abplive.com/google-news-sitemap.xml\nSitemap: https://www.abplive.com/web-sitemap.xml\nSitemap: https://www.abplive.com/amp-stories-sitemap.xml\nSitemap: https://www.abplive.com/shortvideo-sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.abplive.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 3,
+  "title": "Hindi News, \u0939\u093f\u0902\u0926\u0940 \u0928\u094d\u092f\u0942\u095b, Latest Hindi News Live, \u0939\u093f\u0902\u0926\u0940 \u0938\u092e\u093e\u091a\u093e\u0930, Hindi Samachar, Breaking Hindi News, \u0924\u093e\u091c\u093e \u0916\u093c\u092c\u0930\u0947\u0902, ABP News Hindi",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx/1.28.0",
+   "akamai-grn": "0.62b7db17.1798460888.32189beb"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.abplive.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.05,
+  "words": 3,
+  "title": "Hindi News, \u0939\u093f\u0902\u0926\u0940 \u0928\u094d\u092f\u0942\u095b, Latest Hindi News Live, \u0939\u093f\u0902\u0926\u0940 \u0938\u092e\u093e\u091a\u093e\u0930, Hindi Samachar, Breaking Hindi News, \u0924\u093e\u091c\u093e \u0916\u093c\u092c\u0930\u0947\u0902, ABP News Hindi",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn",
+    "header:x-akamai-transformed"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx/1.28.0",
+   "akamai-grn": "0.66b7db17.1798460889.29cac86e"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

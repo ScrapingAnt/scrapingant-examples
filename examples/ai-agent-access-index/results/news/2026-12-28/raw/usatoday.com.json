@@ -1,0 +1,210 @@
+{
+ "domain": "usatoday.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 30303,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 31
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 31
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 31
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 28
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 31
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 31
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 28
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 28
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 47
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 47
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.usatoday.com/news-sitemap.xml",
+   "https://www.usatoday.com/web-sitemap-index.xml",
+   "https://www.usatoday.com/video-sitemap-index.xml",
+   "https://www.usatoday.com/money/blueprint/sitemap.xml",
+   "https://www.usatoday.com/money/blueprint/sitemap-news.xml",
+   "https://www.usatoday.com/online-betting/sitemap.xml",
+   "https://www.usatoday.com/online-betting/news-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt file for https://www.usatoday.com/\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: AmazonBot\nDisallow: /\n\nUser-agent: Claude\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: claudeweb\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: AndiBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: Googlebot-News\nDisallow: /story/sponsor-story/\nDisallow: /picture-gallery/sponsor-story/\nDisallow: /videos/sponsor-story/\nDisallow: /longform/sponsor-story/\nDisallow: /pages/interactives/sponsor-story/\nDisallow: /interactives/sponsor-story/\nDisallow: /videos/embed/\n\nUser-agent: GPTBot\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-user\nDisallow: /\n\nUser-agent: Kagibot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: peer39_crawler\nDisallow: /\n\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: Claude-SearchBot\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: Applebot\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /\n\nUser-agent: Arquivo-web-crawler\nDisallow: /\n\nUser-agent: AspiegelBot\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: Barkrowler\nDisallow: /\n\nUser-agent: coccocbot-web\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\n\nUser-agent: crawler4j\nDisallow: /\n\nUser-agent: Crawlspace\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: https://hada.news\nDisallow: /\n\nUser-agent: https://www.imediaethics.org\nDisallow: /\n\nUser-agent: iaskspider/2.0\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: icc-crawler\nDisallow: /\n\nUser-agent: ICC Crawler\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: img2dataset\nDisallow: /\n\nUser-agent: ISSCyberRiskCrawler\nDisallow: /\n\nUser-agent: JenkersBot\nDisallow: /\n\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: LivelapBot\nDisallow: /\n\nUser-agent: MauiBot\nDisallow: /\n\nUser-agent: Meltwater\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: Mojeek\nDisallow: /\n\nUser-agent: MojeekBot\nDisallow: /\n\nUser-agent: MoodleBot\nDisallow: /\n\nUser-agent: NeticleBot\nDisallow: /\n\nUser-agent: Netvibes\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: SeekportBot\nDisallow: /\n\nUser-agent: Seekr\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SeznamBot\nDisallow: /\n\nUser-agent: Sidetrade Indexer Bot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Turnitin\nDisallow: /\n\nUser-agent: VelenPublicWebCrawler\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: yacy\nDisallow: /\n\nUser-agent: yacybot\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: YandexBot\nDisallow: /\n\nUser-agent: YandexImages\nDisallow: /\n\nUser-agent: YandexNews\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: Baiduspider-image\nDisallow: /\n\nUser-agent: BaiduSpider-render\nDisallow: /\n\nUser-agent: Baiduspider-video\nDisallow: /\n\nUser-agent: Sogou Web Spider\nDisallow: /\n\nUser-agent: yisouspider\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: ia_archiver-web.archive.org\nDisallow: /\n\nUser-agent: aiHitBot\nDisallow: /\n\nUser-agent: Amazon Kendra\nDisallow: /\n\nUser-agent: Big Sur AI\nDisallow: /\n\nUser-agent: Brandwatch\nDisallow: /\n\nUser-agent: Bravest\nDisallow: /\n\nUser-agent: ChatGPT Operator\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\nAllow: /story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/\nAllow: /story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/\nAllow: /story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/\n\nUser-agent: ChatGPT-PageFetcher\nDisallow: /\n\nUser-agent: OpenAI-CheckBot\nDisallow: /\n\nUser-agent: OpenAI-Explore\nDisallow: /\n\nUser-agent: OpenAI Feedback\nDisallow: /\n\nUser-agent: OpenAI-SnippetBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: DigitalOceanGenAICrawler\nDisallow: /\n\nUser-agent: Echobot Bot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: Factset_spyderbot\nDisallow: /\n\nUser-agent: Grok\nDisallow: /\n\nUser-agent: iaskspider\nDisallow: /\n\nUser-agent: imgproxy\nDisallow: /\n\nUser-agent: LINER Bot\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\nUser-agent: netEstate Imprint Crawler\nDisallow: /\n\nUser-agent: NovaAct\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: SBIntuitionsBot\nDisallow: /\n\nUser-agent: sbintuitionsbot\nDisallow: /\n\nUser-agent: SemrushBot-OCOB\nDisallow: /\n\nUser-agent: SemrushBotSwa\nDisallow: /\n\nUser-agent: Sidetrade\nDisallow: /\n\nUser-agent: TikTokSpider\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot V1\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChatGLM-Spider\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Google AI\nDisallow: /\n\nUser-agent: Google-Agent\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: shapbot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Crawl4AI\nDisallow: /\n\nUser-agent: imageSpider\nDisallow: /\n\nUser-agent: laion-huggingface-processor\nDisallow: /\n\nUser-agent: LCC\nDisallow: /\n\nUser-agent: Spider\nDisallow: /\n\nUser-agent: Datenbank Crawler\nDisallow: /\n\nUser-agent: Cloudflare-AutoRAG\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: Bravebot\nDisallow: /\n\nUser-agent: AddSearchBot\nDisallow: /\n\nUser-agent: Anomura\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: Channel3Bot\nDisallow: /\n\nUser-agent: LinkupBot\nDisallow: /\n\nUser-agent: ZanistaBot\nDisallow: /\n\nUser-agent: Gemini-Deep-Research\nDisallow: /\n\nUser-agent: Google-NotebookLM\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\nDisallow: /interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/\nDisallow: /interactives/sponsor-story/boehringer-ingelheim/\nDisallow: /interactives/sponsor-story/eli-lilly-and-company/\nDisallow: /interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/\nDisallow: /interactives/sponsor-story/siemens/\nDisallow: /story/sponsor-story/astrazeneca-immunotherapy/\nDisallow: /story/sponsor-story/bayer-2026/\nDisallow: /story/sponsor-story/boehringer-ingelheim/\nDisallow: /story/sponsor-story/content/\nDisallow: /story/sponsor-story/eli-lilly-and-company/\nDisallow: /story/sponsor-story/eli-lilly-video/\nDisallow: /story/sponsor-story/ipsen/\nDisallow: /story/sponsor-story/legend-biotech/\nDisallow: /story/sponsor-story/pfizer-covid19/\nDisallow: /story/sponsor-story/pfizer-oncology/\nAllow: /branded-story/\nAllow: /contributor-content/\nAllow: /interactives/sponsor-story/\nAllow: /money/money-management/\nAllow: /shopping/\nAllow: /sponsor-story/\nAllow: /story/branded-story/\nAllow: /story/money-management/\nAllow: /story/money/money-management/\nAllow: /story/shopping/\nAllow: /story/special/contributor-content/\nAllow: /story/sponsor-story/\n\nUser-agent: Perplexity Search Bot\nDisallow: /\n\nUser-agent: Poetbot\nDisallow: /\n\nUser-agent: Poseidon Research Crawler\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: QuillBot\nDisallow: /\n\nUser-agent: Tiingo News Agent\nDisallow: /\n\nUser-agent: iboubot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: NeevaBot\nDisallow: /\n\nUser-agent: PhindBot\nDisallow: /\n\nUser-agent: AI2Bot-DeepResearchEval\nDisallow: /\n\nUser-agent: KlaviyoAIBot\nDisallow: /\n\nUser-agent: LinerBot\nDisallow: /\n\nUser-agent: Poggio-Citations\nDisallow: /\n\nUser-agent: Devin\nDisallow: /\n\nUser-agent: bigsur.ai\nDisallow: /\n\nUser-agent: ChatGPT Agent\nDisallow: /\n\nUser-agent: GoogleAgent-Mariner\nDisallow: /\n\nUser-agent: AmazonBuyForMe\nDisallow: /\n\nUser-agent: Manus-User\nDisallow: /\n\nUser-agent: manus-user\nDisallow: /\n\nUser-agent: TwinAgent\nDisallow: /\n\nUser-agent: AudigentAdBot\nDisallow: /\n\nUser-agent: AudigentBot\nDisallow: /\n\nUser-agent: JinaAI\nDisallow: /\n\nUser-agent: Jina-AI\nDisallow: /\n\nUser-agent: JinaBot\nDisallow: /\n\nUser-agent: Jina-Reader\nDisallow: /\n\nUser-agent: BrightData\nDisallow: /\n\nUser-agent: Bright Data\nDisallow: /\n\nUser-agent: BrightBot\nDisallow: /\n\nUser-agent: SerpApi\nDisallow: /\n\nUser-agent: SerpApiBot\nDisallow: /\n\nUser-agent: Apify\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: Apify-HTTP-Client\nDisallow: /\n\nUser-agent: ScrapeGraphAI\nDisallow: /\n\nUser-agent: scrapegraph\nDisallow: /\n\nUser-agent: Scrapeless\nDisallow: /\n\nUser-agent: ScrapelessBot\nDisallow: /\n\nUser-agent: ZenRows\nDisallow: /\n\nUser-agent: ZenRowsBot\nDisallow: /\n\nUser-agent: PromptCloud\nDisallow: /\n\nUser-agent: PromptCloudBot\nDisallow: /\n\nUser-agent: Nimbleway\nDisallow: /\n\nUser-agent: NimbleCrawler\nDisallow: /\n\nUser-agent: NimblewayBot\nDisallow: /\n\nUser-agent: Oxylabs\nDisallow: /\n\nUser-agent: OxylabsBot\nDisallow: /\n\nUser-agent: Zyte\nDisallow: /\n\nUser-agent: ZyteBot\nDisallow: /\n\nUser-agent: Scrapinghub\nDisallow: /\n\nUser-agent: ScraperAPI\nDisallow: /\n\nUser-agent: Scraper-API\nDisallow: /\n\nUser-agent: ScrapingBee\nDisallow: /\n\nUser-agent: ScrapingBeeBot\nDisallow: /\n\nUser-agent: Scrapingdog\nDisallow: /\n\nUser-agent: ScrapingdogBot\nDisallow: /\n\nUser-agent: Grepsr\nDisallow: /\n\nUser-agent: GrepsrBot\nDisallow: /\n\nUser-agent: GrepsrCrawler\nDisallow: /\n\nUser-agent: SpiderBot\nDisallow: /\n\nUser-agent: spider-cloud\nDisallow: /\n\nUser-agent: SpiderCloud\nDisallow: /\n\nUser-agent: Hyperbrowser\nDisallow: /\n\nUser-agent: HyperbrowserBot\nDisallow: /\n\nUser-agent: HyperAgent\nDisallow: /\n\nUser-agent: Scrapestack\nDisallow: /\n\nUser-agent: ScrapestackBot\nDisallow: /\n\nUser-agent: WebScraping.AI\nDisallow: /\n\nUser-agent: WebScrapingAI\nDisallow: /\n\nUser-agent: webscraping-ai\nDisallow: /\n\nUser-agent: ForageAI\nDisallow: /\n\nUser-agent: Forage-AI\nDisallow: /\n\nUser-agent: ForageBot\nDisallow: /\n\nUser-agent: DumplingAI\nDisallow: /\n\nUser-agent: Dumpling-AI\nDisallow: /\n\nUser-agent: DumplingBot\nDisallow: /\n\nUser-agent: Import.io\nDisallow: /\n\nUser-agent: ImportIO\nDisallow: /\n\nUser-agent: importio\nDisallow: /\n\nUser-agent: BrowseAI\nDisallow: /\n\nUser-agent: Browse-AI\nDisallow: /\n\nUser-agent: BrowseAIBot\nDisallow: /\n\nUser-agent: Decodo\nDisallow: /\n\nUser-agent: DecodoBot\nDisallow: /\n\nUser-agent: Smartproxy\nDisallow: /\n\nUser-agent: Scrapfly\nDisallow: /\n\nUser-agent: ScrapflyBot\nDisallow: /\n\nUser-agent: ScrapflyClient\nDisallow: /\n\nUser-agent: Octoparse\nDisallow: /\n\nUser-agent: OctoparseBot\nDisallow: /\n\nUser-agent: TrajectData\nDisallow: /\n\nUser-agent: Traject-Data\nDisallow: /\n\nUser-agent: SerpWow\nDisallow: /\n\nUser-agent: ScaleSERP\nDisallow: /\n\nUser-agent: Rainforest-API\nDisallow: /\n\nUser-agent: BlueCart-API\nDisallow: /\n\nUser-agent: skrape.ai\nDisallow: /\n\nUser-agent: SkrapeAI\nDisallow: /\n\nUser-agent: SkrapeBot\nDisallow: /\n\nUser-agent: Froxy\nDisallow: /\n\nUser-agent: FroxyBot\nDisallow: /\n\nUser-agent: MrScraper\nDisallow: /\n\nUser-agent: Mr-Scraper\nDisallow: /\n\nUser-agent: MrScraperBot\nDisallow: /\n\nUser-agent: CrawlNow\nDisallow: /\n\nUser-agent: CrawlNowBot\nDisallow: /\n\nUser-agent: Soax\nDisallow: /\n\nUser-agent: SoaxBot\nDisallow: /\n\nUser-agent: SOAX\nDisallow: /\n\nUser-agent: Kadoa\nDisallow: /\n\nUser-agent: Kadoabot\nDisallow: /\n\nUser-agent: KadoaBot\nDisallow: /\n\nUser-agent: ScrapeHero\nDisallow: /\n\nUser-agent: Scrape-Hero\nDisallow: /\n\nUser-agent: ScrapeHeroBot\nDisallow: /\n\nUser-agent: Exa\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: Exa-AI\nDisallow: /\n\nUser-agent: ExaCrawler\nDisallow: /\n\nUser-agent: Exabot\nDisallow: /\n\nUser-agent: *\nDisallow: /errors\nDisallow: /interactive/\nDisallow: /userauth/\nDisallow: /ugc/\nDisallow: /feeds/\nDisallow: /services/\nDisallow: /facebook/\nDisallow: /version-info/\nDisallow: /longform/draft/\nDisallow: /story/draft/\nDisallow: /topic/*/smart/\nDisallow: /search\nDisallow: /module-showcase/\nDisallow: /newsletter/\nDisallow: /blended-newsletter/\nDisallow: /story/nletter/\nDisallow: /sports/services/photos/\nDisallow: /optimus\nDisallow: /ux-train\nDisallow: /story/advisory/\nDisallow: /.cam-tangent/\nDisallow: /pbd/\nDisallow: /gciaf/\nDisallow: /gcdn/gciaf/\nDisallow: /dcc/\nDisallow: /gcdn/dcc/\nDisallow: /dc/\nDisallow: /gcdn/dc/\nDisallow: /dcjs/\nDisallow: /gcdn/dcjs/\nDisallow: /content-queries/\nDisallow: /zxc/\nDisallow: /money/homefront/\nDisallow: /exp-cruise\nDisallow: /exp-las-vegas2\nDisallow: /exp-faw\nDisallow: /exp-caribbean\nDisallow: /exp-beach\nDisallow: /exp-cruise2\nDisallow: /yourtake\nDisallow: /story/sports/ncaab/2014/03/20/ge-cfo-challenge-daniel-kelly-amfam/6661213/\nDisallow: /story/2014/03/20/ge-cfo-challenge-david-bartlett-amway/6653003/\nDisallow: /story/sports/ncaab/2014/03/20/ge-cfo-challenge-art-mccarthy-neulion/6655521/\nDisallow: /story/sports/ncaab/2014/03/20/ge-cfo-challenge-david-gross-major-league-lacrosse/6646987/\nDisallow: /money/lookup/stocks/\nDisallow: /money/blueprint/archive/\nDisallow: /money/blueprint/transfer?pname=\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: NewsBank.com\nAllow: /obituaries/\n\nUser-agent: NFBNewslineRobot\nAllow: /obituaries/\n\nUser-agent: AhrefsSiteAudit\nCrawl-delay: 10\n\nSitemap: https://www.usatoday.com/news-sitemap.xml\nSitemap: https://www.usatoday.com/web-sitemap-index.xml\nSitemap: https://www.usatoday.com/video-sitemap-index.xml\nSitemap: https://www.usatoday.com/money/blueprint/sitemap.xml\nSitemap: https://www.usatoday.com/money/blueprint/sitemap-news.xml\nSitemap: https://www.usatoday.com/online-betting/sitemap.xml\nSitemap: https://www.usatoday.com/online-betting/news-sitemap.xml\n",
+ "home_chrome": {
+  "status": 402,
+  "final_url": "https://www.usatoday.com/",
+  "outcome": "error",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 28,
+  "title": "Access Restricted",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noarchive,nocache",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_ga",
+   "gnt_eid",
+   "gnt_i",
+   "gnt_region",
+   "domain",
+   "max-age",
+   "path",
+   "priority",
+   "samesite"
+  ]
+ },
+ "home_research": {
+  "status": 402,
+  "final_url": "https://www.usatoday.com/",
+  "outcome": "error",
+  "error": null,
+  "elapsed": 0.39,
+  "words": 24,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noindex,noarchive,nocache",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_ga",
+   "gnt_bot",
+   "gnt_eid",
+   "gnt_i",
+   "gnt_region",
+   "domain",
+   "max-age",
+   "path",
+   "priority",
+   "samesite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 452
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

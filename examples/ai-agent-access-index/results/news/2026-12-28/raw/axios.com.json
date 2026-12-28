@@ -1,0 +1,228 @@
+{
+ "domain": "axios.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 645,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 6
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 5
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.axios.com/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "\n# Disallow Rules\n\nUser-agent: Twitterbot/*\nDisallow:\nCrawl-delay: 1\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /core/*\nDisallow: /admin/\nDisallow: /login/\nDisallow: /sso/\nDisallow: /api/\n\nUser-agent: *\nDisallow: /core/*\nDisallow: /admin/\nDisallow: /login/\nDisallow: /sso/\nDisallow: /api/\n\n# Disallow Rules (bot-specific)\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\n# Sitemaps\n\nSitemap: https://www.axios.com/sitemap.xml\n\n# 8fkux4mqab196bbs\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://www.axios.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108f99fbe82360-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://www.axios.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.07,
+  "words": 0,
+  "title": "Just a moment...",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated",
+    "cookie:__cf_bm",
+    "body:challenges\\.cloudflare\\.com"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108fa0afc9f6b1-LAX"
+  },
+  "cookie_names": [
+   "__cf_bm",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 37,
+  "title": "Just a moment...",
+  "final_url": "https://www.axios.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "domain": "thesun.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5012,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 104
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 104
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 104
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 104
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 104
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.thesun.co.uk/sitemap.xml",
+   "https://www.thesun.co.uk/news-sitemap.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-authors.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-post_tag.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-where.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-who.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-feeds.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-category.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-football-team-taxo.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-vertical-video.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-video.xml",
+   "https://www.thesun.co.uk/sitemap-nypost-video-shows.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# This is the robots.txt file for thesun.co.uk\n# The Sun does not permit the unlicensed use of our content for large language models.\n# News Group Newspaper's Terms of Use may be found at\n# https://www.thesun.co.uk/terms-and-conditions/#website-and-services-terms-of-use\n# Contact enquiries@newslicensing.co.uk for assistance.\n\nUser-agent: *\nDisallow: /\n# Sitemap archive\nSitemap: https://www.thesun.co.uk/sitemap.xml\n\n# Sitemaps\nSitemap: https://www.thesun.co.uk/news-sitemap.xml\n\n# Additional sitemaps\nSitemap: https://www.thesun.co.uk/sitemap-nypost-authors.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-post_tag.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-where.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-who.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-feeds.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-category.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-football-team-taxo.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-vertical-video.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-video.xml\nSitemap: https://www.thesun.co.uk/sitemap-nypost-video-shows.xml\n\n\nUser-agent: Googlebot\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-Video\nUser-agent: Googlebot-News\nUser-agent: Google-InspectionTool\nUser-agent: GoogleOther\nUser-agent: APIs-Google\nUser-agent: Mediapartners-Google\nUser-agent: DuckDuckBot\nUser-agent: Slurp\nUser-agent: Twitterbot\nUser-agent: Bingbot\nUser-agent: adidxbot\nUser-agent: MicrosoftPreview\nUser-agent: Applebot\nUser-agent: AdsBot-Google\nUser-agent: AmazonAdBot\nUser-agent: facebookexternalhit\nUser-agent: Yahoo Ad Monitoring\nUser-agent: parse.ly scraper\nUser-agent: Screaming Frog SEO Spider\nUser-agent: SemrushBot\nUser-agent: OnCrawl\nUser-agent: Chrome-Lighthouse\nUser-agent: Slackbot-LinkExpanding\nUser-agent: Slack-ImgProxy\nUser-agent: Slackbot\nUser-agent: Snap URL Preview Service\nUser-agent: proximic\nUser-agent: GumGum-Bot\nUser-agent: TTD-Content\nUser-agent: Pubmatic \nUser-agent: ias_crawler\nUser-agent: outbrain\nUser-agent: Leikibot\nUser-agent: weborama-fetcher\nUser-agent: AHC/2.1\nUser-agent: SirdataBot\nUser-agent: peer39_crawler/1.0\nUser-agent: EchoboxBot/1.0\nUser-agent: CriteoBot/0.1\nUser-agent: AdDefend Site Context Crawler/1.0\nUser-agent: SmartologyBot\nUser-agent: Dianomi\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: snews\n\nAllow: /\nAllow: /ads.txt\nAllow: /wp-admin/admin-ajax.php\nDisallow: /search/\nDisallow: /horoscope/\nDisallow: /*?x=\nDisallow: /*?action=\nDisallow: /*&action=\nDisallow: /*?adid=\nDisallow: /*&adid=\nDisallow: /*?bitrate=\nDisallow: /*&bitrate=\nDisallow: /*?channel=\nDisallow: /*&channel=\nDisallow: /*?clipid=\nDisallow: /*&clipid=\nDisallow: /*?contentCollection=\nDisallow: /*&contentCollection=\nDisallow: /*?contentId=\nDisallow: /*&contentId=\nDisallow: /*?ei=\nDisallow: /*&ei=\nDisallow: /*?format=\nDisallow: /*&format=\nDisallow: /*?height=\nDisallow: /*&height=\nDisallow: /*?iframe=\nDisallow: /*&iframe=\nDisallow: /*?mediaId=\nDisallow: /*&mediaId=\nDisallow: /*?module=\nDisallow: /*&module=\nDisallow: /*?monthnum=\nDisallow: /*&monthnum=\nDisallow: /*?pgtype=\nDisallow: /*&pgtype=\nDisallow: /*?preview=\nDisallow: /*&preview=\nDisallow: /*?priority=\nDisallow: /*&priority=\nDisallow: /*?sa=\nDisallow: /*&sa=\nDisallow: /*?section=\nDisallow: /*&section=\nDisallow: /*?share=\nDisallow: /*&share=\nDisallow: /*?TB_iframe=\nDisallow: /*&TB_iframe=\nDisallow: /*?TBL_Prod100Page=\nDisallow: /*&TBL_Prod100Page=\nDisallow: /*?theme_preview=\nDisallow: /*&theme_preview=\nDisallow: /*?usg=\nDisallow: /*&usg=\nDisallow: /*?ved=\nDisallow: /*&ved=\nDisallow: /*?version=\nDisallow: /*&version=\nDisallow: /*?VID=\nDisallow: /*&VID=\nDisallow: /*?vxBitrate=\nDisallow: /*&vxBitrate=\nDisallow: /*?vxChannel=\nDisallow: /*&vxChannel=\nDisallow: /*?vxClipId=\nDisallow: /*&vxClipId=\nDisallow: /*?vxSiteId=\nDisallow: /*&vxSiteId=\nDisallow: /*?width=\nDisallow: /*&width=\nDisallow: /*?year=\nDisallow: /*&year=\nDisallow: /*.xml?uuid=\nDisallow: /*?post_type=feedback&p=\nDisallow: /*?wptouch_preview_theme=\nDisallow: /*&gt;\nDisallow: /?attachment_id=\nDisallow: /affiliate/\nDisallow: /ai_log/\nDisallow: /*?*pg99.asia*\nDisallow: /*&*pg99.asia*\nDisallow: /*?*gg155.cn*\nDisallow: /*&*gg155.cn*\nDisallow: /*?*To66.Asia*\nDisallow: /*&*To66.Asia*\nDisallow: /wp-admin/\nDisallow: /*horseracing/racecards/2019*\nDisallow: /*horseracing/racecards/2020*\nDisallow: /*horseracing/racecards/2021*\nDisallow: /*horseracing/racecards/2022*\nDisallow: /*horseracing/results/2019*\nDisallow: /*horseracing/results/2020*\nDisallow: /*horseracing/results/2021*\nDisallow: /*horseracing/results/2022*\nDisallow: /simwidgets/\nDisallow: /player/brightcove/\nDisallow: /*?s=*\nDisallow: *&s=*\nDisallow: /?p=*\nDisallow: /app/\nDisallow: /sso/login/\nDisallow: /wp-login.php\nDisallow: /amp-tealium/\nDisallow: /archives/\n\nUser-agent: Google-Extended\nUser-agent: Anthropic-ai\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: CCBot\nUser-agent: PerplexityBot\nUser-agent: Grok\nDisallow: /\nAllow: /sell-your-story-sun/$\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.thesun.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.39,
+  "words": 2744,
+  "title": "News, sport, celebrities and gossip | The Sun",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx",
+   "via": "1.1 d34c1f3bde73ba74acaa2d8cb0ec40b2.cloudfront.net (CloudFront)",
+   "x-cache": "Miss from cloudfront",
+   "x-amz-cf-id": "VhLnelEypr0Tst8cmP173DW6s87ApvZlxTzms0wife9w0e5D1vGzAw=="
+  },
+  "cookie_names": [
+   "_ngn_pb_p",
+   "nuk_customer_country_code",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.thesun.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.27,
+  "words": 2744,
+  "title": "News, sport, celebrities and gossip | The Sun",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "nginx",
+   "via": "1.1 17f200677531f9ca3c0b1b4d5918b4cc.cloudfront.net (CloudFront)",
+   "x-cache": "Hit from cloudfront",
+   "x-amz-cf-id": "P6rV0sHJT_UwWrrYQ-NQV29Kp9UnJ3b_--KYhYP_n2SbEZuMRPnPNw=="
+  },
+  "cookie_names": [
+   "_ngn_pb_p",
+   "nuk_customer_country_code",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 12
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 736,
+  "title": "News, sport, celebrities and gossip | The Sun",
+  "final_url": "https://www.thesun.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

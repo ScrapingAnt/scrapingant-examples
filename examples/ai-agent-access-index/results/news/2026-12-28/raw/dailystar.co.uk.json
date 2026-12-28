@@ -1,0 +1,228 @@
+{
+ "domain": "dailystar.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1199,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.dailystar.co.uk/map_news.xml",
+   "https://www.dailystar.co.uk/sitemaps/sitemap_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.dailystar.co.uk/map_news.xml\nSitemap: https://www.dailystar.co.uk/sitemaps/sitemap_index.xml\nUser-agent: *\nDisallow: /topics/*\nDisallow: /topics\nDisallow: /*token=*\nCrawl-delay: 10.0\n\nDisallow: /search/\nDisallow: /comm-part-test/\nDisallow: /*service=ajax\nDisallow: /resources/js/s_code.js\nDisallow: /template/\nDisallow: /regression-test-home/\nDisallow: /5293/\n\n#Agent Specific Disallowed Sections\n\nUser-agent: daumoa\nDisallow: /\n\nUser-agent: Sosospider\nDisallow: /\n\nUser-agent: rogerbot\nDisallow: /\n\nUser-agent: semetrical\nDisallow: /\n\nUser-agent: Googlebot-News\nDisallow: /thedavedesk/\n\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-ai\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: grapeshot\nCrawl-delay: 0\n\nUser-agent: bingbot\nCrawl-delay: 1\n\nUser-agent: AmazonAdBot\nCrawl-delay: 0\n\nUser-agent: ozone\nCrawl-delay: 0\n\nUser-agent: Meta-ExternalAgent\nDisallow: /",
+ "home_chrome": {
+  "status": 202,
+  "final_url": "https://www.dailystar.co.uk/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.51,
+  "words": 0,
+  "title": "",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [
+   "AWS"
+  ],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server",
+    "header:x-amzn-waf-action",
+    "body:token\\.awswaf\\.com"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "x-amzn-waf-action": "challenge",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "Error from cloudfront",
+   "via": "1.1 19d5712808395a8562c5d719fafeba44.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "mXUtKJ6f5bzBPlNtTxcMB1RxuPxu7lS5clTSKG2HGAkirV28BCrG-w=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.dailystar.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.49,
+  "words": 2114,
+  "title": "The Daily Star: News with a Wink",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:x-amzn-requestid"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-served-by": "nat-cache-plus501.tm-aws.com",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 9e0e358fb313588569783845f99f6498.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "7JL025jSdCZZgATRN2_mlBqNBfTZ9ErpKIZQWluykyR6C9GkpNLZSA=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 202,
+  "outcome": "ok",
+  "words": 1979,
+  "title": "The Daily Star: News with a Wink",
+  "final_url": "https://www.dailystar.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare",
+   "AWS"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "AWS"
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "domain": "vnexpress.net",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1526,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://vnexpress.net/sitemap.xml",
+   "https://vnexpress.net/google-news-sitemap.xml",
+   "https://vnexpress.net/images-2026-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: /\nAllow: /ads.txt\n\nSitemap: https://vnexpress.net/sitemap.xml\nSitemap: https://vnexpress.net/google-news-sitemap.xml\nSitemap: https://vnexpress.net/images-2026-sitemap.xml\n\n\n\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: ChatGPT-User\nAllow: /\nUser-agent: Claude-SearchBot\nAllow: /\nUser-agent: Claude-User\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Perplexity-User\nAllow: /\nUser-agent: DuckAssistBot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\nUser-agent: Baiduspider\nAllow: /\nUser-agent: Slurp\nAllow: /\n\nUser-agent: AliyunSecBot\nDisallow: /\nUser-agent: AmazonBot\nDisallow: /\nUser-agent: archive.org_bot\nDisallow: /\nUser-agent: AudigentAdBot\nDisallow: /\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: DataForSeoBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: EchoboxBot\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\nUser-agent: Jetslide\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\nUser-agent: Poseidon Research Crawler\nDisallow: /\nUser-agent: quillbot.com\nDisallow: /\nUser-agent: Quora-Bot\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: SeznamHomepageCrawler\nDisallow: /\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: TurnitinBot\nDisallow: /\nUser-agent: ViennaTinyBot\nDisallow: /\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: facebookexternalhit\nAllow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://vnexpress.net/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.62,
+  "words": 1211,
+  "title": "B\u00e1o VnExpress - B\u00e1o ti\u1ebfng Vi\u1ec7t nhi\u1ec1u ng\u01b0\u1eddi xem nh\u1ea5t",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "GovernmentOrganization",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "vne-qt-fe-lv1-other-3"
+  },
+  "cookie_names": [
+   "device_env",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://vnexpress.net/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.89,
+  "words": 1211,
+  "title": "B\u00e1o VnExpress - B\u00e1o ti\u1ebfng Vi\u1ec7t nhi\u1ec1u ng\u01b0\u1eddi xem nh\u1ea5t",
+  "jsonld_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "GovernmentOrganization",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "vne-qt-fe-lv1-other-3"
+  },
+  "cookie_names": [
+   "device_env",
+   "Domain",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 406,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2512,
+  "title": "B\u00e1o VnExpress - B\u00e1o ti\u1ebfng Vi\u1ec7t nhi\u1ec1u ng\u01b0\u1eddi xem nh\u1ea5t",
+  "final_url": "https://vnexpress.net/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

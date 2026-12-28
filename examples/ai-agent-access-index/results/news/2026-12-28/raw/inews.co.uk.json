@@ -1,0 +1,218 @@
+{
+ "domain": "inews.co.uk",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 6406,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 19
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 19
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://inews.co.uk/sitemap-channels.xml",
+   "https://inews.co.uk/sitemap-authors.xml",
+   "https://inews.co.uk/sitemap-topics.xml",
+   "https://inews.co.uk/sitemap-videos.xml",
+   "https://inews.co.uk/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# Robots.txt for https://inews.co.uk updated 01/12/2026\r\n#\r\n#\r\n# The I Paper (inews.co.uk) content is made available for your personal and non-commercial\r\n# use subject to our Terms and Conditions of use:\r\n# https://inews.co.uk/terms-and-conditions\r\n# Use of any device, tool, or process designed to data mine or scrape the content\r\n# using automated means is prohibited without prior written permission from\r\n# ASSOCIATED NEWSPAPERS LIMITED.  Prohibited uses include but are not limited to:\r\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\r\n# the Digital Single Market;\r\n# (2) the development of any software, machine learning, artificial intelligence (AI),\r\n# and/or large language models (LLMs);\r\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\r\n# (4) any commercial purposes.\r\n# For any licensing queries please contact partnerships@dmgmedia.co.uk.\r\n#\r\n#\r\nUser-Agent: *\r\nDisallow: /cgi-bin\r\nDisallow: /wp-admin\r\nDisallow: /?s=\r\nDisallow: /?post_type=\r\nDisallow: *&s=           \r\nDisallow: *?attachment_id=\r\nDisallow: */feed/\r\nDisallow: */rss\r\nDisallow: */embed\r\nDisallow: /images-i.jpimedia.uk/*\r\nDisallow: /preview/post/*\r\nDisallow: /archive/*\r\nDisallow: /post-label/*\r\nDisallow: /my-account\r\nDisallow: /reset-password\r\nAllow: /sitemap/*/page/\r\n \r\n#\r\nUser-agent: archive-it.org\r\nUser-agent: archive.org_bot\r\nUser-agent: ArchiveBot\r\nUser-agent: Arquivo-web-crawler\r\nUser-agent: Authory\r\nUser-agent: babel\r\nUser-agent: bl.uk_ldfc_bot\r\nUser-agent: bl.uk_ldfc_renderbot\r\nUser-agent: bne.es_bot\r\nUser-agent: bnf.fr_bot\r\nUser-agent: ecoresearch\r\nUser-agent: ecoresearchCrawler\r\nUser-agent: Europarchive.org\r\nUser-agent: kb.dk_bot\r\nUser-agent: Kulturarw3\r\nUser-agent: LivelapBot\r\nUser-agent: mediacloud\r\nUser-agent: mirrorweb\r\nUser-agent: MSIECrawler\r\nUser-agent: nationalarchives.gov.uk\r\nUser-agent: netarkivet.dk\r\nUser-agent: netEstate NE Crawler\r\nUser-agent: Nicecrawler\r\nUser-agent: nl-israel_iaharvester2026\r\nUser-agent: nlnbot\r\nUser-agent: nlncrawler\r\nUser-agent: PageFreezer\r\nUser-agent: SafeDNS\r\nUser-agent: SmarshBot\r\nUser-agent: special_archiver\r\nUser-agent: tkl.iis.u-tokyo.ac.jp\r\nUser-agent: TurnitinBot\r\nUser-agent: webarchiv.cz\r\nUser-agent: WordPress.com mShots\r\nUser-agent: XY-Archive-Compliance-Archiver\r\nUser-agent: XY-Archive-Compliance-Crawler\r\nDisallow: /\r\n \r\nUser-agent: AhrefsBot\r\nUser-agent: AI2Bot\r\nUser-agent: Ai2Bot-Dolma\r\nUser-agent: amazon-bedrock-knowledgebase\r\nUser-agent: amazon-kendra-\r\nUser-agent: amazon-Quick\r\nUser-agent: Amazonbot\r\nUser-agent: anthropic-ai\r\nUser-agent: Apify\r\nUser-agent: ApifyBot\r\nUser-agent: ApifyWebsiteContentCrawler\r\nUser-agent: Applebot-Extended\r\nUser-agent: bedrockbot\r\nUser-agent: Bravebot\r\nUser-agent: Bytespider\r\nUser-agent: CCBot\r\nUser-agent: ChatGLM-Spider\r\nUser-agent: ChatGPT-User\r\nUser-agent: Claude-SearchBot\r\nUser-agent: Claude-User\r\nUser-agent: Claude-Web\r\nUser-agent: ClaudeBot\r\nUser-agent: CloudflareBrowserRenderingCrawler\r\nUser-agent: cohere-ai\r\nUser-agent: cohere-training-data-crawler\r\nUser-agent: CohereBot\r\nUser-agent: Cotoyogi\r\nUser-agent: DeepSeekBot\r\nUser-agent: Diffbot\r\nUser-agent: Doubaobot\r\nUser-agent: DuckAssistBot\r\nUser-agent: EchoboxBot\r\nUser-agent: ElevenlabsBot\r\nUser-agent: ElevenlabsCrawler\r\nUser-agent: ERNIEBot\r\nUser-agent: ExaBot\r\nUser-agent: ExaSearchBot\r\nUser-agent: FacebookBot\r\nUser-agent: FirecrawlAgent\r\nUser-agent: FriendlyCrawler\r\nUser-agent: Gemini-Deep-Research\r\nUser-agent: Google-CloudVertexBot\r\nUser-agent: Google-Extended\r\nUser-agent: GoogleOther\r\nUser-agent: GoogleOther-Image\r\nUser-agent: GoogleOther-Video\r\nUser-agent: GPTBot\r\nUser-agent: GPTBot-Search\r\nUser-agent: Grok\r\nUser-agent: Hunyuan\r\nUser-agent: iaskspider/2.0\r\nUser-agent: ICC-Crawler\r\nUser-agent: ImagesiftBot\r\nUser-agent: img2dataset\r\nUser-agent: ISSCyberRiskCrawler\r\nUser-agent: Kangaroo Bot\r\nUser-agent: KeenableBot\r\nUser-agent: KimiBot\r\nUser-agent: KimiCrawler\r\nUser-agent: KunatoCrawler\r\nUser-agent: LinerBot\r\nUser-agent: Linkup-User\r\nUser-agent: LinkupBot\r\nUser-agent: Meltwater\r\nUser-agent: Meta-ExternalAgent\r\nUser-agent: Meta-ExternalFetcher\r\nUser-agent: Meta-WebIndexer\r\nUser-agent: MistralAI-Training\r\nUser-agent: MistralAI-User\r\nUser-agent: MistralBot\r\nUser-agent: Newscatcher\r\nUser-agent: NewscatcherBot\r\nUser-agent: OAI-Operator\r\nUser-agent: OAI-SearchBot\r\nUser-agent: omgili\r\nUser-agent: omgilibot\r\nUser-agent: PanguBot\r\nUser-agent: Perplexity-User\r\nUser-agent: PerplexityBot\r\nUser-agent: PetalBot\r\nUser-agent: QualifiedBot\r\nUser-agent: QwenBot\r\nUser-agent: rednote-websearch-bot\r\nUser-agent: Reflectionbot\r\nUser-agent: Scrapy\r\nUser-agent: Seekr\r\nUser-agent: ShapBot\r\nUser-agent: Sidetrade indexer bot\r\nUser-agent: TaraGroup Intelligent Bot\r\nUser-agent: TavilyBot\r\nUser-agent: TikTokSpider\r\nUser-agent: Timpibot\r\nUser-agent: VelenPublicWebCrawler\r\nUser-agent: WARDBot\r\nUser-agent: Webzio-Extended\r\nUser-agent: wpbot\r\nUser-agent: WRTNBot\r\nUser-agent: xAI-SearchBot\r\nUser-agent: YiBot\r\nUser-agent: YouBot\r\nUser-agent: AgentDataBot\r\nUser-agent: artsdata-crawler\r\nUser-agent: BeansLLM-CorpusBot\r\nUser-agent: BixelBot\r\nUser-agent: Brightbot\r\nUser-agent: CloudVertexBot\r\nUser-agent: CragCrawler\r\nUser-agent: Crawlspace\r\nUser-agent: Datenbank Crawler\r\nUser-agent: DesearchBot\r\nUser-agent: HenkBot\r\nUser-agent: ImageBot\r\nUser-agent: imageSpider\r\nUser-agent: Keenable-User\r\nUser-agent: laion-huggingface-processor\r\nUser-agent: LCC\r\nUser-agent: micro-crawl\r\nUser-agent: MoonshotBot\r\nUser-agent: MoonSpider\r\nUser-agent: Mozilla-Tabstack\r\nUser-agent: netEstate Imprint Crawler\r\nUser-agent: Quartr Crawler\r\nUser-agent: Querit-SearchBot\r\nUser-agent: QueritBot\r\nUser-agent: recraft-image-dataset\r\nUser-agent: RiverBot\r\nUser-agent: SalamandraVLM\r\nUser-agent: SBIntuitionsBot\r\nUser-agent: ScryBot\r\nUser-agent: SerpApiDensityBench\r\nUser-agent: SofyaBot\r\nUser-agent: SperidLabsResearchCrawler\r\nUser-agent: Spider\r\nUser-agent: TalarionFrontierCrawler\r\nUser-agent: Terra Cotta\r\nUser-agent: TerraCotta\r\nDisallow: /\r\n \r\nSitemap: https://inews.co.uk/sitemap-channels.xml\r\nSitemap: https://inews.co.uk/sitemap-authors.xml\r\nSitemap: https://inews.co.uk/sitemap-topics.xml\r\nSitemap: https://inews.co.uk/sitemap-videos.xml\r\n \r\n # Sitemap archive\nSitemap: https://inews.co.uk/sitemap.xml\n\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /?s=\nDisallow: /page/*/?s=\nDisallow: /search/\n\n# ---------------------------\n# END YOAST BLOCK",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://inews.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.22,
+  "words": 1581,
+  "title": "The i Paper - Impartial news & intelligent debateThe i PaperThe i PaperFacebookXInstagramYouTubeTikTokLinkedInThreadsBluesky",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "EntryPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "Person",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://inews.co.uk/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.08,
+  "words": 1581,
+  "title": "The i Paper - Impartial news & intelligent debateThe i PaperThe i PaperFacebookXInstagramYouTubeTikTokLinkedInThreadsBluesky",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "EntryPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "Person",
+   "PropertyValueSpecification",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "nginx",
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "HIT"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 5
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1484,
+  "title": "The i Paper - Impartial news & intelligent debate",
+  "final_url": "https://inews.co.uk/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

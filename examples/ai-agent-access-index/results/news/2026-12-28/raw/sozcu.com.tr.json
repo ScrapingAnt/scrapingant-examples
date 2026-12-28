@@ -1,0 +1,228 @@
+{
+ "domain": "sozcu.com.tr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 367,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.sozcu.com.tr/feeds/sitemapindex",
+   "https://www.sozcu.com.tr/feeds/sitemapgooglenews",
+   "https://www.sozcu.com.tr/feeds/sitemapworldcup",
+   "https://www.sozcu.com.tr/feeds/rsssubpub"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nUser-agent: Mediapartners-Google\nAllow: /\nSitemap: https://www.sozcu.com.tr/feeds/sitemapindex\nSitemap: https://www.sozcu.com.tr/feeds/sitemapgooglenews\nSitemap: https://www.sozcu.com.tr/feeds/sitemapworldcup\nSitemap: https://www.sozcu.com.tr/feeds/rsssubpub\nDisallow: https://www.sozcu.com.tr/social-subs\n\n# For LLMS\n# https://www.sozcu.com.tr/llms.txt",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.sozcu.com.tr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 1524,
+  "title": "S\u00f6zc\u00fc Gazetesi - Haberler, son dakika haberleri, g\u00fcncel haber, k\u00f6\u015fe yaz\u0131lar\u0131",
+  "jsonld_types": [
+   "Brand",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "ImageObject",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108f7aac344800-LAX"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.sozcu.com.tr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.19,
+  "words": 1524,
+  "title": "S\u00f6zc\u00fc Gazetesi - Haberler, son dakika haberleri, g\u00fcncel haber, k\u00f6\u015fe yaz\u0131lar\u0131",
+  "jsonld_types": [
+   "Brand",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "ImageObject",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108f82b99078e0-LAX"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 6625
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": null,
+  "outcome": "error",
+  "words": 0,
+  "title": "",
+  "error": "TimeoutError"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "domain": "lefigaro.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 12036,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 4
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 4
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 4
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://sitemaps.lefigaro.fr/lefigaro.fr/articles.xml",
+   "https://sitemaps.lefigaro.fr/lefigaro.fr/sections.xml",
+   "https://sitemaps.lefigaro.fr/lefigaro.fr/topics.xml",
+   "https://www.lefigaro.fr/sitemap_news.xml",
+   "https://sitemaps.lefigaro.fr/lefigaro.fr/elections/resultats/sitemap.xml",
+   "https://static.lefigaro.fr/f1/lefigaro/sitemaps/robots-service.txt"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#         :.\n#         ++.\n#        .+**:\n#        .+****.\n#         =******..\n#          .********:.\n#          -*********-.\n#           =***********#FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#.\n#           .-************#FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#.\n#          .++=*************#FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#.\n#           .+****************FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#.\n#             -****************#FFFFFFFF#         .#FFFFFFFF#.\n#              .+***************#FFFFFFF#         .=+++++++++.\n#                .+**************#FFFFFF#\n#                  .-+************FFFFFF#\n#                 .-**************FFFFFFFFFFFFFFFFF:\n#                   .-************FFFFFFFFFFFFFFFFF:\n#                     ..=*********FFFFFFFFFFFFFFFFF:\n#                        .##******FFFFFFFFFFFFFFFFF:\n#                         #FFFF##*FFFFFF#*+.\n#                         #FFFFFFFFFFFFF#***=.\n#                         #FFFFFFFFFFFFF# .:+*-.\n#                        .#FFFFFFFFFFFFF#.    -*-\n#                    +FFFFFFFFFFFFFFFFFFFFFFF-  :+.\n#                    +FFFFFFFFFFFFFFFFFFFFFFF-   .-=.\n#                    +FFFFFFFFFFFFFFFFFFFFFFF-     .=-.\n#                    +FFFFFFFFFFFFFFFFFFFFFFF-       .+.\n\n# Toute utilisation de nos contenus prot\u00e9g\u00e9s autre qu'un usage strictement individuel (incluant notamment l'entra\u00eenement des grands mod\u00e8les de langage (LLM),\n# l'entra\u00eenement des outils d'intelligence artificielle, la veille web ou le media monitoring) est conditionn\u00e9e \u00e0 la conclusion d'une licence d'utilisation\n# avec la SOCIETE DU FIGARO. Nous vous invitons \u00e0 cette fin \u00e0 contacter syndication-service@lefigaro.fr.\n#\n# Toute utilisation non-autoris\u00e9e de nos contenus prot\u00e9g\u00e9s est constitutive d'une contrefa\u00e7on de droit d'auteur et/ou du droit de producteur\n# de base de donn\u00e9es et susceptible d'\u00eatre poursuivie.\n#\n# Il est interdit de crawler notre site web en utilisant un agent d'utilisateur (user agent) vol\u00e9 qui ne correspond pas \u00e0 votre identit\u00e9.\n# L'utilisation des robots d'indexation web ou d'autres m\u00e9thodes automatiques de feuilletage ou de navigation sur ce site Web n'est pas autoris\u00e9e.\n\n#G\u00e9n\u00e9ralit\u00e9s\n\nUser-agent: *\nDisallow: /async/\nDisallow: /*?noheader*\nDisallow: /*?*&noheader*\nDisallow: /*?sfdebug*\nDisallow: /*?*&sfdebug*\nDisallow: /brouillon/\nDisallow: /proxy/\nDisallow: /synsearch/\nDisallow: /a-savoir-en-france/\nDisallow: /vos-questions\n\n#LLM\n\nUser-agent: Claude-SearchBot\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: Claude-User\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: Google-Agent\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: Google-GeminiNotebook\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: MistralAI-User\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: Gemini-Deep-Research\nAllow: /voyages\nAllow: /bons-plans\nAllow: /elections/resultats\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: CohereBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: Kimi-SearchBot\nDisallow: /\n\nUser-agent: Kimi-User\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\n#Crawler\n\nUser-agent: Alexibot\nDisallow: /\n\nUser-agent: AlvinetSpider\nDisallow: /\n\nUser-agent: AmiSoftware\nDisallow: /\n\nUser-agent: Antenne Hatena\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: ApocalXExplorerBot\nDisallow: /\n\nUser-agent: Argus\nDisallow: /\n\nUser-agent: Ask n read\nDisallow: /\n\nUser-agent: asknread.com\nDisallow: /\n\nUser-agent: asterias\nDisallow: /\n\nUser-agent: AzureAI-SearchBot\nDisallow: /\n\nUser-agent: BlowFish/1.0\nDisallow: /\n\nUser-agent: BotALot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: BuiltBotTough\nDisallow: /\n\nUser-agent: Bullseye/1.0\nDisallow: /\n\nUser-agent: BunnySlippers\nDisallow: /\n\nUser-agent: Cegbfeieh\nDisallow: /\n\nUser-agent: CheeseBot\nDisallow: /\n\nUser-agent: ConveraCrawler\nDisallow: /\n\nUser-agent: cosmos\nDisallow: /\n\nUser-agent: CragCrawler\nDisallow: /\n\nUser-agent: Crescent\nDisallow: /\n\nUser-agent: Crescent Internet ToolPak HTTP OLE Control v.1.0\nDisallow: /\n\nUser-agent: cydralspider\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: DISCo Pump 3.1\nDisallow: /\n\nUser-agent: DittoSpyder\nDisallow: /\n\nUser-agent: EroCrawler\nDisallow: /\n\nUser-agent: eureka\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: Explore\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Flamingo_SearchEngine\nDisallow: /\n\nUser-agent: Foobot\nDisallow: /\n\nUser-agent: gammaSpider\nDisallow: /\n\nUser-agent: GeistHaus-PageFetcher\nDisallow: /\n\nUser-agent: grub-client\nDisallow: /\n\nUser-agent: hloader\nDisallow: /\n\nUser-agent: httplib\nDisallow: /\n\nUser-agent: humanlinks\nDisallow: /\n\nUser-agent: ia_archiver\nAllow: /$\nDisallow: /\n\nUser-agent: ia_archiver-web.archive.org\nAllow: /$\nDisallow: /\n\nUser-agent: indexer\nDisallow: /\n\nUser-agent: InfoNaviRobot\nDisallow: /\n\nUser-agent: infoseek\nDisallow: /\n\nUser-agent: JennyBot\nDisallow: /\n\nUser-agent: Jetbot\nDisallow: /\n\nUser-agent: JikeSpider\nDisallow: /\n\nUser-agent: k2spider\nDisallow: /\n\nUser-agent: Kenjin Spider\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: LexiBot\nDisallow: /\n\nUser-agent: libWeb/clsHTTP\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: LinkScan/8.1a Unix\nDisallow: /\n\nUser-agent: LinkWalker\nDisallow: /\n\nUser-agent: lwp-trivial\nDisallow: /\n\nUser-agent: lwp-trivial/1.34\nDisallow: /\n\nUser-agent: Mata Hari\nDisallow: /\n\nUser-agent: Mister PiX\nDisallow: /\n\nUser-agent: MLBot\nDisallow: /\n\nUser-agent: moget\nDisallow: /\n\nUser-agent: moget/2.1\nDisallow: /\n\nUser-agent: Naverbot\nDisallow: /\n\nUser-agent: NetAttache\nDisallow: /\n\nUser-agent: Newzbin\nDisallow: /\n\nUser-agent: NICErsPRO\nDisallow: /\n\nUser-agent: NPBot\nDisallow: /\n\nUser-agent: ObjectsSearch\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: Openfind\nDisallow: /\n\nUser-agent: OpenindexSpider\nDisallow: /\n\nUser-agent: Pimptrain\nDisallow: /\n\nUser-agent: ProPowerBot/2.14\nDisallow: /\n\nUser-agent: ProWebWalker\nDisallow: /\n\nUser-agent: psbot\nDisallow: /\n\nUser-agent: QuepasaCreep\nDisallow: /\n\nUser-agent: Querit-SearchBot\nDisallow: /\n\nUser-agent: QueritBot\nDisallow: /\n\nUser-agent: QueryN Metasearch\nDisallow: /\n\nUser-agent: Raven\nDisallow: /\n\nUser-agent: RepoMonkey\nDisallow: /\n\nUser-agent: RMA\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: SiteBot\nDisallow: /\n\nUser-agent: Sogou web spider\nDisallow: /\n\nUser-agent: sosospider\nDisallow: /\n\nUser-agent: SpankBot\nDisallow: /\n\nUser-agent: Speedy\nDisallow: /\n\nUser-agent: spotter\nDisallow: /\n\nUser-agent: suggybot\nDisallow: /\n\nUser-agent: SuperBot\nDisallow: /\n\nUser-agent: SuperBot/2.6\nDisallow: /\n\nUser-agent: suzuran\nDisallow: /\n\nUser-agent: Szukacz/1.4\nDisallow: /\n\nUser-agent: Telesoft\nDisallow: /\n\nUser-agent: The Intraformant\nDisallow: /\n\nUser-agent: TheNomad\nDisallow: /\n\nUser-agent: TightTwatBot\nDisallow: /\n\nUser-agent: Titan\nDisallow: /\n\nUser-agent: toCrawl/UrlDispatcher\nDisallow: /\n\nUser-agent: TosCrawler\nDisallow: /\n\nUser-agent: True_Robot\nDisallow: /\n\nUser-agent: True_Robot/1.0\nDisallow: /\n\nUser-agent: turingos\nDisallow: /\n\nUser-agent: URLy Warning\nDisallow: /\n\nUser-agent: VCI\nDisallow: /\n\nUser-agent: vsw\nDisallow: /\n\nUser-agent: wapspider\nDisallow: /\n\nUser-agent: WebBandit\nDisallow: /\n\nUser-agent: WebBandit/3.50\nDisallow: /\n\nUser-agent: WebEnhancer\nDisallow: /\n\nUser-agent: WebmasterWorldForumBot\nDisallow: /\n\nUser-agent: Webster Pro\nDisallow: /\n\nUser-agent: WebZinger\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: WOXABot\nDisallow: /\n\nUser-agent: WWW-Collector-E\nDisallow: /\n\nUser-agent: yacy\nDisallow: /\n\nUser-agent: yandex\nDisallow: /\n\nUser-agent: YRSPider\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: Zeus\nDisallow: /\n\nUser-agent: Zite\nDisallow: /\n\nUser-agent: Zookabot\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\n#Outil\n\nUser-agent: 5emeRue\nDisallow: /\n\nUser-agent: 5erue\nDisallow: /\n\nUser-agent: adequat\nDisallow: /\n\nUser-agent: adequat-systems\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Augure\nDisallow: /\n\nUser-agent: auramundi\nDisallow: /\n\nUser-agent: BizInformation\nDisallow: /\n\nUser-agent: Bloomberg\nDisallow: /\n\nUser-agent: CherryPicker\nDisallow: /\n\nUser-agent: CherryPickerElite/1.0\nDisallow: /\n\nUser-agent: CherryPickerSE/1.0\nDisallow: /\n\nUser-agent: Cision\nDisallow: /\n\nUser-agent: coexel\nDisallow: /\n\nUser-agent: CopyRightCheck\nDisallow: /\n\nUser-agent: Corporama\nDisallow: /\n\nUser-agent: CorporateResearch\nDisallow: /\n\nUser-agent: Digimind\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\nUser-agent: downloadexpress\nDisallow: /\n\nUser-agent: ellisphere\nDisallow: /\n\nUser-agent: EmailCollector\nDisallow: /\n\nUser-agent: EmailSiphon\nDisallow: /\n\nUser-agent: EmailWolf\nDisallow: /\n\nUser-agent: Europresse\nDisallow: /\n\nUser-agent: ExtractorPro\nDisallow: /\n\nUser-agent: Fasterfox\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: HTTrack 3.0\nDisallow: /\n\nUser-agent: Igentia\nDisallow: /\n\nUser-agent: Kantar\nDisallow: /\n\nUser-agent: kbcrawl\nDisallow: /\n\nUser-agent: Knowings\nDisallow: /\n\nUser-agent: leadbox\nDisallow: /\n\nUser-agent: LinkextractorPro\nDisallow: /\n\nUser-agent: linkfluence\nDisallow: /\n\nUser-agent: manageo\nDisallow: /\n\nUser-agent: mediacompil\nDisallow: /\n\nUser-agent: mention\nDisallow: /\n\nUser-agent: Moreover\nDisallow: /\n\nUser-agent: mytwip\nDisallow: /\n\nUser-agent: NetAnts\nDisallow: /\n\nUser-agent: NetMechanic\nDisallow: /\n\nUser-agent: newscan-online\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: opinion-tracker\nDisallow: /\n\nUser-agent: Qwam content intelligence\nDisallow: /\n\nUser-agent: readability.com\nDisallow: /\n\nUser-agent: scoop.it\nDisallow: /\n\nUser-agent: score3\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SightupBot\nDisallow: /\n\nUser-agent: Sindup\nDisallow: /\n\nUser-agent: SirdataBot\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: SiteSucker\nDisallow: /\n\nUser-agent: Synthesio\nDisallow: /\n\nUser-agent: Talkwalker\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: trendeo\nDisallow: /\n\nUser-agent: trendybuzz\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: up2news\nDisallow: /\n\nUser-agent: UrlPouls\nDisallow: /\n\nUser-agent: UseAI\nDisallow: /\n\nUser-agent: vecteurplus\nDisallow: /\n\nUser-agent: Verif\nDisallow: /\n\nUser-agent: verticalsearch\nDisallow: /\n\nUser-agent: Web Image Collector\nDisallow: /\n\nUser-agent: WebAuto\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: webcopy\nDisallow: /\n\nUser-agent: Webedia\nDisallow: /\n\nUser-agent: webmirror\nDisallow: /\n\nUser-agent: WebReaper\nDisallow: /\n\nUser-agent: WebSauger\nDisallow: /\n\nUser-agent: website extractor\nDisallow: /\n\nUser-agent: Website Quester\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebStripper/2.02\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: Wget\nDisallow: /\n\nUser-agent: WikioFeedBot\nDisallow: /\n\nUser-agent: winello\nDisallow: /\n\nUser-agent: WinHTTrack\nDisallow: /\n\nUser-agent: Xenu Link Sleuth/1.3.8\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Youmag\nDisallow: /\n\nSitemap: https://sitemaps.lefigaro.fr/lefigaro.fr/articles.xml\nSitemap: https://sitemaps.lefigaro.fr/lefigaro.fr/sections.xml\nSitemap: https://sitemaps.lefigaro.fr/lefigaro.fr/topics.xml\nSitemap: https://www.lefigaro.fr/sitemap_news.xml\nSitemap: https://sitemaps.lefigaro.fr/lefigaro.fr/elections/resultats/sitemap.xml\nSitemap: https://static.lefigaro.fr/f1/lefigaro/sitemaps/robots-service.txt",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.lefigaro.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.18,
+  "words": 6715,
+  "title": "Le Figaro - Actualit\u00e9 en direct et informations en continuFermer le panneauOuvrir le panneau",
+  "jsonld_types": [
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "QuantitativeValue",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.lefigaro.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.2,
+  "words": 6715,
+  "title": "Le Figaro - Actualit\u00e9 en direct et informations en continuFermer le panneauOuvrir le panneau",
+  "jsonld_types": [
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "QuantitativeValue",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 6
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 6336,
+  "title": "Le Figaro - Actualit\u00e9 en direct et informations en continu",
+  "final_url": "https://www.lefigaro.fr/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

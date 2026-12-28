@@ -1,0 +1,247 @@
+{
+ "domain": "businessinsider.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2483,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 31
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "blocked",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.businessinsider.com/sitemap/latest.xml",
+   "https://www.businessinsider.com/sitemap/google-news.xml",
+   "https://www.businessinsider.com/sitemap/index.xml",
+   "https://www.businessinsider.com/guides/sitemap/latest.xml",
+   "https://www.businessinsider.com/guides/sitemap/google-news.xml",
+   "https://www.businessinsider.com/guides/sitemap/index.xml",
+   "https://www.businessinsider.com/sitemap/landing-pages.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /*?utm_campaign=Monitor&\nDisallow: /adframe\nDisallow: /afp$\nDisallow: /ajax/\nDisallow: /answers$\nDisallow: /archives\nDisallow: /associated-press$\nDisallow: /authentication$\nDisallow: /author/*/date\nDisallow: /author/*/mostread\nDisallow: /categories\nDisallow: /cms/\nDisallow: /comments$\nDisallow: /cross-domain$\nDisallow: /document/\nDisallow: /insider$\nDisallow: /partner/\nDisallow: /reuters$\nDisallow: /reviews/out?\nDisallow: /guides/s?\nDisallow: /guides/search?\nDisallow: /personal-finance/s?\nDisallow: /track.gif\nDisallow: /uk$\nDisallow: /ws/\nDisallow: /business-insider$\nDisallow: /*/contributor\nDisallow: /bi$\nDisallow: /news-insider$\nDisallow: /*/rss\nDisallow: /*.rss\n\nUser-agent: AmazonAdBot\nDisallow: /adframe\nDisallow: /afp$\nDisallow: /ajax/\nDisallow: /answers$\nDisallow: /archives\nDisallow: /associated-press$\nDisallow: /authentication$\nDisallow: /author/*/date\nDisallow: /author/*/mostread\nDisallow: /categories\nDisallow: /cms/\nDisallow: /comments$\nDisallow: /cross-domain$\nDisallow: /document/\nDisallow: /insider$\nDisallow: /partner/\nDisallow: /reuters$\nDisallow: /reviews/out?\nDisallow: /guides/s?\nDisallow: /guides/search?\nDisallow: /personal-finance/s?\nDisallow: /track.gif\nDisallow: /uk$\nDisallow: /ws/\nDisallow: /business-insider$\nDisallow: /*/contributor\nDisallow: /bi$\nDisallow: /news-insider$\nDisallow: /*/rss\nDisallow: /*.rss\nAllow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: facebookexternalhit\nAllow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: meta-externalads\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\n\nUser-agent: newspaper\nDisallow: /\n\nUser-agent: peer39_crawler\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nSitemap: https://www.businessinsider.com/sitemap/latest.xml\nSitemap: https://www.businessinsider.com/sitemap/google-news.xml\nSitemap: https://www.businessinsider.com/sitemap/index.xml\n\nSitemap: https://www.businessinsider.com/guides/sitemap/latest.xml\nSitemap: https://www.businessinsider.com/guides/sitemap/google-news.xml\nSitemap: https://www.businessinsider.com/guides/sitemap/index.xml\n\nSitemap: https://www.businessinsider.com/sitemap/landing-pages.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.businessinsider.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 1331,
+  "title": "Business Insider - Latest News in Tech, Markets, Economy & InnovationBusiness InsiderAccount iconAccount icon",
+  "jsonld_types": [
+   "Brand",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-khef600059-IAD, cache-iad-khef600070-IAD, cache-hhr-khhr2060037-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "AWSALBTG",
+   "AWSALBTGCORS",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.businessinsider.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 1331,
+  "title": "Business Insider - Latest News in Tech, Markets, Economy & InnovationBusiness InsiderAccount iconAccount icon",
+  "jsonld_types": [
+   "Brand",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Organization",
+   "Person",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish, 1.1 varnish",
+   "x-served-by": "cache-iad-khef600046-IAD, cache-iad-khef600070-IAD, cache-hhr-khhr2060029-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "AWSALBTG",
+   "AWSALBTGCORS",
+   "Expires",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 1066
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1186,
+  "title": "Business Insider - Latest News in Tech, Markets, Economy & Innovation",
+  "final_url": "https://www.businessinsider.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Fastly"
+  ]
+ }
+}

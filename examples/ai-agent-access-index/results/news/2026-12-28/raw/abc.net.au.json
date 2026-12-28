@@ -1,0 +1,218 @@
+{
+ "domain": "abc.net.au",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2311,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 24
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 0
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.abc.net.au/sitemaps/sitemap-index.xml.gz"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# robots.txt for http://www.abc.net.au/ -- ABC Online\nUser-agent: *\nDisallow: /classic/contact/concerts.htm\nDisallow: /classic/contact/default.htm\nDisallow: /classic/contact/eventsdiary.htm\nDisallow: /classic/contact/formerror.htm\nDisallow: /classic/contact/formthanks.htm\nDisallow: /classic/contact/general.htm\nDisallow: /classic/contact/limelight.htm\nDisallow: /classic/contact/mailinglist.htm\nDisallow: /classic/contact/music.htm\nDisallow: /classic/contact/presenter.htm\nDisallow: /classic/contact/website.htm\nDisallow: /classic/contact/word.htm\nDisallow: /xmlcontent/\nDisallow: /classicfm/\n\n#OPSSD-340 2015/5/5\nDisallow: /iview/\n\n\n\n#INNG-46: 2014-12-30\nDisallow: /site-archive/\n\n# Added for corporate communications, as they have migrated to a new site\nDisallow: /corp/\nDisallow: /contact/\n\n# Added for Homepage Beta, prevent indexing during public beta\nDisallow: /homepage/2013/\nDisallow: /beta/\n\n# Added for WCMS Tennent testing, not a public\nDisallow: /abc4000/\n\nDisallow: /res/\n\nUser-agent: Googlebot\nCrawl-delay: 5\n\nUser-agent: Googlebot-Image\nCrawl-delay: 5\n\nUser-agent: Bingbot\nCrawl-delay: 5\n\nUser-agent: Slurp\nCrawl-delay: 5\n\n########################################\n\nUser-agent: FlipboardProxy\nCrawl-delay: 2\nDisallow: /news/image/\n\nUser-agent: iSec_Bot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: trendkite-akashic-crawler\nDisallow: /\n\nUser-agent: TinEye-bot\nDisallow: /\n\nUser-agent: R6_CommentReader\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: Nutch\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Omgilibot\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\n# sitemaps\nSitemap: https://www.abc.net.au/sitemaps/sitemap-index.xml.gz\n\n# PLOPS-477\nUser-agent: *\nDisallow: /gives*?query=*\nDisallow: /gives*&query=*",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.abc.net.au/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.33,
+  "words": 2563,
+  "title": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "ABCGuestID",
+   "ABC_FF",
+   "ABC_LD",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.abc.net.au/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.45,
+  "words": 2563,
+  "title": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+  "jsonld_types": [
+   "CollectionPage",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Organization",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "ABCGuestID",
+   "ABC_FF",
+   "ABC_LD",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2308,
+  "title": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+  "final_url": "https://www.abc.net.au/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "domain": "sfgate.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1116,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 14
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.sfgate.com/sitemap.xml",
+   "https://www.sfgate.com/sitemap_news.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.sfgate.com/sitemap.xml\nSitemap: https://www.sfgate.com/sitemap_news.xml\n\nUser-agent: ai2bot-dolma\nUser-agent: anthropic-ai\nUser-agent: applebot-extended\nUser-agent: bytespider\nUser-agent: ccbot\nUser-agent: claude-user\nUser-agent: claude-web\nUser-agent: claudebot\nUser-agent: cohere-ai\nUser-agent: diffbot\nUser-agent: duckassistbot\nUser-agent: Friendlycrawler\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: perplexity-user\nUser-agent: perplexitybot\nUser-agent: scrapy\nUser-agent: timpibot\nUser-agent: youbot\nUser-agent: webzio-extended\nUser-agent: kangaroo-bot\nDisallow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: *\nDisallow: /api\nDisallow: /business/press-releases/\nDisallow: /style/beauty/hearstmagazines/\nDisallow: /style/fashion/hearstmagazines/\nDisallow: /living/relationships/hearstmagazines/\nDisallow: /homeandgarden/home/hearstmagazines/\nDisallow: /living/wellness/hearstmagazines/\nDisallow: /movies/templates/listings\nDisallow: /food/dbapps/restaurants\nDisallow: /sso/action/logout\nDisallow: /general/dbapps/404\nDisallow: /coupons/visit\nDisallow: /search\nDisallow: /413gkwMT/",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.sfgate.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.45,
+  "words": 32,
+  "title": "Client Challenge",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "cookie:datadome"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-bur-kbur8200088-BUR, cache-bur-kbur8200055-BUR",
+   "x-cache": "MISS",
+   "x-datadome": "protected"
+  },
+  "cookie_names": [
+   "_HFID",
+   "_fs_ch_st_FSBmUei20MqUiJb9",
+   "ab_bucket",
+   "datadome",
+   "hnpdiudpf1",
+   "hnpdiudpf2",
+   "location_data",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.sfgate.com/",
+  "outcome": "empty",
+  "error": null,
+  "elapsed": 0.44,
+  "words": 32,
+  "title": "Client Challenge",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "cookie:datadome"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-bur-kbur8200092-BUR, cache-bur-kbur8200165-BUR",
+   "x-cache": "MISS",
+   "x-datadome": "protected"
+  },
+  "cookie_names": [
+   "_HFID",
+   "_fs_ch_st_FSBmUei20MqUiJb9",
+   "ab_bucket",
+   "datadome",
+   "hnpdiudpf1",
+   "hnpdiudpf2",
+   "location_data",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "empty",
+  "words": 13,
+  "title": "Client Challenge",
+  "final_url": "https://www.sfgate.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ]
+ }
+}

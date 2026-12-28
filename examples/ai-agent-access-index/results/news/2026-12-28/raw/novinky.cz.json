@@ -1,0 +1,211 @@
+{
+ "domain": "novinky.cz",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1280,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.novinky.cz/sitemaps/sitemap_articles.xml",
+   "https://www.novinky.cz/sitemaps/sitemap_news.xml",
+   "https://www.novinky.cz/sitemaps/sitemap_sections.xml",
+   "https://www.novinky.cz/sitemaps/sitemap_tags.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\n# dont crawl pagination on article pages\nDisallow: /clanek/*timeline--pageItem=\n# dont crawl the same page with opened gallery\nDisallow: /*mol-gallery--expanded=\n# from gallery in newsfeed\nDisallow: /*mol-gallery--selected=\n# category of photo contests\nDisallow: /*fts--order=alphabetical-desc\nDisallow: /*fts--order=accept-time-desc\nDisallow: /*fts--order=accept-time-asc\nDisallow: /*fts--order=ranking-asc\nDisallow: /*fts--order=ranking-desc\nDisallow: /*fts--order=random\nDisallow: /fts--search\n\n#user verification\nDisallow: /*bankid=\nDisallow: /*mojeid=\nDisallow: /*error=\nDisallow: /*verification-bankid=\nDisallow: /*verification-mojeid=\nDisallow: /*verification-error=\nDisallow: /*sui--source-component=\n\nDisallow: /*expandRelatedDocuments\n# legacy parameters\nDisallow: /*ribbon--menu=\nDisallow: /*ribbon--search=\n# historical parameters\nDisallow: /diskuse\nDisallow: /*menu--open\n# article preview\nDisallow: /*previewToken=\n\n# social profile preview tab\nUser-Agent: SeznamSocialBot\nAllow: /\n\nUser-agent: AI\nDisallow: /\n\n\nSitemap: https://www.novinky.cz/sitemaps/sitemap_articles.xml\nSitemap: https://www.novinky.cz/sitemaps/sitemap_news.xml\nSitemap: https://www.novinky.cz/sitemaps/sitemap_sections.xml\nSitemap: https://www.novinky.cz/sitemaps/sitemap_tags.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.novinky.cz/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 4.02,
+  "words": 1568,
+  "title": "Novinky.cz - nej\u010dten\u011bj\u0161\u00ed zpr\u00e1vy na \u010desk\u00e9m internetu",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "envoy"
+  },
+  "cookie_names": [
+   "__cw_snc",
+   "cw_util",
+   "last-redirect",
+   "lps",
+   "sznlbr",
+   "user-flags",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.novinky.cz/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.89,
+  "words": 1568,
+  "title": "Novinky.cz - nej\u010dten\u011bj\u0161\u00ed zpr\u00e1vy na \u010desk\u00e9m internetu",
+  "jsonld_types": [],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "envoy"
+  },
+  "cookie_names": [
+   "__cw_snc",
+   "cw_util",
+   "last-redirect",
+   "lps",
+   "sznlbr",
+   "user-flags",
+   "Domain",
+   "Expires",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1681,
+  "title": "Novinky.cz - nej\u010dten\u011bj\u0161\u00ed zpr\u00e1vy na \u010desk\u00e9m internetu",
+  "final_url": "https://www.novinky.cz/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

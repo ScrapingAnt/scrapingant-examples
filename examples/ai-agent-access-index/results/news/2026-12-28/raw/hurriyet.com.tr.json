@@ -1,0 +1,198 @@
+{
+ "domain": "hurriyet.com.tr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 798,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 13
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent:*\r\nDisallow: /ad/\r\nDisallow: /api/\r\nDisallow: /arkadasimamektup/\r\nDisallow: /okurtemsilcisi/\r\nDisallow: /widgets/\r\nDisallow: /_includes/\r\nDisallow: /_othernews/\r\nDisallow: /_test/\r\nDisallow: /_includescms/\r\nDisallow: /arama/\r\nDisallow: /winapp/\r\nDisallow: /9927946,\r\nDisallow: /9927946/\r\n\r\nUser-agent: Flipboard\r\nUser-agent: FlipboardProxy\r\nAllow: /api/\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: Claude-Web\r\nDisallow: /\r\n\r\nUser-agent: cohere-ai\r\nDisallow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: quillbot.com\r\nDisallow: /\r\n\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\nUser-agent: TurnitinBot\r\nDisallow: /\r\n\r\nUser-agent: AmazonAdBot\r\nAllow: /",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.hurriyet.com.tr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.44,
+  "words": 1873,
+  "title": "H\u00fcrriyet - Haber, Son Dakika Haberler, G\u00fcncel Gazete Haberleri",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "HIT-01",
+   "via": "HTTP/1.1 Merlin CDN",
+   "server": "MerlinCDN"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.hurriyet.com.tr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.24,
+  "words": 1873,
+  "title": "H\u00fcrriyet - Haber, Son Dakika Haberler, G\u00fcncel Gazete Haberleri",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-cache": "HIT-01",
+   "via": "HTTP/1.1 Merlin CDN",
+   "server": "MerlinCDN"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2000,
+  "title": "H\u00fcrriyet - Haber, Son Dakika Haberler, G\u00fcncel Gazete Haberleri",
+  "final_url": "https://www.hurriyet.com.tr/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

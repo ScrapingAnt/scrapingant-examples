@@ -1,0 +1,211 @@
+{
+ "domain": "people.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3569,
+  "bots": {
+   "GPTBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 3
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 2
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://people.com/sitemap.xml",
+   "https://people.com/google-news-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "#People Inc. content is made available for your non-commercial use subject to our\n#Terms of Use here: https://www.people.inc/brands-termsofservice.\n#Use of any crawler or other tool, device, or process to data mine or scrape the\n#content on this website using automated means for any purpose other than\n#directing traffic to this website or serving authorized advertisements on this\n#website is prohibited without prior written permission from People Inc.\n#Prohibited uses include but are not limited to:\n#(1) text and data mining activities under Art. 4 of the EU Directive on\n#Copyright in the Digital Single Market;\n#(2) development or operation of any artificial intelligence, machine learning,\n#or large language model (LLM) technology, including by training or fine-tuning\n#such technology or using it for retrieval-augmented generation; and\n#(3) creating data sets containing People Inc. content or sharing it with others.\n#For the avoidance of doubt, the fact that any such tool, device, or process is\n#not blocked via this robots.txt file does not constitute a waiver of any of\n#People Inc.'s rights under our Terms of Use or relevant law.\n#Contact People Inc - Content Licensing contentlicensing@people.inc for assistance.\n\nUser-agent: *\nDisallow: /embed?\nDisallow: /cdn-cgi/\n\nUser-agent: Pinterest\nUser-agent: Pinterestbot\nDisallow:\n\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: GPTBot\nDisallow: /thmb/\n\nUser-agent: Google-Extended\nUser-agent: anthropic-ai\nUser-agent: CCBot\nUser-agent: Claude-SearchBot\nUser-agent: cohere-ai\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-webindexer\nUser-agent: PerplexityBot\nDisallow: /\nAllow: */presented/\nAllow: */integrated/\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: amazon-kendra\nUser-agent: Amazonbot\nUser-agent: Amzn-SearchBot\nUser-agent: Amzn-User\nUser-agent: AmazonBuyForMe\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Arquivo-web-crawler\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: Baiduspider\nUser-agent: Baiduspider-ads\nUser-agent: Baiduspider-cpro\nUser-agent: Baiduspider-favo\nUser-agent: Baiduspider-image\nUser-agent: Baiduspider-news\nUser-agent: Baiduspider-video\nUser-agent: Bravebot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot-User\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: ERNIEBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: FacebookBot\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: Google-CloudVertexBot\nUser-agent: heritrix\nUser-agent: iAskBot\nUser-agent: iaskspider\nUser-agent: iaskspider/2.0\nUser-agent: ImagesiftBot\nUser-agent: imageSpider\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kagibot\nUser-agent: LinerBot\nUser-agent: LinkUpBot\nUser-agent: Mastodon\nUser-agent: Meltwaterimageservice\nUser-agent: MeltwaterNews\nUser-agent: Meta-ExternalFetcher\nUser-agent: MistralAI-Index\nUser-agent: MistralAI-user\nUser-agent: MistralAI-User/1.0\nUser-agent: Neevabot\nUser-agent: news-please\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: Perplexity-User\nUser-agent: PetalBot\nUser-agent: Quora-Bot\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: TaraGroup Intelligent Bot\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: VettedAiBot\nUser-agent: Webzio\nUser-agent: Webzio-Extended\nUser-agent: Yisouspider\nUser-agent: YouBot\nDisallow: /\n\nSitemap: https://people.com/sitemap.xml\nSitemap: https://people.com/google-news-sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://people.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 0,
+  "title": "Simple Page",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108f2889f26049-LAX"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://people.com/",
+  "outcome": "blocked",
+  "error": null,
+  "elapsed": 0.09,
+  "words": 0,
+  "title": "Simple Page",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray",
+    "header:cf-mitigated"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "cf-ray": "a7108f300e8850ba-LAX"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 402,
+  "outcome": "error",
+  "words": 51,
+  "title": "",
+  "final_url": "https://people.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

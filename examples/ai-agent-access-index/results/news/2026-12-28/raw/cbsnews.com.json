@@ -1,0 +1,234 @@
+{
+ "domain": "cbsnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 992,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 35
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.cbsnews.com/xml-sitemap/index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: *\n\nDisallow: */search/*\nDisallow: /index.php/*\nDisallow: /election-results-data/*\nDisallow: /common\nDisallow: /htdocs/*\nDisallow: /user/login*\nDisallow: /app/?*\nDisallow: /network\nDisallow: /assets\nDisallow: /stories\nDisallow: /sections\nDisallow: */feed/\n\n# PER CBS-N ENG FINAL ROUTES DOC\n\nDisallow: /1318\nDisallow: /1319\nDisallow: /1328\nDisallow: /1344\nDisallow: /1770\nDisallow: /2240\nDisallow: /2300\nDisallow: /2303\nDisallow: /2304\nDisallow: /2305\nDisallow: /2306\nDisallow: /2307\nDisallow: /2308\nDisallow: /2332\nDisallow: /2741\nDisallow: /2994\nDisallow: /8301\nDisallow: /8324\nDisallow: /8601\nDisallow: /8614\nDisallow: /8618\nDisallow: /9742\nDisallow: /9744\n\nSitemap: https://www.cbsnews.com/xml-sitemap/index.xml\n\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: MAZBot\nDisallow: /\nUser-agent: panscient.com\nDisallow: /\nUser-agent: proximic\nDisallow:\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.cbsnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 1147,
+  "title": "CBS News | Breaking News, Top Stories & Exclusive Coverage",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:fastly-restarts"
+   ]
+  },
+  "headers": {
+   "x-robots-tag": "applebot: nosnippet",
+   "content-type": "text/html; charset=UTF-8",
+   "via": "1.1 varnish, 1.1 varnish"
+  },
+  "cookie_names": [
+   "fly_device",
+   "fly_geo",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.cbsnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 1147,
+  "title": "CBS News | Breaking News, Top Stories & Exclusive Coverage",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:fastly-restarts"
+   ]
+  },
+  "headers": {
+   "x-robots-tag": "applebot: nosnippet",
+   "content-type": "text/html; charset=UTF-8",
+   "via": "1.1 varnish, 1.1 varnish"
+  },
+  "cookie_names": [
+   "fly_device",
+   "fly_geo",
+   "domain",
+   "expires",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 1
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 596,
+  "title": "CBS News | Breaking News, Top Stories & Exclusive Coverage",
+  "final_url": "https://www.cbsnews.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly"
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "domain": "t-online.de",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2205,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 24
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 23
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /native/\nDisallow: /auth/\nDisallow: /?artid\nDisallow: /preisvergleich/\nDisallow: /spiele/weihnachtsspiele/\nDisallow: /studiopreview_\nDisallow: /vid_1/\nDisallow: /,ei=\nDisallow: /,linkId=\nDisallow: /,pt=pictureEnlarge\nDisallow: /,pt=print\nDisallow: /,pt=self\nDisallow: /,tid=print\nDisallow: /,vv=P5\nDisallow: /,vv=enlarge\nDisallow: */tid_external_content_proxy/\nDisallow: /-/id_62530634/tid_tsr_iframe_loginbox/index\nDisallow: /-/id_62530634/tid_tsr_iframe_loginbox_buzz/index\nDisallow: /gtm.js\nDisallow: /metatag/\nDisallow: /ki-ratgeber/\nDisallow: /api/greenplayer/\nDisallow: /api/search/zero-input\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /finanzen/versichern-und-vorsorgen/\n\nUser-agent: PerplexityBot\nDisallow: /\nAllow: /finanzen/versichern-und-vorsorgen/\n\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /finanzen/versichern-und-vorsorgen/\n\nUser-agent: Applebot-Extended\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\nAllow: /finanzen/versichern-und-vorsorgen/\n\nUser-agent: Google-Extended\nDisallow: /native/\nDisallow: /auth/\nDisallow: /?artid\nDisallow: /preisvergleich/\nDisallow: /spiele/weihnachtsspiele/\nDisallow: /studiopreview_\nDisallow: /vid_1/\nDisallow: /,ei=\nDisallow: /,linkId=\nDisallow: /,pt=pictureEnlarge\nDisallow: /,pt=print\nDisallow: /,pt=self\nDisallow: /,tid=print\nDisallow: /,vv=P5\nDisallow: /,vv=enlarge\nDisallow: */tid_external_content_proxy/\nDisallow: /-/id_62530634/tid_tsr_iframe_loginbox/index\nDisallow: /-/id_62530634/tid_tsr_iframe_loginbox_buzz/index\nDisallow: /gtm.js\nDisallow: /metatag/\nDisallow: /ki-ratgeber/\nDisallow: /api/greenplayer/\nDisallow: /api/search/zero-input\nAllow: /\n\n# Legal notice: t-online.de expressly reserves the right to use its content for commercial text and data mining (\u00a7 44 b UrhG).\n# The use of robots or other automated means to access t-online.de or collect or mine data without\n# the express permission of t-online.de is strictly prohibited.\n# t-online.de may, in its discretion, permit certain automated access to certain t-online.de pages,\n# If you would like to apply for permission to crawl t-online.de, collect or use data, please email t-online@stroeer.de\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.t-online.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.92,
+  "words": 2915,
+  "title": "News & E-Mail bei t-online | Politik, Sport, Unterhaltung & RatgeberLoading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Lo",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "default",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 cae250e28586d12c16dcc4b462ac538c.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "bk4pw6tk9d1JW78meOY0I_fiPr19Xh-kCuD5f34Rr6x_dS-e-8WqmA=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.t-online.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.9,
+  "words": 2915,
+  "title": "News & E-Mail bei t-online | Politik, Sport, Unterhaltung & RatgeberLoading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Loading...Lo",
+  "jsonld_types": [
+   "ImageObject",
+   "NewsMediaOrganization",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "AWS"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "default",
+   "x-cache": "Miss from cloudfront",
+   "via": "1.1 b7f67574068333a51eb10f999105d790.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "DIOrmX5nwwAcOrmEB9MDv9ntLZWTQGTwry3Oj6vpv-oggmCTFiSmww=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 404
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 878,
+  "title": "News & E-Mail bei t-online | Politik, Sport, Unterhaltung & Ratgeber",
+  "final_url": "https://www.t-online.de/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS"
+  ]
+ }
+}

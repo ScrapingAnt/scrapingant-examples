@@ -1,0 +1,203 @@
+{
+ "domain": "franceinfo.fr",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 4140,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 36
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.franceinfo.fr/sitemap_news.xml",
+   "https://www.franceinfo.fr/sitemap_index.xml",
+   "https://www.franceinfo.fr/sitemap_taxonomy.xml",
+   "https://www.franceinfo.fr/sitemap_searchdex.xml",
+   "https://www.franceinfo.fr/sitemap_video_index.xml",
+   "https://www.franceinfo.fr/sitemap_image_index.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nSitemap: https://www.franceinfo.fr/sitemap_news.xml\nSitemap: https://www.franceinfo.fr/sitemap_index.xml\nSitemap: https://www.franceinfo.fr/sitemap_taxonomy.xml\nSitemap: https://www.franceinfo.fr/sitemap_searchdex.xml\nSitemap: https://www.franceinfo.fr/sitemap_video_index.xml\nSitemap: https://www.franceinfo.fr/sitemap_image_index.xml\n\n# Ressources\nDisallow: /*/docs/*.json\n\n# Paths\n# KIF-12235 et KIF-12064\nDisallow: /profile/\nDisallow: /mail/\nDisallow: /user/\nDisallow: /auth/\nDisallow: /esi-block/\nDisallow: /esi/www/taxonomy/\nDisallow: /cgu.html\nDisallow: /nous-contacter.html\nDisallow: /charte-deontologique.html\nDisallow: /webview/\n\n# Live & Embed\n# KIF-11915 et update KIF-12847\nDisallow: /en-direct/message/\nDisallow: /live/message/\nDisallow: /live/iframe/\nDisallow: /elections/carto/map-embed?\nDisallow: /histogramme-us-elector-embed*.html\n\n# Exams\n# KIF-2234 et update KIF-12847\nDisallow: /preview-examens/\nDisallow: /*/recherche/?*\nDisallow: /*/widget_recherche.html\nDisallow: /*/*_resultat-eleve*.html\n\n# Contents with queries\n# KIF-10111 et update KIF-12847\nDisallow: /*.html?callV1\nDisallow: /*.html?google_editors_picks=\nDisallow: /*.html?*twitter_impression=\nDisallow: /*.html?Echobox=\nDisallow: /*.html?fbclid=\nDisallow: /*.html?gclid=\nDisallow: /*.html?source=\nDisallow: /*.html?mobile-app=\nDisallow: /*.html?viewType=\nDisallow: /*.html?title=\nDisallow: /*.html?print=\nDisallow: /*.html?*format=\nDisallow: /*.html?noamp=\nDisallow: /*.html?tblci=\nDisallow: /*.html?fr=\n\n###### Shuffle App ############\n\n# Remove when ready for prod\nDisallow: /shuffle-app/\n\n###### Specific Policies ######\n\n# Images\nUser-agent: Googlebot-Image\nAllow: /images/\nAllow: /pictures/\n\n# News\nUser-agent: Googlebot-News\nDisallow: /archives/\n\n# Flipboard\nUser-agent: Flipboard\nAllow: /export/flipboard/*.rss\n\n# Blocage entrainement IA g\u00e9n\u00e9rative\nUser-agent: __usage_ai-training\nDisallow: /\n\n# LLM\nUser-agent: AI2Bot\nUser-agent: AI2Bot-DeepResearchEval\nUser-agent: Ai2Bot-Dolma\nUser-agent: Amazonbot\nUser-agent: AmazonBuyForMe\nUser-agent: Amzn-SearchBot\nUser-agent: Amzn-User\nUser-agent: anthropic-ai\nUser-agent: Applebot\nUser-agent: Applebot-Extended\nUser-agent: AzureAI-SearchBot\nUser-agent: bigsur.ai\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM\nUser-agent: ChatGLM-Spider\nUser-agent: ChatGPT-Operator\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-Code\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: CloudVertexBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Cotoyogi\nUser-agent: DataForSeoBot\nUser-agent: Datenbank Crawler\nUser-agent: DeepSeekBot\nUser-agent: Devin\nUser-agent: Diffbot\nUser-agent: DoubaoBot\nUser-agent: DuckAssistBot\nUser-agent: FacebookBot\nUser-Agent: FriendlyCrawler\nUser-agent: gemini-deep-research\nUser-agent: GoogleAgent-Mariner\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: Google-NotebookLM\nUser-agent: GoogleOther\nUser-agent: GPTBot\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: imageSpider\nUser-agent: img2dataset\nUser-agent: Kangaroo Bot\nUser-agent: KimiBot\nUser-agent: Kimi-SearchBot\nUser-agent: KlaviyoAIBot\nUser-agent: laion-huggingface-processor\nUser-agent: LCC\nUser-agent: LinerBot\nUser-agent: Manus-User\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-Index\nUser-agent: MistralAI-Training\nUser-agent: MistralAI-User\nUser-agent: netEstate\nUser-agent: netEstate Imprint Crawler\nUser-agent: NovaAct\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: Omgilibot\nUser-agent: OmigiliBot\nUser-agent: PanguBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: PhindBot\nUser-agent: Poggio-Citations\nUser-agent: QualifiedBot\nUser-agent: SBIntuitionsBot\nUser-Agent: SemrushBot-SWA\nUser-agent: sider.ai\nUser-agent: Spider\nUser-agent: TavilyBot\nUser-agent: TheKnowledgeAI\nUser-agent: TimpiBot\nUser-agent: TwinAgent\nUser-agent: VelenPublicWebCrawler\nUser-agent: webzio-extended\nUser-agent: YouBot\nUser-agent: muse-\nDisallow: /\n\n# KIF-11933\nUser-agent: AhrefsBot\nDisallow: /\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.franceinfo.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.3,
+  "words": 6303,
+  "title": "franceinfo - Actualit\u00e9s en temps r\u00e9el et info en direct",
+  "jsonld_types": [
+   "Country",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "Microsoft IIS 4.0"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.franceinfo.fr/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.35,
+  "words": 6303,
+  "title": "franceinfo - Actualit\u00e9s en temps r\u00e9el et info en direct",
+  "jsonld_types": [
+   "Country",
+   "ImageObject",
+   "NewsMediaOrganization",
+   "Organization",
+   "PostalAddress",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "server": "Microsoft IIS 4.0"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 6
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 4791,
+  "title": "franceinfo - Actualit\u00e9s en temps r\u00e9el et info en direct",
+  "final_url": "https://www.franceinfo.fr/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

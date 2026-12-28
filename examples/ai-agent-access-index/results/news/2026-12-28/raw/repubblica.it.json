@@ -1,0 +1,233 @@
+{
+ "domain": "repubblica.it",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 7400,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 55
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.repubblica.it/sitemap-n.xml",
+   "https://video.repubblica.it/sitemap-v-day.xml",
+   "https://video.repubblica.it/sitemap-v.xml",
+   "https://www.repubblica.it/sitemap-italian-tech-n.xml",
+   "https://www.repubblica.it/sitemap-il-gusto-n.xml",
+   "https://www.repubblica.it/sitemap-salute-n.xml",
+   "https://www.repubblica.it/sitemap-green-and-blue-n.xml",
+   "https://www.repubblica.it/sitemap-dirette-sport-n.xml",
+   "https://www.repubblica.it/sitemap.xml",
+   "https://www.repubblica.it/sitemap-italian-tech.xml",
+   "https://www.repubblica.it/sitemap-il-gusto.xml",
+   "https://www.repubblica.it/sitemap-salute.xml",
+   "https://www.repubblica.it/sitemap-green-and-blue.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: \t\t/ \nDisallow: \t\t/ultimora/24ore/nazionale/news-dettaglio/3688417 \nDisallow: \t\t/ultimora/24ore/AUTO-IN-CAMBIO-DI-DROGA-13-ARRESTI-DELLA-POLIZIA-DI-PESCARA-(2)/news-dettaglio/3746479 \nDisallow: \t\t/sport/ciclismo/2023/10/24/news/doping_ciclismo_virtuale_azzurro_zanasca_rischia_una_lunga_squalifica-418660589/ \nDisallow: \t\t/spettacoli/people/2023/09/07/news/kanye_west_e_bianca_censori_in_italia_la_lunga_estate_calda_degli_scandali-413629176/&lt; \nDisallow: \t\t/speciale/ \nDisallow: \t\t/social/sites/repubblica/d/boxes/shares/ \nDisallow: \t\t/servizi/ \nDisallow: \t\t/ricerca/ \nDisallow: \t\t/politica/2017/01/19/news/il_fratello_del_ministro_alfano_rischia_il_posto_e_costera_all_erario_mezzo_milione_di_euro[1]156371739/ \nDisallow: \t\t/persone/ \nDisallow: \t\t/online/cronaca/veronaecstasy/bologna/bologna.html \nDisallow: \t\t/online/ \nDisallow: \t\t/news/ired/ultimora/cronaca/rep_cronaca_n_3487677.html \nDisallow: \t\t/java \nDisallow: \t\t/ipad/ \nDisallow: \t\t/interstitial/ \nDisallow: \t\t/indici/ \nDisallow: \t\t/il-gusto/2022/04/27/news/frode_fiscale_bancarotta_fraudolenta_arrestato_giovanni_maspero_ristorante_i_tigli_in_theoria-347110162/ \nDisallow: \t\t/embed/* \nDisallow: \t\t/economia/miojob/ \nDisallow: \t\t/economia/2013/01/31/news/mps_verso_sequestro_conservativo-\u00a051615470/ \nDisallow: \t\t/dal-quotidiano/ \nDisallow: \t\t/corporate/privacy/index_static.html? \nDisallow: \t\t/cgi-bin/back.cgi \nDisallow: \t\t/blaize/datalayer \nDisallow: \t\t/audio/i-daily-di-repubblica \nDisallow: \t\t/audio-test-app \nDisallow: \t\t/api/checkpw-v1/premium/amp/pingback* \nDisallow: \t\t/api/* \nDisallow: \t\t/annunci/ \nDisallow: \t\t/2010/ \nDisallow: \t\t/2009/ \nDisallow: \t\t/2008/ \nDisallow: \t\t/2007/ \nDisallow: \t\t/2006/05/gallerie/politica/farabutti-foto-lettori-95/esterne191030071909103240_big.jpg \nDisallow: \t\t/2006/05/gallerie/politica/farabutti-foto-lettori-95/esterne191030071909103240.jpg \nDisallow: \t\t/2006/ \nDisallow: \t\t/2005/ \nDisallow: \t\t/2004/ \nDisallow: \t\t/2003/ \nDisallow: \t\t /coccodrilli/ \nDisallow: \t\t/swf \nDisallow: \t\t/serietv/schede/cerca/?query= \nDisallow: \t\t/online3 \nDisallow: \t\t/mobile/ \nDisallow: \t\t/ztest/ \nDisallow: \t\t/dossier/sapori/guide-espresso* \nDisallow: \t\t/dossier/motori* \nDisallow: \t\t/topics/*?p= \nDisallow: \t\t/mobile-rep/ \nDisallow: \t\t/tv/ \nDisallow: \t\t/static/__sdemo__/ \nDisallow: \t\t/quotidiano \nDisallow: \t\t/pubblicita_pagine/ \n# \nSitemap: \t\thttps://www.repubblica.it/sitemap-n.xml \n# \nSitemap: \t\thttps://video.repubblica.it/sitemap-v-day.xml \nSitemap: \t\thttps://video.repubblica.it/sitemap-v.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-italian-tech-n.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-il-gusto-n.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-salute-n.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-green-and-blue-n.xml \n# \nSitemap: \t\thttps://www.repubblica.it/sitemap-dirette-sport-n.xml \n# \nSitemap: \t\thttps://www.repubblica.it/sitemap.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-italian-tech.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-il-gusto.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-salute.xml \nSitemap: \t\thttps://www.repubblica.it/sitemap-green-and-blue.xml \nUser-agent: GPTBot \nDisallow: \t\t/ \nUser-agent: Google-Extended \nDisallow: \t\t/ \nUser-agent: CCBot \nDisallow: \t\t/ \nUser-agent: anthropic-ai \nDisallow: \t\t/ \nUser-agent: Omgilibot \nDisallow: \t\t/ \nUser-agent: FacebookBot \nDisallow: \t\t/ \nUser-agent: cohere-ai \nDisallow: \t\t/ \nUser-agent: PetalBot \nDisallow: \t\t/ \nUser-agent: Yandex \nDisallow: \t\t/ \nUser-agent: PerplexityBot \nDisallow: \t\t/ \nUser-agent: Amazonbot \nAllow: \t\t/ \nUser-agent: AhrefsBot \nDisallow: \t\t/ \nUser-agent: archive.org_bot \nDisallow: \t\t/ \nUser-agent: ArchiveBot \nDisallow: \t\t/ \nUser-agent: Arquivo-web-crawler \nDisallow: \t\t/ \nUser-agent: AwarioRssBot \nDisallow: \t\t/ \nUser-agent: AwarioSmartBot \nDisallow: \t\t/ \nUser-agent: BacklinkCrawler \nDisallow: \t\t/ \nUser-agent: BIXOCRAWLER \nDisallow: \t\t/ \nUser-agent: BLEXBot \nDisallow: \t\t/ \nUser-agent: Bytespider \nDisallow: \t\t/ \nUser-agent: Cliqzbot \nDisallow: \t\t/ \nUser-agent: ConveraCrawler \nDisallow: \t\t/ \nUser-agent: crawler4j \nDisallow: \t\t/ \nUser-agent: CrystalSemanticsBot \nDisallow: \t\t/ \nUser-agent: DataForSeoBot \nDisallow: \t\t/ \nUser-agent: Diffbot \nDisallow: \t\t/ \nUser-agent: discobot \nDisallow: \t\t/ \nUser-agent: discoverybot \nDisallow: \t\t/ \nUser-agent: dloader(NaverRobot) \nDisallow: \t\t/ \nUser-agent: dotbot \nDisallow: \t\t/ \nUser-agent: Download Ninja \nDisallow: \t\t/ \nUser-agent: DuckAssistBot \nDisallow: \t\t/ \nUser-agent: europarchive.org \nDisallow: \t\t/ \nUser-agent: Exabot \nDisallow: \t\t/ \nUser-agent: ExtractorPro \nDisallow: \t\t/ \nUser-agent: Fetch \nDisallow: \t\t/ \nUser-agent: Flamingo_SearchEngine \nDisallow: \t\t/ \nUser-agent: FriendlyCrawler \nDisallow: \t\t/ \nUser-agent: Gigabot \nDisallow: \t\t/ \nUser-agent: GumGum Bot \nDisallow: \t\t/ \nUser-agent: ia_archiver \nDisallow: \t\t/ \nUser-agent: ia_archiver-web.archive.org \nDisallow: \t\t/ \nUser-agent: ImagesiftBot \nDisallow: \t\t/ \nUser-agent: IstellaBot \nDisallow: \t\t/ \nUser-agent: Jetbot \nDisallow: \t\t/ \nUser-agent: JikeSpider \nDisallow: \t\t/ \nUser-agent: Jyxobot \nDisallow: \t\t/ \nUser-agent: k2spider \nDisallow: \t\t/ \nUser-agent: Kangaroo Bot \nDisallow: \t\t/ \nUser-agent: kbcrawl \nDisallow: \t\t/ \nUser-agent: LexxeBot/1.0 \nDisallow: \t\t/ \nUser-agent: LinkArchiver \nDisallow: \t\t/ \nUser-agent: LinkextractorPro \nDisallow: \t\t/ \nUser-agent: Livelapbot \nDisallow: \t\t/ \nUser-agent: magpie-crawler \nDisallow: \t\t/ \nUser-agent: meta-externalfetcher \nDisallow: \t\t/ \nUser-agent: MJ12bot \nDisallow: \t\t/ \nUser-agent: Moreoverbot \nDisallow: \t\t/ \nUser-agent: MSIECrawler \nDisallow: \t\t/ \nUser-agent: nabot \nDisallow: \t\t/ \nUser-agent: NaverBot \nDisallow: \t\t/ \nUser-agent: NerdByNature.Bot \nDisallow: \t\t/ \nUser-agent: netEstate NE Crawler \nDisallow: \t\t/ \nUser-agent: nNetSeer crawler \nDisallow: \t\t/ \nUser-agent: NextGenSearchBot \nDisallow: \t\t/ \nUser-agent: Nicecrawler \nDisallow: \t\t/ \nUser-agent: NPBot \nDisallow: \t\t/ \nUser-agent: nutch \nDisallow: \t\t/ \nUser-agent: Openbot \nDisallow: \t\t/ \nUser-agent: PanguBot \nDisallow: \t\t/ \nUser-agent: peer39_crawler \nDisallow: \t\t/ \nUser-agent: peer39_crawler/1.0 \nDisallow: \t\t/ \nUser-agent: PiplBot \nDisallow: \t\t/ \nUser-agent: Pixray-Seeker \nDisallow: \t\t/ \nUser-agent: Primalbot \nDisallow: \t\t/ \nUser-agent: psbot \nDisallow: \t\t/ \nUser-agent: QuerySeekerSpider \nDisallow: \t\t/ \nUser-agent: Quora-Bot \nDisallow: \t\t/ \nUser-agent: rogerbot \nDisallow: \t\t/ \nUser-agent: Scrapy \nDisallow: \t\t/ \nUser-agent: searchpreview \nDisallow: \t\t/ \nUser-agent: SemrushBot \nDisallow: \t\t/ \nUser-agent: SEOENGBot \nDisallow: \t\t/ \nUser-agent: SEOkicks-Robot \nDisallow: \t\t/ \nUser-agent: SiteBot \nDisallow: \t\t/ \nUser-agent: SiteBot/0.1 \nDisallow: \t\t/ \nUser-agent: Slurp \nDisallow: \t\t/ \nUser-agent: Sosospider \nDisallow: \t\t/ \nUser-agent: spbot \nDisallow: \t\t/ \nUser-agent: Timpibot \nDisallow: \t\t/ \nUser-agent: trendictionbot \nDisallow: \t\t/ \nUser-agent: trovitBot \nDisallow: \t\t/ \nUser-agent: True_Robot \nDisallow: \t\t/ \nUser-agent: TurnitinBot \nDisallow: \t\t/ \nUser-agent: UbiCrawler \nDisallow: \t\t/ \nUser-agent: uMBot-LN \nDisallow: \t\t/ \nUser-agent: URL_Spider_Pro \nDisallow: \t\t/ \nUser-agent: verticalsearch \nDisallow: \t\t/ \nUser-agent: WBSearchBot \nDisallow: \t\t/ \nUser-agent: web-archive-net.com.bot \nDisallow: \t\t/ \nUser-agent: WeSEE:Search \nDisallow: \t\t/ \nUser-agent: Wotbot \nDisallow: \t\t/ \nUser-agent: YouBot \nDisallow: \t\t/ \nUser-agent: Zealbot \nDisallow: \t\t/ \nUser-agent: AppleBot \nDisallow: \t\t/ \nUser-agent: Applebot-Extended \nDisallow: \t\t/ \n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.repubblica.it/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.98,
+  "words": 3560,
+  "title": "la Repubblica - Ultime notizie di Cronaca, Politica, Economia, Sport, Esteri",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noarchive, max-image-preview:large",
+   "via": "1.1 google, 1.1 e3f076a17c429654547283cc3accab70.cloudfront.net (CloudFront)",
+   "x-cache": "Miss from cloudfront",
+   "x-amz-cf-id": "G1LjCihmiB90E6rxpZoGIO71t2AZpKn00TCOUCcsehUMXeTnD0J82w=="
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.repubblica.it/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.53,
+  "words": 3560,
+  "title": "la Repubblica - Ultime notizie di Cronaca, Politica, Economia, Sport, Esteri",
+  "jsonld_types": [
+   "ContactPoint",
+   "ImageObject",
+   "NewsMediaOrganization"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "AWS",
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "AWS": [
+    "header:x-amz-cf-id"
+   ],
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "x-robots-tag": "noarchive, max-image-preview:large",
+   "via": "1.1 google, 1.1 c9d3a1c9d74eb9ef1f2645481d914574.cloudfront.net (CloudFront)",
+   "x-cache": "Hit from cloudfront",
+   "x-amz-cf-id": "tsyoZSnHFN2Q7erDLtPi6rHWSDaQYG8nkLiu-CnPaNj9ku6C1ZdvJg=="
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 2331
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 13
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3757,
+  "title": "la Repubblica - Ultime notizie di Cronaca, Politica, Economia, Sport, Esteri",
+  "final_url": "https://www.repubblica.it/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "AWS",
+   "Google Cloud"
+  ]
+ }
+}

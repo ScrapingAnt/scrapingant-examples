@@ -1,0 +1,206 @@
+{
+ "domain": "nikkei.com",
+ "robots": {
+  "basis": "unavailable",
+  "via": null,
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "Chrome UA",
+    "status": 200,
+    "error": null
+   },
+   {
+    "via": "ScrapingAnt API",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 0,
+  "bots": {
+   "GPTBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ClaudeBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Google-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Applebot-Extended": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "CCBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "meta-externalagent": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bytespider": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Amazonbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "OAI-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-SearchBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "PerplexityBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "DuckAssistBot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "ChatGPT-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Claude-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Perplexity-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "MistralAI-User": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Googlebot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   },
+   "Bingbot": {
+    "state": "unknown",
+    "source": "unavailable",
+    "rules": 0
+   }
+  },
+  "legacy": {},
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.nikkei.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.54,
+  "words": 1446,
+  "title": "\u65e5\u672c\u7d4c\u6e08\u65b0\u805e - \u30cb\u30e5\u30fc\u30b9\u30fb\u901f\u5831 \u6700\u65b0\u60c5\u5831",
+  "jsonld_types": [
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "atlasId",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "RNikkeiAuth",
+   "RNikkeiUserInfo",
+   "SameSite",
+   "domain",
+   "expires"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.nikkei.com:443/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.46,
+  "words": 1446,
+  "title": "\u65e5\u672c\u7d4c\u6e08\u65b0\u805e - \u30cb\u30e5\u30fc\u30b9\u30fb\u901f\u5831 \u6700\u65b0\u60c5\u5831",
+  "jsonld_types": [
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8"
+  },
+  "cookie_names": [
+   "atlasId",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "RNikkeiAuth",
+   "RNikkeiUserInfo",
+   "SameSite",
+   "domain",
+   "expires"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": true,
+  "status": 200
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 848,
+  "title": "\u65e5\u672c\u7d4c\u6e08\u65b0\u805e - \u30cb\u30e5\u30fc\u30b9\u30fb\u901f\u5831 \u6700\u65b0\u60c5\u5831",
+  "final_url": "https://www.nikkei.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

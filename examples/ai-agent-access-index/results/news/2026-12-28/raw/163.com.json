@@ -1,0 +1,186 @@
+{
+ "domain": "163.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 225,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent:*\nDisallow: /special/0077sp\nDisallow: /special/00774J29\nDisallow: /special/00774IG5\nDisallow: /a11y/video/\nDisallow: /special/007797UO/index_a11y\nDisallow: /article/*_pa11y.html\nDisallow: /dy/article/*_pdya11y.html",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "http://www.163.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.92,
+  "words": 1314,
+  "title": "\u7f51\u6613",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Tengine",
+   "content-type": "text/html; charset=utf-8",
+   "via": "cache53.l2nu20-8[47,100,200-0,C], cache12.l2nu20-8[102,0], ens-cache32.l2hk11[131,254,200-0,C], ens-cache19.l2hk11[254,0], ens-cache20.l2us3[490,1294,200-0,C], ens-cache31.l2us3[1295,0], ens-cache7.us33[1297,1426,200-0,C], ens-cache19.us33[1430,0]",
+   "x-cache": "MISS TCP_MISS dirn:-2:-2"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "http://www.163.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 2.96,
+  "words": 1314,
+  "title": "\u7f51\u6613",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "server": "Tengine",
+   "content-type": "text/html; charset=utf-8",
+   "via": "cache53.l2nu20-8[52,101,200-0,C], cache53.l2nu20-8[103,0], ens-cache20.l2hk11[138,138,200-0,M], ens-cache20.l2hk11[139,0], ens-cache20.l2us3[365,795,200-0,C], ens-cache5.l2us3[798,0], ens-cache7.us33[800,1457,200-0,C], ens-cache8.us33[1463,0]",
+   "x-cache": "MISS TCP_MISS dirn:-2:-2"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "/sitemap.xml",
+  "present": false,
+  "status": 200
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 993,
+  "title": "\u7f51\u6613",
+  "final_url": "https://www.163.com/?referFrom=",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": []
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "domain": "haberler.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2556,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Google-Extended": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "Claude-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "PerplexityBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 21
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 21
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.haberler.com/sitemap_google_news.xml",
+   "https://www.haberler.com/sitemap.xml",
+   "https://www.haberler.com/konu_sitemap.xml",
+   "https://www.haberler.com/kategori_sitemap.xml",
+   "https://www.haberler.com/spor_sitemap.xml",
+   "https://www.haberler.com/finans_sitemap.xml",
+   "https://www.haberler.com/terimler_sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\r\nAllow: /\r\nAllow: /*/*-haberi/*\r\n\r\nDisallow: /ara/\r\nDisallow: /ajax/\r\nDisallow: /webmasters/\r\nDisallow: /haber_islem/\r\nDisallow: /errors/\r\nDisallow: *?ref=*\r\nDisallow: /?url=*\r\nDisallow: */4/\r\nDisallow: */5/\r\nDisallow: */6/\r\nDisallow: */7/\r\nDisallow: */8/\r\nDisallow: */9/\r\nDisallow: */10/\r\nDisallow: */wp-includes/\r\nDisallow: *wlwmanifest.xml\r\nDisallow: /feed/\r\nDisallow: /cdn-cgi/\r\nDisallow: /haberokunma.ashx\r\n\r\n# Google News AI programi (Google-Extended): anlasma kapsamindaki haber\r\n# icerigimiz Google'in AI modellerine acik.\r\n# https://support.google.com/news/publisher-center/answer/16915095\r\n# DIKKAT: robots.txt'te en spesifik user-agent blogu kazanir; bu blok\r\n# eklendigi icin Google-Extended artik \"User-agent: *\" kurallarini gormez.\r\n# Bu yuzden asagidaki liste yukaridaki blokla ayni tutulmalidir.\r\nUser-agent: Google-Extended\r\nAllow: /\r\nAllow: /*/*-haberi/*\r\n\r\nDisallow: /ara/\r\nDisallow: /ajax/\r\nDisallow: /webmasters/\r\nDisallow: /haber_islem/\r\nDisallow: /errors/\r\nDisallow: *?ref=*\r\nDisallow: /?url=*\r\nDisallow: */4/\r\nDisallow: */5/\r\nDisallow: */6/\r\nDisallow: */7/\r\nDisallow: */8/\r\nDisallow: */9/\r\nDisallow: */10/\r\nDisallow: */wp-includes/\r\nDisallow: *wlwmanifest.xml\r\nDisallow: /feed/\r\nDisallow: /cdn-cgi/\r\nDisallow: /haberokunma.ashx\r\n\r\n# AI arama / alinti botlari (OpenAI, Anthropic, Perplexity, Google Search +\r\n# AI Overviews, Apple): sitemize erisimleri acik. Kendi bloklari oldugu icin\r\n# \"User-agent: *\" kurallarini gormezler; asagidaki liste yukaridaki blokla ayni\r\n# tutulmalidir. Kurallar birebir ayni oldugu icin Googlebot/Applebot'un tarama\r\n# davranisi degismez; yalnizca izin acikca yazilir.\r\nUser-agent: OAI-SearchBot\r\nUser-agent: Claude-SearchBot\r\nUser-agent: PerplexityBot\r\nUser-agent: Googlebot\r\nUser-agent: Applebot\r\nAllow: /\r\nAllow: /*/*-haberi/*\r\n\r\nDisallow: /ara/\r\nDisallow: /ajax/\r\nDisallow: /webmasters/\r\nDisallow: /haber_islem/\r\nDisallow: /errors/\r\nDisallow: *?ref=*\r\nDisallow: /?url=*\r\nDisallow: */4/\r\nDisallow: */5/\r\nDisallow: */6/\r\nDisallow: */7/\r\nDisallow: */8/\r\nDisallow: */9/\r\nDisallow: */10/\r\nDisallow: */wp-includes/\r\nDisallow: *wlwmanifest.xml\r\nDisallow: /feed/\r\nDisallow: /cdn-cgi/\r\nDisallow: /haberokunma.ashx\r\n\r\nSitemap: https://www.haberler.com/sitemap_google_news.xml\r\nSitemap: https://www.haberler.com/sitemap.xml\r\nSitemap: https://www.haberler.com/konu_sitemap.xml\r\nSitemap: https://www.haberler.com/kategori_sitemap.xml\r\nSitemap: https://www.haberler.com/spor_sitemap.xml\r\nSitemap: https://www.haberler.com/finans_sitemap.xml\r\nSitemap: https://www.haberler.com/terimler_sitemap.xml\r\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.haberler.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 2416,
+  "title": "Haberler.com - Son Dakika Haberler ve G\u00fcncel Haberler",
+  "jsonld_types": [
+   "ContactPoint",
+   "CreativeWork",
+   "EntryPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "Product",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108f749cf12be3-LAX"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.haberler.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 2416,
+  "title": "Haberler.com - Son Dakika Haberler ve G\u00fcncel Haberler",
+  "jsonld_types": [
+   "ContactPoint",
+   "CreativeWork",
+   "EntryPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "Product",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Cloudflare"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Cloudflare": [
+    "header:server",
+    "header:cf-ray"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "cf-ray": "a7108f7c99af2ed8-LAX"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 7171
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2366,
+  "title": "Haberler.com - Son Dakika Haberler ve G\u00fcncel Haberler",
+  "final_url": "https://www.haberler.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

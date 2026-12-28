@@ -1,0 +1,256 @@
+{
+ "domain": "reuters.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5178,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "OAI-SearchBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 26
+   },
+   "Claude-SearchBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "ChatGPT-User": {
+    "state": "partial",
+    "source": "named",
+    "rules": 26
+   },
+   "Claude-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "wildcard",
+    "rules": 2
+   },
+   "Googlebot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 26
+   },
+   "Bingbot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 20
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.reuters.com/arc/outboundfeeds/sitemap-index/?outputType=xml",
+   "https://www.reuters.com/arc/outboundfeeds/sitemap-jp-index/?outputType=xml",
+   "https://www.reuters.com/arc/outboundfeeds/news-sitemap-index/?outputType=xml",
+   "https://www.reuters.com/plus/sitemap-index.xml",
+   "https://www.reuters.com/arc/outboundfeeds/sitemap-plj-index/?outputType=xml",
+   "https://www.reuters.com/graphics/sitemap.xml",
+   "https://www.reuters.com/arc/outboundfeeds/sitemap-index/pictures/?outputType=xml",
+   "https://www.reuters.com/static/video-sitemap/jp/sitemap_video_index.xml",
+   "https://www.reuters.com/static/video-sitemap/us/sitemap_video_index.xml",
+   "https://www.reuters.com/arc/outboundfeeds/topic-sitemap/?outputType=xml",
+   "https://www.reuters.com/arc/outboundfeeds/author-sitemap/?outputType=xml",
+   "https://www.reuters.com/arc/outboundfeeds/pressrelease-sitemap/?outputType=xml",
+   "https://www.reuters.com/arc/outboundfeeds/sitemap-ar-index/?outputType=xml",
+   "https://www.reuters.com/service/archive-sitemap/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# NOTICE: Collection of content, data and/or information from\u202freuters.com\u202fthrough\n# automated means is prohibited unless you have prior written consent from Reuters \n# and may only be conducted for the purposes explicitly described in such permission. \n#\n# The terms and conditions for\u202freuters.com\u202fmay be found at\u202f\n# https://www.reuters.com/info-pages/terms-of-use/ \n#\n# If you would like to seek permission to license the content and/or other materials \n# of Reuters, please contact\u202fhttps://reutersagency.com/contact-us/enquire/\n \nUser-agent: AASA-Bot\nUser-agent: ADmantX\nUser-agent: AdmiralBot\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AmazonAdBot\nUser-agent: Amzn-User\nUser-agent: Applebot\nUser-agent: AppleNewsBot\nUser-agent: BingPreview\nUser-agent: BrightEdge\nUser-agent: BrightEdgeOnCrawl\nUser-agent: CensysInspect\nUser-agent: ChatGPT-User\nUser-agent: Cision\nUser-agent: Clickagy\nUser-agent: Concert\nUser-agent: ContextualBot\nUser-agent: CriteoBot\nUser-agent: DatadogSynthetics\nUser-agent: datadome-pageprotect-scanner\nUser-agent: Discordbot\nUser-agent: doubleverify\nUser-agent: ElevenlabsBot\nUser-agent: Embedly \nUser-agent: facebookexternalhit\nUser-agent: Googlebot\nUser-agent: Googlebot Smartphone\nUser-agent: Googlebot-News\nUser-agent: Google-Display-Ads-Bot\nUser-agent: Google-InspectionTool\nUser-agent: GoogleOther\nUser-agent: Google-Read-Aloud\nUser-agent: Google-Safety\nUser-agent: Google-Site-Verification\nUser-agent: GTmetrix\nUser-agent: GumGumBot\nUser-agent: ias_crawler\nUser-agent: Iframely\nUser-agent: leiki\nUser-agent: LinkedInBot\nUser-agent: LinkTiger\nUser-agent: Mediapartners-Google\nUser-agent: meta-externalads\nUser-agent: meta-webindexer\nUser-agent: MicrosoftPreview\nUser-agent: MJ12bot \nUser-agent: Moreover\nUser-agent: msnbot \nUser-agent: NFBNewslineRobot\nUser-agent: OAI-SearchBot\nUser-agent: Oncrawl\nUser-agent: Opebot-v\nUser-agent: Opoint\nUser-agent: Optimizer\nUser-agent: outbrain \nUser-agent: Pinterestbot\nUser-agent: Prerender\nUser-agent: Proofpoint \nUser-agent: proximic\nUser-agent: PubMatic Crawler Bot\nUser-agent: Quantcastbot\nUser-agent: Qwantbot\nUser-agent: Reuters SEO Screaming Frog Spider 007\nUser-agent: Reuters-NAUWI\nUser-agent: Scom-Crawler-For-Reuters\nUser-agent: SinceraSyntheticUser\nUser-agent: Slurp\nUser-agent: SmartologyBot\nUser-agent: snews\nUser-agent: SocialFlow\nUser-agent: StatusCake\nUser-agent: Storebot-Google\nUser-agent: Stripebot\nUser-agent: TTD-Content\nUser-agent: Twitterbot\nUser-agent: URLDefense\nUser-agent: Verity\nUser-agent: vuln_scan_by_trustedsite_com_halo_security\nUser-agent: WISEbot\nUser-agent: Xenu Link Sleuth\nUser-agent: Yahoo Link Preview\nUser-agent: Yahoo! JAPAN\nUser-agent: YahooMailProxy\nDisallow: /finance/stocks/option\nDisallow: /finance/stocks/financialHighlights\nDisallow: /search\nDisallow: /site-search/\nDisallow: /beta\nDisallow: /designtech\nDisallow: /featured-optimize\nDisallow: /energy-test\nDisallow: /article/beta\nDisallow: /sponsored/previewcampaign\nDisallow: /sponsored/previewarticle\nDisallow: /test/\nDisallow: /news/archive/commentary\nDisallow: /brandfeatures/venture-capital\nDisallow: /assets/siteindex\nDisallow: /article/api/\nDisallow: /practical-law-the-journal/search/\nDisallow: /pf/api/\nDisallow: /fr/\nDisallow: /it/\nDisallow: /es/\nDisallow: /pt/\nDisallow: /de/\nDisallow: /latam/\nDisallow: /account/subscribe/payment\nDisallow: /*/site-search/\n\nUser-agent: Bingbot\nDisallow: /finance/stocks/option\nDisallow: /finance/stocks/financialHighlights\nDisallow: /search\nDisallow: /site-search/\nDisallow: /beta\nDisallow: /designtech\nDisallow: /featured-optimize\nDisallow: /energy-test\nDisallow: /article/beta\nDisallow: /sponsored/previewcampaign\nDisallow: /sponsored/previewarticle\nDisallow: /test/\nDisallow: /news/archive/commentary\nDisallow: /brandfeatures/venture-capital\nDisallow: /assets/siteindex\nDisallow: /article/api/\nDisallow: /practical-law-the-journal/search/\nDisallow: /pf/api/\nDisallow: /account/subscribe/payment\nDisallow: /*/site-search/\n \nUser-agent: Applebot-Extended\nDisallow: /\n \n# Block all other bots\nUser-agent: *\nAllow: /plus/\nDisallow: /\n \nSITEMAP: https://www.reuters.com/arc/outboundfeeds/sitemap-index/?outputType=xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/sitemap-jp-index/?outputType=xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/news-sitemap-index/?outputType=xml\nSITEMAP: https://www.reuters.com/plus/sitemap-index.xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/sitemap-plj-index/?outputType=xml\nSITEMAP: https://www.reuters.com/graphics/sitemap.xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/sitemap-index/pictures/?outputType=xml\nSITEMAP: https://www.reuters.com/static/video-sitemap/jp/sitemap_video_index.xml\nSITEMAP: https://www.reuters.com/static/video-sitemap/us/sitemap_video_index.xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/topic-sitemap/?outputType=xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/author-sitemap/?outputType=xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/pressrelease-sitemap/?outputType=xml\nSITEMAP: https://www.reuters.com/arc/outboundfeeds/sitemap-ar-index/?outputType=xml\nSITEMAP: https://www.reuters.com/service/archive-sitemap/sitemap.xml",
+ "home_chrome": {
+  "status": 401,
+  "final_url": "https://www.reuters.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.32,
+  "words": 8,
+  "title": "reuters.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "x-cache": "LambdaGeneratedResponse from cloudfront",
+   "via": "1.1 8173637b037f7a210c661cd1e5dc76e2.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "HwGy1a_BSTY-Zmw1_Bf6TKXaSZ6FBudsBM5zSQRBp8VKLKMpA2ruIw=="
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 401,
+  "final_url": "https://www.reuters.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.32,
+  "words": 8,
+  "title": "reuters.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "AWS": [
+    "header:x-amz-cf-id",
+    "header:server"
+   ]
+  },
+  "headers": {
+   "server": "CloudFront",
+   "content-type": "text/html;charset=utf-8",
+   "x-datadome": "protected",
+   "x-cache": "LambdaGeneratedResponse from cloudfront",
+   "via": "1.1 8173637b037f7a210c661cd1e5dc76e2.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "hiUN7bzoep-RNsT9SON9vL_m_5oMXarLEMuvVJE63wyPWIxfsx3lnA=="
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 401,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 14
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 401,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "reuters.com",
+  "final_url": "https://www.reuters.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "AWS"
+  ]
+ }
+}

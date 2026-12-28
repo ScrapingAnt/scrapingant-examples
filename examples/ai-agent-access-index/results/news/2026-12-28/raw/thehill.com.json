@@ -1,0 +1,235 @@
+{
+ "domain": "thehill.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 2210,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "OAI-SearchBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 2
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "ChatGPT-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 15
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://thehill.com/sitemap.xml",
+   "https://thehill.com/news-sitemap.xml",
+   "https://thehill.com/video-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://thehill.com/sitemap.xml\nSitemap: https://thehill.com/news-sitemap.xml\nSitemap: https://thehill.com/video-sitemap.xml\nDisallow: */?s=\nDisallow: */search/\nDisallow: /*.woff\nDisallow: /*.woff2\nDisallow: /page/\nDisallow: /wp-content/plugins/\nAllow: /wp-content/plugins/liveblog/\nDisallow: /wp-content/client-mu-plugins/\nDisallow: /wp-includes/css/\nDisallow: /wp-includes/js/\nDisallow: /wp-content/themes/nexstar/client/build/js/\nDisallow: /wp-content/themes/nexstar/client/build/css/\nDisallow: /nxs-video-player/\n\nUser-agent: User-Agent: TimepathBot/Rj7QpL9xZKtF2wY6\nAllow: /\n\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /advertise/\n\nUser-Agent: PerplexityBot\nDisallow: /\nAllow: /advertise/\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: carbon-umbrella-bot\nAllow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: anthropic-ai\nDisallow: /\nAllow: /advertise/\n\n# --- Other Agents (Strict Block or Delays) ---\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: FacebookBot\nDisallow: /\n\nUser-agent: proximic\nCrawl-Delay: 20\n\nUser-agent: Moreover\nCrawl-Delay: 20\n\nUser-agent: AhrefsBot\nCrawl-Delay: 20\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GumGum\nCrawl-Delay: 10\n\nUser-agent: Verity\nCrawl-Delay: 10\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\nAllow: /wirecutter/\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: Quora-Bot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://thehill.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "Varnish",
+   "content-type": "text/html",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-phx1710133-PHX",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "Max-Age",
+   "SameSite",
+   "path"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://thehill.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.13,
+  "words": 0,
+  "title": "Access to this page has been denied",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendor_evidence": {
+   "HUMAN": [
+    "cookie:_px",
+    "cookie:_pxhd",
+    "body:px-captcha"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "server": "Varnish",
+   "content-type": "text/html",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-hhr-khhr2060030-HHR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "_pxhd",
+   "Max-Age",
+   "SameSite",
+   "path"
+  ]
+ },
+ "llms_txt": {
+  "status": 403,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 3
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 20,
+  "title": "Access to this page has been denied",
+  "final_url": "https://thehill.com/",
+  "error": null,
+  "vendors_bot": [
+   "HUMAN"
+  ],
+  "vendors_edge": [
+   "HUMAN",
+   "Fastly"
+  ]
+ }
+}

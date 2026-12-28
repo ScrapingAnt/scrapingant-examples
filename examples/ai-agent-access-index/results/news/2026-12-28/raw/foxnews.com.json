@@ -1,0 +1,241 @@
+{
+ "domain": "foxnews.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1084,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 7
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "blocked",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.foxnews.com/sitemap.xml",
+   "https://www.foxnews.com/sitemap.xml?type=news"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /api/article-search\nDisallow: /search-results/\nDisallow: /video-search/\nDisallow: /printer_friendly_story/\nDisallow: /printer_friendly_wires/\nDisallow: /wires/\nDisallow: /xid\n\n# AI crawlers and AI-training opt-out tokens\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: Google-CloudVertexBot\nUser-agent: Bytespider\nUser-agent: TikTokSpider\nUser-agent: CCBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot\nUser-agent: Omgilibot\nUser-agent: omgili\nUser-agent: Webzio-Extended\nUser-agent: AI2Bot\nUser-agent: ImagesiftBot\nUser-agent: Timpibot\nUser-agent: PanguBot\nUser-agent: Meta-ExternalAgent\nUser-agent: FacebookBot\nUser-agent: Meta-ExternalFetcher\nUser-agent: GrokBot\nUser-agent: xAI-SearchBot\nUser-agent: Amazonbot\nDisallow: /\n\n\nSitemap: https://www.foxnews.com/sitemap.xml\nSitemap: https://www.foxnews.com/sitemap.xml?type=news\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.foxnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.14,
+  "words": 3937,
+  "title": "Fox News - Breaking News Updates | Latest News Headlines | Photos & News Videos",
+  "jsonld_types": [
+   "CollectionPage",
+   "ContactPoint",
+   "Country",
+   "ImageObject",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "SpeakableSpecification",
+   "VideoObject",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "via": "1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-iad-kiad7000104-IAD, cache-iad-kiad7000104-IAD, cache-iad-kiad7000161-IAD, cache-hhr-khhr2060032-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "fx_session_id",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.foxnews.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.18,
+  "words": 3937,
+  "title": "Fox News - Breaking News Updates | Latest News Headlines | Photos & News Videos",
+  "jsonld_types": [
+   "CollectionPage",
+   "ContactPoint",
+   "Country",
+   "ImageObject",
+   "NewsArticle",
+   "NewsMediaOrganization",
+   "PostalAddress",
+   "SearchAction",
+   "SpeakableSpecification",
+   "VideoObject",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Fastly"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "via": "1.1 varnish, 1.1 varnish, 1.1 varnish",
+   "content-type": "text/html; charset=UTF-8",
+   "x-served-by": "cache-iad-kiad7000104-IAD, cache-iad-kiad7000104-IAD, cache-iad-kiad7000161-IAD, cache-hhr-khhr2060047-HHR",
+   "x-cache": "MISS, HIT, HIT"
+  },
+  "cookie_names": [
+   "fx_session_id",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 200,
+  "present": true,
+  "bytes": 2191
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 3516,
+  "title": "Fox News - Breaking News Updates | Latest News Headlines | Photos & News Videos",
+  "final_url": "https://www.foxnews.com/",
+  "error": null,
+  "vendors_bot": [],
+  "vendors_edge": [
+   "Fastly"
+  ]
+ }
+}

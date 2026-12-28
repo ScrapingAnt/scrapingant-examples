@@ -1,0 +1,203 @@
+{
+ "domain": "bild.de",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 3700,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Perplexity-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "MistralAI-User": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 17
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "blocked"
+  },
+  "sitemaps": [
+   "https://www.bild.de/sitemap-news.xml",
+   "https://www.bild.de/sitemap-video.xml",
+   "https://www.bild.de/sitemap-index.xml",
+   "https://www.bild.de/sitemap-category.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "# All rights reserved (including uses for text and data mining pursuant to Section 44b of the German Copyright Act (UrhG))\n\nLicense: https://www.bild.de/rsl.xml\n\nUser-agent: AhrefsBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: aiHitBot\nUser-agent: Amazonbot\nUser-agent: Amzn-SearchBot\nUser-agent: Amzn-User\nUser-agent: AmazonProductDiscoverybot\nUser-agent: amazon-kendra\nUser-agent: amazon-QBusiness\nUser-agent: AmazonSellerInitiatedListing\nUser-agent: AmazonBuyForMe\nUser-agent: Andibot\nUser-agent: Applebot-Extended\nUser-agent: Awario\nUser-agent: Baiduspider\nUser-agent: bedrockbot\nUser-agent: BLEXBot\nUser-agent: Bravebot\nUser-agent: Brightbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Cotoyogi\nUser-agent: Crawlspace\nUser-agent: DataForSeoBot\nUser-agent: Datenbank Crawler\nUser-agent: Devin\nUser-agent: Diffbot\nUser-agent: Diffbot-User\nUser-agent: dotbot\nUser-agent: DuckAssistBot\nUser-agent: Echobot Bot\nUser-agent: EchoboxBot\nUser-agent: Exabot\nUser-agent: ExaSearchBot\nUser-agent: ExaSearchBot-Images\nUser-agent: ExaUser\nUser-agent: ExaUser-Images\nUser-agent: Factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: FirecrawlLocal\nUser-agent: Flamingo_SearchEngine\nUser-agent: FriendlyCrawler\nUser-agent: ia_archiver\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: LCC\nUser-agent: magpie-crawler\nUser-agent: MistralAI-User\nUser-agent: MistralAI-User/1.0\nUser-agent: MJ12bot\nUser-agent: MyCentralAIScraperBot\nUser-agent: netEstate Imprint Crawler\nUser-agent: NovaAct\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: Operator\nUser-agent: PanguBot\nUser-agent: Panscient\nUser-agent: panscient.com\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: PhindBot\nUser-agent: Poseidon Research Crawler\nUser-agent: QualifiedBot\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: SBIntuitionsBot\nUser-agent: Scrapy\nUser-agent: SemrushBot\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SA\nUser-agent: SemrushBot-SWA\nUser-agent: sentibot\nUser-agent: serpapi\nUser-agent: ShapBot\nUser-agent: Shap-User\nUser-agent: Sidetrade indexer bot\nUser-agent: SirdataBot\nUser-agent: sogou spider\nUser-agent: SummalyBot\nUser-agent: TerraCotta\nUser-agent: Thinkbot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: TurnitinBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: Webzio\nUser-agent: wpbot\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: Yeti\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Googlebot-News\nDisallow: /partner/\nDisallow: /jobs/api/gmapi\nDisallow: /community/\nDisallow: /sonstiges/vorproduktion/\nDisallow: /test_stage/\nDisallow: /test/\nDisallow: /cmsid/\nDisallow: /dating/go/\nDisallow: /games/go/\nDisallow: /casinos/go/\nDisallow: /online-apotheke/go/\nDisallow: /energieloesungen/go/\nDisallow: /leben-im-alter/go/\nDisallow: /esim/go/\n\nUser-agent: *\nDisallow: /jobs/api/gmapi\nDisallow: /community/\nDisallow: /sonstiges/vorproduktion/\nDisallow: /test_stage/\nDisallow: /test/\nDisallow: /cmsid/\nDisallow: /buehne/\nDisallow: /sonstiges/intern/\nDisallow: /vorprod/\nDisallow: /vorproduktion/\nDisallow: /dating/go/\nDisallow: /games/go/\nDisallow: /casinos/go/\nDisallow: /online-apotheke/go/\nDisallow: /energieloesungen/go/\nDisallow: /leben-im-alter/go/\nDisallow: /esim/go/\n\n# Sitemaps\nSitemap: https://www.bild.de/sitemap-news.xml\nSitemap: https://www.bild.de/sitemap-video.xml\nSitemap: https://www.bild.de/sitemap-index.xml\nSitemap: https://www.bild.de/sitemap-category.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.bild.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 1.25,
+  "words": 3196,
+  "title": "Aktuelle Nachrichten | BILD.de",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "NewsMediaOrganization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "Apache"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.bild.de/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.24,
+  "words": 3196,
+  "title": "Aktuelle Nachrichten | BILD.de",
+  "jsonld_types": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "NewsMediaOrganization",
+   "WebPage"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [],
+  "vendors_bot": [],
+  "vendor_evidence": {},
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "Apache"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 4
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2880,
+  "title": "Aktuelle Nachrichten | BILD.de",
+  "final_url": "https://www.bild.de/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare"
+  ]
+ }
+}

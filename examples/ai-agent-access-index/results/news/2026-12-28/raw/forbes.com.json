@@ -1,0 +1,248 @@
+{
+ "domain": "forbes.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 33649,
+  "bots": {
+   "GPTBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "ClaudeBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "Applebot-Extended": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "CCBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "meta-externalagent": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Bytespider": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "Amazonbot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "PerplexityBot": {
+    "state": "blocked",
+    "source": "named",
+    "rules": 1
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "named",
+    "rules": 1
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 22
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "blocked",
+   "Claude-Web": "allowed",
+   "cohere-ai": "blocked",
+   "Diffbot": "blocked",
+   "Omgilibot": "blocked",
+   "ImagesiftBot": "blocked",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.forbes.com/news_sitemap.xml",
+   "https://www.forbes.com/video_sitemap.xml",
+   "https://www.forbes.com/companies_sitemap.xml",
+   "https://www.forbes.com/health/sitemap.xml",
+   "https://www.forbes.com/connect/events-sitemap.xml",
+   "https://www.forbes.com/advisor/sitemap.xml",
+   "https://www.forbes.com/home-improvement/sitemap.xml",
+   "https://www.forbes.com/digital-assets/sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nAllow: /ajax/follow_info*\nAllow: /ajax/getUniregUserData*\n\nDisallow: /following/\nDisallow: /search/\nDisallow: /follow/\nDisallow: /ajax/\nDisallow: /author/following/\nDisallow: /blog/following/\nDisallow: /json/\nDisallow: /header/channels/\nDisallow: /find-more/\nDisallow: /preview/\nDisallow: *wp-admin*\nDisallow: /typeahead/\nDisallow: /pepe/\nDisallow: /media-manager/\nDisallow: /coupons/visit/*\nDisallow: /test/\nDisallow: /advisor/*zx1fa*\nDisallow: /advisor/journey/\nDisallow: /wui/\nDisallow: /research-survey\n\nUser-agent: googlebot-news\nDisallow: /sites/adobe/\nDisallow: /sites/arizonacommerce/\nDisallow: /sites/bmoharrisbank/\nDisallow: /sites/businessaviation/\nDisallow: /sites/capitalonespark/\nDisallow: /sites/cdw/\nDisallow: /sites/centurylink/\nDisallow: /sites/dell/\nDisallow: /sites/emc/\nDisallow: /sites/ey/\nDisallow: /sites/fedex/\nDisallow: /sites/fidelity/\nDisallow: /sites/gyro/\nDisallow: /sites/hsbc/\nDisallow: /sites/houlihanlawrence/\nDisallow: /sites/hiscox/\nDisallow: /sites/ibm/\nDisallow: /sites/infosys/\nDisallow: /sites/mdanderson/\nDisallow: /sites/medidata/\nDisallow: /sites/microsoft/\nDisallow: /sites/microsoftdynamics/\nDisallow: /sites/netapp/\nDisallow: /sites/northwesternmutual/\nDisallow: /sites/oppenheimerfunds/\nDisallow: /sites/oracle/\nDisallow: /sites/pace/\nDisallow: /sites/raymondjames/\nDisallow: /sites/sage/\nDisallow: /sites/samsung/\nDisallow: /sites/sap/\nDisallow: /sites/sungardas/\nDisallow: /sites/taboola/\nDisallow: /sites/ups/\nDisallow: /sites/delta/\nDisallow: /sites/airbus/\nDisallow: /sites/symantec/\nDisallow: /sites/paypal/\nDisallow: /sites/olddominion/\nDisallow: /sites/salesforce/\nDisallow: /sites/gapinternational/\nDisallow: /sites/sprintbusiness/\nDisallow: /sites/transamerica/\nDisallow: /sites/constantcontact/\nDisallow: /sites/robertocoin/\nDisallow: /sites/canon/\nDisallow: /sites/samsungbusiness/\nDisallow: /sites/att/\nDisallow: /sites/lasvegas/\nDisallow: /sites/iowa/\nDisallow: /sites/teradata/\nDisallow: /sites/thehartford/\nDisallow: /sites/statoil/\nDisallow: /sites/cit/\nDisallow: /sites/deloitte/\nDisallow: /sites/huawei/\nDisallow: /sites/relateiq/\nDisallow: /sites/cftc/\nDisallow: /sites/celebritycruises/\nDisallow: /sites/universityofcalifornia/\nDisallow: /sites/coxbusiness/\nDisallow: /sites/pega/\nDisallow: /sites/athenahealth/ \nDisallow: /sites/etrade/\nDisallow: /sites/comcastbusiness/\nDisallow: /sites/optum/\nDisallow: /sites/seagate/\nDisallow: /sites/rbcwealthmanagement/\nDisallow: /sites/avigilon/\nDisallow: /sites/citi/\nDisallow: /sites/castlight/\nDisallow: /sites/hyatt/\nDisallow: /sites/johnhancock/\nDisallow: /sites/koreanair/\nDisallow: /sites/merrilllynch/\nDisallow: /sites/ptc/\nDisallow: /sites/toyota/\nDisallow: /sites/unify/\nDisallow: /sites/xerox/\nDisallow: /sites/united/\nDisallow: /sites/zenithwatches/\nDisallow: /sites/jpmorganchase/\nDisallow: /sites/ramcommercial/\nDisallow: /sites/puremichigan/\nDisallow: /sites/tmfgroup/\nDisallow: /sites/usaa/\nDisallow: /sites/emerson/\nDisallow: /sites/aberdeen/\nDisallow: /sites/kellogg/\nDisallow: /sites/zurich/\nDisallow: /sites/freeenterprise/\nDisallow: /sites/allclearid/\nDisallow: /sites/accenture/\nDisallow: /sites/mercedesbenz/\nDisallow: /sites/nice/\nDisallow: /sites/riverbed/\nDisallow: /sites/pimco/\nDisallow: /sites/netjets/\nDisallow: /sites/vmware/\nDisallow: /sites/visa/\nDisallow: /sites/statefarm/\nDisallow: /sites/philips/\nDisallow: /sites/adp/\nDisallow: /sites/zenithwatches/\nDisallow: /sites/citrix/ \nDisallow: /sites/gwcic/\nDisallow: /sites/cargill/\nDisallow: /sites/bankofsingapore/\nDisallow: /sites/dbsbank/\nDisallow: /sites/gradsoflife/\nDisallow: /sites/internationaliotcouncil/\nDisallow: /pega/customers-for-life\nDisallow: /celebritycruises/guide-to-the-globe\nDisallow: /sites/disneyinstitute/\nDisallow: /sites/concertocloud/\nDisallow: /sites/capitalonefutureedge/\nDisallow: /sites/mahindracomviva/\nDisallow: /sites/workday/\nDisallow: /sites/colorado/\nDisallow: /sites/charlesschwab/\nDisallow: /sites/chicagobooth/\nDisallow: /sites/morganstanley/\nDisallow: /sites/opentext/\nDisallow: /sites/icims/\nDisallow: /sites/thriventmutualfunds/\nDisallow: /sites/cbre/\nDisallow: /sites/universityofphoenix/#57934e047260\nDisallow: /sites/ppg/\nDisallow: /sites/americanfunds/\nDisallow: /sites/lilly/\nDisallow: /sites/norton/\nDisallow: /sites/qualityassurance/\nDisallow: /sites/qlik/\nDisallow: /whats-next/planes-trains-and-analytics\nDisallow: /top-50-wealth-managers\nDisallow: /toyota/fueled-by-skepticism\nDisallow: /toyota/coming-soon\nDisallow: /dell/cloud-future-of-medicine\nDisallow: /cit/renewable-energy\nDisallow: /retail\nDisallow: /mobile/cities-transformed \nDisallow: /cit/small-business-mergers-2 \nDisallow: /cit/small-business-mergers \nDisallow: /sites/kpmg/\nDisallow: /dell/cities-transformed\nDisallow: /sites/neustar\nDisallow: /sites/ubs\nDisallow: /sites/northerntrust\nDisallow: /sites/infiniti \nDisallow: /sites/honeywell\nDisallow: /sites/charlesschwabadvisor \nDisallow: /sites/frisco \nDisallow: /sites/colehaan \nDisallow: /sites/gapincthiswayahead   \nDisallow: /sites/discoverpersonalloans   \nDisallow: /sites/delltechnologies\nDisallow: /colehaan/daring-to-step-forward\nDisallow: /johnhancock/\nDisallow: /johnhancock/in-a-lifetime-healthcare\nDisallow: /johnhancock/in-a-lifetime-work\nDisallow: /oppenheimerfunds/the-upside\nDisallow: /sites/hpeenterprisenxt \nDisallow: /sites/rackspace \nDisallow: /sites/themacallan \nDisallow: /themacallan/worlds-together\nDisallow: /sites/inteliotpartnership\nDisallow: /oppenheimerfunds/the-upside\nDisallow: /partners/\nDisallow: /johnhancock/in-a-lifetime-sustainability\nDisallow: /sites/domperignon\nDisallow: /sites/shinola\nDisallow: /sites/hpinc\nDisallow: /sites/hp\nDisallow: /sites/alfresco\nDisallow: /cbre/built-for-performance\nDisallow: /sites/mmedric\nDisallow: /sites/indiana\nDisallow: /sites/siemenshealthineers\nDisallow: /sites/rackspace\nDisallow: /rackspace/elevating-performance\nDisallow: /sites/suntrust \nDisallow: /sites/unicefusa\nDisallow: /sites/mitsubishiheavyindustries\nDisallow: /best-countries-for-business/list\nDisallow: /sites/paloaltonetworks\nDisallow: /sites/f5\nDisallow: /sites/samsungtv \nDisallow: /sites/qa\nDisallow: /sites/paycom\nDisallow: /sites/testbrandvoice\nDisallow: /business/blahblah\nDisallow: /sites/spdr\nDisallow: /sites/lincoln\nDisallow: /sites/abb\nDisallow: /sites/eycybersecurity\nDisallow: /sites/civicnation\nDisallow: /sites/bcg \nDisallow: /sites/vanguard \nDisallow: /sites/akamai\nDisallow: /sites/kyocera\nDisallow: /sites/socialimpact \nDisallow: /sites/emirates \nDisallow: /sites/hpincemea \nDisallow: /sites/ibmperformancecomputing \nDisallow: /sites/pfizer   \nDisallow: /sites/ibmpowersystems \nDisallow: /sites/vanguardcharitable \nDisallow: /sites/suntrustprivatewealth \nDisallow: /sites/capitalone\nDisallow: /sites/juniper\nDisallow: /sites/wellsfargo \nDisallow: /sites/bnymellon \nDisallow: /sites/braintree \nDisallow: /sites/bnymellonwealthmanagement\nDisallow: /sites/epson \nDisallow: /sites/thomsonreuters \nDisallow: /sites/paysafe \nDisallow: /sites/josabank \nDisallow: /sites/hennessyparadisimperial\nDisallow: /sites/cartier\nDisallow: /sites/anabluewing\nDisallow: /sites/eidoo \nDisallow: /sites/cmstesting \nDisallow: /sites/adobepartnership\nDisallow: /sites/cornelljohnson\nDisallow: /sites/quantcast\nDisallow: /sites/japan\nDisallow: /sites/impactpartners\nDisallow: /sites/nvidia\nDisallow: /sites/personalcapital\nDisallow: /sites/microsoft365\nDisallow: /sites/providencedigitalinnovation\nDisallow: /sites/whittiertrust\nDisallow: /sites/kinetica\nDisallow: /sites/paulevans \nDisallow: /sites/ritz-carltonleadershipcenter \nDisallow: /sites/icoengine\nDisallow: /sites/tesaro \nDisallow: /sites/theglenlivet \nDisallow: /feature/sf-test \nDisallow: /sites/courtyardmarriott\nDisallow: /sites/nuveen\nDisallow: /sites/intelai\nDisallow: /sites/secret\nDisallow: /sites/hec \nDisallow: /retail/old \nDisallow: /sites/alliantgroup \nDisallow: /sites/intuitivesurgical \nDisallow: /sites/sunovion\nDisallow: /sites/ofx \nDisallow: /sites/firstrepublicbank \nDisallow: /sites/1850byfolgers \nDisallow: /sites/audi \nDisallow: /sites/nuveencef \nDisallow: /sites/1850brandcoffee  \nDisallow: /sites/cisco  \nDisallow: /sites/blackstarcapitalltd \nDisallow: /sites/usbankaltitudereserve\nDisallow: /sites/dassaultsystemes\nDisallow: /sites/urogen\nDisallow: /sites/smartsheet\nDisallow: /sites/iwc\nDisallow: /sites/datingcom\nDisallow: /sites/intuitquickbooks\nDisallow: /sites/oticon\nDisallow: /sites/servicenow\nDisallow: /sites/deloitteriskandfinancialadvisory\nDisallow: /sites/dbsprivatebank\nDisallow: /sites/americanexpress\nDisallow: /sites/tanotofoundation\nDisallow: /sites/citizensaccess\nDisallow: /sites/salesforceessentials\nDisallow: /sites/drexeluniversity \nDisallow: /sites/microsoftinnovation\nDisallow: /sites/mypos\nDisallow: /sites/harvardpilgrimhealthcare\nDisallow: /sites/appdynamics\nDisallow: /sites/ministryoftourismindia\nDisallow: /sites/orlando\nDisallow: /sites/extrahop\nDisallow: /sites/ascm\nDisallow: /sites/crowe\nDisallow: /sites/peerfit\nDisallow: /sites/theleukemialymphomasociety \nDisallow: /sites/hewlettpackardenterprise\nDisallow: /sites/montblanc\nDisallow: /sites/meero\nDisallow: /sites/braze\nDisallow: /sites/publicissapient\nDisallow: /sites/flexport\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nUser-agent: CCbot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: cohere-ai\nUser-agent: Cohere-AI\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-Agent: OAI-SearchBot \nAllow: / \n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: AhrefsBot\nUser-agent: AhrefsSiteAudit\nCrawl-delay: 2\n\nUser-Agent: Claude-User\nUser-Agent: Claude-SearchBot\nAllow: /\n\nUser-agent: AmazonAdBot\nAllow: /following/\nAllow: /search/\nAllow: /follow/\nAllow: /author/following/\nAllow: /blog/following/\nAllow: /header/channels/\nAllow: /find-more/\nAllow: /preview/\nAllow: /typeahead/\nAllow: /pepe/\nAllow: /media-manager/\nAllow: /coupons/visit/*\nAllow: /advisor/*zx1fa*\nAllow: /wui/\n\nUser-agent: APSMeridianBot\nDisallow: /advisor\nDisallow: /betting/\nDisallow: /councils/\nDisallow: /financial-services/\nDisallow: /sites/_glenfiddich/\nDisallow: /sites/1850brandcoffee/\nDisallow: /sites/84-lumber/\nDisallow: /sites/aarp/\nDisallow: /sites/ab-inbev/\nDisallow: /sites/abb/\nDisallow: /sites/aberdeen/\nDisallow: /sites/accenture-india/\nDisallow: /sites/accenture/\nDisallow: /sites/acoustic/\nDisallow: /sites/acronis/\nDisallow: /sites/adobe/\nDisallow: /sites/adobepartnership/\nDisallow: /sites/adp/\nDisallow: /sites/adyen/\nDisallow: /sites/airbus/\nDisallow: /sites/akamai/\nDisallow: /sites/alfresco/\nDisallow: /sites/alibaba/\nDisallow: /sites/alight/\nDisallow: /sites/allclearid/\nDisallow: /sites/alliantgroup/\nDisallow: /sites/almanac/\nDisallow: /sites/alpine/\nDisallow: /sites/alteryx/\nDisallow: /sites/amazon-ads/\nDisallow: /sites/amazon-black-business-accelerator/\nDisallow: /sites/amazon-web-services-asean/\nDisallow: /sites/amazonwebservices/\nDisallow: /sites/amd/\nDisallow: /sites/american-cancer-society/\nDisallow: /sites/american-heart-association/\nDisallow: /sites/american-heart-associations-leaders-of-impact/\nDisallow: /sites/american-tire-distributors/\nDisallow: /sites/americanexpress/\nDisallow: /sites/amp-energy/\nDisallow: /sites/amtd-group/\nDisallow: /sites/anabluewing/\nDisallow: /sites/anaplan/\nDisallow: /sites/ant-international/\nDisallow: /sites/aptpay/\nDisallow: /sites/arizona-commerce-authority/\nDisallow: /sites/arizonacommerce/\nDisallow: /sites/arm/\nDisallow: /sites/ascm/\nDisallow: /sites/astrazeneca/\nDisallow: /sites/athenahealth/\nDisallow: /sites/athene/\nDisallow: /sites/atlassian/\nDisallow: /sites/att/\nDisallow: /sites/audemars-piguet/\nDisallow: /sites/audemarspiguet/\nDisallow: /sites/audi/\nDisallow: /sites/avanade/\nDisallow: /sites/avigilon/\nDisallow: /sites/aviram-family-foundation/\nDisallow: /sites/aws-and-pega/\nDisallow: /sites/aws-business-transformation/\nDisallow: /sites/aws-enterprise-transformation/\nDisallow: /sites/aws-transformation/\nDisallow: /sites/awscloudmigration/\nDisallow: /sites/awsinfrastructuresolutions/\nDisallow: /sites/awsmediaandentertainment/\nDisallow: /sites/awsstartups/\nDisallow: /sites/bacardi/\nDisallow: /sites/bankofsingapore/\nDisallow: /sites/baume_mercier/\nDisallow: /sites/bayer/\nDisallow: /sites/bbtsuntrustnowtruist/\nDisallow: /sites/bcbsassociation/\nDisallow: /sites/bcg/\nDisallow: /sites/benbridgejeweler/\nDisallow: /sites/beximco-group/\nDisallow: /sites/blackstarcapitalltd/\nDisallow: /sites/block-advisors/\nDisallow: /sites/bloodcancerunited/\nDisallow: /sites/bluejeans-by-verizon/\nDisallow: /sites/bluetti-power-inc/\nDisallow: /sites/bmc/\nDisallow: /sites/bmoharrisbank/\nDisallow: /sites/bnymellonwealthmanagement/\nDisallow: /sites/bold-by-veuve-clicquot/\nDisallow: /sites/boston-university-questrom-school-of-business/\nDisallow: /sites/bowlero/\nDisallow: /sites/braintree/\nDisallow: /sites/brandstorytelling/\nDisallow: /sites/braze/\nDisallow: /sites/bristol-myers-squibb/\nDisallow: /sites/bt/\nDisallow: /sites/bushmills/\nDisallow: /sites/businessaviation/\nDisallow: /sites/businessreporter/\nDisallow: /sites/cadence/\nDisallow: /sites/calm/\nDisallow: /sites/cambium-learning-group/\nDisallow: /sites/canon-inc/\nDisallow: /sites/canon/\nDisallow: /sites/canva/\nDisallow: /sites/capgemini/\nDisallow: /sites/capital-group-american-funds/\nDisallow: /sites/capitalone/\nDisallow: /sites/capitalonefutureedge/\nDisallow: /sites/capitalonespark/\nDisallow: /sites/carecredit/\nDisallow: /sites/cargill/\nDisallow: /sites/cartier/\nDisallow: /sites/castlight/\nDisallow: /sites/cathay-pacific/\nDisallow: /sites/cbre/\nDisallow: /sites/cdw/\nDisallow: /sites/celebritycruises/\nDisallow: /sites/celonis/\nDisallow: /sites/centurylink/\nDisallow: /sites/cerity-partners/\nDisallow: /sites/cftc/\nDisallow: /sites/chainalysis/\nDisallow: /sites/charlesschwabadvisor/\nDisallow: /sites/chase-ink-business-credit-cards/\nDisallow: /sites/chase-ink/\nDisallow: /sites/chase-sapphire/\nDisallow: /sites/chasehomelending/\nDisallow: /sites/checkmarx/\nDisallow: /sites/chicagobooth/\nDisallow: /sites/cigna/\nDisallow: /sites/cirocvs/\nDisallow: /sites/cisco-webex/\nDisallow: /sites/cisco/\nDisallow: /sites/ciscoappdynamics/\nDisallow: /sites/cit/\nDisallow: /sites/citi/\nDisallow: /sites/citizensaccess/\nDisallow: /sites/citrix/\nDisallow: /sites/city-of-hope/\nDisallow: /sites/civicnation/\nDisallow: /sites/cle-de-peau-beaute/\nDisallow: /sites/cloudera/\nDisallow: /sites/cloudflare/\nDisallow: /sites/cme-group/\nDisallow: /sites/coalition-for-faith-and-media/\nDisallow: /sites/coconut-software/\nDisallow: /sites/cognizant/\nDisallow: /sites/coldwellbanker/\nDisallow: /sites/colehaan/\nDisallow: /sites/colorado/\nDisallow: /sites/comarch/\nDisallow: /sites/comcastbusiness/\nDisallow: /sites/commure/\nDisallow: /sites/commvault/\nDisallow: /sites/company-of-good/\nDisallow: /sites/concertocloud/\nDisallow: /sites/connection/\nDisallow: /sites/connectly/\nDisallow: /sites/constantcontact/\nDisallow: /sites/cornelljohnson/\nDisallow: /sites/courtyard/\nDisallow: /sites/coxbusiness/\nDisallow: /sites/crowe/\nDisallow: /sites/ctia-wireless-foundation/\nDisallow: /sites/dassaultsystemes/\nDisallow: /sites/dataiku/\nDisallow: /sites/dbs-wealth-management/\nDisallow: /sites/dbsbank/\nDisallow: /sites/dbsprivatebank/\nDisallow: /sites/deep-instinct/\nDisallow: /sites/dell-technologies/\nDisallow: /sites/dell/\nDisallow: /sites/delltechnologies/\nDisallow: /sites/deloitte-microsoft-technology-services-practice/\nDisallow: /sites/deloitte/\nDisallow: /sites/deloitteriskandfinancialadvisory/\nDisallow: /sites/delta/\nDisallow: /sites/dhl-supply-chain/\nDisallow: /sites/diageo-rare--exceptional/\nDisallow: /sites/dimopoulos-injury-law/\nDisallow: /sites/diners-club-international/\nDisallow: /sites/discoverpersonalloans/\nDisallow: /sites/disneyinstitute/\nDisallow: /sites/dockers/\nDisallow: /sites/doctors-without-borders/\nDisallow: /sites/docusign/\nDisallow: /sites/dollar-general/\nDisallow: /sites/dominican-republic-ministry-of-tourism/\nDisallow: /sites/domperignon/\nDisallow: /sites/dpworld/\nDisallow: /sites/drexeluniversity/\nDisallow: /sites/dubai-tourism/\nDisallow: /sites/dxc-technology/\nDisallow: /sites/ebay/\nDisallow: /sites/ecolab/\nDisallow: /sites/ehealth/\nDisallow: /sites/eidoo/\nDisallow: /sites/elevance-health/\nDisallow: /sites/emc/\nDisallow: /sites/emirates/\nDisallow: /sites/empower/\nDisallow: /sites/energy-asia/\nDisallow: /sites/epos/\nDisallow: /sites/epson/\nDisallow: /sites/epsoncorporate/\nDisallow: /sites/eset/\nDisallow: /sites/etrade/\nDisallow: /sites/everbridge/\nDisallow: /sites/exl/\nDisallow: /sites/exness/\nDisallow: /sites/extrahop/\nDisallow: /sites/ey-global-government--infrastructure/\nDisallow: /sites/ey/\nDisallow: /sites/eycybersecurity/\nDisallow: /sites/f45training/\nDisallow: /sites/f5/\nDisallow: /sites/facebook/\nDisallow: /sites/familyofficehk/\nDisallow: /sites/fannie-mae/\nDisallow: /sites/fedex-express/\nDisallow: /sites/fedex/\nDisallow: /sites/ferrari-roma/\nDisallow: /sites/fidelity/\nDisallow: /sites/first-horizon-bank/\nDisallow: /sites/first-tee/\nDisallow: /sites/firstrepublicbank/\nDisallow: /sites/fis-global/\nDisallow: /sites/flexport/\nDisallow: /sites/forbeseq/\nDisallow: /sites/forcepoint/\nDisallow: /sites/fortinet/\nDisallow: /sites/freeenterprise/\nDisallow: /sites/frisco/\nDisallow: /sites/frog/\nDisallow: /sites/fujitsu-limited/\nDisallow: /sites/funnyfuzzy/\nDisallow: /sites/gainbridge/\nDisallow: /sites/gamuda-berhad/\nDisallow: /sites/ganz/\nDisallow: /sites/gapincthiswayahead/\nDisallow: /sites/gapinternational/\nDisallow: /sites/genentech/\nDisallow: /sites/genesyscontactcentercloud/\nDisallow: /sites/gerber-life-insurance/\nDisallow: /sites/gfk/\nDisallow: /sites/gigabyte/\nDisallow: /sites/gladly/\nDisallow: /sites/glenfiddich/\nDisallow: /sites/globalizationpartners/\nDisallow: /sites/goodrx/\nDisallow: /sites/google-ads/\nDisallow: /sites/google-maps/\nDisallow: /sites/googlecloud/\nDisallow: /sites/googlecloudaisolutions/\nDisallow: /sites/gradsoflife/\nDisallow: /sites/gran-coramino/\nDisallow: /sites/guild/\nDisallow: /sites/guocoland/\nDisallow: /sites/gwcic/\nDisallow: /sites/gyro/\nDisallow: /sites/hanwha-brandvoice/\nDisallow: /sites/harman/\nDisallow: /sites/harvard-division-of-continuing-education/\nDisallow: /sites/harvardpilgrimhealthcare/\nDisallow: /sites/havas-media-network/\nDisallow: /sites/hec/\nDisallow: /sites/henley--partners/\nDisallow: /sites/hennessyparadisimperial/\nDisallow: /sites/hewlettpackardenterprise/\nDisallow: /sites/hiscox/\nDisallow: /sites/hitachi-vantara-perspectives/\nDisallow: /sites/hitachienergy/\nDisallow: /sites/hola-prime/\nDisallow: /sites/hondajet/\nDisallow: /sites/honeywell/\nDisallow: /sites/hong-kong-talent-engage/\nDisallow: /sites/hongkong/\nDisallow: /sites/houlihanlawrence/\nDisallow: /sites/hp-inc-and-wwf/\nDisallow: /sites/hp/\nDisallow: /sites/hpeenterprisenxt/\nDisallow: /sites/hpincemea/\nDisallow: /sites/hsbc/\nDisallow: /sites/huawei/\nDisallow: /sites/hubinternational/\nDisallow: /sites/hyatt/\nDisallow: /sites/ibm/\nDisallow: /sites/ibmai/\nDisallow: /sites/ibmpowersystems/\nDisallow: /sites/ibmsecurity/\nDisallow: /sites/icims/\nDisallow: /sites/icoengine/\nDisallow: /sites/iedcagtechplus/\nDisallow: /sites/ifast-global-bank/\nDisallow: /sites/iintoo/\nDisallow: /sites/impactpartners/\nDisallow: /sites/indiana/\nDisallow: /sites/infiniti/\nDisallow: /sites/infocomm-media-development-authority/\nDisallow: /sites/informatica/\nDisallow: /sites/infosys/\nDisallow: /sites/insights-acxiom/\nDisallow: /sites/insights-adobe-microsoft/\nDisallow: /sites/insights-adobe/\nDisallow: /sites/insights-amazon-web-services-public-sector/\nDisallow: /sites/insights-amazon-web-services/\nDisallow: /sites/insights-american-express/\nDisallow: /sites/insights-arculus-by-composecure/\nDisallow: /sites/insights-asqexcellence/\nDisallow: /sites/insights-bcg/\nDisallow: /sites/insights-bmc/\nDisallow: /sites/insights-capitalone/\nDisallow: /sites/insights-cisco/\nDisallow: /sites/insights-cliffordchance/\nDisallow: /sites/insights-cloudera/\nDisallow: /sites/insights-delltechnologies/\nDisallow: /sites/insights-docusign/\nDisallow: /sites/insights-ecolab/\nDisallow: /sites/insights-engine-by-gen/\nDisallow: /sites/insights-ey/\nDisallow: /sites/insights-fortinet/\nDisallow: /sites/insights-glassbox/\nDisallow: /sites/insights-greenhousecom/\nDisallow: /sites/insights-hcl-software/\nDisallow: /sites/insights-hitachi/\nDisallow: /sites/insights-hsbc/\nDisallow: /sites/insights-ibmai/\nDisallow: /sites/insights-ibmresiliency/\nDisallow: /sites/insights-ibmservices/\nDisallow: /sites/insights-idex/\nDisallow: /sites/insights-intel/\nDisallow: /sites/insights-intelai/\nDisallow: /sites/insights-inteldatacenter/\nDisallow: /sites/insights-inteliot/\nDisallow: /sites/insights-jp-morgan-payments-commerce-solutions/\nDisallow: /sites/insights-jpmorgan/\nDisallow: /sites/insights-klgates/\nDisallow: /sites/insights-kpmg/\nDisallow: /sites/insights-kyriba/\nDisallow: /sites/insights-michiganeconomicdevelopmentcorporation/\nDisallow: /sites/insights-microsoft/\nDisallow: /sites/insights-microsoftai/\nDisallow: /sites/insights-mmgnet/\nDisallow: /sites/insights-northerntrust/\nDisallow: /sites/insights-northwestern-mutual/\nDisallow: /sites/insights-nuveen/\nDisallow: /sites/insights-ofx/\nDisallow: /sites/insights-pega/\nDisallow: /sites/insights-penske/\nDisallow: /sites/insights-pmi/\nDisallow: /sites/insights-roostify/\nDisallow: /sites/insights-sailpoint/\nDisallow: /sites/insights-sap-concur/\nDisallow: /sites/insights-sap/\nDisallow: /sites/insights-scrumalliance/\nDisallow: /sites/insights-sentry-insurance/\nDisallow: /sites/insights-silkroad/\nDisallow: /sites/insights-smartsheet/\nDisallow: /sites/insights-sovos/\nDisallow: /sites/insights-synchrony-bank/\nDisallow: /sites/insights-teamviewer/\nDisallow: /sites/insights-temenos/\nDisallow: /sites/insights-teradata/\nDisallow: /sites/insights-thomsonreuters/\nDisallow: /sites/insights-thoughtworks/\nDisallow: /sites/insights-treasuredata/\nDisallow: /sites/insights-vertiv/\nDisallow: /sites/insights-vmwaresecurity/\nDisallow: /sites/insights-whittiertrust/\nDisallow: /sites/insights-zoom/\nDisallow: /sites/intact-insurance-specialty-solutions/\nDisallow: /sites/integra-connect/\nDisallow: /sites/intel/\nDisallow: /sites/intelai/\nDisallow: /sites/inteliot/\nDisallow: /sites/inteliotpartnership/\nDisallow: /sites/intuit-expert/\nDisallow: /sites/intuitivesurgical/\nDisallow: /sites/intuitquickbooks/\nDisallow: /sites/invesco-qqq/\nDisallow: /sites/invest-puerto-rico/\nDisallow: /sites/ioi-properties/\nDisallow: /sites/iowa/\nDisallow: /sites/iris-powered-by-generali/\nDisallow: /sites/ishares/\nDisallow: /sites/itrustcapital/\nDisallow: /sites/iwc/\nDisallow: /sites/japan/\nDisallow: /sites/japanesevisionarywomen/\nDisallow: /sites/jbs-usa/\nDisallow: /sites/johnhancock/\nDisallow: /sites/johnson--johnson/\nDisallow: /sites/josabank/\nDisallow: /sites/jp-morgan-payments/\nDisallow: /sites/jpmorgan-chase-women-on-the-move/\nDisallow: /sites/jpmorganchase/\nDisallow: /sites/jumio/\nDisallow: /sites/jumpcloud/\nDisallow: /sites/juniper/\nDisallow: /sites/jurin-ai/\nDisallow: /sites/kaiserpermanente/\nDisallow: /sites/kantar/\nDisallow: /sites/kao/\nDisallow: /sites/kellogg/\nDisallow: /sites/kenvue/\nDisallow: /sites/keybanc-capital-markets/\nDisallow: /sites/kinaxis/\nDisallow: /sites/kinetica/\nDisallow: /sites/kpmg-international/\nDisallow: /sites/kpmg/\nDisallow: /sites/ksac/\nDisallow: /sites/kyndryl/\nDisallow: /sites/kyocera/\nDisallow: /sites/lasvegas/\nDisallow: /sites/lenovo-nvidia/\nDisallow: /sites/lexus/\nDisallow: /sites/lg/\nDisallow: /sites/lgt-private-banking-asia-pacific/\nDisallow: /sites/lincoln/\nDisallow: /sites/linkedin-apac/\nDisallow: /sites/logitech/\nDisallow: /sites/lopesan-costa-bavaro-resort-spa--casino/\nDisallow: /sites/loreal/\nDisallow: /sites/lowes-creator/\nDisallow: /sites/lumen/\nDisallow: /sites/magnit/\nDisallow: /sites/mahindra-group/\nDisallow: /sites/mahindracomviva/\nDisallow: /sites/malaysia-digital-economy-corporation/\nDisallow: /sites/manhattan-associates/\nDisallow: /sites/manulife-singapore/\nDisallow: /sites/manulife/\nDisallow: /sites/marcus-by-goldman-sachs/\nDisallow: /sites/mars/\nDisallow: /sites/maserati/\nDisallow: /sites/mastercard/\nDisallow: /sites/maxartechnologies/\nDisallow: /sites/mcdonalds/\nDisallow: /sites/medallia/\nDisallow: /sites/medidata/\nDisallow: /sites/meero/\nDisallow: /sites/meltwater/\nDisallow: /sites/mercedesbenz/\nDisallow: /sites/merrilllynch/\nDisallow: /sites/meta/\nDisallow: /sites/metronome/\nDisallow: /sites/micron-technology/\nDisallow: /sites/microsoft_/\nDisallow: /sites/microsoft365/\nDisallow: /sites/microsoftdynamics/\nDisallow: /sites/midfirst-bank/\nDisallow: /sites/migombank/\nDisallow: /sites/ministryoftourismindia/\nDisallow: /sites/mitsubishi-electric/\nDisallow: /sites/mitsubishiheavyindustries/\nDisallow: /sites/monogram/\nDisallow: /sites/montblanc/\nDisallow: /sites/moveworks/\nDisallow: /sites/mr-sancho-pancho/\nDisallow: /sites/mural/\nDisallow: /sites/mypos/\nDisallow: /sites/nacc-thailand/\nDisallow: /sites/netapp/\nDisallow: /sites/netjets/\nDisallow: /sites/neustar/\nDisallow: /sites/new-cies/\nDisallow: /sites/newyorklifeinvestments/\nDisallow: /sites/ni/\nDisallow: /sites/nice/\nDisallow: /sites/nokia-industry-40/\nDisallow: /sites/nomos-glashutte/\nDisallow: /sites/none/\nDisallow: /sites/northerntrust/\nDisallow: /sites/northwesternmutual/\nDisallow: /sites/novavax/\nDisallow: /sites/ntt-data/\nDisallow: /sites/nuskin/\nDisallow: /sites/nutanix/\nDisallow: /sites/nutrien/\nDisallow: /sites/nutro/\nDisallow: /sites/nuveen/\nDisallow: /sites/nvidia/\nDisallow: /sites/nx-group/\nDisallow: /sites/nyu-langone-health/\nDisallow: /sites/officedepotofficemax/\nDisallow: /sites/ofx/\nDisallow: /sites/olddominion/\nDisallow: /sites/omnia-partners/\nDisallow: /sites/opentext/\nDisallow: /sites/oppenheimerfunds/\nDisallow: /sites/oppo/\nDisallow: /sites/optum/\nDisallow: /sites/oracle/\nDisallow: /sites/oraclecloud/\nDisallow: /sites/orlando/\nDisallow: /sites/osim/\nDisallow: /sites/oticon/\nDisallow: /sites/otsuka/\nDisallow: /sites/outshift-by-cisco/\nDisallow: /sites/pace/\nDisallow: /sites/paloaltonetworks/\nDisallow: /sites/panasonic-energy/\nDisallow: /sites/parloa/\nDisallow: /sites/pastebywetransfer/\nDisallow: /sites/paulevans/\nDisallow: /sites/paycom/\nDisallow: /sites/paypal/\nDisallow: /sites/paysafe/\nDisallow: /sites/peerfit/\nDisallow: /sites/pega/\nDisallow: /sites/peopleconnect/\nDisallow: /sites/pepsico/\nDisallow: /sites/perennial-holdings/\nDisallow: /sites/personalcapital/\nDisallow: /sites/pete--gerrys/\nDisallow: /sites/peter-millar/\nDisallow: /sites/petronas/\nDisallow: /sites/pfizer/\nDisallow: /sites/pharmamar/\nDisallow: /sites/philanthropy-asia-alliance/\nDisallow: /sites/philip-morris-international/\nDisallow: /sites/philips/\nDisallow: /sites/pimco/\nDisallow: /sites/plusgrade/\nDisallow: /sites/pmi/\nDisallow: /sites/polestar/\nDisallow: /sites/post-university/\nDisallow: /sites/ppg/\nDisallow: /sites/premier/\nDisallow: /sites/proctergamble/\nDisallow: /sites/pros/\nDisallow: /sites/providencedigitalinnovation/\nDisallow: /sites/ptc/\nDisallow: /sites/publicissapient/\nDisallow: /sites/purdue-university/\nDisallow: /sites/puremichigan/\nDisallow: /sites/pwc-and-aws-switch-on-possibility/\nDisallow: /sites/pwc-cloud-and-digital-transformation/\nDisallow: /sites/pwc-consulting-llc/\nDisallow: /sites/pwc-sustainability/\nDisallow: /sites/pwc/\nDisallow: /sites/qatarfoundation/\nDisallow: /sites/qlik/\nDisallow: /sites/quad/\nDisallow: /sites/qualityassurance/\nDisallow: /sites/quantcast/\nDisallow: /sites/quest-software/\nDisallow: /sites/quest/\nDisallow: /sites/quid/\nDisallow: /sites/quility/\nDisallow: /sites/rackspace/\nDisallow: /sites/ramcommercial/\nDisallow: /sites/raymondjames/\nDisallow: /sites/rbcwealthmanagement/\nDisallow: /sites/realme/\nDisallow: /sites/recruit-holdings/\nDisallow: /sites/refinitiv/\nDisallow: /sites/regeneron/\nDisallow: /sites/relateiq/\nDisallow: /sites/reliaquest/\nDisallow: /sites/revolut-business/\nDisallow: /sites/richard-mille/\nDisallow: /sites/ricoh/\nDisallow: /sites/ricoheurope/\nDisallow: /sites/riskified/\nDisallow: /sites/ritz-carltonleadershipcenter/\nDisallow: /sites/riverbed/\nDisallow: /sites/robertocoin/\nDisallow: /sites/rocketmortgage/\nDisallow: /sites/rocky-mountaineer/\nDisallow: /sites/rokt/\nDisallow: /sites/ronesans-holding/\nDisallow: /sites/ryder/\nDisallow: /sites/sage/\nDisallow: /sites/sailpoint/\nDisallow: /sites/salesforce/\nDisallow: /sites/salesforceessentials/\nDisallow: /sites/samsung-galaxy-for-business/\nDisallow: /sites/samsung/\nDisallow: /sites/samsungbusiness/\nDisallow: /sites/samsungmobilecomputing/\nDisallow: /sites/samsungsds/\nDisallow: /sites/samsungtv/\nDisallow: /sites/sap/\nDisallow: /sites/sapconcur/\nDisallow: /sites/saskatchewan/\nDisallow: /sites/schmidt-futures/\nDisallow: /sites/schneiderelectric/\nDisallow: /sites/seagate/\nDisallow: /sites/securian-financial/\nDisallow: /sites/seoul/\nDisallow: /sites/servicenow/\nDisallow: /sites/shinola/\nDisallow: /sites/shoplazza/\nDisallow: /sites/siemens-smart-infrastructure/\nDisallow: /sites/siemenshealthineers/\nDisallow: /sites/sisense/\nDisallow: /sites/sk/\nDisallow: /sites/smartsheet/\nDisallow: /sites/snowflake/\nDisallow: /sites/socialimpact/\nDisallow: /sites/softserve/\nDisallow: /sites/sopra-banking-software/\nDisallow: /sites/spdr/\nDisallow: /sites/spectrum-business/\nDisallow: /sites/splunk/\nDisallow: /sites/sprinklr/\nDisallow: /sites/sprintbusiness/\nDisallow: /sites/square/\nDisallow: /sites/stack-overflow-for-teams/\nDisallow: /sites/stand-together/\nDisallow: /sites/standard-chartered-bank/\nDisallow: /sites/staples-business/\nDisallow: /sites/starbucks-card-corporate-sales/\nDisallow: /sites/starkey/\nDisallow: /sites/state-of-maryland/\nDisallow: /sites/statefarm/\nDisallow: /sites/statoil/\nDisallow: /sites/stewardshipasiacentre/\nDisallow: /sites/stjude/\nDisallow: /sites/sungardas/\nDisallow: /sites/sunovion/\nDisallow: /sites/suntrust/\nDisallow: /sites/suntrustprivatewealth/\nDisallow: /sites/surveymonkey/\nDisallow: /sites/suse/\nDisallow: /sites/svb/\nDisallow: /sites/symantec/\nDisallow: /sites/t-rowe-price/\nDisallow: /sites/tableau/\nDisallow: /sites/tableauapac/\nDisallow: /sites/taboola/\nDisallow: /sites/take-me-fishing/\nDisallow: /sites/takeda/\nDisallow: /sites/tanium/\nDisallow: /sites/tanotofoundation/\nDisallow: /sites/tanqueray-gin/\nDisallow: /sites/taskus/\nDisallow: /sites/tcs/\nDisallow: /sites/td-bank/\nDisallow: /sites/teladoc-health/\nDisallow: /sites/ten-x/\nDisallow: /sites/tencent-cloud/\nDisallow: /sites/tequilaherradura/\nDisallow: /sites/teradata/\nDisallow: /sites/tesaro/\nDisallow: /sites/textronaviation/\nDisallow: /sites/the-allstate-foundation/\nDisallow: /sites/the-ascott-limited/\nDisallow: /sites/the-guild/\nDisallow: /sites/the-macallan/\nDisallow: /sites/the-uks-department-for-business-and-trade/\nDisallow: /sites/thebalvenieandglenfiddich/\nDisallow: /sites/theglenlivet/\nDisallow: /sites/thehartford/\nDisallow: /sites/theleukemialymphomasociety/\nDisallow: /sites/themacallan/\nDisallow: /sites/thepowermba/\nDisallow: /sites/think-with-google/\nDisallow: /sites/thomsonreuters/\nDisallow: /sites/threatlocker/\nDisallow: /sites/thrivent/\nDisallow: /sites/tiaa/\nDisallow: /sites/tiffany/\nDisallow: /sites/tiktok/\nDisallow: /sites/tm-global/\nDisallow: /sites/tmfgroup/\nDisallow: /sites/tmobile/\nDisallow: /sites/todaysmilitary/\nDisallow: /sites/totalwireless/\nDisallow: /sites/toyota-prius/\nDisallow: /sites/toyota/\nDisallow: /sites/transamerica/\nDisallow: /sites/trello/\nDisallow: /sites/turkish-airlines/\nDisallow: /sites/twilio/\nDisallow: /sites/ubs/\nDisallow: /sites/unicefusa/\nDisallow: /sites/unicycive-therapeutics/\nDisallow: /sites/unify/\nDisallow: /sites/unilever-food-solutions/\nDisallow: /sites/unique-properties/\nDisallow: /sites/unisys/\nDisallow: /sites/unit4/\nDisallow: /sites/united-cards-from-chase/\nDisallow: /sites/united-healthcare/\nDisallow: /sites/united/\nDisallow: /sites/universityofcalifornia/\nDisallow: /sites/universityofphoenix/\nDisallow: /sites/ups/\nDisallow: /sites/urogen/\nDisallow: /sites/us-bank-wealth-management/\nDisallow: /sites/usaa/\nDisallow: /sites/usbank/\nDisallow: /sites/usbankaltitudereserve/\nDisallow: /sites/vaneck/\nDisallow: /sites/vanguard/\nDisallow: /sites/vanguardcharitable/\nDisallow: /sites/varicent/\nDisallow: /sites/veeam/\nDisallow: /sites/verisign/\nDisallow: /sites/verizon-media/\nDisallow: /sites/visa-infinite-asia-pacific/\nDisallow: /sites/visa/\nDisallow: /sites/visier/\nDisallow: /sites/vision-by-protiviti/\nDisallow: /sites/vmware/\nDisallow: /sites/walmart-business/\nDisallow: /sites/walmart-marketplace/\nDisallow: /sites/webroot/\nDisallow: /sites/wellington-management/\nDisallow: /sites/wellsfargo/\nDisallow: /sites/whittiertrust/\nDisallow: /sites/windriver/\nDisallow: /sites/wm/\nDisallow: /sites/workday/\nDisallow: /sites/workfront/\nDisallow: /sites/xerox/\nDisallow: /sites/xfinity/\nDisallow: /sites/your-impact-with-unicef/\nDisallow: /sites/zendesk/\nDisallow: /sites/zenithwatches/\nDisallow: /sites/zircongroup/\nDisallow: /sites/zscaler/\nDisallow: /sites/zurich/\nDisallow: /sites/zycus/\nDisallow: /uk/advisor/\nDisallow: /wheels/\n\n\nSitemap: https://www.forbes.com/news_sitemap.xml\nSitemap: https://www.forbes.com/video_sitemap.xml\nSitemap: https://www.forbes.com/companies_sitemap.xml\nSitemap: https://www.forbes.com/health/sitemap.xml\nSitemap: https://www.forbes.com/connect/events-sitemap.xml\nSitemap: https://www.forbes.com/advisor/sitemap.xml\nSitemap: https://www.forbes.com/home-improvement/sitemap.xml\nSitemap: https://www.forbes.com/digital-assets/sitemap.xml\n",
+ "home_chrome": {
+  "status": 403,
+  "final_url": "https://forbes.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.15,
+  "words": 8,
+  "title": "forbes.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "DataDome",
+   "x-datadome": "protected",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-hhr-khhr2060041-HHR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "home_research": {
+  "status": 403,
+  "final_url": "https://forbes.com/",
+  "outcome": "challenge",
+  "error": null,
+  "elapsed": 0.06,
+  "words": 8,
+  "title": "forbes.com",
+  "jsonld_types": [],
+  "has_og": false,
+  "hydration_data": false,
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ],
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendor_evidence": {
+   "DataDome": [
+    "header:x-datadome",
+    "header:x-dd-b",
+    "header:x-datadome-cid",
+    "cookie:datadome",
+    "body:captcha-delivery\\.com"
+   ],
+   "Fastly": [
+    "header:x-served-by"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html;charset=utf-8",
+   "server": "DataDome",
+   "x-datadome": "protected",
+   "via": "1.1 varnish",
+   "x-served-by": "cache-hhr-khhr2060048-HHR",
+   "x-cache": "MISS"
+  },
+  "cookie_names": [
+   "datadome",
+   "Domain",
+   "Max-Age",
+   "Path",
+   "SameSite"
+  ]
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 8
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 403,
+  "outcome": "challenge",
+  "words": 0,
+  "title": "forbes.com",
+  "final_url": "https://forbes.com/",
+  "error": null,
+  "vendors_bot": [
+   "DataDome"
+  ],
+  "vendors_edge": [
+   "DataDome",
+   "Fastly"
+  ]
+ }
+}

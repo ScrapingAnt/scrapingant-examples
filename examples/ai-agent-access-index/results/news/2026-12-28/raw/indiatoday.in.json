@@ -1,0 +1,238 @@
+{
+ "domain": "indiatoday.in",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 5064,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "ClaudeBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 85
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.indiatoday.in/sitemap.xml",
+   "https://www.indiatoday.in/news-it-sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "Sitemap: https://www.indiatoday.in/sitemap.xml\nSitemap: https://www.indiatoday.in/news-it-sitemap.xml\n \n# Disallow directive\nUser-agent: *\nAllow: /\n# Directories\nDisallow: /https://newprocessfromhome.com\nDisallow: /https://newprocessfromhome.com/*\nDisallow: /includes/\nDisallow: /misc/\nDisallow: /modules/\nDisallow: /profiles/\nDisallow: /scripts/\nDisallow: /themes/\nDisallow: /search/*\nDisallow: /preview/*\nDisallow: /live-score/v2/*\nDisallow: /sex-survey-2012/*\nDisallow: /sex-survey-2013/*\nDisallow: /story/?sId*\nDisallow: /story?sId*\nDisallow: /custom-search/\nDisallow: /pti-feed/*\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\nDisallow: /feedback.jsp\nDisallow: /content_Email.jsp\nDisallow: /trans/CheckTransCron.jsp\nDisallow: /snappost/snappost-chunk.jsp\nDisallow: /like-dislike-story-footer.jsp\nDisallow: /chunk_previous_next_story.jsp\nDisallow: /haveyousay.jsp\nDisallow: /technology/like-dislike-story-footer.jsp\nDisallow: /like-dislike-educationstory.jsp\nDisallow: /pagenotfound.jsp\nDisallow: /it_newspick_chunk.jsp\nDisallow: /auto/like-dislike-autostory.jsp\nDisallow: /video1.jsp\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/password/\nDisallow: /?q=user/register/\nDisallow: /?q=user/login/\nDisallow: /?q=user/logout/\n\nDisallow: /live-score/get_graph_json.php?*\nDisallow: /live-score/seriesLiveList/\nDisallow: /live-score/seriesRecentList/\nDisallow: /live-score/seriesUpcomingList/\nDisallow: /live-score/venueTeamListBySeriesId/\nDisallow: /live-score/series_team_venue_filter/\nDisallow: /live-score/recent/home/widget/?theme=1&header=no\nDisallow: /live-score/upcoming/home/\nDisallow: /live-score/cricket/teams_profileApiData/*\nDisallow: /live-score/cricket/head_to_headApiData/*\nDisallow: /live-score/cricket/full_scorecardApiData/*\nDisallow: /live-score/cricket/comm/*\nDisallow: /live-score/cricket/commentary/*\nDisallow: /live-score/home/liveApiData/*\nDisallow: /live-score/home/players_rank/*\nDisallow: /live-score/home/teams_rank/*\nDisallow: /live-score/home/mc_standingsApiData/*\nDisallow: /live-score/home/mc_statsApiData/*\nDisallow: /live-score/home/widget/live_score_matchid\nDisallow: /live-score/fixtures/live_score_flipApiData/*\nDisallow: /live-score/fixtures/live_scoreApiData/*\nDisallow: /live-score/fixtures/widget/fixtures_swapper/*\nDisallow: /live-score/cricket/auction_ajax/\nDisallow: /live-score/cricket/widgets/livescorebook?*\n\nUser-agent: Googlebot-News\nDisallow: /impact-feature/\nDisallow: /fact-check-share/*\nDisallow: /visualstories/preview.php?*\nDisallow: /ajax/scroll/*\nDisallow: /live-score/get_graph_json.php?*\nDisallow: /interactive/quiz/preview/* \nDisallow: /ajax/*\nDisallow: /live-score/get_graph_json.php?*\n\nDisallow: /live-score/seriesLiveList/\nDisallow: /live-score/seriesRecentList/\nDisallow: /live-score/seriesUpcomingList/\nDisallow: /live-score/venueTeamListBySeriesId/\nDisallow: /live-score/series_team_venue_filter/\nDisallow: /live-score/recent/home/widget/?theme=1&header=no\nDisallow: /live-score/upcoming/home/\nDisallow: /live-score/cricket/teams_profileApiData/*\nDisallow: /live-score/cricket/head_to_headApiData/*\nDisallow: /live-score/cricket/full_scorecardApiData/*\nDisallow: /live-score/cricket/comm/*\nDisallow: /live-score/cricket/commentary/*\nDisallow: /live-score/home/liveApiData/*\nDisallow: /live-score/home/players_rank/*\nDisallow: /live-score/home/teams_rank/*\nDisallow: /live-score/home/mc_standingsApiData/*\nDisallow: /live-score/home/mc_statsApiData/*\nDisallow: /live-score/home/widget/live_score_matchid\nDisallow: /live-score/fixtures/live_score_flipApiData/*\nDisallow: /live-score/fixtures/live_scoreApiData/*\nDisallow: /live-score/fixtures/widget/fixtures_swapper/*\nDisallow: /live-score/cricket/auction_ajax/\nDisallow: /api/ajax/reactions\nDisallow: /api/ajax/managescorecard\nDisallow: /api/ajax/paywallapi\nDisallow: /api/ajax/checktheseout \nDisallow: /api/ajax/reactions?.*\nDisallow: /api/ajax/databycityid?.*\nDisallow: /api/ajax/databytabid?.*\nDisallow: /api/ajax/rightlatestnews?.*\nDisallow: /api/ajax/checktheseout?.*\nDisallow: /newspresso/*\nDisallow: /itmi/about/dean-message/\nDisallow: /shopping/*\nDisallow: /education/advanced_search.jsp?*\nDisallow: /education/advanced_search.jsp?\nDisallow: /sports/ipl/fixtures/widget/fixtures_swapper_team/*\nDisallow: /interactive/assessment/story-poll/*\nDisallow: /interactive/assessment/quiz/*\nDisallow: /live-score/cricket/widgets/livescorebook?*\nDisallow: /1007232/\nDisallow: /node/\nDisallow: /amp/node/\n\nUser-agent: Mediapartners-Google\nAllow: /",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.indiatoday.in/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.41,
+  "words": 2162,
+  "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics - India Today",
+  "jsonld_types": [
+   "AggregateRating",
+   "BreadcrumbList",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Offer",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "Thing",
+   "WebPage",
+   "WebSite",
+   "itgd_cdp"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "itgdweb",
+   "akamai-grn": "0.66b7db17.1798460880.29caaf93"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.indiatoday.in/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.11,
+  "words": 2162,
+  "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics - India Today",
+  "jsonld_types": [
+   "AggregateRating",
+   "BreadcrumbList",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "MobileApplication",
+   "NewsMediaOrganization",
+   "Offer",
+   "Organization",
+   "PostalAddress",
+   "SearchAction",
+   "SiteNavigationElement",
+   "Thing",
+   "WebPage",
+   "WebSite",
+   "itgd_cdp"
+  ],
+  "has_og": true,
+  "hydration_data": true,
+  "vendors_edge": [
+   "Akamai"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Akamai": [
+    "header:akamai-grn"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "server": "itgdweb",
+   "akamai-grn": "0.63b7db17.1798460882.307a762e"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 2
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 2050,
+  "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics - India Today",
+  "final_url": "https://www.indiatoday.in/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Akamai"
+  ]
+ }
+}

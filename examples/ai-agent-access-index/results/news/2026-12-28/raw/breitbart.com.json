@@ -1,0 +1,231 @@
+{
+ "domain": "breitbart.com",
+ "robots": {
+  "basis": "parsed",
+  "via": "declared bot UA",
+  "attempts": [
+   {
+    "via": "declared bot UA",
+    "status": 200,
+    "error": null
+   }
+  ],
+  "status": 200,
+  "bytes": 1298,
+  "bots": {
+   "GPTBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ClaudeBot": {
+    "state": "partial",
+    "source": "named",
+    "rules": 10
+   },
+   "Google-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Applebot-Extended": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "CCBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "meta-externalagent": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bytespider": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Amazonbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "OAI-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-SearchBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "PerplexityBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "DuckAssistBot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "ChatGPT-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Claude-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Perplexity-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "MistralAI-User": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Googlebot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   },
+   "Bingbot": {
+    "state": "allowed",
+    "source": "wildcard",
+    "rules": 10
+   }
+  },
+  "legacy": {
+   "anthropic-ai": "allowed",
+   "Claude-Web": "allowed",
+   "cohere-ai": "allowed",
+   "Diffbot": "allowed",
+   "Omgilibot": "allowed",
+   "ImagesiftBot": "allowed",
+   "Timpibot": "allowed"
+  },
+  "sitemaps": [
+   "https://www.breitbart.com/sitemap_index.xml",
+   "https://www.breitbart.com/sitemap_news.xml",
+   "https://www.breitbart.com/sitemap_default.xml",
+   "https://www.breitbart.com/sitemap_video.xml",
+   "https://www.breitbart.com/sitemap_events.xml",
+   "https://www.breitbart.com/news_sitemap.xml",
+   "https://www.breitbart.com/default_sitemap.xml"
+  ],
+  "content_signals": [],
+  "cloudflare_managed": false
+ },
+ "robots_txt": "User-agent: *\nDisallow: /cgi-bin\nDisallow: /wp-admin\nDisallow: /wp-includes\nDisallow: /wp-content\nDisallow: /xmlrpc.php\nDisallow: /trackback/\nDisallow: /*/trackback/\nDisallow: /comment-page-\nDisallow: /*comment-page-\nDisallow: /_wp_link_placeholder\n\nUser-agent: Mediapartners-Google\nUser-agent: AdsBot-Google\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-Mobile\nAllow: /\n\nUser-agent: ClaudeBot\nCrawl-delay: 1\nDisallow: /cgi-bin\nDisallow: /wp-admin\nDisallow: /wp-includes\nDisallow: /wp-content\nDisallow: /xmlrpc.php\nDisallow: /trackback/\nDisallow: /*/trackback/\nDisallow: /comment-page-\nDisallow: /*comment-page-\nDisallow: /_wp_link_placeholder\n\nUser-agent: AmazonAdBot\nCrawl-delay: 5\nDisallow: /cgi-bin\nDisallow: /wp-admin\nDisallow: /wp-includes\nDisallow: /wp-content\nDisallow: /xmlrpc.php\nDisallow: /trackback/\nDisallow: /*/trackback/\nDisallow: /comment-page-\nDisallow: /*comment-page-\nDisallow: /_wp_link_placeholder\n\nSitemap: https://www.breitbart.com/sitemap_index.xml\nSitemap: https://www.breitbart.com/sitemap_news.xml\nSitemap: https://www.breitbart.com/sitemap_default.xml\nSitemap: https://www.breitbart.com/sitemap_video.xml\nSitemap: https://www.breitbart.com/sitemap_events.xml\nSitemap: https://www.breitbart.com/news_sitemap.xml\nSitemap: https://www.breitbart.com/default_sitemap.xml\n",
+ "home_chrome": {
+  "status": 200,
+  "final_url": "https://www.breitbart.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.48,
+  "words": 908,
+  "title": "Breitbart News Network",
+  "jsonld_types": [
+   "City",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Person",
+   "PostalAddress",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "content-type": "text/html; charset=UTF-8",
+   "x-cache": "16626076 14698089",
+   "via": "1.1 google, 1.1 google"
+  },
+  "cookie_names": []
+ },
+ "home_research": {
+  "status": 200,
+  "final_url": "https://www.breitbart.com/",
+  "outcome": "ok",
+  "error": null,
+  "elapsed": 0.12,
+  "words": 908,
+  "title": "Breitbart News Network",
+  "jsonld_types": [
+   "City",
+   "ContactPoint",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "NewsMediaOrganization",
+   "Person",
+   "PostalAddress",
+   "WebPage",
+   "WebSite"
+  ],
+  "has_og": true,
+  "hydration_data": false,
+  "vendors_edge": [
+   "Google Cloud"
+  ],
+  "vendors_bot": [],
+  "vendor_evidence": {
+   "Google Cloud": [
+    "header:via"
+   ]
+  },
+  "headers": {
+   "x-cache": "16626076 14698089",
+   "via": "1.1 google, 1.1 google",
+   "content-type": "text/html; charset=UTF-8"
+  },
+  "cookie_names": []
+ },
+ "llms_txt": {
+  "status": 404,
+  "present": false,
+  "bytes": 0
+ },
+ "sitemap": {
+  "source": "robots.txt",
+  "present": true,
+  "count": 7
+ },
+ "developer_portal_hint": [],
+ "home_browser": {
+  "status": 200,
+  "outcome": "ok",
+  "words": 1013,
+  "title": "Breitbart News Network",
+  "final_url": "https://www.breitbart.com/",
+  "error": null,
+  "vendors_bot": [
+   "Cloudflare"
+  ],
+  "vendors_edge": [
+   "Cloudflare",
+   "Google Cloud"
+  ]
+ }
+}
